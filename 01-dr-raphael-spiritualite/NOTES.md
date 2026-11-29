@@ -716,3 +716,25 @@ Transcription : sources/transcription-15.md (1 min 14). Ce qu'il dit :
 - Livre reconstruit, PDF renvoyé. Contrôle : tous les mots du manuscrit
   sont présents dans le PDF (seuls écarts : mots coupés en fin de ligne).
 - Joseph fera lui-même la mise en page finale dans Word.
+
+## 29 novembre 2026 — retour de l'auteur sur le livre livré
+
+- Joseph a livré le livre (mis en page par lui, 196 pages) le 28 novembre.
+  Contrôle : le texte de son PDF correspond mot pour mot au manuscrit.
+- L'auteur demande d'ajouter son courriel : info.ministres4@gmail.com
+  (ajouté dans « À propos de l'auteur »).
+- Vocaux 16 et 17 (sources/transcription-16-17.md). Il loue la cohérence,
+  les transitions, les versets et les illustrations. Il juge le livre
+  « trop littéraire et philosophique », « léger spirituellement ». Il dit
+  ne pas avoir trouvé : les trois manières de passer au carrefour (prier,
+  retenir sa respiration), les sacrifices déposés au carrefour, le
+  dépotoir, le cimetière. Il dit être à la page 40 et qu'il complètera
+  lui-même.
+- Vérification : ces passages **sont dans le livre** (chapitre 2, « Là où
+  se prennent les décisions » ; chapitre 9, « Ce qui attend le passant au
+  carrefour » et « Trois manières de passer »). Les enregistrements ne
+  contiennent rien de plus sur le dépotoir et le cimetière que ce qui est
+  écrit. Les 45 enseignements de SYNTHESE.md sont tous couverts.
+- Ce qui est juste dans sa critique : l'enrichissement biblique (demandé
+  par Joseph, modèle Marcello) prend beaucoup de place à côté de sa propre
+  parole ; certaines pratiques ont été retirées avec son accord.

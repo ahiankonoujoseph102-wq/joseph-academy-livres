@@ -173,6 +173,7 @@ Il est l'auteur de deux autres livres : *Le Pouvoir des prières mystiques* et *
 - Téléphone : +228 98 09 53 37
 - YouTube et Facebook : Docteur Raphaël
 - TikTok : Rapha ministry
+- Courriel : info.ministres4@gmail.com
 
 ---
 
