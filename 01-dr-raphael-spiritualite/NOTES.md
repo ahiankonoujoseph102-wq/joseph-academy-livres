@@ -738,3 +738,18 @@ Transcription : sources/transcription-15.md (1 min 14). Ce qu'il dit :
 - Ce qui est juste dans sa critique : l'enrichissement biblique (demandé
   par Joseph, modèle Marcello) prend beaucoup de place à côté de sa propre
   parole ; certaines pratiques ont été retirées avec son accord.
+
+## 30 novembre 2026 — second retour de l'auteur (vidéo 18)
+
+- Transcription : sources/transcription-18.md.
+- Joseph lui a répondu que tout ce qu'il cherchait est déjà dans le livre.
+- L'auteur : livre « très bien structuré », pas de faute, transitions
+  saluées.
+- Il dit : « c'était pas le bâton d'Aaron, mais plutôt le bâton de
+  Pharaon ». **Rejeté** : Exode 7, versets 10 à 12, dit qu'Aaron jette
+  son bâton et que « la verge d'Aaron engloutit leurs verges ». Le livre
+  cite le texte exact. Pharaon n'a pas de bâton dans ce récit. Il pense
+  sans doute au bâton de Moïse. Aucune modification sans son accord après
+  explication.
+- Il demande le prix d'impression d'un exemplaire. Il veut sortir 4 ou 5
+  livres ensemble en 2027. Prix inconnu ici : à voir avec un imprimeur.
