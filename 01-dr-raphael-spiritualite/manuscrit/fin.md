@@ -150,7 +150,7 @@ Ces tableaux rassemblent ce qui est enseigné dans le livre. Ils servent à retr
 
 # À propos de l'auteur
 
-![](../sources/photos/photo-auteur-4.png){width=6cm}
+![](../sources/photos/photo-auteur-5.png){width=6cm}
 
 **Docteur Raphaël AGBEDISSE**
 

@@ -753,3 +753,22 @@ Transcription : sources/transcription-15.md (1 min 14). Ce qu'il dit :
   explication.
 - Il demande le prix d'impression d'un exemplaire. Il veut sortir 4 ou 5
   livres ensemble en 2027. Prix inconnu ici : à voir avec un imprimeur.
+
+## 5 décembre 2026 — l'auteur rejette la couverture ; nouvelle photo
+
+- Vocaux de l'auteur (sources/transcription-19.md, son très mêlé). Ce qui
+  est audible : la couverture actuelle ne lui plaît pas ; il veut une
+  couverture professionnelle, à fort impact, qui reflète le titre, avec
+  une image « spirituelle ». Joseph lui a promis la nouvelle couverture
+  samedi entre 16 h et 19 h.
+- Modèles montrés par Joseph : « Il est venu libérer les captifs »
+  (Rebecca Brown) et « La justification par la foi » (Dr Etse Mensan
+  Agbessi).
+- Joseph redemande des prompts ChatGPT : la règle du 28 novembre (« ne
+  plus proposer de prompt ») est levée pour cette demande. Trois concepts
+  fournis (carrefour éclairé, porte et clé, Bible et lumière), bleu nuit
+  et or, aucun symbole occulte.
+- Photo de « À propos de l'auteur » remplacée par photo-auteur-5.png
+  (assis, costume blanc, fond bleu et or). Word du livre reconstruit.
+- Dans la mise en page de Joseph (page 345), espaces parasites après les
+  apostrophes (« l' auteur », « d' é vangélisation ») : signalé.
