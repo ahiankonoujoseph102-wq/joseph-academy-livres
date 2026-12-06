@@ -812,3 +812,13 @@ Transcription : sources/transcription-15.md (1 min 14). Ce qu'il dit :
 - Sorties : livrable/couverture/quatrieme.png et .pdf.
 - Reste : le dos (épaisseur selon le nombre de pages final et le papier,
   à demander à l'imprimeur), puis la couverture complète d'un seul tenant.
+
+## 6 décembre 2026 — Word de Joseph mis à jour
+
+- Fichier de Joseph (DOC-20261128-WA0238.docx, A4, 197 pages au rendu
+  LibreOffice) : première remplacée par la couverture validée, deuxième
+  page par la nouvelle quatrième, photo de « À propos » par la photo 5.
+  Rien d'autre touché. Livré sous
+  livrable/…-tome-1-mise-en-page-Joseph.docx.
+- Constat : son livre est en A4, pas en A5 comme prévu. À clarifier avant
+  l'impression (format, dos).
