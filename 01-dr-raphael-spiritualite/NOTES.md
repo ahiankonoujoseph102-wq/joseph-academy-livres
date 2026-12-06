@@ -861,3 +861,6 @@ Transcription : sources/transcription-15.md (1 min 14). Ce qu'il dit :
   (sources/couverture/modele-auteur-cycles-spirituels.pdf) : cadre doré
   orné, bandeaux titre et nom, scène biblique lumineuse, dos titré ; sa
   quatrième porte ses contacts.
+- Joseph confirme : **jamais de contacts sur la quatrième**, même si le
+  livre précédent de l'auteur en porte. Nouvelle première (style
+  collection, bleu royal et or) : sources/couverture/premiere-v2-style-collection.png.
