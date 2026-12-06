@@ -784,3 +784,17 @@ Transcription : sources/transcription-15.md (1 min 14). Ce qu'il dit :
   au milieu du carrefour. Bandeau bleu nuit pour le nom, titre crème et or.
 - Images ChatGPT en 1024 × 1536 : à agrandir et recadrer en A5 avec
   fond perdu une fois le choix fait.
+
+## 6 décembre 2026 — couverture : nouvelle direction après recherche
+
+- Joseph juge médiocres les finalistes. Étude d'environ 90 couvertures
+  (Eckhardt, Prince, Munroe, Meyer, Hagin, Johnson, Heward-Mills, Sanogo,
+  une de Castanou, une de Marcello). Leçons : titre héros (moitié de la
+  couverture), un seul symbole, fond sombre, nom de l'auteur comme marque,
+  souvent la photo de l'auteur.
+- Direction retenue par Joseph : rouleau scellé dont le sceau de cire se
+  brise (Apocalypse 5). Le résultat atteint le niveau professionnel.
+  Corrections proposées : nom de l'auteur à distinguer du titre, croix
+  sur le sceau, rouleau éloigné des bords.
+- Proposé aussi : couverture avec la vraie photo de l'auteur, montée par
+  moi (pas par ChatGPT, qui modifie les visages).
