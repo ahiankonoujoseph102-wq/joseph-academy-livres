@@ -822,3 +822,4 @@ Transcription : sources/transcription-15.md (1 min 14). Ce qu'il dit :
   livrable/…-tome-1-mise-en-page-Joseph.docx.
 - Constat : son livre est en A4, pas en A5 comme prévu. À clarifier avant
   l'impression (format, dos).
+- Courriel de l'auteur ajouté dans « À propos » du Word de Joseph (il y manquait).
