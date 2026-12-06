@@ -772,3 +772,15 @@ Transcription : sources/transcription-15.md (1 min 14). Ce qu'il dit :
   (assis, costume blanc, fond bleu et or). Word du livre reconstruit.
 - Dans la mise en page de Joseph (page 345), espaces parasites après les
   apostrophes (« l' auteur », « d' é vangélisation ») : signalé.
+
+## 6 décembre 2026 — couverture : trois finalistes
+
+- Style Agbessi copié de trop près au premier essai (reproche justifié de
+  Joseph) : s'inspirer des principes (sobriété, un symbole, texte plat),
+  pas de la mise en page.
+- Finalistes proposés à l'auteur : 1) carrefour vu d'en haut formant une
+  croix (bras long en bas, vérifié) ; 2) homme à genoux en prière sur la
+  terre rouge craquelée, goutte de lumière ; 3) Bible ouverte aux Psaumes
+  au milieu du carrefour. Bandeau bleu nuit pour le nom, titre crème et or.
+- Images ChatGPT en 1024 × 1536 : à agrandir et recadrer en A5 avec
+  fond perdu une fois le choix fait.
