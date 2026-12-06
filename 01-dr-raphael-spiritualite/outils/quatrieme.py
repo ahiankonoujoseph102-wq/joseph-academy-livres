@@ -35,7 +35,7 @@ def police(nom, taille):
     return ImageFont.truetype(os.path.join(POL, nom), pt(taille))
 
 
-CORPS = 10.8
+CORPS = 10.3
 F = {
     'r': police('EBG-Regular.ttf', CORPS),
     'b': police('EBG-Bold.ttf', CORPS),
@@ -131,38 +131,47 @@ def losange(d, cx, cy, r, coul=OR):
 
 
 def main():
+    """Mise en page du design retenu par Joseph (6 décembre), texte complet
+    de l'ancienne quatrième, aligné à gauche : aucun trou entre les mots."""
     img = fond()
     d = ImageDraw.Draw(img)
     x0, x1 = MARGE, W - MARGE
     larg = x1 - x0
+    T = {'r': police('EBG-Regular.ttf', CORPS), 'b': police('EBG-Bold.ttf', CORPS),
+         'i': police('EBG-Italic.ttf', CORPS)}
+    JUST = False
 
-    # 1. Accroche
-    y = MARGE_V
-    acc = {'r': police('EBG-BoldItalic.ttf', 15), 'b': police('EBG-BoldItalic.ttf', 15),
-           'i': police('EBG-BoldItalic.ttf', 15)}
-    for ligne in ("Les ténèbres ont leurs secrets et leurs codes.",
-                  "Mais Dieu aussi a les siens, plus puissants que tous,",
-                  "et il les donne à ses enfants."):
-        centre(d, ligne, acc['r'], y, OR)
-        y += acc['r'].size * 1.2
-    y += 2.5 * MM
-    filet(d, y, W / 2 - 18 * MM, W / 2 + 18 * MM)
-    losange(d, W / 2, y + 1.5, 9)
-    y += 5.5 * MM
+    # 1. Citation de l'auteur
+    y = MARGE_V + 2 * MM
+    cit = police("EBG-BoldItalic.ttf", 16)
+    for ligne in ("« Enseigner l'Évangile sans enseigner",
+                  "son mystère rend le chrétien faible. »"):
+        centre(d, ligne.replace("'", '’'), cit, y, OR)
+        y += cit.size * 1.18
+    y += 1.5 * MM
+    nomc = police('EBG-SemiBold.ttf', 10)
+    centre(d, "DOCTEUR RAPHAËL AGBEDISSE", nomc, y, BLANC, espacement=5)
+    y += nomc.size * 1.3 + 3 * MM
+    filet(d, y, x0 + 6 * MM, x1 - 6 * MM, ep=3)
+    losange(d, W / 2, y + 1.5, 16)
+    y += 7 * MM
 
-    # 2. Texte
-    y = paragraphe(d, [("Devant Pharaon, les magiciens d'Égypte ont reproduit le signe "
-                        "de Moïse. Mais le bâton d'Aaron a englouti tous les autres.", 'r', BLANC)],
-                   x0, y, larg)
-    y += 1.6 * MM
-    y = paragraphe(d, [("Pourtant, beaucoup de croyants prient sans résultat. Ils aiment Dieu, "
-                        "ils jeûnent, ils ne manquent aucun culte, et leur vie, leur commerce "
-                        "ou leur santé ne changent pas. ", 'r', BLANC),
+    # 2. Présentation
+    y = paragraphe(d, [("Devant Pharaon, les magiciens d'Égypte ont reproduit le signe de Moïse. ", 'r', BLANC),
+                       ("Les ténèbres ont leurs secrets et leurs codes, et elles s'en servent.", 'b', OR),
+                       (" Mais le bâton d'Aaron a englouti tous les autres. Car Dieu aussi a ses secrets "
+                        "et ses codes, plus puissants que tous, et il les donne à ses enfants.", 'r', BLANC)],
+                   x0, y, larg, fonts=T, justifie=JUST)
+    y += 2.4 * MM
+    y = paragraphe(d, [("Pourtant, beaucoup de croyants prient sans résultat. Ils aiment Dieu, ils jeûnent, "
+                        "ils ne manquent aucun culte, et leur vie, leur commerce ou leur santé ne changent pas. ",
+                        'r', BLANC),
                        ("Ce n'est pas la foi qui leur manque. C'est la connaissance.", 'b', OR)],
-                   x0, y, larg)
-    y += 2.6 * MM
-    y = paragraphe(d, [("Dans ce livre, vous découvrirez :", 'b', BLANC)], x0, y, larg)
-    y += 0.8 * MM
+                   x0, y, larg, fonts=T, justifie=JUST)
+    y += 3.2 * MM
+    tit = police('EBG-Bold.ttf', 13)
+    d.text((x0, y), "Dans ce livre, vous découvrirez :", font=tit, fill=OR)
+    y += tit.size * 1.35
     puces = [
         ("comment fonctionne le monde invisible,", " où se décide ce qui arrive dans le monde visible ;"),
         ("comment prendre possession de votre maison et de votre territoire", " par l'eau et par la parole ;"),
@@ -173,66 +182,48 @@ def main():
     ]
     retrait = 6 * MM
     for gras, suite in puces:
-        losange(d, x0 + 2 * MM, y + F['r'].size * 0.62, 10)
+        losange(d, x0 + 2 * MM, y + T['r'].size * 0.62, 11)
         y = paragraphe(d, [(gras, 'b', BLANC), (suite, 'r', BLANC)], x0 + retrait, y, larg - retrait,
-                       interligne=1.22)
-        y += 0.5 * MM
-    y += 1.8 * MM
+                       fonts=T, interligne=1.22, justifie=JUST)
+        y += 0.9 * MM
+    y += 2 * MM
     y = paragraphe(d, [("Chaque chapitre s'appuie sur la Bible et se termine par des exercices pratiques.",
-                        'i', GRIS)], x0, y, larg, centre=True, justifie=False)
-    y += 1.5 * MM
-    fin = {'r': police('EBG-BoldItalic.ttf', 13.5)}
-    centre(d, "Un livre à vivre, et pas seulement à lire.", fin['r'], y, OR)
-    y += fin['r'].size * 1.25 + 2.5 * MM
+                        'i', BLANC)], x0, y, larg, fonts=T, centre=True, justifie=False)
+    y += 2 * MM
+    fin = police('EBG-BoldItalic.ttf', 16)
+    centre(d, "Un livre à vivre, et pas seulement à lire.", fin, y, OR)
+    y += fin.size * 1.25 + 3 * MM
+    filet(d, y, x0, x1, ep=3)
+    y += 5 * MM
 
-    # 3. Auteur : photo + présentation
-    filet(d, y, x0, x1, ep=2)
-    y += 4 * MM
+    # 3. L'auteur
     pw = round(29 * MM)
     ph = round(pw * 5 / 4)
     photo = Image.open(os.path.join(LIVRE, 'sources', 'photos', 'photo-auteur-1.png')).convert('RGB')
-    photo = photo.crop((150, 0, 900, 937)).resize((pw, ph), Image.LANCZOS)
-    cadre = 5
+    photo = photo.crop((130, 20, 950, 1045)).resize((pw, ph), Image.LANCZOS)
+    cadre = 6
     d.rectangle((x0 - cadre, y - cadre, x0 + pw + cadre, y + ph + cadre), fill=OR)
     img.paste(photo, (round(x0), round(y)))
     tx = x0 + pw + 6 * MM
     tl = x1 - tx
-    nom = police('SS3-Bold.ttf', 10.5)
-    d.text((tx, y + 1 * MM), "DOCTEUR RAPHAËL AGBEDISSE", font=nom, fill=OR)
-    ty = y + 1 * MM + nom.size * 1.45
-    petit = {'r': police('EBG-Regular.ttf', 10.3), 'b': police('EBG-Bold.ttf', 10.3),
-             'i': police('EBG-Italic.ttf', 10.3)}
-    ty = paragraphe(d, [("Né à Lomé, au Togo, il est enseignant de la Parole de Dieu, prophète "
-                         "et fondateur de ", 'r', BLANC), ("Rapha Ministry", 'b', BLANC),
-                        (". Il est l'auteur de ", 'r', BLANC), ("Le Pouvoir des prières mystiques", 'i', BLANC),
-                        (" et de ", 'r', BLANC), ("Révélation et mystère sur les jours de naissance", 'i', BLANC),
-                        (".", 'r', BLANC)], tx, ty, tl, fonts=petit, interligne=1.28)
-    y = max(y + ph + cadre, ty) + 3 * MM
+    nom = police('EBG-Bold.ttf', 14)
+    d.text((tx, y + 2 * MM), "Docteur Raphaël AGBEDISSE,", font=nom, fill=OR)
+    ty = y + 2 * MM + nom.size * 1.4
+    ty = paragraphe(d, [("né à Lomé, au Togo, est enseignant de la Parole de Dieu, prophète et fondateur "
+                         "de Rapha Ministry. Il est l'auteur de ", 'r', BLANC),
+                        ("Le Pouvoir des prières mystiques", 'i', BLANC), (" et de ", 'r', BLANC),
+                        ("Révélation et mystère sur les jours de naissance.", 'i', BLANC)],
+                    tx, ty, tl, fonts=T, interligne=1.3, justifie=False)
+    y = max(y + ph + cadre, ty)
 
-    # 4. Pied : sceau + titre à gauche, place du code-barres à droite (laissée vide)
-    pied_h = 17 * MM
-    py = H - MARGE_V - pied_h
-    sceau = Image.open(os.path.join(LIVRE, 'sources', 'couverture', 'premiere-validee.jpg')).convert('RGB')
-    sceau = sceau.crop((350, 700, 580, 960))
-    sh = round(pied_h)
-    sw = round(sh * sceau.width / sceau.height)
-    sceau = sceau.resize((sw, sh), Image.LANCZOS)
-    masque = Image.new('L', (sw, sh), 0)
-    ImageDraw.Draw(masque).ellipse((sw * 0.06, sh * 0.06, sw * 0.94, sh * 0.94), fill=255)
-    masque = masque.filter(ImageFilter.GaussianBlur(sw * 0.06))
-    img.paste(sceau, (round(x0), round(py)), masque)
-    t1 = police('EBG-SemiBold.ttf', 8.5)
-    t2 = police('Anton-Regular.ttf', 13)
-    gx = x0 + sw + 3 * MM
-    d.text((gx, py + 3 * MM), "À LA DÉCOUVERTE DES", font=t1, fill=BLANC)
-    d.text((gx, py + 3 * MM + t1.size * 1.25), "SECRETS ET CODES", font=t2, fill=OR)
-    d.text((gx, py + 3 * MM + t1.size * 1.25 + t2.size * 1.25), "DU MONDE SPIRITUEL — TOME 1",
-           font=t1, fill=BLANC)
-
-    if y > py:
-        print(f"ATTENTION : le texte déborde sur le pied de {(y - py) / MM:.1f} mm")
-    else:
-        print(f"marge libre avant le pied : {(py - y) / MM:.1f} mm")
+    # 4. Catégorie, en bas au centre
+    cat = police('EBG-Bold.ttf', 10)
+    cy = H - MARGE_V - cat.size
+    centre(d, "SPIRITUALITÉ CHRÉTIENNE · PRIÈRE", cat, cy, OR, espacement=2)
+    marge_libre = (cy - y) / MM
+    print(f"espace libre avant la catégorie : {marge_libre:.1f} mm")
+    if marge_libre < 4:
+        print("ATTENTION : trop serré")
 
     os.makedirs(SORTIE, exist_ok=True)
     img.save(os.path.join(SORTIE, 'quatrieme.png'), dpi=(DPI, DPI))
