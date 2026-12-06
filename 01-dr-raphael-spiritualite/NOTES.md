@@ -823,3 +823,41 @@ Transcription : sources/transcription-15.md (1 min 14). Ce qu'il dit :
 - Constat : son livre est en A4, pas en A5 comme prévu. À clarifier avant
   l'impression (format, dos).
 - Courriel de l'auteur ajouté dans « À propos » du Word de Joseph (il y manquait).
+
+## 6 décembre 2026 — l'auteur mécontent : ses corrections n'avaient pas été prises
+
+- Cause : Joseph a livré la version du 28 novembre ; l'auteur avait renvoyé
+  un Word corrigé le 3 décembre (sources/word-auteur-corrections-2026-12-03.doc),
+  sans suivi des modifications : textes changés, ajouts, et environ 300
+  mises en couleur (sous-titres, prières, phrases clés, phrases
+  d'ouverture détachées). Vocaux : sources/transcription-20.md.
+- Ce Word devient la référence (et non plus manuscrit/*.md).
+- Intégré par outils/corrections_auteur.py →
+  livrable/SecretsCodes-corrections-auteur-integrees.docx, avec repères
+  de mise en page ⟦…⟧ surlignés en rose pour Joseph (légende en tête).
+- Gardé : remerciements (prophètes Joel TATU, SENA, ZAHUI, EKANE,
+  EZECKIEL ; père spirituel l'évangéliste NOUMONVI DODJI PAUL),
+  Hébreux 11, 3 ; Psaume 91 et prière allongée devant le portail ; terre
+  de Naaman et églises prophétiques ; Romains 13, 1-2, 1 Pierre 2, 13-14,
+  Hébreux 13, 17, Tite 3, 1 (vérifiés) ; « Jéhovah qui est Saint » (une
+  seule ligne : à faire confirmer pour les 9 autres) ; pieds nus ; taie
+  d'oreiller ; terre fertile ; phrases d'ouverture détachées.
+- Corrigé dans ses ajouts : orthographe, grammaire, « Jésus le christ »
+  → « Jésus-Christ », références sans abréviation.
+- **Moïse à la place d'Aaron : gardé en partie.** Exode 7, 9-12 (LSG,
+  vérifié) : Aaron jette sa verge sur l'ordre de Moïse, « la verge
+  d'Aaron engloutit leurs verges ». Citations bibliques remises exactes ;
+  récit : « sur l'ordre de Moïse, Aaron jeta son bâton » ; commentaires
+  centrés sur Moïse gardés (Exode 4, 20 « la verge de Dieu » ; 7, 15).
+- **Rejeté** : « Guerra » (la Bible dit Guérar), « toute la même
+  semaine », « La première ayant », « allez-vous reposer », « l'Est ».
+- Encadré « Ce qu'il faut retenir » du chapitre 1 : 3 lignes disparues
+  dans son Word, remises et signalées.
+- « À propos de l'auteur » : l'auteur dit l'avoir beaucoup modifié, mais
+  son Word n'y contient aucun changement. À lui redemander.
+- Couverture : il trouve la nôtre « trop basique », veut des couleurs qui
+  frappent, une signature propre à ses livres, sur le modèle de son livre
+  « Contrôler, dominer et paramétrer les cycles spirituels liés au temps »
+  (sources/couverture/modele-auteur-cycles-spirituels.pdf) : cadre doré
+  orné, bandeaux titre et nom, scène biblique lumineuse, dos titré ; sa
+  quatrième porte ses contacts.
