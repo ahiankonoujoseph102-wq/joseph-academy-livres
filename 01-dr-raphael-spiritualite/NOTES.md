@@ -798,3 +798,17 @@ Transcription : sources/transcription-15.md (1 min 14). Ce qu'il dit :
   sur le sceau, rouleau éloigné des bords.
 - Proposé aussi : couverture avec la vraie photo de l'auteur, montée par
   moi (pas par ChatGPT, qui modifie les visages).
+
+## 6 décembre 2026 — première VALIDÉE par l'auteur ; quatrième montée
+
+- L'auteur valide la première : rouleau scellé, sceau à la croix
+  (sources/couverture/premiere-validee.jpg, reçue en 854 × 1281 : trop
+  petite pour l'impression, demander l'original à Joseph).
+- Quatrième montée par outils/quatrieme.py, sans ChatGPT : 154 × 216 mm
+  (A5 + 3 mm de fond perdu), 300 dpi, fond et or repris de la première,
+  photo 1 (main levée) recadrée, sceau rappelé en pied. Texte = celui de
+  fin.md, accroche réordonnée (« Les ténèbres ont leurs secrets… »).
+  Aucun contact. Place du code-barres laissée libre en bas à droite.
+- Sorties : livrable/couverture/quatrieme.png et .pdf.
+- Reste : le dos (épaisseur selon le nombre de pages final et le papier,
+  à demander à l'imprimeur), puis la couverture complète d'un seul tenant.
