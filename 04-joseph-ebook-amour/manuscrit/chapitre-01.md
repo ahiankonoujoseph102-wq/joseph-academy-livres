@@ -39,7 +39,7 @@ Plus tard, il aime Delila. Les chefs des Philistins promettent à cette femme un
 
 Pesez bien cela. **Trois fois, Samson a eu la preuve que cette femme voulait le livrer à ses ennemis. Trois fois, il est resté.** Il ne manquait pas d'intelligence. Il ne manquait pas d'informations. Il était attaché, et un cœur attaché ne juge plus : il excuse, il oublie, il revient.
 
-Alors Delila prononce une phrase que des milliers de personnes ont entendue depuis : **« Comment peux-tu dire : Je t'aime ! puisque ton cœur n'est pas avec moi ? »** La Bible ajoute : « Comme elle était chaque jour à le tourmenter et à l'importuner par ses instances, son âme s'impatienta à la mort ; il lui ouvrit tout son cœur » (Juges 16, versets 15 à 17). Samson livre son secret. On lui rase la tête, sa force le quitte, les Philistins le saisissent et lui crèvent les yeux (Juges 16, versets 19 à 21).
+Alors Delila prononce une phrase qui n'a pas vieilli : **« Comment peux-tu dire : Je t'aime ! puisque ton cœur n'est pas avec moi ? »** La Bible ajoute : « Comme elle était chaque jour à le tourmenter et à l'importuner par ses instances, son âme s'impatienta à la mort ; il lui ouvrit tout son cœur » (Juges 16, versets 15 à 17). Samson livre son secret. On lui rase la tête, sa force le quitte, les Philistins le saisissent et lui crèvent les yeux (Juges 16, versets 19 à 21).
 
 > **Celui qui refuse de voir ce que l'amour lui montre finit par perdre les yeux.**
 
@@ -55,7 +55,7 @@ Le serviteur part, et arrivé près du puits, il commence par prier : « Éterne
 
 Regardez ce qu'il cherche. Pas la beauté d'abord, même si Rebecca était très belle. Il cherche **une générosité qui va plus loin que ce qu'on lui demande**, envers un étranger qui ne peut rien lui rendre. Faire boire des chameaux assoiffés après une longue route est un travail pénible. Rebecca le fait sans qu'on le lui demande, et elle court au puits jusqu'à ce que tous aient assez bu (Genèse 24, versets 18 à 20).
 
-Et voici le détail le plus précieux du récit : **« L'homme la regardait avec étonnement et sans rien dire, pour voir si l'Éternel faisait réussir son voyage, ou non »** (Genèse 24, verset 21). Il ne se précipite pas. Il observe en silence. Ensuite, il s'informe sur sa famille (Genèse 24, verset 23). Il parle à sa famille. Et à la fin, on appelle Rebecca elle-même pour lui demander : « Veux-tu aller avec cet homme ? » Elle répond : « J'irai » (Genèse 24, versets 57 et 58).
+Et voici le détail le plus précieux du récit : **« L'homme la regardait avec étonnement et sans rien dire, pour voir si l'Éternel faisait réussir son voyage, ou non »** (Genèse 24, verset 21). Il ne se précipite pas. Il observe en silence. Ensuite, il lui demande de qui elle est la fille (Genèse 24, verset 23), et il va parler à sa famille. Et à la fin, on appelle Rebecca elle-même pour lui demander : « Veux-tu aller avec cet homme ? » Elle répond : « J'irai » (Genèse 24, versets 57 et 58).
 
 Le récit se termine par une phrase qu'il faut lire lentement : « Isaac prit Rebecca, qui devint sa femme, **et il l'aima** » (Genèse 24, verset 67). L'amour vient à la fin. Il vient après le critère, après la prière, après l'observation, après la famille, après le consentement.
 
