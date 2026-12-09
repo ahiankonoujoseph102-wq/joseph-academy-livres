@@ -290,7 +290,7 @@ livré en relecture.
 
 « Comment tomber amoureuse de la bonne personne ». Auteur : Joseph
 lui-même. Pas de contenu fourni : recherches par Claude, sources dans
-analyse/PLAN.md. Plan en 6 chapitres. Fin du livre : contacts et
+analyse/PLAN.md. Livre complet écrit le 9 décembre 2026, 5 chapitres. Fin du livre : contacts et
 présentation de son agence de mise en relation de célibataires
 (coordonnées à confirmer). Exemples présentés comme des exemples, jamais
 comme de vrais clients.
