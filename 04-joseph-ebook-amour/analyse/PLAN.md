@@ -5,7 +5,7 @@ laisse approcher. Le choix se fait avant l'attachement.
 Style : celui du livre 01 validé (idée forte, raisonnement, images,
 formules qui marquent, transitions). Aucun personnage inventé.
 
-1. L'amour se décide avant de naître (rédigé, en attente de validation)
+1. Garder son cœur avant de le donner (V3 biblique, en attente)
 2. Savoir ce que l'on cherche : valeurs classées, les terrains de la
    compatibilité (foi, argent, enfants, familles, projet de vie), limites
 3. Lire une personne : ce qui révèle le caractère réel

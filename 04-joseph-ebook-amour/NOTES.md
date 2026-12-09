@@ -29,3 +29,14 @@
   grand », rencontres en ligne détaillées, cholestérol.
 - Plan V2 dans analyse/PLAN.md. Chapitre 1 réécrit, en attente.
 - Chapitres 2 à 5 de la V1 encore dans manuscrit/ : à remplacer.
+
+## 9 décembre 2026 — chapitre 1 V2 rejeté, V3 biblique
+- Avis de Joseph : raisonnements faibles, conseils faux ou mal dits,
+  expressions génériques (« Beaucoup de femmes… »). Il demande de
+  raisonner avec la Bible. **Gardé.**
+- Chapitre 1 V3 : « Garder son cœur avant de le donner ». Versets
+  vérifiés en Louis Segond 1910 : Proverbes 4, 23 ; Cantique 2, 7 ;
+  3, 5 ; 8, 4 ; Juges 14, 1-3 et 5-6 ; 15, 15 ; 16, 4-21 ;
+  Genèse 24, 3-4, 12, 14, 16, 18-21, 23, 57-58, 67 ; Luc 14, 28-30 ;
+  Proverbes 19, 2.
+- Demandé à Joseph : quels conseils exactement il jugeait faux.
