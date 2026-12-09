@@ -285,3 +285,12 @@ centrale et non Afrique de l'Ouest.
 L'Ombre de mon Héros : livré.
 Ta Route vers l'Indépendance Financière :
 livré en relecture.
+
+### 04 — Joseph, ebook amour (EN COURS)
+
+« Comment tomber amoureuse de la bonne personne ». Auteur : Joseph
+lui-même. Pas de contenu fourni : recherches par Claude, sources dans
+analyse/PLAN.md. Plan en 6 chapitres. Fin du livre : contacts et
+présentation de son agence de mise en relation de célibataires
+(coordonnées à confirmer). Exemples présentés comme des exemples, jamais
+comme de vrais clients.
