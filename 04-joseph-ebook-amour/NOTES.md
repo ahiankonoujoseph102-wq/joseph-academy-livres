@@ -17,3 +17,15 @@
 - À compléter par Joseph : e-mail, parcours de l'auteur, nom de l'agence
   si souhaité. Téléphones repris de ses coordonnées pro.
 - Sous-titre proposé par Claude, à valider.
+
+## 9 décembre 2026 — V1 rejetée par Joseph
+- Avis de Joseph : histoires inventées inutiles, passages déplacés,
+  contenu générique qu'on lit partout. Modèle : le livre 01.
+- **Avis : gardé.** La V1 suivait trop l'article wikiHow, et les
+  personnages inventés n'apportaient aucune preuve.
+- Nouvelle règle : plus aucun personnage inventé. Des images et des
+  comparaisons, un raisonnement qui avance, des outils concrets.
+- Retirés : signes du corps (cheveux, toucher le bras), « un homme
+  grand », rencontres en ligne détaillées, cholestérol.
+- Plan V2 dans analyse/PLAN.md. Chapitre 1 réécrit, en attente.
+- Chapitres 2 à 5 de la V1 encore dans manuscrit/ : à remplacer.

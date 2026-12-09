@@ -1,3 +1,21 @@
+# PLAN V2 (9 décembre 2026, après rejet de la V1 par Joseph)
+
+Idée centrale : on ne choisit pas ce que l'on ressent, on choisit qui l'on
+laisse approcher. Le choix se fait avant l'attachement.
+Style : celui du livre 01 validé (idée forte, raisonnement, images,
+formules qui marquent, transitions). Aucun personnage inventé.
+
+1. L'amour se décide avant de naître (rédigé, en attente de validation)
+2. Savoir ce que l'on cherche : valeurs classées, les terrains de la
+   compatibilité (foi, argent, enfants, familles, projet de vie), limites
+3. Lire une personne : ce qui révèle le caractère réel
+4. L'épreuve du temps : observer dans les situations difficiles, les
+   questions à poser à chaque étape
+5. Devenir capable d'aimer sans se perdre : estime de soi, peur de la
+   solitude, manières d'aimer (Levine et Heller)
+6. Bâtir un lien qui dure (Gottman, parler sans attaquer)
+Fin : conclusion, agence et contacts, auteur, quatrième.
+
 # PLAN — Comment tomber amoureuse de la bonne personne
 
 Plan final (9 décembre 2026), tiré des 4 parties de l'article de la vidéo

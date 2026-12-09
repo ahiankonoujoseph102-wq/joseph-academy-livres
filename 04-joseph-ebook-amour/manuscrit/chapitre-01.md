@@ -1,91 +1,100 @@
-# Chapitre 1 — Se connaître avant de chercher
+# Chapitre 1 — L'amour se décide avant de naître
 
-Beaucoup de personnes cherchent l'amour comme on cherche un objet perdu : partout, vite, et avec inquiétude. À chaque nouvelle rencontre, elles se demandent si c'est enfin la bonne personne. Mais elles ne se sont jamais posé la question qui vient avant toutes les autres : **qu'est-ce que je cherche vraiment ?**
+> **On ne choisit pas ce que l'on ressent. On choisit qui l'on laisse approcher.**
 
-On ne peut pas reconnaître la bonne personne si l'on ne sait pas ce qui est bon pour soi. C'est pourquoi ce livre commence par vous, et non par l'autre.
+## La pluie et la porte
 
-## L'histoire d'Akossiwa
+Beaucoup de femmes pensent que l'amour tombe sur elles comme la pluie. Il arrive quand il veut, sur qui il veut, et l'on n'y peut rien. On le subit, on l'accueille, on en souffre, mais on ne le décide pas. Cette manière de voir semble romantique. Elle est surtout dangereuse, parce qu'elle retire à la femme tout pouvoir sur la décision la plus importante de sa vie.
 
-Prenons l'exemple d'Akossiwa, une femme de trente et un ans. Elle a connu trois relations sérieuses. Les trois ont commencé de la même façon : un homme charmant, très présent, qui l'appelle tous les soirs et lui fait de belles promesses. Et les trois ont fini de la même façon : l'homme devient distant, ne répond plus, puis disparaît.
+Il est vrai que personne ne commande à son cœur. Vous ne pouvez pas décider, un matin, de tomber amoureuse d'un homme précis. Mais regardez de plus près comment naît un attachement. Il ne naît pas d'un coup. Il naît **du temps passé ensemble, des confidences échangées, des appels répétés, des habitudes prises, des services rendus**. Chaque conversation ajoute un fil. Chaque soirée en ajoute un autre. Au bout de quelques semaines, ces fils forment une corde, et cette corde vous tient.
 
-Akossiwa en a conclu qu'elle n'avait pas de chance en amour. Mais la chance n'y était pour rien. **Elle choisissait toujours le même genre d'homme** : celui qui sait séduire au début, sans jamais vérifier s'il était capable de rester. Elle ne s'était jamais demandé ce dont elle avait réellement besoin. Elle se laissait guider par l'émotion des premières semaines.
+Or ces conversations, ces soirées et ces appels, c'est vous qui les acceptez. Vous ne choisissez pas la pluie. Mais **vous choisissez la porte que vous ouvrez**.
 
-Le jour où Akossiwa a pris le temps de se connaître, elle a compris une chose simple : **ce qui l'attirait n'était pas ce qui la rendait heureuse.**
+> **Le cœur s'attache à ce qui reste près de lui. Il ne demande pas d'abord si c'est bon pour lui.**
 
-## Pourquoi on choisit souvent la mauvaise personne
+C'est la première vérité de ce livre, et toutes les autres en découlent. Si l'attachement grandit avec la proximité, alors la bonne personne ne se choisit pas après être tombée amoureuse. **Elle se choisit avant.** Le moment de la décision n'est pas le moment où vous ressentez quelque chose. C'est le moment où vous décidez de laisser quelqu'un s'approcher assez longtemps pour que vous ressentiez quelque chose.
 
-Il y a trois grandes raisons.
+Mais pourquoi ne pourrait-on pas d'abord aimer, puis juger ensuite ?
 
-**On confond attirance et compatibilité.** L'attirance, c'est ce que l'on ressent au premier regard. La compatibilité, c'est la capacité de deux personnes à vivre ensemble pendant des années, avec des valeurs et des projets qui vont dans le même sens. L'attirance se voit le premier jour. La compatibilité se découvre en plusieurs mois.
+## Le cœur attaché devient un avocat
 
-**On choisit par peur.** Peur de rester seule, peur du regard de la famille, peur de l'âge. Quand la peur décide, on accepte le premier qui se présente, simplement pour ne plus être seule. Et l'on découvre ensuite qu'il existe une solitude pire que celle du célibat : celle que l'on vit à côté de quelqu'un.
+Observez ce qui se passe chez une femme déjà attachée à un homme qui la fait souffrir. Il ment : elle trouve une explication. Il disparaît plusieurs jours : elle se dit qu'il est occupé. Il l'humilie devant ses amis : elle se dit qu'il était fatigué. Ses proches voient clair, ils la préviennent, ils insistent. Elle ne les écoute pas. Elle n'est pas sotte. Elle est attachée.
 
-**On répète ce que l'on connaît.** Nous sommes attirés par ce qui nous est familier, même quand ce familier nous fait du mal. Une personne qui a grandi sans recevoir d'attention peut trouver normal un partenaire qui la néglige. Ce n'est pas une fatalité, mais il faut d'abord le voir pour pouvoir en sortir.
+Car un cœur attaché ne juge plus. **Il défend.** Il devient l'avocat de celui qu'il aime. Il cherche les circonstances atténuantes, il garde les preuves favorables et il oublie les autres. Il se souvient de la seule soirée où l'homme a été tendre, et il oublie les dix soirées où il a été dur.
 
-## Connaître vos valeurs
+> **Le cœur amoureux est un avocat. Ce qu'il vous faut, avant d'aimer, c'est un juge.**
 
-Vos valeurs sont **les choses auxquelles vous tenez le plus**, celles que vous ne voulez pas sacrifier. Par exemple : la foi, l'honnêteté, la famille, la carrière, les amis, la fidélité, la manière de gérer l'argent, l'éducation des enfants.
+Le juge, c'est votre jugement à vous, quand il est encore libre. Il observe sans excuser. Il regarde les faits, et non les promesses. Il pose les questions que l'avocat refusera de poser plus tard. Mais il n'a qu'un temps pour travailler : **le temps qui précède l'attachement**. Une fois que la corde est tressée, le juge se tait et l'avocat prend la parole.
 
-Il ne suffit pas de les nommer. Il faut **les classer par ordre d'importance**. Car un jour, deux de vos valeurs entreront en conflit. Votre carrière vous demandera de partir à Abidjan, et votre famille voudra que vous restiez à Lomé. Si vous savez à l'avance laquelle passe en premier, vous choisirez aussi le partenaire qui respecte cet ordre.
+Voilà pourquoi tant de femmes intelligentes, instruites, respectées dans leur travail, se retrouvent dans des relations qui les détruisent. Elles n'ont pas manqué d'intelligence. Elles ont laissé le cœur s'attacher avant que le jugement ait terminé son travail. **Elles ont jugé avec le cœur ce qu'il fallait juger avec la tête, au moment où la tête pouvait encore parler.**
 
-Deux personnes peuvent s'aimer sincèrement et pourtant se déchirer, parce que leurs valeurs ne vont pas dans le même sens. Si pour vous la foi est au centre de la vie et que pour lui elle ne compte pas, ce sujet reviendra dans chaque décision : le mariage, les enfants, le dimanche, les dépenses. **L'amour ne fait pas disparaître une différence de valeurs. Il la cache seulement pendant les premiers mois.**
+Si la décision se prend avant l'attachement, alors l'ordre dans lequel les choses se font devient capital.
 
-## Savoir ce que vous voulez chez l'autre
+## L'ordre qui protège
 
-Une fois vos valeurs classées, faites **le portrait de la personne que vous cherchez**. Pas son physique : son caractère et sa manière de vivre.
+Toute relation solide suit trois étapes, dans cet ordre précis : **savoir ce que l'on cherche, observer la personne, puis s'attacher.**
 
-Voulez-vous quelqu'un de calme ou de très sociable ? Quelqu'un de proche de sa famille ? Quelqu'un qui a le sens de l'humour ? Quelqu'un qui travaille dur ? Quelqu'un qui partage votre foi ? Quelqu'un qui vous traite avec respect devant les autres comme en privé ?
+**Savoir ce que l'on cherche** vient en premier, parce qu'on ne peut pas reconnaître ce que l'on n'a jamais défini. Une femme qui ne sait pas ce qu'elle veut chez un homme prendra ce qui se présente, et elle appellera cela le destin.
 
-Écrivez ce portrait. Il vous servira de repère. Quand une nouvelle personne entrera dans votre vie, vous ne vous demanderez plus seulement « Est-ce qu'il me plaît ? », mais aussi « **Est-ce qu'il ressemble à ce que je cherche vraiment ?** »
+**Observer la personne** vient ensuite, parce que les paroles ne suffisent pas. Au début, tout le monde est aimable, tout le monde est généreux, tout le monde a de grands projets. Le caractère réel d'une personne ne se montre pas en une soirée. Il se montre avec le temps et dans les situations difficiles.
 
-## Connaître vos besoins
+**S'attacher** vient en dernier, parce que c'est la seule étape sur laquelle on ne revient pas facilement. On peut changer d'avis sur ce que l'on cherche. On peut arrêter d'observer quelqu'un. Mais on ne se détache pas d'un homme comme on éteint une lampe.
 
-Les valeurs disent ce qui compte. Les besoins disent **ce qui vous fait vous sentir aimée**. Certaines personnes ont besoin d'être rassurées souvent. D'autres ont besoin de liberté et d'espace. Certaines ont besoin de paroles tendres, d'autres de présence, d'autres d'actes concrets.
+La plupart des relations malheureuses ont suivi l'ordre inverse. **On s'attache d'abord**, parce que l'homme était charmant et que la solitude pesait. **On observe ensuite**, et l'on découvre peu à peu des choses inquiétantes. **On comprend enfin ce que l'on cherchait vraiment**, au moment précis où l'on constate que cet homme ne l'a pas. Mais à ce moment-là, la corde est tressée, et il faut des mois, parfois des années, pour la couper.
 
-Aucun besoin n'est ridicule. Ce qui pose problème, c'est de ne pas connaître les siens, ou de les cacher pour plaire. Quand on veut très fort être aimée, on finit par tout supporter de l'autre. **Une personne qui vous aime vraiment respecte vos besoins et vos limites.** Une relation où vous devez taire ce dont vous avez besoin pour être acceptée n'est pas la bonne relation.
+> **Celui qui s'attache avant d'observer découvre trop tard ce qu'il aurait vu à temps.**
 
-Ne confondez pas un besoin et une envie. Vouloir un homme grand, c'est une envie. Avoir besoin d'un partenaire sur qui l'on peut compter, c'est un besoin. Les envies peuvent changer. Les besoins changent beaucoup moins.
+Respecter cet ordre ne demande pas de devenir froide ou méfiante. Cela demande seulement de régler la vitesse à laquelle vous ouvrez votre vie.
 
-## Fixer vos limites
+## Régler la vitesse
 
-Les limites, ce sont **les choses que vous n'accepterez jamais**, même si vous êtes amoureuse. Par exemple : la violence, en paroles ou en gestes. Le mensonge répété. Le refus de s'engager après des années. Le manque de respect devant les autres.
+Ouvrir sa vie à quelqu'un se fait par étapes, comme on fait entrer un visiteur dans une maison. On le reçoit d'abord au salon. Plus tard, s'il s'est montré digne de confiance, on l'invite à la table familiale. Plus tard encore, on lui confie une clé. Personne de sensé ne donne la clé de sa maison à un homme qu'il a reçu une seule fois au salon.
 
-Gardez une liste courte : trois à cinq limites suffisent. Une liste de cinquante exigences ne vous protège pas, elle ferme la porte à tout le monde. Mais ces trois à cinq limites doivent être **fermes**. Une limite que l'on oublie dès qu'on est amoureuse n'est pas une limite, c'est un souhait.
+En amour, beaucoup de femmes donnent la clé dès la première visite. Elles confient en quelques jours leurs blessures les plus profondes. Elles répondent au téléphone à toute heure. Elles présentent l'homme à leur famille au bout de deux semaines. Elles prêtent de l'argent, rendent des services, réorganisent leur emploi du temps autour de lui. Elles accordent une grande proximité physique avant même de savoir qui il est. Chacun de ces gestes tresse la corde un peu plus vite.
 
-## Regarder votre passé en face
+Régler la vitesse, c'est donner à chaque étape le temps de montrer ce qu'elle doit montrer :
 
-Revenons à Akossiwa. Pourquoi était-elle toujours attirée par des hommes qui finissaient par s'éloigner ?
+- **Vos confidences** grandissent au même rythme que les siennes, et jamais plus vite que la confiance qu'il a méritée.
+- **Votre temps** se partage, il ne se livre pas tout entier. Vous gardez vos amies, votre travail, vos projets.
+- **Votre famille** le rencontre quand vous savez déjà qui il est, et non pour vous aider à le découvrir.
+- **Votre argent et vos sacrifices** restent à vous tant qu'il n'existe aucun engagement clair.
+- **Votre corps** n'est pas une étape de la découverte de l'autre. La proximité physique attache vite et fort. Elle doit venir quand le jugement a fini son travail, et non avant.
 
-Les chercheurs qui étudient l'attachement amoureux apportent une réponse. Le psychiatre Amir Levine et la psychologue Rachel Heller l'ont expliquée au grand public dans leur livre *Attached*, paru en 2010. Ils décrivent trois grandes manières de vivre l'amour :
+> **Ne donnez pas la place d'un mari à un homme qui n'a encore montré que les qualités d'un visiteur.**
 
-- **La personne sécure** est à l'aise avec l'intimité. Elle dit ce qu'elle ressent, elle est fiable, elle ne joue pas.
-- **La personne anxieuse** a souvent peur de ne pas être assez aimée. Elle s'inquiète dès que l'autre tarde à répondre.
-- **La personne évitante** se sent vite étouffée par la proximité. Elle met de la distance dès que la relation devient sérieuse.
+Un homme sérieux ne se vexe pas de ce rythme. Il le comprend, et souvent il le respecte davantage. Un homme qui insiste pour tout obtenir vite vous donne, sans le vouloir, une première information précieuse sur lui.
 
-Le piège est le suivant : une personne anxieuse prend souvent la distance d'une personne évitante pour de la passion. L'attente, le silence de plusieurs jours, puis le retour inattendu : tout cela crée des émotions très fortes, et l'on confond ces émotions avec de l'amour. C'était exactement l'histoire d'Akossiwa.
+Reste une objection, et il faut y répondre franchement.
 
-Selon ces mêmes auteurs, **on peut évoluer**. Reconnaître sa manière d'aimer aide déjà à faire de meilleurs choix. Et ils donnent un conseil précieux : **une personne sécure peut sembler moins excitante au début, mais c'est souvent avec elle que l'on construit un foyer heureux.** Une relation calme n'est pas une relation sans amour. C'est une relation où l'on n'a pas peur.
+## Choisir n'est pas calculer
+
+Certaines diront que tout cela manque de cœur. L'amour, pensent-elles, ne se calcule pas. Il faut se laisser porter, faire confiance, prendre le risque.
+
+Elles ont raison sur un point : l'amour demande du courage, et aucune méthode ne supprime tout risque. Mais pensez à un homme qui veut bâtir sa maison. Avant de poser la première pierre, il fait examiner le terrain. Il vérifie que le sol est ferme, que l'eau ne l'inondera pas à la première saison des pluies, que les papiers sont en règle. Personne ne dit qu'il aime moins sa future maison parce qu'il a vérifié le terrain. On dit qu'il est sage. **C'est justement parce qu'il tient à sa maison qu'il vérifie le terrain.**
+
+Il en va de même pour votre vie. Prendre le temps de choisir ne tue pas l'amour. Cela le protège. Un amour né sur un terrain solide peut grandir pendant des années. Un amour né sur un sol mouvant s'effondre à la première épreuve, et il emporte avec lui des années de votre vie.
+
+> **Choisir avec la tête n'empêche pas d'aimer avec le cœur. Cela permet d'aimer sans se perdre.**
 
 ## Faites le point
 
-Prenez votre cahier et répondez par écrit.
+Prenez un cahier et répondez par écrit.
 
-1. **Écrivez vos cinq valeurs principales**, classées de la plus importante à la moins importante.
-2. **Faites le portrait de la personne que vous cherchez** : son caractère, sa manière de vivre, sa manière de vous traiter.
-3. **Écrivez trois besoins** sans lesquels vous ne vous sentez pas aimée.
-4. **Écrivez vos limites**, trois à cinq au maximum.
-5. **Pensez à vos deux ou trois dernières relations.** Qu'avaient ces personnes en commun ? Comment ces relations ont-elles fini ? Voyez-vous un schéma qui se répète ?
-6. **Relisez la description des trois manières d'aimer.** Laquelle vous ressemble le plus aujourd'hui ?
-
-Gardez ces réponses. Vous en aurez besoin dans les chapitres suivants.
+1. **Repensez à vos relations passées.** À quel moment vous êtes-vous attachée ? Qu'aviez-vous déjà vu de cet homme à ce moment-là ?
+2. **Dans quel ordre les choses se sont-elles passées ?** Avez-vous su ce que vous cherchiez, observé, puis vous êtes-vous attachée ? Ou l'ordre a-t-il été inversé ?
+3. **Notez les signes que vous aviez remarqués au début**, et que votre cœur a ensuite excusés.
+4. **Parmi les cinq domaines de la section « Régler la vitesse »** (confidences, temps, famille, argent et sacrifices, corps), lesquels avez-vous ouverts trop vite par le passé ?
+5. **Écrivez en une phrase la règle de vitesse** que vous décidez de suivre désormais.
 
 ## Ce qu'il faut retenir
 
-- On ne peut pas reconnaître la bonne personne sans savoir ce qui est bon pour soi.
-- **L'attirance se voit le premier jour, la compatibilité se découvre en plusieurs mois.**
-- Classez vos valeurs : un jour, deux d'entre elles entreront en conflit.
-- Le portrait écrit de la personne que vous cherchez vous sert de repère.
-- Une personne qui vous aime vraiment respecte vos besoins et vos limites.
-- **Une relation calme n'est pas une relation sans amour. C'est une relation où l'on n'a pas peur.**
+- **On ne choisit pas ce que l'on ressent. On choisit qui l'on laisse approcher.**
+- L'attachement naît de la proximité répétée, que la personne soit bonne ou non pour vous.
+- **Le cœur attaché devient un avocat.** Le jugement ne travaille librement qu'avant l'attachement.
+- L'ordre qui protège : **savoir ce que l'on cherche, observer, puis s'attacher.**
+- Ouvrez votre vie par étapes : confidences, temps, famille, argent, corps.
+- **Ne donnez pas la place d'un mari à un homme qui n'a encore montré que les qualités d'un visiteur.**
 
-Vous savez maintenant mieux ce que vous cherchez. Mais se connaître ne suffit pas. Il faut aussi prendre soin de soi, et apprendre à reconnaître de loin les personnes qui font du mal. C'est l'objet du chapitre suivant.
+## Vers le chapitre 2
+
+La première étape de l'ordre qui protège est de savoir ce que l'on cherche. Cela paraît simple. Pourtant, la plupart des femmes qui disent chercher « un homme bien » seraient incapables d'expliquer ce que cela veut dire. Le chapitre suivant vous donne les moyens de le définir avec précision.
