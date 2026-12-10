@@ -40,3 +40,10 @@
   Genèse 24, 3-4, 12, 14, 16, 18-21, 23, 57-58, 67 ; Luc 14, 28-30 ;
   Proverbes 19, 2.
 - Demandé à Joseph : quels conseils exactement il jugeait faux.
+
+## 10 décembre 2026 — Joseph garde la première version
+- Joseph choisit la V1 (le Word du 9 décembre, renvoyé sur son Drive,
+  identique). manuscrit/chapitre-01.md remis en V1. La V3 biblique est
+  gardée dans analyse/chapitre-01-V3-biblique-non-retenu.md.
+- Demande : prompts de couverture et de quatrième de couverture.
+  Fichier : analyse/PROMPTS-COUVERTURE.md.

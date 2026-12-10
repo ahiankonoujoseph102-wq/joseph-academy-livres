@@ -1,105 +1,91 @@
-# Chapitre 1 — Garder son cœur avant de le donner
+# Chapitre 1 — Se connaître avant de chercher
 
-> « Garde ton cœur plus que toute autre chose, car de lui viennent les sources de la vie. »
-> **Proverbes 4, verset 23**
+Beaucoup de personnes cherchent l'amour comme on cherche un objet perdu : partout, vite, et avec inquiétude. À chaque nouvelle rencontre, elles se demandent si c'est enfin la bonne personne. Mais elles ne se sont jamais posé la question qui vient avant toutes les autres : **qu'est-ce que je cherche vraiment ?**
 
-## Garder, et non suivre
+On ne peut pas reconnaître la bonne personne si l'on ne sait pas ce qui est bon pour soi. C'est pourquoi ce livre commence par vous, et non par l'autre.
 
-Le monde répète une seule consigne à ceux qui cherchent l'amour : « Suis ton cœur. » On l'entend dans les chansons, dans les films, dans les conseils des amies. La Parole de Dieu dit tout autre chose. Elle ne dit pas : suis ton cœur. Elle dit : **garde ton cœur**, et elle ajoute : plus que toute autre chose.
+## L'histoire d'Akossiwa
 
-La différence est immense. Celui qui suit son cœur le place devant lui, comme un guide. Celui qui garde son cœur le place derrière lui, comme un trésor. Un guide, on lui obéit. Un trésor, on le protège. **Votre cœur n'est pas le guide de votre vie amoureuse. Il en est le trésor.**
+Prenons l'exemple d'Akossiwa, une femme de trente et un ans. Elle a connu trois relations sérieuses. Les trois ont commencé de la même façon : un homme charmant, très présent, qui l'appelle tous les soirs et lui fait de belles promesses. Et les trois ont fini de la même façon : l'homme devient distant, ne répond plus, puis disparaît.
 
-Garder, c'est le travail d'un gardien. Le gardien se tient à la porte. Il ne laisse pas entrer quiconque se présente. Il regarde qui vient, il pose des questions, il vérifie. Il n'est pas là pour empêcher tout le monde d'entrer. Il est là pour que seuls entrent ceux qui ont le droit d'entrer.
+Akossiwa en a conclu qu'elle n'avait pas de chance en amour. Mais la chance n'y était pour rien. **Elle choisissait toujours le même genre d'homme** : celui qui sait séduire au début, sans jamais vérifier s'il était capable de rester. Elle ne s'était jamais demandé ce dont elle avait réellement besoin. Elle se laissait guider par l'émotion des premières semaines.
 
-Et la raison que donne le texte est décisive : **« de lui viennent les sources de la vie. »** Ce qui entre dans votre cœur ne reste pas dans votre cœur. Il en coule vers tout le reste : votre paix, votre joie, votre santé, votre foi, vos enfants, votre maison. Laissez entrer un homme de paix, et la paix coulera dans votre vie. Laissez entrer un homme de mensonge, et le mensonge empoisonnera toutes vos sources.
+Le jour où Akossiwa a pris le temps de se connaître, elle a compris une chose simple : **ce qui l'attirait n'était pas ce qui la rendait heureuse.**
 
-> **Ce que vous laissez entrer dans votre cœur finit par couler dans toute votre vie.**
+## Pourquoi on choisit souvent la mauvaise personne
 
-Si le cœur doit être gardé, une question devient capitale : à quel moment faut-il le garder ?
+Il y a trois grandes raisons.
 
-## N'éveillez pas l'amour avant son heure
+**On confond attirance et compatibilité.** L'attirance, c'est ce que l'on ressent au premier regard. La compatibilité, c'est la capacité de deux personnes à vivre ensemble pendant des années, avec des valeurs et des projets qui vont dans le même sens. L'attirance se voit le premier jour. La compatibilité se découvre en plusieurs mois.
 
-Dans le Cantique des cantiques, le livre de la Bible consacré à l'amour entre un homme et une femme, une même phrase revient trois fois : « Je vous en conjure, filles de Jérusalem, ne réveillez pas, ne réveillez pas l'amour, avant qu'elle le veuille » (Cantique des cantiques 2, verset 7 ; 3, verset 5 ; 8, verset 4).
+**On choisit par peur.** Peur de rester seule, peur du regard de la famille, peur de l'âge. Quand la peur décide, on accepte le premier qui se présente, simplement pour ne plus être seule. Et l'on découvre ensuite qu'il existe une solitude pire que celle du célibat : celle que l'on vit à côté de quelqu'un.
 
-Quand l'Écriture répète trois fois la même parole, elle insiste. Et remarquez à qui elle s'adresse : **aux filles de Jérusalem**. C'est un avertissement donné aux femmes.
+**On répète ce que l'on connaît.** Nous sommes attirés par ce qui nous est familier, même quand ce familier nous fait du mal. Une personne qui a grandi sans recevoir d'attention peut trouver normal un partenaire qui la néglige. Ce n'est pas une fatalité, mais il faut d'abord le voir pour pouvoir en sortir.
 
-L'amour y est comparé à quelqu'un qui dort. Tant qu'il dort, vous pouvez regarder, réfléchir, examiner, prier. Mais une fois réveillé, il ne se rendort pas sur commande. Il se lève, il réclame, il entraîne. Et ce qui le réveille, ce sont les longues conversations, les appels de chaque soir, les confidences, les cadeaux, la proximité. **L'amour réveillé trop tôt s'attache à un homme avant que vous ne sachiez qui il est.**
+## Connaître vos valeurs
 
-Voilà le moment où le cœur se garde : **avant que l'amour ne soit réveillé.** Après, il est trop tard pour examiner sereinement. Le gardien a quitté la porte.
+Vos valeurs sont **les choses auxquelles vous tenez le plus**, celles que vous ne voulez pas sacrifier. Par exemple : la foi, l'honnêteté, la famille, la carrière, les amis, la fidélité, la manière de gérer l'argent, l'éducation des enfants.
 
-L'histoire la plus terrible de la Bible sur ce sujet est celle de l'homme le plus fort d'Israël.
+Il ne suffit pas de les nommer. Il faut **les classer par ordre d'importance**. Car un jour, deux de vos valeurs entreront en conflit. Votre carrière vous demandera de partir à Abidjan, et votre famille voudra que vous restiez à Lomé. Si vous savez à l'avance laquelle passe en premier, vous choisirez aussi le partenaire qui respecte cet ordre.
 
-## Samson, ou le cœur qui ne voit plus
+Deux personnes peuvent s'aimer sincèrement et pourtant se déchirer, parce que leurs valeurs ne vont pas dans le même sens. Si pour vous la foi est au centre de la vie et que pour lui elle ne compte pas, ce sujet reviendra dans chaque décision : le mariage, les enfants, le dimanche, les dépenses. **L'amour ne fait pas disparaître une différence de valeurs. Il la cache seulement pendant les premiers mois.**
 
-Samson avait reçu de Dieu une force que personne n'avait. Il a déchiré un lion sans rien dans la main, et tué mille hommes avec une mâchoire d'âne. Aucun ennemi n'a pu le battre sur un champ de bataille. Il a été vaincu dans une chambre, par un cœur qu'il n'a pas gardé.
+## Savoir ce que vous voulez chez l'autre
 
-Dès sa jeunesse, Samson choisit avec ses yeux. Il voit une femme chez les Philistins, les ennemis de son peuple, et il dit à ses parents : « Prenez-la maintenant pour ma femme. » Son père et sa mère s'inquiètent et lui demandent s'il n'existe aucune femme dans leur propre peuple. Samson répond : **« Prends-la pour moi, car elle me plaît »** (Juges 14, versets 1 à 3). Ni la foi, ni le conseil de ses parents, ni le caractère de cette femme : un seul critère, elle lui plaît.
+Une fois vos valeurs classées, faites **le portrait de la personne que vous cherchez**. Pas son physique : son caractère et sa manière de vivre.
 
-Plus tard, il aime Delila. Les chefs des Philistins promettent à cette femme une grande somme d'argent si elle découvre le secret de sa force. Elle l'interroge. Samson ment. Elle l'attache, des hommes sont cachés dans la chambre, et elle crie : « Les Philistins sont sur toi, Samson ! » Elle recommence une deuxième fois, puis une troisième, et chaque fois elle crie la même phrase (Juges 16, versets 4 à 14).
+Voulez-vous quelqu'un de calme ou de très sociable ? Quelqu'un de proche de sa famille ? Quelqu'un qui a le sens de l'humour ? Quelqu'un qui travaille dur ? Quelqu'un qui partage votre foi ? Quelqu'un qui vous traite avec respect devant les autres comme en privé ?
 
-Pesez bien cela. **Trois fois, Samson a eu la preuve que cette femme voulait le livrer à ses ennemis. Trois fois, il est resté.** Il ne manquait pas d'intelligence. Il ne manquait pas d'informations. Il était attaché, et un cœur attaché ne juge plus : il excuse, il oublie, il revient.
+Écrivez ce portrait. Il vous servira de repère. Quand une nouvelle personne entrera dans votre vie, vous ne vous demanderez plus seulement « Est-ce qu'il me plaît ? », mais aussi « **Est-ce qu'il ressemble à ce que je cherche vraiment ?** »
 
-Alors Delila prononce une phrase qui n'a pas vieilli : **« Comment peux-tu dire : Je t'aime ! puisque ton cœur n'est pas avec moi ? »** La Bible ajoute : « Comme elle était chaque jour à le tourmenter et à l'importuner par ses instances, son âme s'impatienta à la mort ; il lui ouvrit tout son cœur » (Juges 16, versets 15 à 17). Samson livre son secret. On lui rase la tête, sa force le quitte, les Philistins le saisissent et lui crèvent les yeux (Juges 16, versets 19 à 21).
+## Connaître vos besoins
 
-> **Celui qui refuse de voir ce que l'amour lui montre finit par perdre les yeux.**
+Les valeurs disent ce qui compte. Les besoins disent **ce qui vous fait vous sentir aimée**. Certaines personnes ont besoin d'être rassurées souvent. D'autres ont besoin de liberté et d'espace. Certaines ont besoin de paroles tendres, d'autres de présence, d'autres d'actes concrets.
 
-Retenez la phrase de Delila. Elle traverse les siècles sous d'autres mots : « Si tu m'aimais vraiment, tu me donnerais ceci. » « Si tu m'aimais vraiment, tu ferais cela. » **Quand une personne utilise votre amour comme un levier pour obtenir ce que vous refusez, elle parle le langage de Delila.** L'amour véritable ne vous tourmente pas chaque jour jusqu'à ce que vous cédiez.
+Aucun besoin n'est ridicule. Ce qui pose problème, c'est de ne pas connaître les siens, ou de les cacher pour plaire. Quand on veut très fort être aimée, on finit par tout supporter de l'autre. **Une personne qui vous aime vraiment respecte vos besoins et vos limites.** Une relation où vous devez taire ce dont vous avez besoin pour être acceptée n'est pas la bonne relation.
 
-Samson a pris d'abord, et il n'a jamais jugé. La Bible nous montre aussi le chemin inverse.
+Ne confondez pas un besoin et une envie. Vouloir un homme grand, c'est une envie. Avoir besoin d'un partenaire sur qui l'on peut compter, c'est un besoin. Les envies peuvent changer. Les besoins changent beaucoup moins.
 
-## Rebecca, ou le choix qui précède l'amour
+## Fixer vos limites
 
-Quand Abraham veut une femme pour son fils Isaac, il ne laisse rien au hasard. Avant même que son serviteur se mette en route, il fixe le critère : la femme ne viendra pas des Cananéens, au milieu desquels il habite, mais de son pays et de sa famille (Genèse 24, versets 3 et 4). **Le critère est posé avant la rencontre.**
+Les limites, ce sont **les choses que vous n'accepterez jamais**, même si vous êtes amoureuse. Par exemple : la violence, en paroles ou en gestes. Le mensonge répété. Le refus de s'engager après des années. Le manque de respect devant les autres.
 
-Le serviteur part, et arrivé près du puits, il commence par prier : « Éternel, Dieu de mon seigneur Abraham, fais-moi, je te prie, rencontrer aujourd'hui ce que je désire » (Genèse 24, verset 12). Puis il demande à Dieu un signe, et ce signe est un test de caractère. Il demandera un peu d'eau à une jeune fille. Celle que Dieu a choisie répondra : « Bois, et je donnerai aussi à boire à tes chameaux » (Genèse 24, verset 14).
+Gardez une liste courte : trois à cinq limites suffisent. Une liste de cinquante exigences ne vous protège pas, elle ferme la porte à tout le monde. Mais ces trois à cinq limites doivent être **fermes**. Une limite que l'on oublie dès qu'on est amoureuse n'est pas une limite, c'est un souhait.
 
-Regardez ce qu'il cherche. Pas la beauté d'abord, même si Rebecca était très belle. Il cherche **une générosité qui va plus loin que ce qu'on lui demande**, envers un étranger qui ne peut rien lui rendre. Faire boire des chameaux assoiffés après une longue route est un travail pénible. Rebecca le fait sans qu'on le lui demande, et elle court au puits jusqu'à ce que tous aient assez bu (Genèse 24, versets 18 à 20).
+## Regarder votre passé en face
 
-Et voici le détail le plus précieux du récit : **« L'homme la regardait avec étonnement et sans rien dire, pour voir si l'Éternel faisait réussir son voyage, ou non »** (Genèse 24, verset 21). Il ne se précipite pas. Il observe en silence. Ensuite, il lui demande de qui elle est la fille (Genèse 24, verset 23), et il va parler à sa famille. Et à la fin, on appelle Rebecca elle-même pour lui demander : « Veux-tu aller avec cet homme ? » Elle répond : « J'irai » (Genèse 24, versets 57 et 58).
+Revenons à Akossiwa. Pourquoi était-elle toujours attirée par des hommes qui finissaient par s'éloigner ?
 
-Le récit se termine par une phrase qu'il faut lire lentement : « Isaac prit Rebecca, qui devint sa femme, **et il l'aima** » (Genèse 24, verset 67). L'amour vient à la fin. Il vient après le critère, après la prière, après l'observation, après la famille, après le consentement.
+Les chercheurs qui étudient l'attachement amoureux apportent une réponse. Le psychiatre Amir Levine et la psychologue Rachel Heller l'ont expliquée au grand public dans leur livre *Attached*, paru en 2010. Ils décrivent trois grandes manières de vivre l'amour :
 
-> **Samson a aimé, puis il a été détruit. Isaac a choisi selon Dieu, puis il a aimé.**
+- **La personne sécure** est à l'aise avec l'intimité. Elle dit ce qu'elle ressent, elle est fiable, elle ne joue pas.
+- **La personne anxieuse** a souvent peur de ne pas être assez aimée. Elle s'inquiète dès que l'autre tarde à répondre.
+- **La personne évitante** se sent vite étouffée par la proximité. Elle met de la distance dès que la relation devient sérieuse.
 
-Voilà l'ordre que Dieu bénit : **savoir ce que l'on cherche, prier, observer, consulter, consentir, et seulement ensuite aimer.**
+Le piège est le suivant : une personne anxieuse prend souvent la distance d'une personne évitante pour de la passion. L'attente, le silence de plusieurs jours, puis le retour inattendu : tout cela crée des émotions très fortes, et l'on confond ces émotions avec de l'amour. C'était exactement l'histoire d'Akossiwa.
 
-## S'asseoir d'abord
-
-Certains objectent que l'amour ne se calcule pas, et qu'il suffit d'avoir la foi. Jésus lui-même a répondu à cette objection : « Car, lequel de vous, s'il veut bâtir une tour, ne s'assied d'abord pour calculer la dépense et voir s'il a de quoi la terminer, de peur qu'après avoir posé les fondements, il ne puisse l'achever, et que tous ceux qui le verront ne se mettent à le railler, en disant : Cet homme a commencé à bâtir, et il n'a pu achever ? » (Luc 14, versets 28 à 30).
-
-Le mariage est une tour. On ne la bâtit pas pour une saison, mais pour toute une vie. Jésus ne dit pas que calculer est un manque de foi. Il dit que ne pas calculer conduit à la honte d'un chantier abandonné. **S'asseoir d'abord n'est pas douter de Dieu. C'est obéir à Jésus.**
-
-Le livre des Proverbes le dit autrement : « Le manque de science n'est bon pour personne, et celui qui précipite ses pas tombe dans le péché » (Proverbes 19, verset 2). La précipitation n'est pas une preuve d'amour. C'est le chemin de la chute.
-
-Garder son cœur se traduit donc par des actes précis :
-
-- **Fixer vos critères avant la rencontre**, comme Abraham. Le chapitre suivant vous y aide.
-- **Prier avant de choisir**, comme le serviteur près du puits, et non après vous être engagée.
-- **Observer le caractère dans les petites choses**, et surtout dans la manière dont la personne traite ceux qui ne peuvent rien lui rendre.
-- **Prendre le temps de regarder en silence**, sans réveiller l'amour avant son heure.
-- **Écouter le conseil de votre famille et des anciens**, que Samson a méprisé.
-- **Refuser le langage de Delila**, d'où qu'il vienne.
+Selon ces mêmes auteurs, **on peut évoluer**. Reconnaître sa manière d'aimer aide déjà à faire de meilleurs choix. Et ils donnent un conseil précieux : **une personne sécure peut sembler moins excitante au début, mais c'est souvent avec elle que l'on construit un foyer heureux.** Une relation calme n'est pas une relation sans amour. C'est une relation où l'on n'a pas peur.
 
 ## Faites le point
 
-Prenez un cahier et répondez par écrit.
+Prenez votre cahier et répondez par écrit.
 
-1. **Dans vos relations passées, avez-vous suivi votre cœur ou l'avez-vous gardé ?** À quel moment l'amour s'est-il réveillé, et que saviez-vous alors de cet homme ?
-2. **Relisez l'histoire de Samson.** Avez-vous déjà reçu des preuves claires et choisi de rester ? Écrivez lesquelles.
-3. **Avez-vous déjà entendu le langage de Delila** : « Si tu m'aimais vraiment… » ? Qu'est-ce que cette phrase cherchait à obtenir de vous ?
-4. **Reprenez les six étapes de Rebecca** : critère, prière, observation, famille, consentement, amour. Laquelle avez-vous le plus souvent sautée ?
-5. **Écrivez une prière courte** pour remettre à Dieu le choix de la personne qui entrera dans votre vie.
+1. **Écrivez vos cinq valeurs principales**, classées de la plus importante à la moins importante.
+2. **Faites le portrait de la personne que vous cherchez** : son caractère, sa manière de vivre, sa manière de vous traiter.
+3. **Écrivez trois besoins** sans lesquels vous ne vous sentez pas aimée.
+4. **Écrivez vos limites**, trois à cinq au maximum.
+5. **Pensez à vos deux ou trois dernières relations.** Qu'avaient ces personnes en commun ? Comment ces relations ont-elles fini ? Voyez-vous un schéma qui se répète ?
+6. **Relisez la description des trois manières d'aimer.** Laquelle vous ressemble le plus aujourd'hui ?
+
+Gardez ces réponses. Vous en aurez besoin dans les chapitres suivants.
 
 ## Ce qu'il faut retenir
 
-- **La Bible ne dit pas « suis ton cœur ». Elle dit « garde ton cœur ».**
-- Ce qui entre dans votre cœur finit par couler dans toute votre vie.
-- **N'éveillez pas l'amour avant son heure** : le cœur se garde avant d'être attaché, pas après.
-- Samson a choisi avec ses yeux, ignoré trois preuves et perdu ses yeux.
-- **« Si tu m'aimais vraiment… » est le langage de Delila.**
-- L'ordre que Dieu bénit : **savoir ce que l'on cherche, prier, observer, consulter, consentir, puis aimer.**
-- S'asseoir d'abord pour calculer n'est pas un manque de foi. C'est l'enseignement de Jésus.
+- On ne peut pas reconnaître la bonne personne sans savoir ce qui est bon pour soi.
+- **L'attirance se voit le premier jour, la compatibilité se découvre en plusieurs mois.**
+- Classez vos valeurs : un jour, deux d'entre elles entreront en conflit.
+- Le portrait écrit de la personne que vous cherchez vous sert de repère.
+- Une personne qui vous aime vraiment respecte vos besoins et vos limites.
+- **Une relation calme n'est pas une relation sans amour. C'est une relation où l'on n'a pas peur.**
 
-## Vers le chapitre 2
-
-Abraham a fixé son critère avant que son serviteur ne prenne la route. C'est la première étape de l'ordre que Dieu bénit, et c'est celle que l'on saute le plus souvent. Le chapitre suivant vous apprend à savoir, avec précision, ce que vous cherchez chez la personne qui partagera votre vie.
+Vous savez maintenant mieux ce que vous cherchez. Mais se connaître ne suffit pas. Il faut aussi prendre soin de soi, et apprendre à reconnaître de loin les personnes qui font du mal. C'est l'objet du chapitre suivant.
