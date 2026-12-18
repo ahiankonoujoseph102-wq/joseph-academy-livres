@@ -620,3 +620,85 @@ que c'est Actes 9,15 ; « 2 Corinthiens 2,15 » pour un verset de
 1 Corinthiens 2,15) ; calcul « dix ans de préparation par année de
 ministère » présenté comme une loi ; promesse « milliardaire rempli du
 Saint-Esprit » ; phrases très longues et mots savants.
+
+## Livre 7 — Tunasi, *Découvre et expérimente sa présence*, tome 1 (2013) — relu en entier le 18 décembre 2026
+
+Lu en partie pour le tome 1. Cette fois, lu du début à la fin. C'est un
+livre plus ancien, plus court (cinq chapitres), écrit par l'auteur
+lui-même avec l'aide de deux écrivains remerciés par leur nom.
+
+1. **Un « tome 1 » qui annonce une suite.** Comme notre livre.
+2. **L'introduction pose le problème par le constat de l'auteur** (« J'ai
+   constaté… », « J'ai noté… », « J'ai observé… »), puis dit à quoi sert
+   le livre. Le lecteur sait pourquoi il lit.
+3. **Définir par la négative** : « pour connaître ce qu'est une chose, il
+   faut commencer par se demander ce qu'elle n'est pas ». La présence de
+   Dieu n'est pas l'onction (la main), elle est la face. **Pour nous** :
+   au chapitre 1, dire ce que l'argent n'est pas avant de dire ce qu'il
+   est, si cela sert le propos du Docteur.
+4. **Distinguer deux niveaux d'une même réalité** : la présence liée à
+   l'omniprésence (partout, même dans les bars) et la présence liée à
+   l'approbation (manifestée, concentrée). Distinction claire, appuyée
+   par Ésaïe 6,1-3 lu mot à mot (« le pan de sa robe remplit le
+   temple » / « toute la terre est pleine de sa gloire »).
+5. **Une loi en trois mots appliquée à des vies** : la vie, c'est
+   l'addition, la multiplication, la continuation ; la mort, c'est la
+   soustraction, la division, la cessation. Puis David (le péché avec
+   Bethsabée, la suite des malheurs) et Saül (la perte de l'onction, la
+   royauté partagée, la descendance écartée). **Procédé très fort** :
+   une loi simple, puis deux vies bibliques racontées à sa lumière.
+   **Pour nous** : la loi de l'autel (chapitre 4) ou la loi des
+   prémices peuvent se démontrer ainsi.
+6. **Une liste de symptômes**, chacun avec un personnage biblique : la
+   soif de Dieu se voit aux pleurs (Job), à l'audace (les quatre hommes
+   qui ouvrent le toit), à l'attente (Moïse), à la détermination (Isaac
+   et ses puits, Élisée), aux cris (Bartimée), à la prosternation
+   (Abraham), à la passion (la femme au parfum). Chaque symptôme a son
+   paragraphe.
+7. **Des versets commentés à la suite** : Apocalypse 22,17 ; 21,6 ;
+   Jean 19,28 ; 7,37 ; 6,35 ; 4,13-15 ; Matthieu 5,6 ; Amos 8,11. Chaque
+   verset reçoit une phrase-leçon (« La soif précède toujours le cortège
+   de l'accomplissement »).
+8. **Une image nationale** : le barrage d'Inga, qui pourrait éclairer
+   l'Afrique alors que le pays reste dans le noir, comme le chrétien qui
+   porte la puissance sans la faire passer. **Pour nous** : une image
+   togolaise ou ouest-africaine connue de tous, si le Docteur en donne
+   une, ou présentée comme image.
+9. **Un proverbe en langue nationale, traduit** (« bouzoba liboso, mayele
+   nasima » : la bêtise précède la sagesse). **Pour nous** : un proverbe
+   éwé ou mina seulement si le Docteur le donne lui-même, avec sa
+   traduction. Jamais inventé.
+10. **Une histoire illustrative aux noms annoncés comme choisis** (« un
+    jeune violoniste, que je vais nommer Kabongo »). Honnête : le
+    lecteur sait que le nom est inventé.
+11. **Des conseils pratiques par catégorie de lecteur** : aux
+    modérateurs, aux prédicateurs, à la chorale, à l'auditoire. Images
+    concrètes (le modérateur-avion et le modérateur-hélicoptère).
+12. **Un chapitre entier de témoignages personnels**, datés et situés
+    (première communion à 9 ans, mars 1990 au Bas-Congo, rechute de 1990
+    à 1991, l'appel pendant la lecture d'Exode 3,7-8, le jeûne de onze
+    jours en 1997, une campagne au Botswana). **C'est la partie la plus
+    vivante du livre.** Elle confirme qu'il faut demander au Docteur de
+    vrais témoignages, datés et situés, puisque la règle interdit d'en
+    inventer.
+13. **Une conclusion qui protège le lecteur** : « Principes immuables et
+    expériences divergentes ». Les principes valent pour tous, les
+    expériences sont propres à chacun : « ne jamais être complexé par les
+    expériences des autres ». **Pour nous** : utile pour les rituels du
+    tome 2 (le premier argent, les dons) : le principe est fixe, la
+    manière dont Dieu répond varie.
+14. **Une prière de salut à la fin**, puis « À propos de l'auteur ».
+
+**Faiblesses à ne pas reprendre.** Affirmations non sourcées (« la
+génétique reconnaît qu'à partir de vingt-cinq ans l'homme commence à
+mourir », « certains astronautes se sont convertis », « l'Amérique
+latine est balayée par la présence de Dieu ») ; longues charges contre
+la société (football, bière, publicité, mœurs) qui vieillissent mal et
+risquent de froisser des lecteurs officiels ; mots hébreux expliqués
+sans source ; passages répétés par erreur de mise en page ; fautes
+d'orthographe nombreuses.
+
+**Différence avec *Le secret du lieu secret*.** Huit ans plus tard, avec
+une prête-plume professionnelle, le second livre est mieux construit :
+parties titrées en progression, définitions sourcées, images
+développées. **C'est le niveau visé pour le tome 2.**
