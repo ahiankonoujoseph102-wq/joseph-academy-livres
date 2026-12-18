@@ -864,3 +864,18 @@ Transcription : sources/transcription-15.md (1 min 14). Ce qu'il dit :
 - Joseph confirme : **jamais de contacts sur la quatrième**, même si le
   livre précédent de l'auteur en porte. Nouvelle première (style
   collection, bleu royal et or) : sources/couverture/premiere-v2-style-collection.png.
+
+## 19 décembre 2026 — Tome 2, décisions de Joseph sur les questions à l'auteur
+
+- **Parole à réciter sur l'argent** : on ne la demande pas. Le livre
+  renvoie le lecteur au livre de l'auteur *Le Pouvoir des prières
+  mystiques*, où elle se trouve (choix de Joseph : faire connaître ce
+  livre).
+- **L'âme** : pas de question. On écrit directement « l'âme est née quand
+  le souffle de Dieu est entré dans le corps formé », appuyé par Genèse 2,
+  verset 7.
+- **Sadaka** : pas de question. On écrit « le repas partagé ».
+- **Références bibliques corrigées** : simple information à l'auteur.
+- Questions restantes envoyées à l'auteur : premier argent de la journée,
+  sept sangs de Jésus, coin du billet arraché, repas et sept savons,
+  perles des anciens.
