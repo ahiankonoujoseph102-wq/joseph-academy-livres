@@ -958,3 +958,12 @@ Source : tome-2/sources/reponses-auteur-01.md.
   retirés (mort d'un ennemi, sept sangs, coin du billet, échange des
   perles), puisque l'auteur les a lui-même acceptés. Tout le reste de ce
   qu'il a dit est dans le livre.
+
+### 18 décembre 2026 — Consigne de Joseph : réorganiser, ne pas suivre l'ordre des vocaux
+
+Joseph a enregistré les vocaux du Docteur dans le désordre. C'est à
+Claude de mélanger, aligner et structurer les idées de A à Z, selon la
+logique du sujet, et jamais selon l'ordre des liens ou des vocaux.
+Confirmé pour le chapitre 1 : exemple, la parole sur l'argent (vocal
+du milieu) est placée en fin de chapitre ; Hébreux 11,3 (début des
+vocaux) est placé dans la section « L'argent est un esprit ».
