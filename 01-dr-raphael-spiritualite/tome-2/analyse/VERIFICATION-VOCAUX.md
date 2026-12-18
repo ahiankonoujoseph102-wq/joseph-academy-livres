@@ -26,6 +26,6 @@ Doublons vérifiés : son identique au bit près.
 - **Vocal 12** (4:26) : seulement les 2 premières minutes.
 - **Vocaux 13, 14, 15, 16** (1:12, 2:57, 4:11, 4:25) : jamais joués.
 - **Vocal 27** (4:05) : les 20 dernières secondes manquent.
-- **Vocaux 85 à 102** (18 vocaux, environ 52 minutes) : jamais joués.
+- **Vocaux 85 à 102** (18 vocaux, environ 48 minutes) : jamais joués.
 
 Tout le reste (vocaux 1 à 11, 17 à 26, 28 à 84) a été joué en entier.
