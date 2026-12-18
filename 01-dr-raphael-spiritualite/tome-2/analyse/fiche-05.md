@@ -136,7 +136,7 @@ Récapitulatif donné par l'auteur lui-même : **trois techniques**.
 1. **Renvoyer le sort « multiplié par sept »** et **« des dons pour que ton
    ennemi finisse en baignant dans son sang »** : contraires à Romains 12,
    versets 14 et 21 (« bénissez ceux qui vous persécutent… surmonte le mal
-   par le bien »). À vérifier puis à **soumettre à l'auteur, avec
+   par le bien », vérifiés). À **soumettre à l'auteur, avec
    recommandation de retirer**. Un livre lu par des pasteurs ne peut pas
    enseigner à faire mourir un ennemi. Règle du tome 1 : on retire les
    pratiques nuisibles.
