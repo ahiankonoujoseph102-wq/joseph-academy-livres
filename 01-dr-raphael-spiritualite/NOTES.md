@@ -927,3 +927,12 @@ Source : tome-2/sources/reponses-auteur-01.md.
   Ecclésiaste 10,19 ; Ecclésiaste 9,16 ; Deutéronome 8,18 ;
   Proverbes 10,22 ; 1 Timothée 6,10 ; Hébreux 11,3 ; Colossiens 1,16 ;
   Proverbes 23,5 ; Proverbes 13,11 ; Jean 6,12 ; Luc 16,11.
+
+## 18 décembre 2026 — Tome 2, chapitre 1 : méthode du tome 1
+
+- Joseph veut suivre la méthode du tome 1 étape par étape : ouverture de
+  la partie et chapitre 1 écrits **dans la discussion**, puis
+  validation. Méthode relevée dans ces NOTES (26-27 novembre).
+- Chapitre 1 enrichi : image de l'école (première classe, seconde
+  classe ; image de l'auteur, vocal 3) avec Hébreux 5,14 ; Genèse 3,17-19 ;
+  1 Corinthiens 14,33 et 40. Tous vérifiés en Louis Segond 1910.
