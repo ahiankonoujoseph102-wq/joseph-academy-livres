@@ -355,3 +355,80 @@ discutables (« apostasion » rapproché d'« apostasie » ; « fe-male » =
 endroits. Versions bibliques mélangées.
 **Règle confirmée pour le tome 2 : pas de chiffre, pas d'étymologie,
 pas de mot hébreu ou grec sans vérification sérieuse.**
+
+## Livre 4 — Castanou, *Gouverner avec la personne la plus importante sur terre* (2011) — lu en entier
+
+Volume 3 de la série « Né de nouveau pour gouverner de nouveau ». Texte
+scanné, de qualité médiocre, mais lisible d'un bout à l'autre.
+
+1. **Un livre dans une série.** L'introduction suppose les volumes 1 et 2
+   lus, et la dernière page annonce le volume 4 en posant les questions
+   auxquelles il répondra. **Pour nous** : ouvrir sur le tome 1 sans le
+   résumer longuement, et finir le tome 2 en annonçant le tome 3 (« devenir
+   un grand esprit ») par les questions qu'il traitera.
+2. **Remerciements nominatifs aux maîtres** (Myles Munroe, Mamadou
+   Karambiri). Il assume ses sources d'inspiration.
+3. **Ouverture par l'actualité** (le mariage du prince William) pour
+   toucher le désir de royauté du lecteur. Efficace, mais daté.
+   **Pour nous** : une scène de vie africaine intemporelle vaut mieux.
+4. **Anecdotes historiques** (le prince du Portugal envoyé au Brésil, la
+   statue de la reine Victoria en Guyane, des familles royales africaines
+   devenues esclaves). Très parlantes pour un lecteur africain, mais
+   **aucune source**. **Pour nous** : pas d'anecdote historique sans
+   vérification ; si elle n'est pas vérifiable, on ne la met pas.
+5. **Une analogie institutionnelle filée sur tout le livre** : le
+   gouverneur ou le préfet représente le roi comme le Saint-Esprit
+   représente Dieu ; le péché d'Adam est un « coup d'État ». Une seule
+   image, reprise de chapitre en chapitre, donne l'unité du livre.
+   **Pour nous** : une image directrice par partie (par exemple, pour
+   l'argent, l'empreinte de celui qui l'a frappé), présentée comme image.
+6. **Images de valeur** : le DVD vierge qui vaut par ce qu'on y grave, le
+   papier sans valeur qui devient billet par l'empreinte de l'autorité.
+   Utile pour le chapitre « L'argent est un esprit », à présenter comme
+   image.
+7. **Familles de mots** (le préfixe « re- » : racheter, restaurer,
+   rétablir, revenir) pour faire sentir une idée. Procédé simple, utile,
+   à condition de rester en français et de ne rien prétendre sur
+   l'étymologie.
+8. **Étapes numérotées tirées d'un verset** (« neuf étapes du salut » à
+   partir de Romains 8,29-30). Clair, mais nous n'utilisons pas la
+   numérotation dans le texte (règle du tome 1).
+9. **Mots grecs et hébreux** (dunamis, yada, proginosko, allos /
+   heteros). Plusieurs sont exacts, d'autres approximatifs (« dunamis »
+   rapproché de la dynamite : image anachronique). **Règle maintenue.**
+10. **Dialogues imaginés, mais annoncés comme imaginés** (« ce n'est
+    qu'une pure spéculation »), parfois avec humour. Honnête et vivant.
+11. **L'objection anticipée** (« pourquoi Dieu nous a-t-il créés s'il
+    savait ? ») et la réponse par une question de la vie courante (les
+    enfants qu'on a malgré tout). **Pour nous** : chaque chapitre répond
+    à l'objection la plus probable du lecteur cultivé.
+12. **Langage de justice** : casier judiciaire céleste vidé, cour céleste,
+    Satan jugé pour trahison. Même registre que le Docteur Raphaël.
+13. **La liste en « Lorsque… Il est… »** (lorsque vous manquez de
+    direction, Il est l'Esprit de vérité ; lorsque l'on veut vous
+    intimider, Il est l'Esprit de force…), chaque ligne suivie d'un
+    verset. Une litanie qui couvre toutes les situations du lecteur.
+    **Pour nous** : idéal pour les usages des psaumes ou des dons, à
+    condition que chaque verset soit vérifié.
+14. **Demander, chercher, frapper** (Luc 11,9) lu comme trois degrés :
+    on peut recevoir sans être transformé ; chercher coûte ; frapper,
+    c'est appliquer sans cesse. Image de la montagne : « personne n'arrive
+    au sommet par hasard ». **Pour nous** : la persévérance dans la
+    pratique, sans promettre de résultat automatique.
+15. **Un récit biblique comme preuve** : David, l'arche, la mort d'Uzza
+    (2 Samuel 6,7), puis la clé trouvée. Il raconte, puis il tire la loi.
+16. **Le reproche direct mais juste** (« Lui dites-vous bonjour tous les
+    matins ? »), pour faire passer de la doctrine à la pratique.
+17. **Quatrième de couverture** : une phrase d'accroche, la promesse du
+    livre, « s'il est une chose que l'enfer ne veut pas que vous
+    découvriez… », puis la présentation de l'auteur et de son église.
+    Modèle direct pour notre quatrième de couverture.
+
+**Faiblesses à ne pas reprendre.** Affirmations doctrinales choquantes
+(« votre plus grand besoin est le Saint-Esprit, pas Jésus ! ») ;
+promesses absolues (immunité contre toutes les maladies, « il n'a jamais
+perdu une seule bataille ») ; comparaison avec le 11 septembre et
+Superman ; références indirectes (2 Chroniques 29,25, vérifié : le verset se
+passe sous Ézéchias et rappelle seulement « l'ordre de David, de Gad et
+de Nathan » ; le livre en tire tout un récit sur David) ; anecdotes
+historiques sans source ; versions bibliques mélangées.
