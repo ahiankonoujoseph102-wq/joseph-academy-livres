@@ -879,3 +879,27 @@ Transcription : sources/transcription-15.md (1 min 14). Ce qu'il dit :
 - Questions restantes envoyées à l'auteur : premier argent de la journée,
   sept sangs de Jésus, coin du billet arraché, repas et sept savons,
   perles des anciens.
+
+## 18 décembre 2026 — Tome 2, réponses de l'auteur aux 5 questions
+
+Source : tome-2/sources/reponses-auteur-01.md.
+
+1. **Premier argent** : loi des prémices, de la consécration. Dieu est le
+   premier en toute chose (« Alpha »). Le premier argent est dédié à Dieu ;
+   quand le premier est consacré, le reste l'est aussi. Versets vérifiés
+   pour l'appuyer : Proverbes 3,9 ; Exode 13,2 ; Colossiens 1,18 ;
+   Apocalypse 1,8. Ne pas écrire « sacrifier son premier enfant ».
+   **Contradiction à lever** : vocal 26 dit de l'utiliser le soir pour
+   payer quelqu'un ; la réponse dit de ne pas le dépenser et de le dédier
+   à Dieu. Question renvoyée à l'auteur.
+2. **Sept sangs** : d'accord, retiré. L'auteur prévoit un livre à part
+   sur le sang de Jésus.
+3. **Coin du billet** : d'accord, retiré. Garder la prière sur les mains :
+   « J'invoque le sang de Jésus qui a coulé sur ses mains, que ce sang
+   jaillisse sur mes mains, afin que tout argent envoûté que je touche
+   soit désenvoûté automatiquement. »
+4. **Repas et sept savons** : l'auteur REFUSE le retrait. On garde le
+   geste des mains essuyées sur le père et le bain aux sept savons râpés.
+   On retire seulement la mention de l'Église céleste. Décision de
+   l'auteur, signataire du livre : appliquée.
+5. **Perles** : d'accord, échange des perles retiré.
