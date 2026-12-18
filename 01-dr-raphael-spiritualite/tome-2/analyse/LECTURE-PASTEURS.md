@@ -141,3 +141,108 @@ péché », « La chair paralyse, rend la Parole de Dieu sans force »).
   l'autel », « loi du premier argent »).
 - Le mot hébreu ou grec : **seulement s'il est vérifié** dans une source
   sûre ; sinon, on s'abstient (règle « aucune invention »).
+
+### Lignes 900 à 1800 (fin du chapitre 2, chapitre 3, début du chapitre 4)
+
+12. **Le mécanisme expliqué pas à pas**, comme une chaîne de fabrication :
+    l'organe capte → le sens corrompt → l'âme reçoit une pensée → la
+    pensée acceptée devient péché (Jacques 1, 13-15, avec le sens des
+    mots grecs « concevoir », « parvenir à terme »). Le lecteur voit le
+    « comment », pas seulement le « quoi ».
+13. **Exemples numérotés par catégorie** (« 1er exemple : la vue »,
+    « 2e exemple : l'ouïe », « 3e exemple : le toucher »), chacun avec
+    une scène moderne **et** un récit biblique (Pierre qui coule parce
+    qu'il « voit » le vent, Matthieu 14, 29-31).
+14. **Des portraits en « vous » qui visent juste** : « Vous êtes une femme
+    et vous avez grandi sans père… » ; « Vous êtes un homme qui a vu son
+    père mépriser sa mère… » ; « Ma sœur, cela fait dix ans que vous
+    attendez un mari… ». Chaque portrait finit par **le même refrain** :
+    « Votre âme a été bombardée dans votre enfance ! » Le refrain
+    martèle la thèse.
+15. **Une image de guerre filée** : obus, mortier, cicatrices, trous dans
+    l'âme ; elle prépare le mot grec « suntribo » (broyé) de Luc 4, 18.
+16. **Un témoignage pastoral réel, en dialogue** (la sœur vexée qu'il ne
+    l'ait pas saluée) et sa réponse ferme : le pasteur se montre en
+    action, il ne fait pas que dire.
+17. **L'application aux parents** (« Chers parents, c'est notre
+    responsabilité… ») : il élargit vers la famille, Proverbes 22, 6.
+18. **La transition annonce le chapitre suivant** et finit par une
+    prière brève (« Je prie que ce ne soit pas votre histoire au nom de
+    Jésus ! »).
+
+**Ce qui est faible, à ne pas reprendre.** Des références au monde du
+spectacle (séries, chanteurs) qui datent vite ; un chiffre d'« experts »
+non sourcé (« 90 % de la personnalité avant sept ans »). **Chez nous :
+jamais un chiffre sans source.**
+
+**Pour le tome 2.**
+- Pour l'argent envoûté et le sang, expliquer **le mécanisme pas à
+  pas**, comme le Docteur le fait déjà (le sang reçu des pères, ce qu'il
+  transporte, comment cela se reproduit).
+- Des portraits en « vous » tirés de la vie réelle des lecteurs
+  (commerçante au marché, fonctionnaire, chauffeur, diaspora), suivis
+  d'un **refrain** qui revient.
+- Les vrais témoignages ne peuvent venir que du Docteur : **lui en
+  demander** pour les chapitres clés (argent envoûté, autel, dons,
+  prière sur le sang).
+
+### Lignes 1800 à la fin (chapitres 4 à 7, conclusion) — livre lu en entier
+
+19. **Le grand récit biblique relu en profondeur.** Tout le chapitre 4
+    tient sur Judas : il cite les textes (Matthieu 26, 6-15 ; Jean 12,
+    4-6 ; Luc 22, 3), puis **pèse un mot** (« ALORS », au verset 14 :
+    c'est la scène d'avant qui a déclenché la trahison). Le lecteur
+    découvre un détail qu'il n'avait jamais vu. **C'est la technique la
+    plus forte du livre.**
+20. **Le second cas qui confirme le premier** : Démas (Colossiens 4, 14 ;
+    Philémon 24 ; 2 Timothée 4, 10). Deux exemples bibliques = une loi.
+21. **La règle tirée des cas, dite en une phrase** : « Satan nous tente
+    toujours dans un domaine où nous étions déjà faibles. »
+22. **L'imagination encadrée** : il imagine l'enfance de Judas, mais le
+    dit (« peut-être », « on peut imaginer »). **Faiblesse** : par
+    endroits il l'affirme comme un fait (« Vous pouvez être sûr que… »).
+    **Chez nous : ce qui est imaginé est dit imaginé, jamais affirmé.**
+23. **Images de la vie courante, toujours concrètes** : les vautours et le
+    cadavre (on enlève le cadavre avant de chasser les vautours) ;
+    l'avion et la pesanteur (une loi plus forte n'efface pas l'autre,
+    elle la domine) ; la bouteille percée ; la maison laissée ouverte
+    après avoir chassé le voleur ; l'enfant qui refuse le médicament
+    amer ; le sevrage ; le carton rouge de l'arbitre.
+24. **L'ordre des mots de Jésus pesé** : « Veillez **et** priez »
+    (Matthieu 26, 41) : veiller vient d'abord. Luc 4, 18 : guérir les
+    cœurs brisés vient avant délivrer les captifs. **Lire l'ordre d'un
+    verset** est un outil d'argument puissant — à condition de vérifier
+    le texte Louis Segond.
+25. **Des consignes pratiques, très précises** : couper internet, code
+    parental, s'éloigner du cercle des commérages, appeler la personne
+    pour la féliciter, s'asseoir au fond de l'église. Chaque principe
+    finit par **ce qu'il faut faire lundi matin**.
+26. **Un signe de réussite donné au lecteur** : « Jusqu'à quand ?
+    Jusqu'à ce que cela ne vous manque plus. » Le lecteur sait quand il
+    a réussi.
+27. **Le témoignage personnel fort** : trahison par un proche
+    collaborateur, consécration à la naissance, conversion, fidélité
+    dans le mariage. Il se met lui-même en exemple, avec des dates.
+28. **Une fin en trois temps** : prière pour le lecteur, déclarations
+    (« Je déclare que… », « Je vous vois… »), puis conclusion qui
+    **annonce l'étape suivante** de la série (après la chair, la
+    conquête de l'héritage). Le livre ouvre vers le suivant.
+
+**Faiblesses à ne pas reprendre.** Comparaisons politiques françaises
+(Cahuzac, Hollande) : elles datent et divisent. Plusieurs versions de la
+Bible mélangées (Segond 21, Martin, Semeur, Parole vivante). Des
+généralités sans source (« les hommes sont visuels, les femmes
+auditives »).
+
+**Ce que le tome 2 en retient.**
+- **Un grand récit biblique par chapitre, relu lentement**, avec un mot
+  ou un ordre de mots mis en lumière (vérifié en Louis Segond). Exemples
+  possibles, déjà présents chez le Docteur : la veuve de Sarepta, la
+  veuve aux deux pites, Abel et le sang qui crie, Jacob et Ésaü.
+- **Deux exemples, puis la loi.**
+- **Une image de la vie courante par idée forte**, prise dans la vie
+  africaine (marché, champ, puits, taxi-moto), présentée comme image.
+- **Un geste concret et un signe de réussite** à la fin de chaque
+  enseignement pratique.
+- **Fin du livre qui ouvre vers le tome 3** (« devenir un grand
+  esprit »), comme Castanou ouvre vers le volume suivant.
