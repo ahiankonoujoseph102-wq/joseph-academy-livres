@@ -3,13 +3,13 @@
 > « L'argent est à moi, et l'or est à moi, dit l'Éternel des armées. »
 > **Aggée 2, verset 8**
 
-Dans le premier tome, vous avez appris comment fonctionne le monde spirituel. Vous savez maintenant que le visible vient de l'invisible, que chaque lieu a son esprit, que les carrefours, les eaux et les territoires ont leurs lois. Vous avez reçu la connaissance. **Il est temps maintenant de posséder.** Connaître le monde spirituel, c'est apprendre à lire la carte. Le posséder, c'est entrer dans le territoire et en prendre ce que Dieu vous a destiné.
+Dans le premier tome, vous avez appris comment fonctionne le monde spirituel. Vous savez maintenant que le visible vient de l'invisible, que chaque lieu a son esprit, que les carrefours, les dépotoirs, les eaux et les territoires ont leurs lois. Vous avez reçu la connaissance. **Il est temps maintenant de posséder.** Connaître le monde spirituel, c'est apprendre à lire la carte. Le posséder, c'est entrer dans le territoire et en prendre ce que Dieu vous a destiné.
 
 Pensez à un enfant qui entre à l'école. La première année, il apprend les lettres, une à une. Il ne lit pas encore de livres, mais sans ces lettres, il n'en lira jamais. L'année suivante, il assemble ces lettres et commence à lire. **Le premier tome vous a donné les lettres. Celui-ci vous apprend à lire.** Vous avez quitté la première classe ; vous entrez dans la seconde. La lettre aux Hébreux distingue ainsi le lait, qui convient aux enfants, et la nourriture solide, qui « est pour les hommes faits, pour ceux dont le jugement est exercé par l'usage à discerner ce qui est bien et ce qui est mal » (Hébreux 5, verset 14). Ce tome est une nourriture solide. Il demande un jugement exercé, et il l'exercera davantage.
 
 Ce tome s'ouvre sur un domaine où beaucoup de croyants sont vaincus sans même savoir qu'il y a un combat : **l'argent.** On prie pour lui, on pleure pour lui, on jeûne pour lui. Mais on ignore presque tout de sa nature. On le reçoit sans savoir le recevoir, on le garde sans savoir le garder, et on le voit partir sans comprendre pourquoi.
 
-Cette première partie vous fait entrer dans ce que l'on appelle **la mystique de l'argent** : le côté caché de l'argent, ce que les yeux ne voient pas quand un billet passe d'une main à une autre. Vous découvrirez ce qu'est réellement l'argent, comment le dominer au lieu d'être dominé par lui, comment protéger ce que vous recevez, et comment monter dans vos finances sans jamais redescendre. **Celui qui ignore la mystique de l'argent court après lui toute sa vie. Celui qui la connaît apprend à le faire venir à lui.**
+Cette première partie vous fait entrer dans ce que l'on appelle **la mystique de l'argent** : le côté caché de l'argent, ce que les yeux ne voient pas quand un billet passe d'une main à une autre. Vous découvrirez ce qu'est réellement l'argent et quel est son côté mystique, comment le dominer pour avancer au lieu d'être dominé par lui, comment dominer vos pensées au moment où il arrive, ce qui fait la prospérité et quels éléments entrent en jeu, comment décharger une somme envoûtée, et comment monter dans vos finances sans jamais redescendre. **Celui qui ignore la mystique de l'argent court après lui toute sa vie. Celui qui la connaît apprend à le faire venir à lui.**
 
 ---
 
@@ -26,7 +26,7 @@ La Bible rapporte alors une phrase bouleversante : « Jésus, l'ayant regardé, 
 
 Regardez bien ce qui s'est passé. Cet homme avait tout : la piété, la morale, la jeunesse, la richesse, et même l'amour de Jésus posé sur lui. Il était à genoux devant le Fils de Dieu. Et pourtant, au moment décisif, **ce n'est pas lui qui a décidé. C'est son argent qui a décidé pour lui.** Il croyait posséder de grands biens. En réalité, ses biens le possédaient. Il est reparti triste, non parce qu'il manquait d'argent, mais parce que l'argent le tenait.
 
-C'est exactement ce que Jésus avait enseigné : « Vous ne pouvez servir Dieu et Mamon. » Jésus ne compare pas Dieu à un objet. Il ne dit pas : « Vous ne pouvez pas aimer Dieu et votre maison », ni « Dieu et vos champs ». Il place en face de Dieu un maître. Mamon, c'est le mot araméen qui désigne la richesse. Et Jésus en parle comme d'un maître que l'on sert, que l'on aime, à qui l'on s'attache. **On ne sert pas une chose. On sert une puissance.**
+C'est exactement ce que Jésus avait enseigné : « Vous ne pouvez servir Dieu et Mamon. » Jésus ne compare pas Dieu à un objet. Il ne dit pas : « Vous ne pouvez pas aimer Dieu et votre maison », ni « Dieu et vos champs ». Il place en face de Dieu un maître. Mamon, c'est la richesse. Et Jésus en parle comme d'un maître que l'on sert, que l'on aime, à qui l'on s'attache. **On ne sert pas une chose. On sert une puissance.**
 
 > **L'argent n'est pas un simple papier. C'est une puissance qui cherche à gouverner celui qui le touche.**
 
@@ -34,9 +34,13 @@ Voilà le premier secret de la mystique de l'argent. Avant d'apprendre à gagner
 
 ## La connaissance avant la pratique
 
-Beaucoup de personnes cherchent des recettes. Elles veulent une prière à réciter, un geste à faire, un secret qui fera tomber l'argent du ciel dès demain matin. Écoutez-moi bien : **personne ne peut vous donner un pouvoir.** Le seul pouvoir spirituel qui vaille est celui que Dieu donne. Ce que l'homme peut transmettre, c'est la connaissance. Et c'est elle qui fait toute la différence.
+Beaucoup de personnes cherchent des recettes. Elles veulent une prière à réciter, un geste à faire, un secret qui fera tomber l'argent du ciel dès demain matin. Écoutez-moi bien : **personne ne peut vous donner un pouvoir.** Moi-même, je n'ai aucun pouvoir qui viendrait de moi. Je n'ai qu'un pouvoir spirituel, et c'est Dieu qui le donne.
 
-Il existe des pratiques spirituelles que l'on ne peut pas confier à tout le monde, parce qu'entre des mains qui ne sont pas prêtes, elles feraient plus de mal que de bien. Mais la connaissance, elle, protège toujours. Celui qui sait comment fonctionne le monde spirituel sait aussi se défendre, sait reconnaître le piège, sait discerner ce qui vient de Dieu et ce qui n'en vient pas. **Celui qui a la pratique sans la connaissance marche les yeux fermés. Celui qui a la connaissance trouve toujours son chemin.**
+Mon père spirituel en est un exemple vivant. C'est un homme de prière et de combat, mais il ne fait presque aucune pratique : ni geste, ni objet, ni rituel. Il est puissant dans la parole. Il dit une chose, et elle se produit. Un jour, l'un de ses fils spirituels travaillait dans un autre pays, et son directeur refusait de le payer. Mon père a prié ici, au Togo. Là-bas, la maison a tremblé, au point que tous ont été saisis de peur. Le lendemain matin, ils ont appelé ce fils spirituel pour lui demander ce qui s'était passé. Je suis fier d'avoir un père spirituel puissant. Mais je sais d'où vient sa puissance : **elle ne vient pas des pratiques. Elle vient de Dieu.**
+
+Moi-même, j'ai reçu peu d'enseignement sur les pratiques. Celles que je connais, c'est le Saint-Esprit qui me les a apprises. Vous en trouverez dans ce livre. Mais je préfère d'abord vous donner des choses solides, des enseignements qui vous rendent forts. **Car l'enseignement transporte une connaissance, et c'est la connaissance qui fait toute la différence.**
+
+Il existe des pratiques spirituelles que l'on ne peut pas confier à tout le monde. Entre des mains qui ne sont pas prêtes, certaines pourraient coûter la vie à celui qui les reçoit. Je sais de quoi je parle. Mais la connaissance, elle, protège toujours. Celui qui sait comment les choses se font sait aussi comment se défendre. Il reconnaît le piège, il discerne ce qui vient de Dieu et ce qui n'en vient pas. **Celui qui a la pratique sans la connaissance marche les yeux fermés. Celui qui a la connaissance trouve toujours son chemin.** Il y a des choses, dans la vie, que vous ne saurez jamais si personne ne vous les explique. Ce livre est là pour vous les expliquer.
 
 Dieu l'a dit par la bouche du prophète Osée, et c'est sur cette parole que le premier tome s'est ouvert : « Mon peuple est détruit, parce qu'il lui manque la connaissance » (Osée 4, verset 6). Cette parole est vraie pour l'argent plus que pour tout autre domaine. Combien de croyants prient pour la prospérité, et voient l'argent leur échapper sans cesse, simplement parce qu'ils ne savent pas ce qu'ils ont entre les mains !
 
@@ -50,7 +54,9 @@ Regardez autour de vous. Le téléphone que vous tenez, c'est de l'argent. La ch
 
 Le roi Salomon, l'homme le plus sage de son temps, l'a écrit sans détour : « L'argent répond à tout » (Ecclésiaste 10, verset 19). Il a aussi observé ce que chacun constate chaque jour : « La sagesse du pauvre est méprisée, et ses paroles ne sont pas écoutées » (Ecclésiaste 9, verset 16). Vous pouvez être beau, intelligent, instruit, plein de sagesse. Si vous n'avez pas d'argent, on ne vous écoute pas. Votre parole n'a pas de poids dans la famille, dans le quartier, à l'église. Le même conseil, prononcé par un homme riche, sera applaudi.
 
-Ce qui est vrai pour l'homme est vrai pour les nations. Les pays qui se proclament les plus puissants du monde sont ceux qui tiennent l'économie du monde. Leur force militaire, leur influence, leur voix dans les grandes décisions, tout cela repose sur l'argent. **L'argent apporte une puissance. Celui qui en a exerce une autorité dans ce monde. Celui qui n'en a pas subit l'autorité des autres.**
+Je le vis moi-même. Je ne suis pas milliardaire. Mais si je n'avais pas d'argent, il y a des choses que je vis aujourd'hui que je ne pourrais pas vivre. Il y a des respects qui s'imposent à moi, et d'autres que j'impose, à cause du niveau de vie que Dieu m'a donné. **Quand vous avez de l'argent, vous avez un pouvoir dans ce monde.**
+
+Ce qui est vrai pour l'homme est vrai pour les nations. Les États-Unis d'Amérique se sont proclamés première puissance mondiale. Aujourd'hui, la Chine leur dispute cette place. Mais personne ne peut nier le poids des États-Unis dans l'économie du monde. **Les nations qui ont l'argent sont celles qui se disent les plus puissantes.** Leur force, leur influence, leur voix dans les grandes décisions, tout cela repose sur l'argent. **L'argent apporte une puissance. Celui qui en a exerce une autorité dans ce monde. Celui qui n'en a pas subit l'autorité des autres.**
 
 Comprenez bien : l'argent ne fait pas tout. Il n'achète ni le salut, ni la paix du cœur, ni l'amour véritable. Mais il est le moteur de presque tout ce que nous utilisons. **L'argent ne fait pas tout, mais sans lui, presque rien ne se fait.** Il est aujourd'hui le moteur de la vie et le moteur de l'évolution du monde.
 
@@ -64,19 +70,21 @@ Il y a des chrétiens qui disent que l'argent est démoniaque. Ils pensent que p
 
 On cite souvent la parole de l'apôtre Paul pour condamner l'argent. Mais lisez-la jusqu'au bout : « Car l'amour de l'argent est une racine de tous les maux » (1 Timothée 6, verset 10). Paul ne dit pas que l'argent est la racine de tous les maux. Il dit que **l'amour** de l'argent l'est. Le mal n'est pas dans le billet. Le mal est dans le cœur qui s'attache au billet, qui le sert et qui l'adore. **L'argent n'est pas votre ennemi. L'argent que vous adorez devient votre maître.**
 
-Il faut aussi distinguer trois choses que l'on confond souvent. **La richesse financière**, c'est l'argent que vous possédez, ce que vous avez sur votre compte. **La richesse** en général est plus large : elle comprend la santé, la famille, la sagesse, les relations, la paix. **La réussite** est encore autre chose : c'est l'accomplissement de ce pour quoi Dieu vous a créé. Quelqu'un peut être riche sans réussir. Il peut avoir beaucoup d'argent sur son compte et passer à côté de sa vie. Dans ce livre, c'est de la richesse financière que nous parlons d'abord : l'argent lui-même, sa nature et ses lois.
+Il faut aussi distinguer trois choses que l'on confond souvent. **La richesse financière**, c'est l'argent que vous possédez, ce que vous avez sur votre compte. **La richesse** en général est plus large : être riche, ce n'est pas forcément avoir de l'argent en banque. **La réussite** est encore autre chose. Quelqu'un peut être riche sans réussir. Il peut avoir beaucoup d'argent sur son compte et passer à côté de sa vie. Dans ce livre, c'est de la richesse financière que nous parlons d'abord : l'argent lui-même, sa nature et ses lois.
 
 Et voici la révélation qui va peut-être vous surprendre, mais qui change tout.
 
 ## L'argent est un esprit
 
-**L'argent est un esprit.** Il n'est pas démoniaque, mais il est un esprit. Derrière le papier, derrière les chiffres d'un compte, il y a une puissance spirituelle qui agit. C'est pourquoi celui qui ne sait pas comment se comporter avec l'argent le voit disparaître, même après l'avoir gagné.
+Je sais que cette parole va choquer certains d'entre vous. Écoutez-moi bien : **l'argent est un esprit. C'est une énergie.** Il n'est pas démoniaque, mais il est un esprit. Derrière le papier, derrière les chiffres d'un compte, il y a une puissance spirituelle qui agit. C'est pourquoi celui qui ne sait pas comment manier l'argent le voit disparaître, même après l'avoir gagné.
 
 Souvenez-vous de ce que le premier tome vous a enseigné : « C'est par la foi que nous reconnaissons que le monde a été formé par la parole de Dieu, en sorte que ce qu'on voit n'a pas été fait de choses visibles » (Hébreux 11, verset 3). Tout ce qui se voit a été tiré de ce qui ne se voit pas. L'apôtre Paul le confirme : en Christ « ont été créées toutes les choses qui sont dans les cieux et sur la terre, les visibles et les invisibles » (Colossiens 1, verset 16). L'argent n'échappe pas à cette loi. **Le billet que vous tenez est visible. La puissance qui le fait venir ou partir est invisible.**
 
 Jésus lui-même l'a montré en parlant de Mamon comme d'un maître. Et la Bible décrit la richesse comme une chose vivante, qui a sa volonté propre : « Veux-tu poursuivre du regard ce qui va disparaître ? Car la richesse se fait des ailes, et comme l'aigle, elle prend son vol vers les cieux » (Proverbes 23, verset 5). La richesse ne reste pas immobile. Elle vient, et elle s'envole. Elle se pose chez l'un et quitte l'autre.
 
-Comment fonctionne cet esprit ? Prenez l'image d'un aimant et d'un morceau de fer. Un aimant attire le fer. Mais si vous prenez un tout petit aimant et que vous le posez près d'une grosse pièce de fer, rien ne se passe. La pièce est trop lourde pour lui. Pour attirer une grande quantité de fer, il faut un aimant puissant. **Il en va de même avec l'argent : c'est la puissance spirituelle que vous portez en vous qui attire l'argent vers vous.** L'argent est comme le fer. Votre vie spirituelle est comme l'aimant. Une petite puissance spirituelle n'attire que de petites sommes. Une grande puissance spirituelle attire de grandes sommes.
+Comment fonctionne cet esprit ? Tout esprit agit selon l'énergie qu'il trouve autour d'une personne. **La puissance de l'énergie spirituelle qui vous entoure se mesure à la richesse financière que vous pouvez avoir.** Et c'est l'énergie que vous dégagez qui attire l'argent vers vous.
+
+Prenez l'image d'un aimant et d'un morceau de fer. Un aimant attire le fer. Mais si vous prenez un tout petit aimant et que vous le posez près d'une grosse pièce de fer, rien ne se passe. La pièce est trop lourde pour lui. Pour attirer une grande quantité de fer, il faut un aimant puissant. **Il en va de même avec l'argent : c'est la puissance spirituelle que vous portez en vous qui attire l'argent vers vous.** L'argent est comme le fer. Votre vie spirituelle est comme l'aimant. Une petite puissance spirituelle n'attire que de petites sommes. Une grande puissance spirituelle attire de grandes sommes.
 
 > **On n'attire pas l'argent par la force de ses bras. On l'attire par la puissance spirituelle que l'on porte.**
 
@@ -112,19 +120,21 @@ L'argent est un esprit que vous ne devez pas adorer. Mais vous devez savoir comm
 
 ## Respecter l'argent sans l'adorer
 
-Comprenez bien la nuance. **Vous n'adorez pas l'argent. Mais il y a une manière de respecter l'argent.** L'adorer, c'est le servir, c'est le placer au-dessus de Dieu. Le respecter, c'est reconnaître sa nature et le traiter avec ordre, comme on traite avec soin ce que Dieu vous confie.
+Comprenez bien la nuance. **Vous n'adorez pas l'argent. Mais il y a une manière de respecter l'argent.** La façon dont vous traitez l'argent est même l'un des facteurs qui vous permettent d'en gagner. L'adorer, c'est le servir, c'est le placer au-dessus de Dieu. Le respecter, c'est reconnaître sa nature et le traiter avec ordre, comme on traite avec soin ce que Dieu vous confie.
 
-Ce qui suit, je ne l'ai pas appris dans une école. **C'est l'Esprit qui me l'a enseigné.** Certains souriront en le lisant. Ils penseront que ce sont des détails sans importance. Mais les choses de l'Esprit ne se jugent pas à leur apparence. Ce que Dieu révèle paraît souvent petit aux yeux des hommes. Voici trois gestes simples.
+Ce qui suit, je ne l'ai pas appris dans une école. **C'est l'Esprit qui me l'a enseigné.** Certains souriront en le lisant. Ils penseront que ce sont des détails sans importance. D'autres diront que je raconte des hérésies, ou même que je suis fou. Tout le monde n'a pas reçu la même révélation. Mais les choses de l'Esprit ne se jugent pas à leur apparence. Ce que Dieu révèle paraît souvent petit aux yeux des hommes. Voici trois gestes simples.
 
 **Premier geste : ranger les billets du plus petit au plus grand.** Quand vous placez l'argent dans votre portefeuille, ne le mettez pas en désordre. Rangez les billets du plus petit au plus grand, le billet de plus grande valeur derrière. Concrètement, en francs CFA, devant les billets de 500 francs, puis ceux de 1 000, puis ceux de 2 000, puis ceux de 5 000, et derrière, les billets de 10 000. Faites de même avec les dollars, les euros ou toute autre monnaie. **Le sens de ce geste est spirituel : vous déclarez que vous allez toujours monter.** Vos finances avancent du petit vers le grand, jamais du grand vers le petit.
 
-**Deuxième geste : ranger les billets à l'endroit.** Ne renversez pas l'argent. Disposez chaque billet de façon normale, la face à l'endroit, la mention de sa valeur, là où il est écrit « 10 000 francs », placée vers le bas. Un portefeuille où les billets sont dans tous les sens est le reflet d'une vie où l'argent va dans tous les sens.
+**Deuxième geste : ranger les billets à l'endroit.** Ne renversez pas l'argent. Disposez chaque billet de façon normale, la face à l'endroit, la mention de sa valeur, là où il est écrit « 10 000 francs », et le signe du franc CFA placés vers le bas. Faites de même avec l'euro, le dollar ou toute autre monnaie. Un portefeuille où les billets sont dans tous les sens est le reflet d'une vie où l'argent va dans tous les sens.
 
-**Troisième geste : déplier les billets froissés.** Quand on vous remet un billet froissé, roulé en boule ou plié n'importe comment, ne le fourrez pas tel quel dans votre poche. Dépliez-le, lissez-le, rangez-le avec les autres. Prenez le temps de le faire, tranquillement, avant même de partir, même si les gens autour de vous vous regardent avec étonnement. Ils ne savent pas ce que vous faites. Vous, vous le savez.
+**Troisième geste : déplier les billets froissés.** Quand je fais un achat et qu'on me rend la monnaie, je prends mon temps. Je déplie les billets froissés, je les lisse, je les range tranquillement, avant même de partir. Il arrive que des gens me regardent en se demandant ce que je fais. Moi, je sais ce que je fais : je me prépare à avancer. Faites de même. Quand on vous remet un billet froissé, roulé en boule ou plié n'importe comment, ne le fourrez pas tel quel dans votre poche. Dépliez-le, lissez-le, rangez-le avec les autres, même si l'on vous regarde avec étonnement.
 
 Ne pensez pas que l'ordre soit une petite chose aux yeux de Dieu. L'apôtre Paul l'écrit : « Dieu n'est pas un Dieu de désordre, mais de paix » (1 Corinthiens 14, verset 33), et il ajoute : « Que tout se fasse avec bienséance et avec ordre » (1 Corinthiens 14, verset 40). Le Dieu qui a séparé la lumière des ténèbres et placé chaque étoile à sa place n'aime pas le désordre. **Le désordre chasse ce que l'ordre attire.** Celui qui range son argent avec ordre se place dans la manière d'agir de Dieu.
 
-Regardez ce qui se passe dans les banques. Quand vous déposez de l'argent au guichet, l'employé vous demande toujours de bien disposer vos billets, tous dans le même sens. Il ne le fait pas pour que ce soit joli, ni par simple habitude. **Les banques respectent la mystique de l'argent.** Ceux qui gèrent l'argent des autres ont compris que l'argent se traite avec ordre.
+Regardez ce qui se passe dans les banques. Quand vous déposez de l'argent au guichet, l'employé vous demande toujours de bien disposer vos billets, tous dans le même sens. Il ne le fait pas pour que ce soit joli, ni par simple habitude. L'esprit de l'argent sait pourquoi. **Les banques respectent la mystique de l'argent.** Ceux qui gèrent l'argent des autres ont compris que l'argent se traite avec ordre. Tant que vous ne disposez pas votre argent ainsi, vous pouvez le perdre.
+
+Il y a plus. Les banques, comme les prisons, sont bâties avec des esprits. Il y a, dans les banques, des esprits de l'argent. C'est pourquoi celui qui prétend disparaître par des moyens occultes ne peut pas s'en servir pour aller prendre l'argent d'une banque, ni pour s'évader d'une prison. Sinon, les banques seraient vides depuis longtemps. Je vous expliquerai comment cela fonctionne quand j'enseignerai les lois et les principes du monde spirituel.
 
 Jésus lui-même a enseigné ce respect de ce que Dieu donne. Après avoir multiplié les pains pour la foule, il ne laisse pas les restes traîner sur l'herbe. Il dit à ses disciples : « Ramassez les morceaux qui restent, afin que rien ne se perde » (Jean 6, verset 12). Le Fils de Dieu, qui venait de nourrir des milliers de personnes avec cinq pains, prend soin des morceaux. **Celui qui ne respecte pas le peu ne recevra pas le beaucoup.** Jésus l'a dit clairement : « Si donc vous n'avez pas été fidèles dans les richesses injustes, qui vous confiera les véritables ? » (Luc 16, verset 11).
 
@@ -134,7 +144,7 @@ Ces trois gestes préparent votre portefeuille. Il reste à préparer votre bouc
 
 ## La parole qui appelle l'argent
 
-Il existe une parole à prononcer sur l'argent, chaque fois qu'il arrive dans votre vie : chaque fois qu'on vous en donne, chaque fois que vous en gagnez, chaque fois qu'il vous rend visite. Cette parole n'a pas pour but de faire apparaître l'argent de manière magique. **Elle a pour but que l'argent que vous recevez appelle son prochain.** Que le billet de 10 000 francs qui entre aujourd'hui ouvre la route à celui qui viendra demain.
+Je vais maintenant vous confier un secret que j'hésite toujours à donner. Il existe une parole à prononcer sur l'argent, chaque fois qu'il arrive dans votre vie : chaque fois qu'on vous en donne, chaque fois que vous en gagnez, chaque fois qu'il vous rend visite. Si vous avez gagné 10 000 francs, vous la prononcez sur ces 10 000 francs. Cette parole n'a pas pour but de faire apparaître l'argent de manière magique. **Elle a pour but que l'argent que vous recevez appelle son prochain.** Que le billet de 10 000 francs qui entre aujourd'hui ouvre la route à celui qui viendra demain.
 
 Cette parole, je l'ai donnée en entier dans mon livre *Le Pouvoir des prières mystiques*. Je vous invite à vous y reporter : vous y trouverez le texte exact, avec la manière de le prononcer.
 
@@ -144,9 +154,9 @@ Retenez dès maintenant le principe. **L'argent que vous recevez en silence rest
 
 ## Prière
 
-Dieu de la connaissance, Dieu des esprits des prophètes, je viens devant toi. Je reconnais que l'argent est à toi et que l'or est à toi. C'est toi qui donnes la force d'acquérir les richesses. Pardonne-moi pour chaque fois où j'ai servi l'argent au lieu de te servir, et pour chaque fois où je l'ai méprisé au lieu de le gérer avec sagesse.
+Seigneur Jésus, Dieu de mon père, Dieu de la connaissance, Dieu des esprits des prophètes, je viens devant toi. Je reconnais que l'argent est à toi et que l'or est à toi. C'est toi qui donnes la force d'acquérir les richesses. Pardonne-moi pour chaque fois où j'ai servi l'argent au lieu de te servir, et pour chaque fois où je l'ai méprisé au lieu de le gérer avec sagesse.
 
-Ce n'est ni par ma puissance ni par ma force, mais par ton Esprit. Ouvre mes yeux sur la mystique de l'argent. Donne-moi la connaissance qui protège et la sagesse qui garde. Que l'esprit de l'argent ne me domine plus jamais. Que je le domine, au nom de Jésus-Christ. Amen.
+Ce n'est ni par ma puissance ni par ma connaissance, mais par ton Esprit. Descends et enseigne-moi. Dispose mon esprit pour que je reçoive ce que tu as à me donner. Ouvre mes yeux sur la mystique de l'argent. Donne-moi la connaissance qui protège et la sagesse qui garde. Que l'esprit de l'argent ne me domine plus jamais. Que je le domine, et qu'à la fin toute la gloire et tout l'honneur te reviennent. Au nom de Jésus-Christ. Amen.
 
 ## Déclaration
 
@@ -156,7 +166,7 @@ Je déclare que l'argent n'est pas mon maître. Jésus-Christ est mon seul Maît
 
 ## Faites le point
 
-**Pour réfléchir**
+**Pour comprendre**
 
 1. Relisez l'histoire de l'homme riche (Marc 10, versets 17 à 22). À quel moment voit-on que ce n'est plus lui qui décide, mais son argent ?
 2. Expliquez avec vos propres mots la différence entre aimer l'argent et respecter l'argent. Appuyez-vous sur 1 Timothée 6, verset 10.
