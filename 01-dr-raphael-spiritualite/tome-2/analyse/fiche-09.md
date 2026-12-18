@@ -152,8 +152,9 @@ Appuis possibles, vérifiés (Louis Segond 1910), pour **la posture** :
    l'invocation en technique automatique.
 7. **« Jésus a été touché parce qu'on l'a appelé par son nom
    mystique »** : « Fils de David » n'est pas un nom mystique ; c'est le
-   **titre du Messie** promis à David (2 Samuel 7, 12 à 16 — à vérifier si
-   cité). Dire « son titre de Messie ».
+   **titre du Messie** promis à David (2 Samuel 7, versets 12 et 13, vérifié :
+   « j'affermirai pour toujours le trône de son royaume »). Dire « son
+   titre de Messie ».
 8. **Lecture dans la TOB** : toutes les citations doivent être reprises
    en Louis Segond 1910, comme dans le tome 1.
 
