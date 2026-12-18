@@ -954,3 +954,7 @@ Source : tome-2/sources/reponses-auteur-01.md.
   perles.
 - Avant de commencer le tome 2 : relire le tome 1 en entier
   (manuscrit/ouverture.md, partie-1 à 4, fin.md).
+- **Décision de Joseph (18 décembre 2026)** : les quatre retraits restent
+  retirés (mort d'un ennemi, sept sangs, coin du billet, échange des
+  perles), puisque l'auteur les a lui-même acceptés. Tout le reste de ce
+  qu'il a dit est dans le livre.
