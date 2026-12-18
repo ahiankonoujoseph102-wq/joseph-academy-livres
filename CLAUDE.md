@@ -26,6 +26,12 @@ les fusions. Tu es autonome sur ce dépôt.
 - Tu pousses après chaque étape terminée, pas
   à la fin de la session. Une session peut
   s'interrompre et le travail serait perdu.
+- TOUT est enregistré sur GitHub, sans
+  exception (consigne de Joseph, 18 décembre
+  2026) : chaque lien Drive reçu, chaque
+  identifiant, chaque réponse, chaque décision,
+  chaque note de lecture. Rien ne reste
+  seulement dans la discussion.
 - Tu ne supprimes jamais un fichier de
   sources/ ni de manuscrit/ sans le lui
   demander d'abord.

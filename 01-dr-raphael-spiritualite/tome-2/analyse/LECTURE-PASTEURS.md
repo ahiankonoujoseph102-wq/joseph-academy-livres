@@ -478,9 +478,10 @@ expliqués, nombreux renvois commerciaux à ses propres produits.
 ## Rappel — les livres de Marcello Tunasi lus pour le tome 1
 
 Notes dans `../../analyse/STYLE-MARCELLO.md` (relues le 18 décembre).
-Les PDF (*Le secret du lieu secret*, *Découvre et expérimente sa
-présence*, *500 paroles de sagesse*) ne sont plus trouvables dans le
-Drive : ils n'ont pas pu être relus en entier une seconde fois. Ce qu'on
+Liens Drive renvoyés par Joseph le 18 décembre 2026 :
+- *Le secret du lieu secret* (135 pages) : 1YaiQ0x38X3kJdYIhr5hb4oWRdB_mkhez
+- *Découvre et expérimente sa présence*, tome 1 (101 pages) : 1EHG0xLSRBw_IVkn_r0l2JJ29VbdD0umH
+- troisième livre (9 pages au format PDF) : 1eMXWeqRGe16Ju8LyUPQ-Y7Pio11lZWls Ce qu'on
 en garde reste valable : connaître avant de pratiquer ; principe, puis
 personnage biblique, puis image de la vie, puis application ; phrases
 courtes encadrées ; témoignage sobre ; verset en exergue de partie.
