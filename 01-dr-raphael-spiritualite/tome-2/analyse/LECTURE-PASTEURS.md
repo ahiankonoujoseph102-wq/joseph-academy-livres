@@ -549,3 +549,74 @@ qui juge, les renvois commerciaux.
 **Ce qui manque et qu'il faut demander à l'auteur.** De vrais
 témoignages, courts, tirés de son ministère : c'est l'arme la plus
 forte des pasteurs lus, et nos sources en ont peu.
+
+## Livre 6 — Tunasi, *Le secret du lieu secret* (2021) — relu en entier le 18 décembre 2026
+
+Lu pour le tome 1 jusqu'à la partie IV seulement. Cette fois, lu du
+début à la fin.
+
+1. **Un livre de prête-plume, assumé.** Les remerciements nomment
+   Magalie Fortune, qui a « constitué en livre ce qui n'était que des
+   propos oraux extraits de ces prédications ». Elle signe aussi la
+   préface. **C'est exactement notre situation** : un enseignement oral
+   devenu livre. Le livre reste à la première personne de l'auteur.
+   **Pour Joseph** : la préface peut être signée par quelqu'un d'autre
+   que l'auteur, qui témoigne de l'homme et de son enseignement.
+2. **La préface fait le portrait de l'homme** (« doux et humble de
+   cœur, pédagogue et sage »), puis donne un condensé du livre en un
+   paragraphe. Elle prépare la confiance avant l'enseignement.
+3. **La version de la Bible annoncée à la page des droits** (Louis
+   Segond 1910). À faire dans notre tome 2, comme au tome 1.
+4. **Une introduction qui frappe** : « Aucun Homme n'est venu sur terre
+   pour se promener. » Puis l'anaphore (« Il y a beaucoup de David qui
+   meurent berger… beaucoup de Pierre… beaucoup de Paul… »). **Pour
+   nous** : une ouverture par une affirmation forte, jamais par des
+   questions.
+5. **Le verset-socle annoncé dès l'introduction** (Ésaïe 58,11-12), puis
+   « elle est le socle du secret du Lieu secret ». Un livre, un verset
+   qui le porte.
+6. **Connaître avant de pratiquer** : un préambule entier (contexte,
+   définition, compréhension) avant les quatre parties. Le contexte
+   part d'un récit (David caché sur le conseil de Jonathan, 1 Samuel
+   19,1-2), puis un second (Élie au torrent, 1 Rois 17,3-4).
+7. **La définition en litanie** : « Le Lieu secret est… » repris une
+   dizaine de fois, chaque fois avec une facette nouvelle (un lieu
+   sacré, un atelier, une école, un désert, une période, une retraite).
+   **Pour nous** : « L'argent est… » au chapitre 1 pourrait se
+   construire ainsi, avec les mots du Docteur.
+8. **Cinq images de la nature à la suite** : la chenille et le cocon,
+   le charbon et le diamant, la farine et le four, le boxeur à
+   l'entraînement, le prématuré et la couveuse. Chaque image a son
+   paragraphe et sa leçon (« cuit dessus et cru à l'intérieur »).
+9. **Définitions du dictionnaire citées avec la source** (Larousse,
+   CNRTL), puis le sens spirituel. Honnête et clair.
+10. **Les récits bibliques creusés en sous-leçons** : Paul devient
+    quatre leçons (les voies de Dieu, le cadeau de l'aveuglement, ne
+    pas mépriser Ananias, un aveuglement à la hauteur de l'élévation).
+    Gédéon : les 32 000, les 22 000, les 9 700, les 300, avec le texte
+    de Juges 7 cité en entier.
+11. **Témoignages personnels courts et sobres** : l'internat à 12 ans,
+    les bancs portés, onze ans caché, l'église commencée avec trois
+    personnes, le refus de la télévision. Toujours au service de l'idée.
+12. **Phrases-clés encadrées** dans la page (« Dieu n'est pas dans le
+    retard. Il est dans Son temps ! »).
+13. **Proverbes de sa fabrication, faciles à retenir** : « Vous
+    n'engendrerez jamais en public une pluie que vous n'avez pas reçue
+    dans le secret » ; « ne jetez jamais votre fronde parce qu'on vous
+    donne une lance ».
+14. **Des citations de figures du réveil**, avec la source en note
+    (Catherine Booth, Sarah Cooke).
+15. **Une conclusion en prières**, puis un appel aux non-croyants, puis
+    un appel à détruire les autels dans les maisons (Gédéon, Juges
+    6,25). La fin s'adresse à chaque catégorie de lecteur.
+16. **Des pages « Vos notes »** à la fin. Le lecteur écrit dans le livre.
+
+**Faiblesses à ne pas reprendre.** Étymologies hébraïques inventées
+(« Térah » = « retard », « Lot » = « voile », « consécration » = « avoir
+les mains pleines » tiré trop loin) ; chiffres de géologie non sourcés
+(diamant à 145-240 km, 3 000 degrés) ; références fausses (« Marc
+19,19 » n'existe pas, c'est Marc 16,19 ; « Romains 9,15 » donné pour l'appel de Paul alors
+que c'est Actes 9,15 ; « 2 Corinthiens 2,15 » pour un verset de
+1 Corinthiens 2,15) ; calcul « dix ans de préparation par année de
+ministère » présenté comme une loi ; promesse « milliardaire rempli du
+Saint-Esprit » ; phrases très longues et mots savants.
