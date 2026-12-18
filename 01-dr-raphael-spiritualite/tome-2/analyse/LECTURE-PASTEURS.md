@@ -481,7 +481,9 @@ Notes dans `../../analyse/STYLE-MARCELLO.md` (relues le 18 décembre).
 Liens Drive renvoyés par Joseph le 18 décembre 2026 :
 - *Le secret du lieu secret* (135 pages) : 1YaiQ0x38X3kJdYIhr5hb4oWRdB_mkhez
 - *Découvre et expérimente sa présence*, tome 1 (101 pages) : 1EHG0xLSRBw_IVkn_r0l2JJ29VbdD0umH
-- troisième livre (9 pages au format PDF) : 1eMXWeqRGe16Ju8LyUPQ-Y7Pio11lZWls Ce qu'on
+- *500 paroles de sagesse* (recueil de citations) : 1eMXWeqRGe16Ju8LyUPQ-Y7Pio11lZWls
+
+Ce qu'on
 en garde reste valable : connaître avant de pratiquer ; principe, puis
 personnage biblique, puis image de la vie, puis application ; phrases
 courtes encadrées ; témoignage sobre ; verset en exergue de partie.
@@ -702,3 +704,93 @@ d'orthographe nombreuses.
 une prête-plume professionnelle, le second livre est mieux construit :
 parties titrées en progression, définitions sourcées, images
 développées. **C'est le niveau visé pour le tome 2.**
+
+---
+
+## Livre 8 — Tunasi, *500 paroles de sagesse* — lu en entier le 18 décembre 2026
+
+Recueil de 500 phrases courtes, numérotées, sans chapitres. Pas un modèle
+de construction de livre, mais un modèle de **phrase qui se retient**.
+
+**Construction du livre.**
+1. **Livre fait avec une équipe, et remercié comme tel** : ses
+   collaboratrices ont rassemblé ses citations publiées sur Facebook et
+   Twitter. L'auteur le dit dans les remerciements. Confirme qu'un livre
+   tiré de la parole orale d'un pasteur est une pratique normale.
+2. **Préface signée par un tiers** (Frédéric Pierre Dibwe), qui parle de
+   l'effet du livre sur lui.
+3. **Un texte biblique long en ouverture** (Proverbes 1,20-33), repris
+   dans l'introduction.
+4. **Introduction courte et personnelle** : « la sagesse a construit ma
+   vie, mon foyer et mon ministère ».
+5. **Après la lecture, un passage biblique d'action** (Jacques 1,21-25 :
+   mettre en pratique, ne pas seulement écouter), puis une conclusion qui
+   pousse à la pratique.
+6. **Quatrième de couverture** : l'auteur, son église, sa famille, son
+   message en quatre mots (« Amour, sainteté, puissance, équilibre »),
+   un verset, une phrase finale.
+
+**Les formes de phrase qui frappent** (à imiter dans la forme, jamais
+dans le contenu) :
+- **le contraste** : « La haine nous fait ressembler au diable et le
+  pardon à Christ » (40) ;
+- **la symétrie** : « Celui qui naît deux fois mourra une fois ; mais
+  celui qui ne naît qu'une fois mourra deux fois » (301) ;
+- **l'image du quotidien** : « De même qu'un téléphone chargé ne craint
+  pas une coupure d'électricité, un homme rempli du Saint-Esprit n'est
+  pas effrayé par les forces des ténèbres » (134) ;
+- **la définition coup de poing** : « Est idole tout ce qui est premier
+  quand Dieu est deuxième » (425) ;
+- **le personnage biblique en une ligne** : « Tuer Abel ne fait pas de
+  Caïn un Abel » (28) ; « Il est impossible de vaincre Goliath en
+  public, quand on est incapable de tuer le lion et l'ours dans le
+  secret » (361).
+
+**Ce qui touche notre tome 2 — à lire avec attention.**
+- **Sur l'argent et le don**, Tunasi dit : « Celui qui s'abaisse devant
+  l'argent devient automatiquement un idolâtre » (172) ; « Celui qui
+  offre pour recevoir en retour n'a pas donné mais a investi » (204) ;
+  « Il est possible de réussir sans être occultiste. Le secret est dans
+  la foi, le travail, la détermination et la libéralité » (449) ;
+  « Celui qui s'enrichit en versant le sang innocent accumule des
+  malédictions » (495). **Ce sont exactement les objections qu'un
+  pasteur lecteur fera aux parties 1 et 2 du tome 2.** Le livre doit y
+  répondre avec les mots du Docteur : l'argent se domine, il ne se
+  sert pas ; le don n'est pas un achat.
+- **Sur le spirituel**, Tunasi rejette « tout enseignement biblique qui
+  frise l'occultisme » (132) et le voyage astral (122). Le lecteur
+  évangélique aura ce réflexe. Le tome 2 doit montrer clairement que
+  tout passe par Dieu, par Jésus-Christ et par l'Écriture, jamais par
+  une technique autonome.
+- **Sur le sang** (partie 4) : la seule mention est « regardé au travers
+  du sang de l'amour » (436). Rien à reprendre, mais confirme que le
+  sang de Jésus doit rester au centre.
+
+**Faiblesses à ne pas reprendre.** Phrases dures qui jugent et
+condamnent (sur l'avortement, la masturbation, l'homosexualité, le
+baptême des bébés, la prière pour les morts) : elles froisseraient des
+lecteurs officiels et ne sont pas notre sujet. Répétitions (246 et 248,
+381 et 383, 298 et 434). Fautes de frappe (« massage », « abbatu »).
+Pas de sources pour les rares citations.
+
+**Ce que le tome 2 en tire.** À la fin de chaque chapitre, dans « Ce
+qu'il faut retenir », une ou deux **phrases frappantes** construites
+sur ces formes (contraste, symétrie, image du quotidien), **tirées des
+paroles du Docteur** quand il en a dites, sinon formulées à partir de
+son enseignement et soumises à Joseph.
+
+---
+
+# Apports des livres 6 à 8 à la méthode (complément au point 1 à 10)
+
+- **Définir par la négative** avant de dire ce qu'une chose est (« ce
+  n'est pas… ») : utile pour « l'argent est un esprit » et « le don ».
+- **Une loi en trois mots, appliquée à deux vies bibliques** (Tunasi :
+  addition, multiplication, continuation, sur David et Saül).
+- **Préface signée par un tiers** : proposer au Docteur de la confier à
+  quelqu'un qui le connaît (à lui demander, ne rien inventer).
+- **Pages « Vos notes »** en fin de chapitre : à proposer pour le Word.
+- **Conclusion « principes immuables, expériences différentes »** : chacun
+  vivra le spirituel à sa façon, les principes ne changent pas.
+- **Un passage biblique d'action en fin de livre** (type Jacques 1,22).
+- **Phrases frappantes** en fin de chapitre (voir livre 8).
