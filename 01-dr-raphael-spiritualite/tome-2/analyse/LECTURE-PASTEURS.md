@@ -246,3 +246,58 @@ auditives »).
   enseignement pratique.
 - **Fin du livre qui ouvre vers le tome 3** (« devenir un grand
   esprit »), comme Castanou ouvre vers le volume suivant.
+
+## Livre 3 — Castanou, *4 secrets d'un mariage réussi* (2024)
+
+### Lignes 1 à 1400 (introduction, secret 1 : chapitres 1 à 3)
+
+1. **Une structure annoncée dès l'introduction**, avec quatre mots qui
+   commencent par la même lettre : RETOUR, RESPONSABILITÉ, RÉALITÉ,
+   REMÈDE. Le lecteur sait où il va et retient le plan.
+2. **L'argument du « but »** : on ne comprend une chose que par
+   l'intention de son créateur ; si on ignore le but, on abuse. Il
+   l'appuie sur Proverbes 16, 4 et Osée 4, 6, et sur une citation d'un
+   auteur connu (Myles Munroe), **nommé**. Puis : « revenir au manuel
+   d'utilisation ». **Utile pour nous** : l'argent a un but donné par
+   Dieu (Deutéronome 8, 18) ; on en abuse quand on l'ignore.
+3. **« Au commencement il n'en était pas ainsi »** (Matthieu 19, 8) :
+   tout le livre part de l'état d'origine. Le lecteur est ramené à la
+   source.
+4. **Titres de chapitres chiffrés** (« 3 buts », « 4 critères »,
+   « 3 conséquences »). Efficace, mais **Joseph et l'auteur ont rejeté
+   la numérotation pour le tome 1** : on ne reprend pas.
+5. **Le détail du texte qui change tout** : en Genèse 9, 1 Dieu ne dit
+   plus « assujettissez » et « dominez » comme en Genèse 1, 28. Encore
+   la technique du mot pesé.
+6. **Un mot grec expliqué** (« sumphoneo », s'accorder, d'où
+   « symphonie »). Frappant, mais **seulement si vérifié**.
+7. **Le témoignage qui garantit** : « je viens de célébrer 25 années de
+   mariage… nous sommes des témoignages vivants que ces secrets
+   fonctionnent ».
+8. **L'image empruntée à la loi des hommes** : un condamné en justice
+   (compte bancaire interdit, voyage interdit, prison) → c'est ainsi
+   qu'agit un jugement spirituel. **Très proche du Docteur** (cour,
+   convocation, tribunal du tome 1).
+9. **Des scènes très concrètes** qui font mal : la femme qui se soumet
+   à un mari méchant, l'homme méprisé en public par sa femme. Le lecteur
+   s'y voit.
+10. **Une question-test au lecteur** : « Vous dites que votre mariage
+    est réussi ? Quels projets impossibles Dieu a-t-il fait naître par
+    votre couple ? »
+11. **Résumé en fin de partie** : « Que retenir de cette première
+    section ? » puis **pont vers la suivante**.
+12. **Phrases-clés encadrées** (entre losanges) et répétées dans le
+    texte.
+
+**Faiblesses graves, à ne jamais reprendre.**
+- **Affirmations non prouvées présentées comme vérités** : machines qui
+  porteront les enfants aux États-Unis, films de science-fiction inspirés
+  par des divinités, catastrophes climatiques présentées toutes comme des
+  jugements, allusion à un milliardaire connu. Un chef d'État ou un
+  lecteur instruit décroche ici. **Chez nous : aucune affirmation sur le
+  monde qui ne soit vérifiable.**
+- « Les chromosomes transportent des esprits » : mélange de science et
+  de spirituel sans preuve. **Pour la prière sur le sang (chapitres 11
+  et 12)** : rester sur ce que dit le Docteur et sur la Bible
+  (Exode 20, 5 ; Lévitique 17, 11), sans fausse science.
+- Phrases qui jugent (« ses prières n'ont aucun intérêt pour Dieu »).
