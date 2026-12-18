@@ -301,3 +301,57 @@ auditives »).
   et 12)** : rester sur ce que dit le Docteur et sur la Bible
   (Exode 20, 5 ; Lévitique 17, 11), sans fausse science.
 - Phrases qui jugent (« ses prières n'ont aucun intérêt pour Dieu »).
+
+### Lignes 1400 à la fin (secrets 2 à 4, conclusion) — livre lu en entier
+
+13. **Une image juridique qui porte tout un secret** : le mariage est
+    une **dette** contractée devant le « Juste Juge » (1 Corinthiens 7,
+    3). On paie ses dettes sans écouter ses états d'âme. L'image est
+    simple, africaine aussi, et elle tient trois chapitres.
+14. **La cour céleste de justice expliquée par le tribunal humain** :
+    quand une partie fait appel, ce que le juge vous a accordé est
+    suspendu ; de même, la plainte d'une épouse maltraitée suspend
+    l'exaucement du mari (1 Pierre 3, 7). **C'est exactement le monde du
+    Docteur** (justice divine, convocation, plainte). Cela montre qu'un
+    grand pasteur francophone utilise ce langage : **le tome 2 peut
+    l'assumer pleinement**, avec la même rigueur.
+15. **La polémique traitée de front, point par point** : « 10 vérités »
+    pour répondre à la question de l'égalité homme-femme. Il ne fuit
+    pas l'objection, il la démonte calmement, avec un exemple du monde
+    (l'entreprise : égaux en dignité, pourtant un directeur).
+    **Pour nous** : l'objection « l'argent est sale », « donner à la
+    veuve, c'est de la superstition », « parler au sang, c'est du
+    fétichisme » doit être prise de front, calmement.
+16. **Des comparaisons tirées des institutions** (armée, présidence de
+    la République, serment) : très adaptées à un lecteur chef d'État ou
+    cadre. **À reprendre avec prudence**, sans nommer de politiciens
+    réels (il cite l'assaut du Capitole : à éviter).
+17. **Des listes en cascade frappantes** : « Donnez-lui un mot, elle
+    vous donne une phrase ; donnez-lui une phrase, elle vous donne un
+    paragraphe… ». Le rythme se retient.
+18. **Un tableau de comparaison** (berline et 4x4 : but différent,
+    forme différente, besoins différents). Une seule fois dans le livre :
+    **un tableau simple peut aider le lecteur** (par exemple : ce que
+    l'argent fait au riche, ce qu'il fait au pauvre).
+19. **Honnêteté sur ses sources** : il dit lui-même que les neuf
+    différences homme-femme ne sont pas une révélation mais des notions
+    connues. **Modèle à suivre** : séparer ce que le Docteur a reçu de
+    ce qui est savoir commun.
+20. **Le grand récit qui clôt le livre** : les noces de Cana (Jean 2,
+    1-11) relues en cinq leçons, dont une qui retourne le lecteur
+    (« inviter Jésus ne suffit pas, il faut faire ce qu'il dit »).
+21. **Une liste d'engagements finale** (« Vous faites ce qu'Il vous dit
+    lorsque… », douze fois) : la fin transforme la lecture en actes.
+22. **Renvois à ses autres livres** (« Sortir des prisons
+    intérieures », « Neutraliser… la chair »). **Pour nous** : renvoi au
+    tome 1 et au livre *Le Pouvoir des prières mystiques*, déjà décidé.
+23. **Une conclusion humble** : « je n'avais pas tout compris non plus ».
+    Il désarme le lecteur avant de prier pour lui.
+
+**Faiblesses à ne pas reprendre.** Statistiques de divorce sans source
+(« 70 % de la communication est non verbale », taux par pays). Mots grecs
+discutables (« apostasion » rapproché d'« apostasie » ; « fe-male » =
+« fœtus-mâle », étymologie fausse). Ton dur envers les femmes par
+endroits. Versions bibliques mélangées.
+**Règle confirmée pour le tome 2 : pas de chiffre, pas d'étymologie,
+pas de mot hébreu ou grec sans vérification sérieuse.**
