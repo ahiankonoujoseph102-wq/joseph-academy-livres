@@ -86,10 +86,13 @@ Aucun verset biblique cité dans ces vocaux.
    moyens spirituels.
 2. **Le sens des billets** : comme le rangement du petit au grand, c'est
    une révélation personnelle de l'auteur. La présenter honnêtement comme
-   telle. Appui possible sur la gestion fidèle (parabole des talents,
-   Luc 16, verset 10 — à vérifier).
+   telle. Appui possible : Luc 16, verset 10, vérifié (« Celui qui est fidèle
+   dans les moindres choses l'est aussi dans les grandes »).
 3. Le thème « dominer par la pensée » peut s'appuyer sur la Bible
-   (Proverbes 23, verset 7 et Romains 12, verset 2 — à vérifier).
+   Proverbes 23, verset 7, vérifié (« Car il est comme les pensées de son
+   âme » — attention, le contexte parle de l'homme envieux, à citer avec
+   prudence) ; Romains 12, verset 2, vérifié (« soyez transformés par le
+   renouvellement de l'intelligence »).
 
 ## 6. Masterclass ou YouTube ?
 
