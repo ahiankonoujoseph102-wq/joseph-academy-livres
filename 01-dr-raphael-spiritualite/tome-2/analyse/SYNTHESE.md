@@ -300,6 +300,31 @@ Option 1, en coupant le chapitre 7 en deux : « Les dons qui protègent »
 et qui élèvent » (situation urgente, accouchée, semer après chaque
 action). Seulement si la matière le permet à la rédaction.
 
+### Option 4 — 12 chapitres (demandée par Joseph le 18 décembre 2026, retenue)
+
+Partie 1 — La mystique de l'argent
+1. L'argent est un esprit (A1 à A5)
+2. Dominer l'argent (A6)
+3. Le premier argent et l'argent envoûté (A8)
+4. Monter sans redescendre : la loi de l'autel (A9, A10)
+
+Partie 2 — Le code et le pouvoir des dons
+5. Ce que l'on donne (B1, B2, B9)
+6. Ce que les dons produisent (B3, B8)
+7. Ceux que Dieu désigne : la veuve, l'orphelin, l'étranger (B4, B5, B6)
+8. Les dons particuliers (B7)
+
+Partie 3 — Invoquer Dieu
+9. La posture (C1, C2)
+10. La formule (C3 à C5)
+
+Partie 4 — Délivrer son sang
+11. L'héritage du sang (A7, D1)
+12. La prière sur le sang (D2)
+
+Chaque chapitre correspond à un bloc d'enseignement réel : rien n'est
+coupé artificiellement. Même nombre de chapitres que le tome 1.
+
 ## 9. Propositions de forme à valider par Joseph
 
 (Rappel de `analyse/MODELES-PASTEURS.md`.)

@@ -275,7 +275,9 @@ TOME 2 (dossier tome-2/), état au 18 décembre 2026 :
   Session 2 de l'auteur, « Posséder le monde
   spirituel » : argent, dons, invocation de Dieu,
   prière sur le sang. Plan proposé en 10
-  chapitres, NON VALIDÉ par Joseph.
+  chapitres puis 12 (option 4, demandée par Joseph le 18 décembre).
+- Réponses de l'auteur reçues : tome-2/sources/reponses-auteur-01 et 02.
+  Chapitre 1 rédigé (tome-2/manuscrit/partie-1.md), à valider.
 - Règles héritées du tome 1 :
   tome-2/analyse/REGLES-DU-TOME-1.md. Modèles
   Castanou et Tunasi :

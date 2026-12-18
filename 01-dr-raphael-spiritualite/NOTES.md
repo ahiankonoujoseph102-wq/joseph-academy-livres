@@ -903,3 +903,27 @@ Source : tome-2/sources/reponses-auteur-01.md.
    On retire seulement la mention de l'Église céleste. Décision de
    l'auteur, signataire du livre : appliquée.
 5. **Perles** : d'accord, échange des perles retiré.
+
+## 18 décembre 2026 — Tome 2, premier argent précisé, plan en 12 chapitres
+
+- **Premier argent** (tome-2/sources/reponses-auteur-02.md) : pas de
+  contradiction. On le garde à part, sans le dépenser, toute la journée :
+  il est consacré pour ouvrir la porte aux autres montants. On prie
+  dessus pour qu'il attire des montants supérieurs. Le soir, il a fait
+  son travail : on peut l'utiliser. Exemple de l'auteur : un premier
+  article vendu 10 000 francs, une journée à 200 000 ou 300 000.
+- **12 chapitres** demandés par Joseph (comme le tome 1). Avis : la
+  raison symbolique (12 disciples) n'est pas un argument solide ; mais
+  12 est bon pour deux autres raisons : même nombre que le tome 1, et la
+  matière se découpe en 12 blocs réels. **Gardé.** Plan : SYNTHESE.md,
+  option 4. Modèles des pasteurs : aucun nombre fixe (Castanou, *4
+  secrets* : 4 parties ; Tunasi, *Stratégies face à la tentation* : 44
+  principes).
+- Feu vert de Joseph pour la rédaction. **Chapitre 1 rédigé**
+  (tome-2/manuscrit/partie-1.md), en attente de validation. Nouveautés
+  proposées : prière et déclaration en fin de chapitre, verset à retenir.
+- Versets du chapitre 1, vérifiés en Louis Segond 1910 : Aggée 2,8 ;
+  Matthieu 6,24 ; Marc 10,17-22 ; Osée 4,6 ; Zacharie 4,6 ;
+  Ecclésiaste 10,19 ; Ecclésiaste 9,16 ; Deutéronome 8,18 ;
+  Proverbes 10,22 ; 1 Timothée 6,10 ; Hébreux 11,3 ; Colossiens 1,16 ;
+  Proverbes 23,5 ; Proverbes 13,11 ; Jean 6,12 ; Luc 16,11.
