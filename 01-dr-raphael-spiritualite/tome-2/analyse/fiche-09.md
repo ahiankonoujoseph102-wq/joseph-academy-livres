@@ -118,18 +118,28 @@ Appuis possibles, vérifiés (Louis Segond 1910), pour **la posture** :
 
 ## 4. Points délicats
 
-1. **« Face au soleil levant »** : **danger doctrinal sérieux.** Dans
-   Ézéchiel 8, verset 16 (vérifié), Dieu montre comme une **abomination**
-   des hommes « tournant le dos au temple de l'Éternel et le visage vers
-   l'orient ; et ils se prosternaient à l'orient devant le soleil ».
-   Un pasteur lecteur fera immédiatement le rapprochement. Dans la Bible,
-   on prie **tourné vers le lieu de la présence de Dieu** (Daniel 6, 10 :
-   vers Jérusalem ; 1 Rois 8). L'auteur pourrait invoquer Ézéchiel 43, 2
-   (« la gloire du Dieu d'Israël s'avançait de l'orient »), mais cela ne
-   justifie pas de se tourner vers le soleil. **À soumettre à l'auteur,
-   avec recommandation de retirer l'orientation**, ou de la présenter
-   comme « tourné vers Dieu », jamais vers le soleil. Rejoint la fiche
-   03 (« parler au soleil »).
+1. **« Face au soleil levant »** — **CORRIGÉ après relecture du tome 1.**
+   - **Le tome 1 enseigne déjà cette orientation**, plusieurs fois :
+     « Mettez-vous à genoux, face au soleil levant, c'est-à-dire face à
+     l'est… c'est de l'orient que le prophète Ézéchiel vit venir la
+     présence de Dieu » (Ézéchiel 43, 2 ; partie 3, Psaume 94) ; aussi
+     pour parler à la terre (partie 2) et consacrer la dîme (partie 4).
+     **Retirer l'orientation dans le tome 2 créerait une contradiction
+     avec le tome 1.** Ma première recommandation (la retirer) est donc
+     **annulée**.
+   - **Décision proposée** : garder **« à genoux » ou « couché, face à
+     l'est »**, avec **la même justification que le tome 1** (Ézéchiel
+     43, 2 : la gloire de Dieu vient de l'orient), et un renvoi au tome 1.
+     Toujours écrire que la prière s'adresse **à l'Éternel**, jamais
+     « au soleil ».
+   - **Objection à connaître** (vérifiée) : Ézéchiel 8, 16 condamne des
+     hommes qui « tournant le dos au temple de l'Éternel… se
+     prosternaient à l'orient devant le soleil ». La différence avec
+     l'enseignement de l'auteur : eux adoraient **le soleil** ; ici on
+     adore **l'Éternel**, tourné vers le côté d'où vient sa gloire.
+     Une phrase pourrait le préciser, si Joseph et l'auteur le
+     souhaitent (l'objection vaut déjà pour le tome 1).
+   - « Parler au soleil » (fiche 03) reste à retirer : c'est autre chose.
 2. **Pentagrammes, cabale, divinités indiennes, invocation des esprits
    dans la sorcellerie** comme point de départ de l'enseignement :
    comparer l'invocation de Dieu à celle des esprits occultes donnera au
@@ -143,8 +153,11 @@ Appuis possibles, vérifiés (Louis Segond 1910), pour **la posture** :
 4. **« Incantation »** : le mot désigne en français une formule magique.
    **Ne pas l'employer pour la prière chrétienne.** Dire « la formule »,
    « la parole de foi » ou « la requête ».
-5. **« Tu peux commander la terre »** : sans développement ici. À voir
-   avec la fiche 05 (le bout de billet posé à terre). Prudence.
+5. **« Tu peux commander la terre »** : **cohérent avec le tome 1**, qui
+   enseigne déjà à « parler à la terre » (partie 2 : frapper trois fois le
+   sol, « Terre, terre », commander « car ainsi parle l'Éternel »). De
+   même, **frapper la terre** dans la posture d'invocation rejoint ce
+   geste. Renvoyer au tome 1, ne pas réexpliquer.
 6. **« Le résultat est garanti, sans appel »** : promesse absolue. Dans
    les deux récits, la Bible attribue la réponse à Dieu (« L'Éternel
    écouta la voix d'Élie », 1 Rois 17, 22) et à la foi (« ta foi t'a
