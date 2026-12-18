@@ -18,10 +18,12 @@ image (toutes les 5 secondes) et en comparant à sources/LISTE-VOCAUX.md.
 | 9 | 1F-oIT0LOWUy3MwMxrHxB8IjfaXieJpTc | 55 min | 62 à 77 (le 67 rejoué en partie) |
 | 10 | 1Ew6jWpa3BV0gnfin4Q0VZub_4mPLgykZ | 41 min | doublon exact du lien 6 |
 | 11 | 1EkI9VF-P4bHVwqBr0cKD6Sx1xNdZ4pdz | 56 min | doublon exact du lien 4 |
+| 12 | 18-4NiHaVevzyw2jBQmzxocE1ADh709EI | 53 min | 84 à 102 (envoyé après vérification) |
+| 13 | 1GexC68r9HvPx4my0fDNH5PaYWbImXTha | 32 min | 12 à 19, puis 27 en entier (envoyé après vérification) |
 
 Doublons vérifiés : son identique au bit près.
 
-## Ce qui manque
+## Ce qui manquait au premier envoi
 
 - **Vocal 12** (4:26) : seulement les 2 premières minutes.
 - **Vocaux 13, 14, 15, 16** (1:12, 2:57, 4:11, 4:25) : jamais joués.
@@ -29,3 +31,7 @@ Doublons vérifiés : son identique au bit près.
 - **Vocaux 85 à 102** (18 vocaux, environ 48 minutes) : jamais joués.
 
 Tout le reste (vocaux 1 à 11, 17 à 26, 28 à 84) a été joué en entier.
+
+## Après les liens 12 et 13 (18 décembre 2026)
+
+**Les 102 vocaux ont tous été joués en entier.** Rien ne manque.
