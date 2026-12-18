@@ -265,6 +265,29 @@ seulement ensuite rédiger.
   (ouverture.md, fin.md). Reste : export
   Word A5, parcours et photo de l'auteur.
 
+TOME 2 (dossier tome-2/), état au 18 décembre 2026 :
+- Sources : 102 vocaux WhatsApp (5 h), joués dans
+  13 enregistrements d'écran, tous vérifiés
+  (tome-2/analyse/VERIFICATION-VOCAUX.md).
+  Transcriptions tome-2/sources/transcription-01
+  à 10, fiches tome-2/analyse/fiche-01 à 10.
+- Synthèse et plan : tome-2/analyse/SYNTHESE.md.
+  Session 2 de l'auteur, « Posséder le monde
+  spirituel » : argent, dons, invocation de Dieu,
+  prière sur le sang. Plan proposé en 10
+  chapitres, NON VALIDÉ par Joseph.
+- Règles héritées du tome 1 :
+  tome-2/analyse/REGLES-DU-TOME-1.md. Modèles
+  Castanou et Tunasi :
+  tome-2/analyse/MODELES-PASTEURS.md.
+- Le tome 1 interdit déjà de demander la mort
+  d'un ennemi (accord de l'auteur) : tout passage
+  de ce genre est retiré du tome 2.
+- En attente : validation du plan, réponses de
+  l'auteur aux questions de SYNTHESE.md
+  section 5. Tome 3 = session 3 « devenir un
+  grand esprit ».
+
 ### 02 — Fatoumata Binta Bah, cosmétiques (EN ATTENTE)
 
 Dite Dr Fatuma Tabinta. Formatrice en
