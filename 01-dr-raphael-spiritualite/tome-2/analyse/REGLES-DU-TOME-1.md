@@ -120,7 +120,7 @@ biblique** : il ne les a pas reconnus.
 5. **Un chapitre à la fois**, validé par Joseph avant le suivant.
 6. Pages d'ouverture et de fin, puis Word.
 
-## 3. Point de cohérence à vérifier
+## 3. Point de cohérence — vérifié le 18 décembre 2026
 
 La conclusion du tome 1 annonce : « Il y a encore beaucoup à découvrir
 sur le monde spirituel, et en particulier sur **le mystère de
@@ -130,3 +130,7 @@ Le premier vocal du tome 2 annonce le thème : **« comment posséder le
 monde spirituel »**. Il faudra vérifier, une fois tout transcrit, que le
 tome 2 traite bien de l'argent. Sinon, la promesse du tome 1 ne serait
 pas tenue, et il faudra le signaler à Joseph.
+
+**Résultat** : vérifié. Le tome 2 traite bien de l'argent : sa première
+phase s'intitule « la mystique (le mystère) de l'argent » (fiches 01 à 05).
+La promesse du tome 1 est tenue. Voir aussi `SYNTHESE.md`, section 6.

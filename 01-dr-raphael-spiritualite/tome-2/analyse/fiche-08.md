@@ -125,7 +125,11 @@ point délicat 1. **À retirer entièrement.**
   céleste. Voir point délicat 3.
 - **Ce qui est solide dans ce passage** : la **bénédiction prononcée par
   la famille** sur le père (comparable à la bénédiction des pères dans la
-  Bible, Genèse 27 et 49 — à vérifier si utilisé).
+  Bible, vérifiée : Genèse 27, 27 à 29 ; Genèse 49, 28 « il les bénit,
+  chacun selon sa bénédiction »). **Limite honnête** : dans la Bible,
+  c'est le père qui bénit ses enfants ; ici, ce sont les enfants qui
+  bénissent le père. L'appui est donc partiel ; le dire, ou s'appuyer
+  plutôt sur la puissance de la parole de bénédiction en général.
 
 **Vocaux 72 à 74 — ouverture de la dernière soirée**
 - Vocal 72 : message d'une participante (problème de téléphone). **À
