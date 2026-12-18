@@ -167,3 +167,12 @@ Récapitulatif donné par l'auteur lui-même : **trois techniques**.
 
 S'arrête au début du pouvoir des dons (« décollons »). Suite : vocal 39
 (transcription 06).
+
+## 7. Ajout après lecture du tome 1 (cohérence)
+
+Le tome 1 (chapitre 12) contient déjà « Semer dans la grâce d'un autre »
+(femme de Sunem, Matthieu 10, 41) et « À qui donner sa dîme » (Galates 6,
+6 ; 1 Timothée 5, 17-18). La loi de l'autel ne doit pas répéter ces
+passages : elle a un autre but (**sceller un nouveau niveau de revenu**).
+Renvoyer au tome 1 au lieu de reciter ces versets. Sur le salarié, garder
+la formulation nuancée du tome 1. Détail : fiche 06, section 4.
