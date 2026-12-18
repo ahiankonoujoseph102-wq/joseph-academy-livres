@@ -936,3 +936,21 @@ Source : tome-2/sources/reponses-auteur-01.md.
 - Chapitre 1 enrichi : image de l'école (première classe, seconde
   classe ; image de l'auteur, vocal 3) avec Hébreux 5,14 ; Genèse 3,17-19 ;
   1 Corinthiens 14,33 et 40. Tous vérifiés en Louis Segond 1910.
+
+## 18 décembre 2026 — Consigne de Joseph : TOUT ce que l'auteur a dit
+
+- **Rien n'est sauté.** Tout ce que le Docteur a dit dans les sources du
+  tome 2 doit se retrouver dans le livre, sans exception. Le Docteur
+  lira le livre : s'il constate qu'un de ses enseignements manque,
+  c'est grave.
+- Les livres des pasteurs servent **à inspirer la manière d'écrire**,
+  jamais à remplacer ou à couvrir les idées de l'auteur.
+- Méthode : avant chaque chapitre, liste de tout ce que l'auteur a dit
+  sur le sujet (fiches et transcriptions) ; après le chapitre, contrôle
+  point par point que tout y est.
+- Exceptions déjà décidées avant cette consigne (à confirmer par
+  Joseph) : prière demandant la mort d'un ennemi (interdite au tome 1
+  avec l'accord de l'auteur), sept sangs, coin du billet, échange des
+  perles.
+- Avant de commencer le tome 2 : relire le tome 1 en entier
+  (manuscrit/ouverture.md, partie-1 à 4, fin.md).
