@@ -432,3 +432,119 @@ Superman ; références indirectes (2 Chroniques 29,25, vérifié : le verset se
 passe sous Ézéchias et rappelle seulement « l'ordre de David, de Gad et
 de Nathan » ; le livre en tire tout un récit sur David) ; anecdotes
 historiques sans source ; versions bibliques mélangées.
+
+## Livre 5 — Castanou, *Découvrez votre appel* (formation 301, 2010) — lu en entier
+
+Ce n'est pas un livre mais un **manuel d'exercices** qui accompagne des
+enseignements en vidéo. Il ne s'utilise pas seul. Il apprend peu sur
+l'écriture, beaucoup sur **la mise en pratique**.
+
+1. **Chaque session finit par le même trio** : des questions
+   d'application, un verset clé à mémoriser, une confession à proclamer
+   (« vous devenez ce que vous entendez et proclamez régulièrement »).
+   **Pour nous** : c'est exactement notre « Faites le point » avec un
+   verset à retenir et une déclaration. Confirme les propositions de
+   forme de SYNTHESE.md section 9.
+2. **Des questions qui renvoient au verset** (la question, puis les
+   références à lire pour y répondre). Le lecteur cherche lui-même dans
+   sa Bible : il retient mieux.
+3. **Des questions personnelles et concrètes** (« l'activité que vous
+   exercez aujourd'hui est-elle un emploi ou un travail ? »), des
+   vrai-ou-faux à expliquer, des tableaux à remplir.
+4. **Un fil rouge qui se remplit tout au long du manuel** : chaque
+   session reporte une réponse dans un tableau final, le profil
+   « F.O.R.M.E ». À la fin, le lecteur a construit quelque chose.
+   **Pour nous** : idée à proposer à Joseph, un petit carnet de pratique
+   que le lecteur remplit de chapitre en chapitre (ses prémices, ses
+   dons, ses prières). À ne pas imposer : ce serait une nouveauté par
+   rapport au tome 1.
+5. **Un exemple rempli** pour montrer comment faire l'exercice (le
+   tableau de la page finale, avec un cas de conflits familiaux).
+6. **Distinctions nettes entre deux mots proches** (l'emploi et le
+   travail ; le talent et le don spirituel ; le talent et la
+   compétence). **Pour nous** : distinguer clairement le don et la
+   dîme, l'offrande et le sacrifice, si l'auteur fait ces distinctions
+   dans ses sources, sans les inventer.
+7. **Le ton de la conclusion** : un voyage qui dure toute la vie, et une
+   bénédiction finale avec un verset (Matthieu 25,21).
+
+**Attention.** Dans ce manuel, les « dons » sont les capacités que Dieu
+donne. Dans le tome 2, la partie « Les dons » parle de **ce que l'on
+donne** (offrandes, repas partagé). Le manuel aide pour la forme des
+exercices, pas pour le contenu. **Faiblesses** : citations sans source
+précise (Mike Murdock, John Maxwell), mots grecs (« ethnos ») non
+expliqués, nombreux renvois commerciaux à ses propres produits.
+
+## Rappel — les livres de Marcello Tunasi lus pour le tome 1
+
+Notes dans `../../analyse/STYLE-MARCELLO.md` (relues le 18 décembre).
+Les PDF (*Le secret du lieu secret*, *Découvre et expérimente sa
+présence*, *500 paroles de sagesse*) ne sont plus trouvables dans le
+Drive : ils n'ont pas pu être relus en entier une seconde fois. Ce qu'on
+en garde reste valable : connaître avant de pratiquer ; principe, puis
+personnage biblique, puis image de la vie, puis application ; phrases
+courtes encadrées ; témoignage sobre ; verset en exergue de partie.
+
+---
+
+# Ce que le tome 2 applique — la méthode pour chaque chapitre
+
+Tirée des cinq livres lus cette semaine et des trois livres du tome 1.
+Toujours **au service du contenu du Docteur Raphaël** : on ne prend aux
+pasteurs que leur manière de construire, jamais leurs idées ni leurs
+phrases.
+
+**1. L'ouverture.** Une scène concrète de la vie africaine, ou une
+parole forte de l'auteur, qui fait sentir le problème. Jamais trois
+questions, jamais une ouverture faible.
+
+**2. Le principe, dit simplement.** Une phrase que le lecteur peut
+retenir, mise en valeur.
+
+**3. Un grand récit biblique, relu lentement.** Un par chapitre au
+moins, cité en Louis Segond 1910, vérifié. On pèse les mots du texte
+(« alors », l'ordre des mots, « au commencement »), comme Castanou avec
+Judas ou Cana. Deux exemples bibliques, puis on tire la loi.
+
+**4. Une image filée.** Les images du Docteur d'abord (le badge, la
+batterie, la frontière, l'administration). Puis, si besoin, une image de
+la vie africaine, toujours présentée comme une image. Une image
+directrice par partie, reprise d'un chapitre à l'autre.
+
+**5. L'objection traitée de front.** Le lecteur cultivé (chef d'État,
+pasteur, diaspora) pensera « fétichisme », « superstition », « argent
+sale ». On le dit avant lui, et on répond avec l'Écriture et avec la
+logique de l'auteur.
+
+**6. Le langage de justice.** Cour céleste, juste Juge, dette, dossier
+(1 Pierre 3,7 ; 1 Corinthiens 7,3 vérifiés au besoin) : c'est le
+registre du Docteur, confirmé par les pasteurs. On l'assume.
+
+**7. La pratique précise.** Quoi faire, quand, avec quoi, quoi dire,
+comment savoir que cela a marché. Écrite en paragraphes ou en étapes
+claires, comme au tome 1.
+
+**8. La litanie quand elle sert.** Des lignes « Lorsque… » suivies
+chacune d'un verset vérifié, pour couvrir les situations du lecteur.
+
+**9. La fin du chapitre.** « Faites le point » (questions personnelles
+et concrètes, références à aller lire, un verset à retenir), puis « Ce
+qu'il faut retenir », puis une prière ou une déclaration tirée des
+prières de l'auteur, puis la transition.
+
+**10. La fin du livre.** Une conclusion humble, une liste
+d'engagements, un renvoi au tome 1 et au livre *Le Pouvoir des prières
+mystiques*, et l'annonce du tome 3 par les questions qu'il traitera.
+Quatrième de couverture sur le modèle de Castanou : une accroche, la
+promesse, l'auteur.
+
+**Ce qu'on refuse, toujours.** Les chiffres sans source, les
+étymologies, les mots hébreux ou grecs non vérifiés, les anecdotes
+historiques non vérifiées, les noms de politiciens, les promesses
+absolues (« vous ne serez plus jamais malade »), les versions de la
+Bible mélangées, les dialogues imaginés présentés comme vrais, le ton
+qui juge, les renvois commerciaux.
+
+**Ce qui manque et qu'il faut demander à l'auteur.** De vrais
+témoignages, courts, tirés de son ministère : c'est l'arme la plus
+forte des pasteurs lus, et nos sources en ont peu.
