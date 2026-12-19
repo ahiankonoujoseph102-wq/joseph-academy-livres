@@ -377,3 +377,185 @@ Je déclare que je ne suis pas de ceux qui attendent d'être riches pour semer. 
 ## Vers le chapitre 7
 
 Vous savez maintenant ce que vous donnez et ce que vos dons produisent. Mais à qui faut-il donner ? La Bible ne laisse pas cette question sans réponse. Elle nomme, encore et encore, les mêmes personnes : l'étranger, l'orphelin, la veuve, l'opprimé. Pourquoi elles ? Que se passe-t-il dans le monde spirituel quand une femme perd son mari, ou quand un enfant perd ses parents ? C'est un mystère que peu de personnes connaissent, et je vais vous l'ouvrir maintenant.
+
+---
+
+# Chapitre 7 — Ceux que Dieu désigne : la veuve, l'orphelin, l'étranger
+
+> « Le père des orphelins, le défenseur des veuves, c'est Dieu dans sa demeure sainte. »
+> **Psaume 68, verset 6**
+
+## Boaz et l'étrangère
+
+Au temps des juges, une jeune femme arrive à Bethléhem. Elle s'appelle Ruth. Elle n'est pas israélite : elle vient du pays de Moab. Et elle a tout perdu. Son mari est mort, et elle a suivi sa belle-mère Naomi, veuve elle aussi, dans un pays qu'elle ne connaissait pas. Ruth porte donc deux noms à la fois. **Elle est une étrangère, et elle est une veuve.**
+
+Pour nourrir sa belle-mère, elle va glaner, ramasser derrière les moissonneurs les épis qu'ils laissent tomber. Et « il se trouva par hasard que la pièce de terre appartenait à Boaz » (Ruth 2, verset 3). Boaz est un homme riche. Il la remarque. Il la protège. Il donne cet ordre à ses serviteurs : « Qu'elle glane aussi entre les gerbes, et ne l'inquiétez pas, et même vous ôterez pour elle des gerbes quelques épis, que vous la laisserez glaner, sans lui faire de reproches » (Ruth 2, versets 15 et 16).
+
+Ruth ne comprend pas. Elle tombe sur sa face et lui dit : « Comment ai-je trouvé grâce à tes yeux, pour que tu t'intéresses à moi, à moi qui suis une étrangère ? » (Ruth 2, verset 10). Boaz lui répond qu'il sait tout ce qu'elle a fait pour sa belle-mère depuis la mort de son mari, et il la bénit : « Que l'Éternel te rende ce que tu as fait, et que ta récompense soit entière » (Ruth 2, verset 12).
+
+Voyez maintenant la suite. Boaz épouse Ruth. Elle met au monde un fils, Obed. Et la Bible conclut : « Obed engendra Isaï ; et Isaï engendra David » (Ruth 4, verset 22). **L'homme qui a fait du bien à une étrangère veuve est devenu l'arrière-grand-père du roi David.** Et Matthieu, au premier chapitre de son évangile, inscrit le nom de Boaz et celui de Ruth dans la généalogie de Jésus-Christ (Matthieu 1, verset 5).
+
+> **Boaz a donné quelques épis. Il a reçu une lignée de rois.**
+
+Dans le chapitre précédent, vous avez vu ce que les dons produisent. Il faut maintenant voir à qui les donner. Car, je vous l'ai dit, ce que vous donnez compte, mais **celui à qui vous donnez compte tout autant.**
+
+## Ceux que la Bible nomme
+
+Quelles sont les personnes que la Bible a d'abord prévues pour qu'on leur fasse du bien ? Lisons ensemble. « Tu ne porteras point atteinte au droit de l'étranger et de l'orphelin, et tu ne prendras point en gage le vêtement de la veuve » (Deutéronome 24, verset 17). Dieu a mentionné trois personnes ici : l'étranger, l'orphelin et la veuve.
+
+Lisons encore dans le même livre : « Maudit soit celui qui porte atteinte au droit de l'étranger, de l'orphelin et de la veuve ! Et tout le peuple dira : Amen ! » (Deutéronome 27, verset 19). Le psalmiste dénonce les méchants qui font le contraire : « Ils égorgent la veuve et l'étranger, ils assassinent les orphelins » (Psaume 94, verset 6). Et le prophète Ésaïe ajoute une quatrième personne : « Apprenez à faire le bien, recherchez la justice, protégez l'opprimé ; faites droit à l'orphelin, défendez la veuve » (Ésaïe 1, verset 17). **La Bible a précisé l'opprimé.**
+
+La Bible fait donc mention de quatre catégories de personnes : **l'étranger, l'opprimé, la veuve et l'orphelin.** Ce ne sont pas des noms jetés au hasard. Ils reviennent du début à la fin de l'Écriture, comme une liste que Dieu ne veut pas que nous oubliions. Dans la loi, Dieu avertit : « Tu n'affligeras point la veuve, ni l'orphelin. Si tu les affliges, et qu'ils viennent à moi, j'entendrai leurs cris » (Exode 22, versets 22 et 23). Le psalmiste déclare : « L'Éternel protège les étrangers, il soutient l'orphelin et la veuve » (Psaume 146, verset 9). Et dans le Nouveau Testament, l'apôtre Jacques écrit : « La religion pure et sans tache, devant Dieu notre Père, consiste à visiter les orphelins et les veuves dans leurs afflictions » (Jacques 1, verset 27).
+
+Ces personnes sont sous une couverture particulière de Dieu. Il se présente lui-même comme « le père des orphelins, le défenseur des veuves » (Psaume 68, verset 6). Quand vous faites du bien à l'une d'elles, vous ne touchez pas seulement une personne. **Vous touchez quelqu'un que Dieu a pris sous sa protection.**
+
+Pourquoi elles ? Pourquoi Dieu veut-il qu'on fasse du bien à ces personnes-là, plus qu'à d'autres ? Il y a un mécanisme spirituel derrière cela, et je vais vous l'expliquer.
+
+## L'étranger, et l'hospitalité de nos grands-parents
+
+Commençons par l'étranger. Quand vous êtes étranger dans un pays, vous n'êtes pas riche. Peu importe ce que vous avez, quand vous arrivez, vous êtes d'abord pauvre. Vous ne connaissez personne. Vous ne savez pas où dormir, ni à qui faire confiance. Et l'opprimé, lui aussi, est pauvre : s'il est opprimé, c'est qu'il n'a pas de force pour se défendre.
+
+Dans les temps anciens, nos grands-parents avaient une culture que nous avons perdue. Je l'ai vue chez ma grand-mère. Des personnes qu'elle ne connaissait même pas arrivaient, des étrangers venus d'autres pays. Elle les recevait, elle les nourrissait, elle les protégeait. Certains repartaient. D'autres restaient.
+
+Si vous remontez un peu dans l'histoire de vos familles, vous verrez cela. Il y a aujourd'hui des familles entières qui vivent dans des villages où leurs grands-parents étaient arrivés comme étrangers. On leur avait donné des terres, qu'ils ont cultivées, et ces terres sont devenues l'héritage de leurs enfants. Il y a même des hommes arrivés dans des villages à qui l'on a donné une femme de la famille. Ils se sont mariés, ils ont fondé un foyer, et ils sont devenus membres de la famille.
+
+Aujourd'hui, ces choses ne se font plus. **À cause de la méchanceté, à cause de la cruauté des gens.** On ne reçoit plus l'inconnu. On le soupçonne. Dans ma propre famille, nous avons gardé jusqu'à aujourd'hui une certaine clémence envers les étrangers. C'est comme si elle était passée dans le sang. Et c'est exactement ce que la Bible nous demande.
+
+Écoutez ce que Dieu disait à son peuple : « Vous traiterez l'étranger en séjour parmi vous comme un indigène du milieu de vous ; vous l'aimerez comme vous-mêmes, car vous avez été étrangers dans le pays d'Égypte » (Lévitique 19, verset 34). Et Moïse décrit Dieu ainsi : il « aime l'étranger et lui donne de la nourriture et des vêtements » (Deutéronome 10, verset 18). Jésus lui-même s'est identifié à l'étranger. Au jour du jugement, il dira : « J'étais étranger, et vous m'avez recueilli » (Matthieu 25, verset 35). **Celui qui reçoit l'étranger reçoit le Christ.** Souvenez-vous de Ruth : elle était étrangère, et c'est un homme qui l'a recueillie qui est entré dans la lignée des rois.
+
+## L'opprimé, et celui avec qui vous êtes en désaccord
+
+Il y a une nuance que je veux que vous compreniez. Parmi ceux à qui vous devez faire du bien, il n'y a pas seulement les pauvres que vous ne connaissez pas. Il y a aussi des personnes que vous connaissez trop bien.
+
+Pensez à quelqu'un avec qui vous avez eu des disputes, des mésententes. Peut-être même votre femme ou votre mari, un frère, un voisin, un collègue. Vous vous êtes tenu rancune. Ça ne passe pas bien entre vous. Mais cette personne ne veut pas votre mort. Elle n'est pas en train de chercher à vous détruire. **C'est à elle aussi que vous devez faire du bien.** Si vous la voyez dans le besoin, vous devez lui porter un coup de main. Et vous devez prier pour elle, pour qu'elle change.
+
+Car cette personne peut se trouver, elle aussi, dans la catégorie des veuves ou dans celle des orphelins. Il faut savoir la différence entre les choses, et savoir à qui faire du bien.
+
+La Bible va même plus loin : « Si ton ennemi a faim, donne-lui du pain à manger ; s'il a soif, donne-lui de l'eau à boire. Car ce sont des charbons ardents que tu amasses sur sa tête, et l'Éternel te récompensera » (Proverbes 25, versets 21 et 22). Paul reprend ces paroles et conclut : « Ne te laisse pas vaincre par le mal, mais surmonte le mal par le bien » (Romains 12, verset 21). Et Jésus a dit : « Aimez vos ennemis, bénissez ceux qui vous maudissent, faites du bien à ceux qui vous haïssent, et priez pour ceux qui vous maltraitent et qui vous persécutent » (Matthieu 5, verset 44). **L'Éternel te récompensera.** Le bien fait à celui qui vous a blessé n'est jamais perdu.
+
+## Une seule chair : le mystère de la veuve
+
+Venons-en maintenant au mécanisme. Ce que je vais vous dire va peut-être vous surprendre. Vous vous demanderez comment je sais cela. C'est le Saint-Esprit qui me l'a appris. Il est le Dieu de la révélation.
+
+Commençons par la veuve. La Bible dit : « C'est pourquoi l'homme quittera son père et sa mère, et s'attachera à sa femme, et ils deviendront une seule chair » (Genèse 2, verset 24). **Une seule chair.** Le mari et la femme ne sont plus deux, ils sont un.
+
+Maintenant, regardez ce qui se passe dans la vie pratique. Vous verrez des personnes qui ont perdu un bras. Supposons que la personne a perdu le bras gauche. Vous allez voir que son bras droit devient tellement puissant que, même si vous êtes droitier, la force qu'il y a dans son bras droit n'est pas égale à celle que vous avez dans le vôtre. Vous verrez même des personnes qui n'ont pas de bras du tout, et qui arrivent à préparer à manger, à faire la lessive avec leurs pieds. Vous qui lisez ces lignes, vous ne pouvez pas faire ces choses avec vos pieds. Pourquoi peuvent-elles le faire ? **Parce que ce qui était dans le membre perdu est passé dans celui qui reste.**
+
+Il faut comprendre le mécanisme du monde spirituel. Quand une femme perd son mari, puisque les deux ont formé une seule chair, **toutes les bénédictions qui étaient sur la vie du mari, toutes les bonnes choses, toutes les capacités, toutes les grâces passent directement dans la vie de la femme.** La prospérité, la richesse, tout ce qu'il y avait sur lui avant qu'il ne meure : tout cela se reporte sur elle. C'est pour cela que je les appelle **des porteuses de grâce.**
+
+Pensez à ce que cela veut dire. Peut-être que cet homme était destiné à devenir un président, un ministre, un grand cadre. Il est mort de façon prématurée. Toutes les bonnes choses qui devaient lui arriver sont passées dans la vie de sa femme. Et si cet homme était un puissant homme de Dieu, l'onction et la puissance qu'il portait sont entrées dans la vie de sa femme. **Quand vous commencez à faire du bien à cette femme, vous bénéficiez de ces grâces.** Peut-être même que l'onction que cet homme portait, vous ne l'aviez pas. Mais parce que vous vous connectez à sa veuve en lui faisant du bien, vous pouvez recevoir une part de cette onction, et travailler avec elle.
+
+Je vous le dis honnêtement : **la Bible n'a pas précisé ce mécanisme.** Moi-même, je ne le savais pas. C'est le Saint-Esprit qui me l'a appris. Vous ne le trouverez pas dans un livre, ni dans une prédication. Mais la Bible montre bien que la grâce qui repose sur une personne peut passer sur une autre. Quand le prophète Élie allait être enlevé, Élisée lui a demandé : « Qu'il y ait sur moi, je te prie, une double portion de ton esprit ! » (2 Rois 2, verset 9). Et après le départ d'Élie, les fils des prophètes ont dit : « L'esprit d'Élie repose sur Élisée ! » (2 Rois 2, verset 15). De même, « Josué, fils de Nun, était rempli de l'esprit de sagesse, car Moïse avait posé ses mains sur lui » (Deutéronome 34, verset 9). **La grâce ne meurt pas avec celui qui la portait.**
+
+Relisez maintenant l'histoire de Boaz à la lumière de ce mécanisme. Ruth était la veuve de Machlon. Quand Boaz l'a épousée, il a dit devant les anciens de la ville qu'il le faisait « pour relever le nom du défunt dans son héritage » (Ruth 4, verset 10). Ce que Machlon n'a pas pu vivre, la lignée qui a mené jusqu'à David l'a reçu par Ruth. **Boaz a fait du bien à une veuve, et il est entré dans une grâce qui dépassait sa propre vie.**
+
+## Recevoir, jamais acheter
+
+Une mise en garde est nécessaire ici. Quand vous faites du bien à une veuve, vous ne payez pas une grâce. **On n'achète pas l'onction.** Quand un homme nommé Simon a voulu acheter avec de l'argent le pouvoir de donner le Saint-Esprit, Pierre lui a répondu : « Que ton argent périsse avec toi, puisque tu as cru que le don de Dieu s'acquérait à prix d'argent ! » (Actes 8, verset 20).
+
+Ce que vous faites, c'est autre chose. Vous obéissez à la Parole, qui vous demande de défendre la veuve. Vous honorez celle que Dieu protège. Et Dieu, qui voit, vous fait entrer dans la grâce qu'il a déposée sur elle. **Vous recevez, vous n'achetez pas.** C'est toute la différence entre la foi et la magie.
+
+Et faire du bien à une veuve ne veut jamais dire profiter d'elle. Respectez son deuil, sa dignité et sa maison. Ne lui faites aucune promesse que vous ne tiendrez pas. Celui qui s'approche d'une veuve avec de mauvaises intentions ne reçoit pas de grâce : il attire sur lui le jugement de Celui qui la défend.
+
+## Le mystère de l'orphelin
+
+Il en est de même avec l'orphelin. Un enfant porte le sang de son père, et il est sorti des entrailles de sa mère. Quand un enfant est dans le ventre de sa maman, ce que la maman mange, la plupart des vitamines passent chez l'enfant. La connexion entre l'enfant et ses parents est de cette nature.
+
+Alors, quand un enfant perd ses parents, ce que son papa devait devenir, ce que sa maman devait devenir, **toutes les bénédictions qui étaient rattachées à son père et à sa mère passent immédiatement dans la vie de l'enfant.** C'est pourquoi vous verrez qu'un parent n'a parfois pas réussi à accomplir certaines choses, et que c'est son fils qui vient les accomplir. La même grâce qui était sur les parents est passée dans la vie de l'enfant.
+
+C'est pour cela que beaucoup de personnes célèbres, et même des personnes qui pratiquent d'autres spiritualités, font beaucoup de bien aux orphelins. Elles ne connaissent pas le mécanisme. Mais elles savent qu'il y a là quelque chose de surnaturel. Le Saint-Esprit ne leur a pas enseigné comment cela fonctionne. Vous, maintenant, vous le savez.
+
+Quand vous faites du bien à un orphelin, vous vous connectez immédiatement à ces bénédictions. Écoutez-moi : il y a des grâces que vous auriez reçues dans la vie parce qu'elles étaient sur votre étoile. Mais il y a aussi une manière de modifier votre parcours. Si vous étiez pauvre, et que cet enfant est destiné à devenir riche, **en lui faisant du bien, vous faites entrer dans votre propre sang la puissance de la grandeur et de la richesse.** Peut-être que vous êtes sorti d'une lignée pauvre. Mais à cause de cette action, vous avez orienté votre sang autrement, et vous allez devenir riche. Je vous expliquerai dans la dernière partie de ce livre comment le sang s'oriente.
+
+Il y a plus. La Bible dit : « Honore ton père et ta mère (c'est le premier commandement avec une promesse), afin que tu sois heureux et que tu vives longtemps sur la terre » (Éphésiens 6, versets 2 et 3). **Le bonheur et la longue vie sont attachés aux parents.** Quand les parents meurent, cette grâce de prospérité et de longévité passe dans la vie de leurs enfants. Alors, quand vous commencez à faire du bien à ces enfants-là, vous vivrez longtemps, et la richesse vous accompagnera. Non pas parce que vous étiez destiné à être riche, mais parce que vous connaissez le fonctionnement du monde spirituel.
+
+La Bible nous donne l'exemple de Mardochée. Il avait une jeune cousine, Esther, qui « n'avait ni père ni mère ». « À la mort de son père et de sa mère, Mardochée l'avait adoptée pour fille » (Esther 2, verset 7). Il l'a élevée, nourrie, protégée. Cette orpheline est devenue reine. Et voyez la fin de l'histoire de Mardochée : le roi lui donna son anneau, et « le Juif Mardochée était le premier après le roi Assuérus » (Esther 10, verset 3). **L'homme qui avait recueilli une orpheline est devenu le premier après le roi.** La grandeur qui était sur Esther a élevé celui qui lui avait fait du bien.
+
+## Comment faire du bien à ces personnes
+
+Voici comment faire, étape par étape, quand Dieu met sur votre chemin une veuve, un orphelin, un étranger ou un opprimé :
+1. **Préparez votre don** : un habit, de la nourriture, ou de l'argent pour qu'elle mange. Vous verrez plus loin pourquoi on s'en tient à cela.
+2. **Priez sur votre don** avant de le remettre. Dites à Dieu ce que vous faites et pourquoi vous le faites.
+3. **Remettez-le avec respect.** N'humiliez jamais la personne. Vous honorez quelqu'un que Dieu protège.
+4. **Recevez sa bénédiction.** Quand elle vous dit « Que Dieu te bénisse », répondez « Amen ».
+5. **Recommencez.** Ne faites pas cela une fois pour toutes. Faites-en une manière de vivre.
+
+## Chaque personne a sa vertu
+
+Il faut maintenant poser une règle très importante. **Ce que vous donnez, et celui à qui vous le donnez, c'est cela qui détermine la vertu et le retour.**
+
+Ce que vous donnez à un pauvre n'a pas le même retour que ce que vous donnez à un étranger. Ce que vous donnez à un étranger n'a pas le même retour que ce que vous donnez à un orphelin. Et ce que vous donnez à un orphelin n'a pas le même retour que ce que vous donnez à une veuve. **Chaque personne à qui vous faites du bien a une vertu spirituelle, et c'est en fonction de sa vertu que vous aurez un retour.**
+
+Vous ne pouvez pas planter un oranger et attendre qu'il donne des mangues. Non. **Chaque arbre donne son fruit.** Si vous voulez des oranges, plantez un oranger. Si vous voulez des mangues, plantez un manguier. Il en est de même dans le monde spirituel. Celui qui veut entrer dans la grâce d'un homme disparu fait du bien à sa veuve. Celui qui veut orienter son sang vers la grandeur fait du bien à l'orphelin. Chaque don va vers la personne qui porte la vertu dont vous avez besoin.
+
+Même l'âge de la personne compte. Les enfants, les jeunes, les adultes et les personnes âgées vivent chacun une dimension de vie différente, et chacun porte sa propre vertu. C'est pourquoi, dans le chapitre suivant, vous verrez des dons précis pour des personnes précises : une femme qui porte un bébé de moins de trois mois, une femme qui vient d'accoucher, une femme enceinte, vos propres parents.
+
+La loi de Moïse donnait déjà cette promesse à celui qui nourrit ces personnes : « Alors viendront le Lévite, qui n'a ni part ni héritage avec toi, l'étranger, l'orphelin et la veuve, qui seront dans tes portes, et ils mangeront et se rassasieront, afin que l'Éternel, ton Dieu, te bénisse dans tous les travaux que tu entreprendras de tes mains » (Deutéronome 14, verset 29). **Afin que l'Éternel te bénisse dans tous les travaux de tes mains.** Le bien fait à ces personnes revient sur votre travail.
+
+## Ce qui se porte et ce qui se mange
+
+Quand on vous dit de faire du bien à une personne, il y a deux choses qui entrent en jeu : **ce que vous lui donnez pour qu'elle le porte, et ce que vous lui donnez pour qu'elle le mange.**
+
+Ne vous trompez pas. Vous n'allez pas acheter une télévision pour la donner à la personne. Vous n'allez pas lui acheter un téléphone portable, ni un ordinateur. Non, ce n'est pas cela. Le bien dont je parle pour toutes ces personnes se fait à deux niveaux seulement : **en habits, et en argent ou en nourriture**, quelque chose que la personne peut porter, et quelque chose qu'elle peut manger.
+
+Remarquez que c'est exactement ce que la Bible dit de Dieu lui-même : il « aime l'étranger et lui donne de la nourriture et des vêtements » (Deutéronome 10, verset 18). Et c'est ce que Jésus attend de nous : « J'ai eu faim, et vous m'avez donné à manger ; j'ai eu soif, et vous m'avez donné à boire ; j'étais étranger, et vous m'avez recueilli ; j'étais nu, et vous m'avez vêtu » (Matthieu 25, versets 35 et 36). **Manger, boire, être vêtu.** Les besoins essentiels de la vie sont la porte des grâces.
+
+## Au mendiant qui demande
+
+Une dernière règle. **Il ne faut pas donner à quelqu'un qui a de l'argent.** Quand je vous parle de faire du bien à une personne infirme, à un aveugle, à un paralytique, je parle de celui qui est dans le besoin et qui demande. Vous en trouverez au grand marché, dans les villages, aux carrefours, aux feux rouges. Ce sont ces personnes qui tendent la main que vous devez chercher. Pas celle qui ne demande rien, mais celle qui demande.
+
+Et retenez aussi ce principe, que je développerai dans le chapitre suivant : **le don correspond à celui qui le reçoit.** Le don que vous faites contre la cécité, vous le donnez à un aveugle. Le don contre la paralysie, vous le donnez à un paralytique. Le don pour les sourds, à un sourd. Chaque arbre donne son fruit.
+
+---
+
+## Prière
+
+Seigneur, toi qui es le père des orphelins et le défenseur des veuves, je te remercie de m'avoir ouvert les yeux. Pardonne-moi pour toutes les fois où j'ai fermé ma porte à l'étranger, où j'ai ignoré la veuve et oublié l'orphelin. Pardonne-moi pour la rancune que je garde contre ceux avec qui je suis en désaccord.
+
+Donne-moi un cœur comme celui de Boaz. Conduis-moi vers les veuves, les orphelins, les étrangers et les opprimés que tu veux que je bénisse. Que je les honore, non pour acheter ta grâce, mais pour obéir à ta Parole. Et selon ta promesse, fais-moi entrer dans les grâces que tu as déposées sur eux. Oriente mon sang vers la grandeur et la prospérité. Accorde-moi de vivre longtemps, et bénis tous les travaux de mes mains. Au nom de Jésus-Christ. Amen.
+
+## Déclaration
+
+Je déclare que j'honore ceux que Dieu protège. Je défends la veuve, je fais droit à l'orphelin, je reçois l'étranger, je protège l'opprimé. Je fais du bien même à ceux avec qui je suis en désaccord, et je surmonte le mal par le bien. Je ne donne pas au hasard : je sais à qui je donne. Je reçois les grâces que Dieu a déposées sur ceux que je bénis. L'Éternel bénit tous les travaux de mes mains. Au nom de Jésus-Christ. Amen.
+
+---
+
+## Faites le point
+
+**Pour comprendre**
+
+1. Relisez le livre de Ruth, chapitre 2, puis chapitre 4, versets 13 à 22. Qu'a fait Boaz, et qu'a-t-il reçu ?
+2. Quelles sont les quatre catégories de personnes que la Bible désigne ? Citez un verset pour chacune.
+3. Pourquoi l'étranger et l'opprimé sont-ils considérés comme pauvres ?
+4. Expliquez avec vos propres mots le mécanisme de la veuve et celui de l'orphelin. Sur quel verset le mécanisme de la veuve repose-t-il ?
+5. Pourquoi ne faut-il jamais dire que l'on « achète » une grâce ? Que dit Actes 8, verset 20 ?
+6. Que signifie l'image de l'oranger et des mangues ?
+7. Relisez Esther 2, verset 7, et Esther 10, verset 3. Qu'est devenu Mardochée, qui avait recueilli une orpheline ?
+8. Quelles sont les deux choses que l'on donne quand on fait du bien à ces personnes ? À qui faut-il donner, et à qui ne faut-il pas donner ?
+
+**Pour pratiquer**
+
+1. **Cherchez une veuve.** Dans votre famille, votre Église ou votre quartier, pensez à une veuve. Ce mois-ci, offrez-lui un habit ou de quoi manger, en priant sur votre don avant de le remettre.
+2. **Cherchez un orphelin.** Faites de même pour un orphelin ou pour un orphelinat : de la nourriture ou des vêtements, jamais un appareil.
+3. **Recevez l'étranger.** Pensez à une personne venue d'ailleurs, seule dans votre ville. Accueillez-la, aidez-la, comme le faisaient nos grands-parents.
+4. **Faites la paix par le bien.** Pensez à une personne avec qui vous êtes en désaccord. Priez pour elle cette semaine, et posez envers elle un geste de bien.
+
+**Le verset à retenir**
+
+« Apprenez à faire le bien, recherchez la justice, protégez l'opprimé ; faites droit à l'orphelin, défendez la veuve » (Ésaïe 1, verset 17).
+
+## Ce qu'il faut retenir
+
+- **Ce que vous donnez compte, mais celui à qui vous donnez compte tout autant.**
+- **La Bible désigne quatre catégories** : l'étranger, l'opprimé, la veuve et l'orphelin (Deutéronome 24, verset 17 ; Ésaïe 1, verset 17). Dieu est leur père et leur défenseur.
+- **L'étranger et l'opprimé sont pauvres.** Nos grands-parents recevaient l'étranger ; la Bible nous le demande encore.
+- **Faites du bien aussi à celui avec qui vous êtes en désaccord**, et surmontez le mal par le bien.
+- **La veuve** : le mari et la femme sont une seule chair ; à la mort du mari, ses bénédictions, ses capacités et ses grâces passent sur sa femme. Elle devient porteuse de grâce.
+- **L'orphelin** : les bénédictions de ses parents, la prospérité et la longévité, passent sur lui. Lui faire du bien oriente votre sang vers la grandeur.
+- **On reçoit une grâce, on ne l'achète jamais.**
+- **Chaque personne a sa vertu** : on ne plante pas un oranger pour récolter des mangues.
+- **On donne ce qui se porte et ce qui se mange**, à celui qui est dans le besoin et qui demande.
+
+## Vers le chapitre 8
+
+Vous connaissez maintenant ceux que Dieu désigne, et la vertu que chacun porte. Il est temps d'entrer dans les dons particuliers. Il existe des dons que l'on fait pour être protégé contre la cécité ou la paralysie, des dons pour sortir d'une situation urgente, des dons qui attirent une bénédiction visible, et des dons qui couvrent toute une famille. Je vais vous les donner l'un après l'autre.

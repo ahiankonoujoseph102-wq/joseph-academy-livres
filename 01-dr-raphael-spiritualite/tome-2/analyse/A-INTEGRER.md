@@ -5,7 +5,7 @@ cochée quand l'élément est écrit.
 
 ## Promesses faites au lecteur dans les chapitres déjà écrits
 
-- [ ] Ch. 4 : « je vous expliquerai dans la partie suivante pourquoi la
+- [x] Ch. 4 : « je vous expliquerai dans la partie suivante pourquoi la
   Bible demande de faire du bien aux veuves et aux orphelins, et ce qui se
   passe spirituellement quand quelqu'un perd son conjoint ou ses
   parents » → chapitre 7.
@@ -22,9 +22,15 @@ cochée quand l'élément est écrit.
 - [ ] Ch. 6 : « Dans la dernière partie de ce livre, je vous parlerai du
   sang… la pauvreté et la richesse peuvent se transmettre par le sang » →
   chapitre 11.
-- [ ] Ch. 6 : « Dans le chapitre suivant, je vous expliquerai pourquoi
+- [x] Ch. 6 : « Dans le chapitre suivant, je vous expliquerai pourquoi
   certaines personnes sont particulièrement porteuses de grâce » →
   chapitre 7.
+
+- [ ] Ch. 7 : « Je vous expliquerai dans la dernière partie de ce livre
+  comment le sang s'oriente » → chapitre 11.
+- [ ] Ch. 7 : annonce des dons précis (femme portant un bébé de moins de
+  trois mois, accouchée, femme enceinte, parents ; cécité, paralysie,
+  sourds) → chapitre 8.
 
 ## Points des sources pas encore placés
 
@@ -40,6 +46,6 @@ cochée quand l'élément est écrit.
   l'Église ? Réponse à chercher dans les fiches 07 à 10.
 - [x] Fiche 06 (vocal 43) : faire du bien peut anéantir la malédiction ;
   la balance spirituelle ; Ésaïe 54,17 (texte exact) → chapitre 6.
-- [ ] Fiche 06 (vocal 44) : garder seulement l'idée saine « faire du bien
+- [x] Fiche 06 (vocal 44) : garder seulement l'idée saine « faire du bien
   à celui avec qui on est en désaccord » (Proverbes 25,21 ; Romains
   12,20) ; la prière pour la mort d'un ennemi est retirée → chapitre 7.
