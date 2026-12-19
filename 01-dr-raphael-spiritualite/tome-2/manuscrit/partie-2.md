@@ -16,17 +16,27 @@ Cette deuxième partie vous fait entrer dans ce code. Vous découvrirez d'abord 
 > « Ne vous y trompez pas : on ne se moque pas de Dieu. Ce qu'un homme aura semé, il le moissonnera aussi. »
 > **Galates 6, verset 7**
 
+## Deux frères, deux offrandes
+
+Au commencement de l'histoire humaine, deux frères se présentent devant Dieu. Tous les deux apportent quelque chose. « Au bout de quelque temps, Caïn fit à l'Éternel une offrande des fruits de la terre ; et Abel, de son côté, en fit une des premiers-nés de son troupeau et de leur graisse » (Genèse 4, versets 3 et 4). Deux hommes, deux offrandes, le même jour, devant le même Dieu.
+
+Et pourtant, la Bible continue : « L'Éternel porta un regard favorable sur Abel et sur son offrande ; mais il ne porta pas un regard favorable sur Caïn et sur son offrande » (Genèse 4, versets 4 et 5). Remarquez l'ordre des mots. Dieu ne regarde pas d'abord l'offrande. **Il regarde d'abord l'homme, et ensuite son offrande.** La lettre aux Hébreux donne la clé : « C'est par la foi qu'Abel offrit à Dieu un sacrifice plus excellent que celui de Caïn » (Hébreux 11, verset 4).
+
+> **Dieu regarde d'abord celui qui donne. Ensuite seulement, il regarde ce qu'il donne.**
+
+Tout ce chapitre tient dans cette scène. Il y a ce que l'on donne, et il y a celui qui donne.
+
 ## Avant tout : votre relation avec Dieu
 
 Avant de vous ouvrir le code des dons, je dois poser une fondation. Sans elle, tout ce que je vais vous enseigner dans cette partie peut ne rien vous donner.
 
 Écoutez-moi très bien. **Si vous ne priez pas, si vous ne croyez pas en Dieu, si vous n'avez pas la foi, si vous ne menez pas une vie de sanctification, tout ce que je vous donne ici, vous pouvez l'appliquer, mais cela peut ne pas vous donner de résultat.** La base de toute chose, c'est d'être quelqu'un de prière, quelqu'un qui croit en Dieu. La Bible le dit sans détour : « Or sans la foi il est impossible de lui être agréable ; car il faut que celui qui s'approche de Dieu croie que Dieu existe, et qu'il est le rémunérateur de ceux qui le cherchent » (Hébreux 11, verset 6). Et Jésus a dit : « Je suis le cep, vous êtes les sarments. Celui qui demeure en moi et en qui je demeure porte beaucoup de fruit, car sans moi vous ne pouvez rien faire » (Jean 15, verset 5).
 
-Vous allez voir que beaucoup d'hommes de Dieu ne donnent pas trop de connaissances. Savez-vous pourquoi ? Parce que les fidèles se focalisent souvent sur les recettes, sur les connaissances, sur les secrets spirituels, et ne veulent pas prier. Ils cherchent la formule, et ils oublient Celui qui répond. Or, aller à l'église n'est pas le problème. **Le problème, c'est votre relation personnelle avec Dieu.** Je le redis : votre relation personnelle avec Dieu.
+Vous allez voir que beaucoup d'hommes de Dieu ne donnent pas trop de connaissances. Savez-vous pourquoi ? Parce que les fidèles se focalisent souvent sur les recettes, sur les connaissances, sur les secrets spirituels, et ne veulent pas prier. Or, aller à l'église n'est pas le problème. **Le problème, c'est votre relation personnelle avec Dieu.** Je le redis : votre relation personnelle avec Dieu.
 
 Il y a des personnes qui se réveillent le matin et prononcent quelques mots en courant, comme on fait un échauffement avant le sport, puis elles s'en vont. Ce n'est pas cela, la vie de prière. Priez, c'est bien. Mais votre prière doit être vraie, et elle doit être accompagnée de connaissances spirituelles.
 
-Alors, à quoi servent ces connaissances, si la prière reste la base ? Je vais vous le dire simplement. **Pour ceux qui sont forts spirituellement, ces connaissances sont des raccourcis. Pour ceux qui sont moyens, elles sont un complément. Et pour ceux qui sont au plus bas, elles sont un point d'appui.** Personne n'est laissé de côté. Mais personne ne peut se passer de Dieu.
+Alors, à quoi servent ces connaissances, si la prière reste la base ? Je vais vous le dire simplement. **Pour ceux qui sont forts spirituellement, ces connaissances sont des raccourcis. Pour ceux qui sont moyens, elles sont un complément. Et pour ceux qui sont au plus bas, elles sont un point d'appui.**
 
 Et l'inverse est vrai aussi. Il y a des chrétiens qui pensent que la prière seule donne la solution à toute chose. Je vous dis la vérité : si vous ne me croyez pas, priez et n'allez pas chercher d'emploi. Priez et ne faites jamais de dons. Vous verrez. **La prière n'est pas une excuse pour ne pas agir.** L'apôtre Jacques l'a écrit : « Il en est ainsi de la foi : si elle n'a pas les œuvres, elle est morte en elle-même » (Jacques 2, verset 17).
 
@@ -74,7 +84,7 @@ Dans le premier tome, je vous ai dit que l'offrande est libre, que c'est ce que 
 
 Par exemple, je prends dix sacs de riz, et je m'en vais les donner à un orphelinat : **je fais un don.** Une nouvelle église vient d'être construite dans le quartier, et je décide d'acheter des instruments de musique pour les lui offrir : c'est un don. Ou bien vous dites à un homme de Dieu : « Je sais que vous vous déplacez beaucoup en voiture. Je vous envoie 50 000 francs pour acheter du carburant. » C'est un don. Vous pouvez aussi lui remettre un bon d'essence. Vous pouvez faire le don d'une voiture, d'un terrain, d'une maison. Vous lui dites : « Je vous fais le don de ceci, utilisez-le comme vous voulez. » Voilà le don.
 
-La Bible donne l'exemple de Barnabas : « Joseph, surnommé par les apôtres Barnabas, ce qui signifie fils d'exhortation, Lévite, originaire de Chypre, vendit un champ qu'il possédait, apporta l'argent, et le déposa aux pieds des apôtres » (Actes 4, versets 36 et 37). Personne ne le lui avait demandé. Il ne payait aucun service. **Il a donné de façon délibérée, pour soutenir l'œuvre.**
+La Bible donne l'exemple de Barnabas : « Joseph, surnommé par les apôtres Barnabas, ce qui signifie fils d'exhortation, Lévite, originaire de Chypre, vendit un champ qu'il possédait, apporta l'argent, et le déposa aux pieds des apôtres » (Actes 4, versets 36 et 37). **Il a donné de façon délibérée, pour soutenir l'œuvre.**
 
 ## Le remerciement : directement avec Dieu
 
@@ -90,13 +100,13 @@ Le psalmiste se posait la question : « Comment rendrai-je à l'Éternel tous se
 
 La reconnaissance est comme le remerciement, mais elle s'adresse à l'homme de Dieu. Un homme de Dieu a prié avec vous. Le combat est passé, la réponse est venue. En guise de reconnaissance, vous lui achetez par exemple des costumes, et vous lui dites : « Homme de Dieu, je suis reconnaissant pour ce que vous avez fait. »
 
-L'apôtre Paul a reçu ce genre de geste de la part des croyants de Philippes. Il leur écrit : « Vous m'envoyâtes déjà à Thessalonique, et à deux reprises, de quoi pourvoir à mes besoins. Ce n'est pas que je recherche les dons ; mais je recherche le fruit qui abonde pour votre compte » (Philippiens 4, versets 16 et 17). Et il ajoute que ce qu'ils lui ont envoyé est devant Dieu « comme un parfum de bonne odeur, un sacrifice que Dieu accepte, et qui lui est agréable » (Philippiens 4, verset 18). **La reconnaissance envers le serviteur de Dieu monte jusqu'à Dieu, et elle porte du fruit pour celui qui la donne.**
+L'apôtre Paul a reçu ce genre de geste de la part des croyants de Philippes. Il leur écrit : « Vous m'envoyâtes déjà à Thessalonique, et à deux reprises, de quoi pourvoir à mes besoins. Ce n'est pas que je recherche les dons ; mais je recherche le fruit qui abonde pour votre compte » (Philippiens 4, versets 16 et 17). **La reconnaissance envers le serviteur de Dieu porte du fruit pour celui qui la donne.**
 
 ## L'appel de fonds : selon votre engagement
 
 L'appel de fonds, c'est quand on veut réaliser quelque chose, et que l'on demande qui peut aider. On annonce le projet. Chacun, selon sa capacité, dit : « Moi, je décide de faire ceci. » On note votre engagement, et vous donnez selon vos moyens, ou selon ce que vous avez promis.
 
-Quand Dieu a voulu que le tabernacle soit construit dans le désert, il a fait ainsi. Moïse a dit au peuple : « Prenez sur ce qui vous appartient une offrande pour l'Éternel. Tout homme dont le cœur est bien disposé apportera » (Exode 35, verset 5). Et le peuple a tellement donné que ceux qui travaillaient sont venus dire à Moïse : « Le peuple apporte beaucoup plus qu'il ne faut pour exécuter les ouvrages que l'Éternel a ordonné de faire » (Exode 36, verset 5). Moïse a dû faire publier dans le camp qu'on cesse d'apporter. **Un appel de fonds auquel chacun répond selon son cœur peut dépasser le besoin.**
+Quand Dieu a voulu que le tabernacle soit construit dans le désert, il a fait ainsi. Moïse a dit au peuple : « Prenez sur ce qui vous appartient une offrande pour l'Éternel. Tout homme dont le cœur est bien disposé apportera » (Exode 35, verset 5). Et le peuple a tellement donné que ceux qui travaillaient sont venus dire à Moïse : « Le peuple apporte beaucoup plus qu'il ne faut pour exécuter les ouvrages que l'Éternel a ordonné de faire » (Exode 36, verset 5). **Un appel de fonds auquel chacun répond selon son cœur peut dépasser le besoin.**
 
 Une chose seulement : quand vous avez promis, tenez parole. Votre engagement n'est pas une simple phrase dite devant l'assemblée. Il est entendu.
 
@@ -104,7 +114,7 @@ Une chose seulement : quand vous avez promis, tenez parole. Votre engagement n'e
 
 Il y a une forme de don qui touche à la nourriture. On l'appelle **le repas partagé.** Vous achetez du riz, vous préparez de la nourriture, et vous la distribuez aux gens pour qu'ils mangent. Ou bien vous achetez de la nourriture ou de la boisson toute prête, et vous la partagez. Ce don est toujours attaché à ce qui se mange et à ce qui se boit. **C'est un don qui entre dans la bouche.**
 
-La Bible connaît ce geste. Au temps de Néhémie, quand le peuple a entendu la lecture de la loi et s'est mis à pleurer, on lui a dit : « Allez, mangez des viandes grasses et buvez des liqueurs douces, et envoyez des portions à ceux qui n'ont rien de préparé, car ce jour est consacré à notre Seigneur » (Néhémie 8, verset 10). Et le peuple s'en alla « pour manger et boire, pour envoyer des portions, et pour se livrer à de grandes réjouissances. Car ils avaient compris les paroles qu'on leur avait expliquées » (Néhémie 8, verset 12). **Celui qui a compris la Parole partage son repas.**
+La Bible connaît ce geste. Au temps de Néhémie, quand le peuple a entendu la lecture de la loi et s'est mis à pleurer, on lui a dit : « Allez, mangez des viandes grasses et buvez des liqueurs douces, et envoyez des portions à ceux qui n'ont rien de préparé, car ce jour est consacré à notre Seigneur » (Néhémie 8, verset 10). **Le jour consacré à Dieu est un jour où l'on partage.**
 
 ## Le vœu : une promesse faite à Dieu
 
@@ -116,7 +126,7 @@ Le vœu est sérieux. La Bible dit : « Lorsque tu as fait un vœu à Dieu, ne t
 
 ## Sous un seul nom : les dons
 
-Vous voyez maintenant la différence entre les choses. La dîme, l'offrande, le don, le remerciement, la reconnaissance, l'appel de fonds, le repas partagé et le vœu : chacun a sa définition, son moment et son impact. Soyez honnête avec vous-même : combien de ces différences connaissiez-vous avant de lire ces pages ?
+Vous voyez maintenant la différence entre les choses. La dîme, l'offrande, le don, le remerciement, la reconnaissance, l'appel de fonds, le repas partagé et le vœu : chacun a sa définition, son moment et son impact. Combien de ces différences connaissiez-vous vraiment avant de lire ces pages ?
 
 Pour la suite de cet enseignement, je vais regrouper tous ces actes sous un seul mot. **Je vais les appeler des dons.** Quand je parlerai de dons dans les chapitres qui viennent, je parlerai de tous ces actes qui honorent un engagement envers Dieu et envers les hommes, et qui ont, comme vous allez le voir, une grande importance dans la vie d'une personne. Et que ce soit l'un ou l'autre, la règle de l'apôtre Paul demeure : « Que chacun donne comme il l'a résolu en son cœur, sans tristesse ni contrainte ; car Dieu aime celui qui donne avec joie » (2 Corinthiens 9, verset 7).
 
@@ -130,11 +140,11 @@ Aucun homme de Dieu ne peut vous dire : « Si je prie pour toi, telle chose va a
 
 Laissez-moi vous donner une image. Prenez un pays. Ce pays est dirigé par son président. Mais le président n'est pas dans les ambassades. Dans chaque ambassade, il y a un ambassadeur, et un consul. Si vous êtes étranger et que vous voulez entrer dans ce pays, ce n'est pas le président qui vous reçoit. **Si le consul ne vous donne pas le visa, vous n'entrez pas.** Il n'est pas le président, mais c'est lui qui doit vous délivrer le visa.
 
-Les hommes de Dieu sont ainsi. **Ils sont des représentants, des ambassadeurs de Dieu sur la terre, mais ils ne sont pas des dieux.** Ils ont la grâce de valider certaines choses, de rendre certaines choses possibles, parce que Dieu les a mandatés et leur a donné le pouvoir de dire oui et de dire non. Paul l'écrit : « Nous faisons donc les fonctions d'ambassadeurs pour Christ, comme si Dieu exhortait par nous » (2 Corinthiens 5, verset 20). Des ambassadeurs, pas des rois.
+Les hommes de Dieu sont ainsi. **Ils sont des représentants, des ambassadeurs de Dieu sur la terre, mais ils ne sont pas des dieux.** Ils ont la grâce de valider certaines choses, de rendre certaines choses possibles, parce que Dieu les a mandatés et leur a donné le pouvoir de dire oui et de dire non. Paul l'écrit : « Nous faisons donc les fonctions d'ambassadeurs pour Christ, comme si Dieu exhortait par nous » (2 Corinthiens 5, verset 20).
 
-On peut célébrer un homme de Dieu. On peut le féliciter, l'encourager, l'honorer, lui faire des présents. **Mais on ne doit en aucun cas le prendre pour un dieu.** Quand Corneille est tombé aux pieds de Pierre pour se prosterner, « Pierre le releva, en disant : Lève-toi ; moi aussi, je suis un homme » (Actes 10, verset 26). Quand la foule de Lystre a voulu offrir des sacrifices à Paul et à Barnabas, en disant que les dieux étaient descendus vers eux, les deux apôtres ont déchiré leurs vêtements, et ils ont crié : « Nous aussi, nous sommes des hommes de la même nature que vous » (Actes 14, verset 15).
+On peut célébrer un homme de Dieu. On peut le féliciter, l'encourager, l'honorer, lui faire des présents. **Mais on ne doit en aucun cas le prendre pour un dieu.** Quand Corneille est tombé aux pieds de Pierre pour se prosterner, « Pierre le releva, en disant : Lève-toi ; moi aussi, je suis un homme » (Actes 10, verset 26).
 
-À vous qui êtes hommes de Dieu, je dis : faites très attention quand les gens vous disent « Tu es mon dieu ». **Car Dieu n'aime pas qu'on partage la gloire avec lui.** Il l'a dit lui-même : « Je suis l'Éternel, c'est là mon nom ; et je ne donnerai pas ma gloire à un autre » (Ésaïe 42, verset 8). Si Dieu vous utilise, quelle que soit la dimension, haute ou non, la gloire n'est pas à vous. Les hommes peuvent vous honorer, vous faire des présents : cela, c'est pour vous. **Mais la gloire et la magnificence reviennent à Jésus.** « Non pas à nous, Éternel, non pas à nous, mais à ton nom donne gloire » (Psaume 115, verset 1).
+À vous qui êtes hommes de Dieu, je dis : faites très attention quand les gens vous disent « Tu es mon dieu ». **Car Dieu n'aime pas qu'on partage la gloire avec lui.** Il l'a dit lui-même : « Je suis l'Éternel, c'est là mon nom ; et je ne donnerai pas ma gloire à un autre » (Ésaïe 42, verset 8). Si Dieu vous utilise, quelle que soit la dimension, haute ou non, la gloire n'est pas à vous. Les hommes peuvent vous honorer, vous faire des présents : cela, c'est pour vous. **Mais la gloire et la magnificence reviennent à Jésus.**
 
 ---
 
@@ -174,6 +184,7 @@ Je déclare que ma relation avec Dieu est la base de toute ma vie. Je ne cherche
 
 ## Ce qu'il faut retenir
 
+- **Dieu regarde d'abord celui qui donne, puis ce qu'il donne** (Genèse 4, versets 4 et 5).
 - **Sans prière, sans foi et sans vie de sanctification, ces connaissances peuvent ne rien donner.** Elles sont un raccourci pour le fort, un complément pour le moyen, un point d'appui pour le faible.
 - **La prière ne dispense pas d'agir**, et la foi sans les œuvres est morte.
 - **Le résultat ne prouve pas que la chose est bonne** : les magiciens d'Égypte aussi ont eu des résultats.

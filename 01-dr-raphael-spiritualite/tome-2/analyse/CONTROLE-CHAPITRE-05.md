@@ -60,7 +60,7 @@ Codes du plan : B1, B2, B9.
 
 ## Ajouts de Claude (versets vérifiés, Louis Segond 1910)
 
-Galates 6,7 (exergue et loi) ; Hébreux 11,6 ; Jean 15,5 ; Jacques 2,17 ;
+Genèse 4,3-5 et Hébreux 11,4 (scène d'ouverture) ; Galates 6,7 (exergue et loi) ; Hébreux 11,6 ; Jean 15,5 ; Jacques 2,17 ;
 Exode 7,11-12 ; 1 Jean 4,1 ; Galates 6,6 ; Actes 4,36-37 ; Psaume 116,12 ;
 Psaume 50,14 ; Luc 17,15-17 ; Philippiens 4,16-18 ; Exode 35,5 ;
 Exode 36,5 ; Néhémie 8,10.12 ; 1 Samuel 1,11.27-28 ; Ecclésiaste 5,3-4 ;
@@ -75,4 +75,4 @@ pas raconté de nouveau. Malachie 3,8 non repris (déjà au tome 1).
 
 ## Nombre de mots
 
-4 320 (cible 4 270 à 4 330).
+4 329 (cible 4 270 à 4 330). Scène d'ouverture Caïn et Abel ajoutée à la vérification du 19 décembre.

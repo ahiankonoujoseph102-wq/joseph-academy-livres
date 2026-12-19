@@ -315,7 +315,7 @@ Il écrit encore : « Ne vous conformez pas au siècle présent, mais soyez tran
 
 Et le roi Salomon donne le conseil qui résume tout : « Garde ton cœur plus que toute autre chose, car de lui viennent les sources de la vie » (Proverbes 4, verset 23). Ce que vous laissez entrer dans votre cœur et dans votre pensée finira par sortir de votre poche. **Gardez votre pensée, et vous garderez votre argent.**
 
-Cette maîtrise est un fruit de l'Esprit de Dieu. Parmi les fruits de l'Esprit, Paul nomme « la tempérance » (Galates 5, verset 22), c'est-à-dire la maîtrise de soi. Et Salomon dit encore : « Celui qui est maître de lui-même vaut mieux que celui qui prend des villes » (Proverbes 16, verset 32). Prendre une ville demande une armée. Se dominer soi-même demande davantage. **Celui qui se domine au moment où l'argent arrive a remporté une victoire plus grande que celle d'un conquérant.**
+Cette maîtrise est un fruit de l'Esprit de Dieu. Parmi les fruits de l'Esprit, Paul nomme « la tempérance » (Galates 5, verset 22), c'est-à-dire la maîtrise de soi. Et Salomon dit encore : « Celui qui est lent à la colère vaut mieux qu'un héros, et celui qui est maître de lui-même, que celui qui prend des villes » (Proverbes 16, verset 32). Prendre une ville demande une armée. Se dominer soi-même demande davantage. **Celui qui se domine au moment où l'argent arrive a remporté une victoire plus grande que celle d'un conquérant.**
 
 > **On ne domine pas l'argent avec ses mains. On le domine avec sa pensée.**
 
@@ -498,8 +498,8 @@ Ensuite, c'est fini. Vous pouvez utiliser cet argent sans crainte. Supposons que
 Si vous préférez, vous pouvez aussi parler sur l'argent de votre propre bouche, avec vos propres mots, pour annuler ce qui y a été posé. Ce qui compte, c'est que vous parliez sur cet argent avant de l'utiliser, en invoquant le sang de Jésus. **Un argent sur lequel le croyant a parlé n'appartient plus à celui qui l'a envoûté.**
 
 Voici donc les deux barrières, que vous devez retenir :
-- **la première** : consacrer vos mains avant de sortir de la maison, en invoquant le sang qui a coulé des mains de Jésus ;
-- **la seconde** : désactiver l'argent au moment où vous le recevez : « Ici et maintenant, j'invoque le sang de Jésus-Christ qui est sorti de sa main, et je prends ce sang pour désactiver toute consécration faite sur cet argent. »
+1. **La première** : consacrer vos mains avant de sortir de la maison, en invoquant le sang qui a coulé des mains de Jésus ;
+2. **La seconde** : désactiver l'argent au moment où vous le recevez : « Ici et maintenant, j'invoque le sang de Jésus-Christ qui est sorti de sa main, et je prends ce sang pour désactiver toute consécration faite sur cet argent. »
 
 ## La victoire par le sang
 
@@ -513,15 +513,12 @@ Ne prenez pas ces techniques à la légère, mais ne les transformez pas non plu
 
 ## La journée du croyant qui connaît ces lois
 
-Rassemblons maintenant tout ce que vous venez d'apprendre, pour voir à quoi ressemble une journée de travail vécue selon ces lois.
+Rassemblons maintenant tout ce que vous venez d'apprendre, pour voir à quoi ressemble une journée de travail vécue selon ces lois. Voici les étapes.
 
-Le matin, avant de sortir de la maison, vous joignez vos mains et vous invoquez sur elles le sang qui a coulé des mains de Jésus. Vos mains sont préparées. Vous partez en paix.
-
-Vous arrivez à votre boutique, à votre étal, à votre lieu de travail. Le premier client arrive. Vous recevez le premier argent. Vous parlez sur lui pour désactiver toute consécration qui aurait pu y être faite. Puis vous le mettez à part, sans le mélanger, et vous priez : « Seigneur, que ce montant attire d'autres montants, plus grands que lui. »
-
-Pendant la journée, chaque fois que vous recevez une somme importante, surtout d'une personne dont vous vous méfiez, vous prononcez la parole : « Ici et maintenant… » Vous rangez vos billets comme vous l'avez appris au premier chapitre, du plus petit au plus grand, à l'endroit, dépliés. Et quand des envies de dépenses vous viennent, vous les dominez par la pensée, comme vous l'avez appris au deuxième chapitre.
-
-Le soir, la journée est finie. Le premier argent a accompli sa tâche. Vous le reprenez, et vous l'utilisez pour payer ce qui doit être payé. Et vous remerciez Dieu pour la journée.
+1. **Le matin**, avant de sortir de la maison, vous joignez vos mains et vous invoquez sur elles le sang qui a coulé des mains de Jésus. Vos mains sont préparées. Vous partez en paix.
+2. **Au premier client.** Vous arrivez à votre boutique, à votre étal, à votre lieu de travail. Le premier client arrive. Vous recevez le premier argent. Vous parlez sur lui pour désactiver toute consécration qui aurait pu y être faite. Puis vous le mettez à part, sans le mélanger, et vous priez : « Seigneur, que ce montant attire d'autres montants, plus grands que lui. »
+3. **Pendant la journée**, chaque fois que vous recevez une somme importante, surtout d'une personne dont vous vous méfiez, vous prononcez la parole : « Ici et maintenant… » Vous rangez vos billets comme vous l'avez appris au premier chapitre, du plus petit au plus grand, à l'endroit, dépliés. Et quand des envies de dépenses vous viennent, vous les dominez par la pensée, comme vous l'avez appris au deuxième chapitre.
+4. **Le soir**, la journée est finie. Le premier argent a accompli sa tâche. Vous le reprenez, et vous l'utilisez pour payer ce qui doit être payé. Et vous remerciez Dieu pour la journée.
 
 **Rien de tout cela ne prend beaucoup de temps.** Quelques paroles le matin, un geste au premier client, une parole sur l'argent reçu. Mais ces gestes, répétés chaque jour, changent la manière dont l'argent entre et reste dans votre vie.
 
@@ -646,11 +643,11 @@ Et si l'homme de Dieu est très occupé, si vous ne pouvez pas l'approcher ? Si 
 Quand vous avez bâti cet autel, l'homme de Dieu prie pour vous et il scelle. **Je vous le promets : vous ne descendrez pas.**
 
 Résumons les étapes, pour que vous ne les oubliiez pas :
-- **Reconnaissez la saison.** Vous avez gagné plus que d'habitude. Ne laissez pas ce moment passer sans rien faire.
-- **Prenez un montant sacrificiel** sur ce que cette saison vous a donné.
-- **Priez dessus** : « Seigneur, je prends cet argent pour bâtir un autel avec toi, pour sceller ce que j'ai gagné. Je déclare que je ne descendrai pas. »
-- **Remettez-le** à votre père spirituel ou à un homme de Dieu qui a l'onction, ou, s'il n'est pas accessible, consacrez-le et déposez-le à l'église.
-- **Recommencez** chaque fois qu'une nouvelle saison vous fait monter plus haut.
+1. **Reconnaissez la saison.** Vous avez gagné plus que d'habitude. Ne laissez pas ce moment passer sans rien faire.
+2. **Prenez un montant sacrificiel** sur ce que cette saison vous a donné.
+3. **Priez dessus** : « Seigneur, je prends cet argent pour bâtir un autel avec toi, pour sceller ce que j'ai gagné. Je déclare que je ne descendrai pas. »
+4. **Remettez-le** à votre père spirituel ou à un homme de Dieu qui a l'onction, ou, s'il n'est pas accessible, consacrez-le et déposez-le à l'église.
+5. **Recommencez** chaque fois qu'une nouvelle saison vous fait monter plus haut.
 
 Et vous qui êtes salarié, ne pensez pas que cette loi n'est pas pour vous. Quand vous bâtissez cet autel après une augmentation, après une prime, après une bonne année, la conséquence sera positive pour vous aussi : **vous allez recevoir davantage de promotions.**
 
