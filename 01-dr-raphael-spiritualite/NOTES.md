@@ -980,3 +980,17 @@ Réponse de Joseph : « 1 je valide ».
 - Témoignage du père spirituel : gardé (sans nom ni pays).
 - « Les lieux de l'argent » : non annoncé (jamais enseigné dans les sources).
 - Chapitre 1 validé tel quel (4 327 mots).
+
+### 19 décembre 2026 — Chapitre 2 VALIDÉ ; Claude rédige seul jusqu'au chapitre 12
+
+Réponse de Joseph : « je valide ». Phrase « esprits de famille » (vocal
+17) laissée de côté (choix recommandé, sens incertain).
+
+Consigne de Joseph : Claude rédige seul, étape par étape, les chapitres 3
+à 12, sans attendre de validation entre les chapitres. Chaque chapitre
+fini est mis dans la discussion et poussé sur GitHub. Même méthode que
+les chapitres 1 et 2 : contrôle point par point de tout ce que le
+Docteur a dit, réorganisation logique, 4 270 à 4 330 mots. Pour chaque
+question ouverte, Claude applique le choix recommandé et la note dans
+le fichier de contrôle du chapitre ; la liste est remise à Joseph à la
+fin.
