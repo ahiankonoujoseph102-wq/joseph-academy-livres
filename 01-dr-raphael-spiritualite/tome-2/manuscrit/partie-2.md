@@ -559,3 +559,216 @@ Je déclare que j'honore ceux que Dieu protège. Je défends la veuve, je fais d
 ## Vers le chapitre 8
 
 Vous connaissez maintenant ceux que Dieu désigne, et la vertu que chacun porte. Il est temps d'entrer dans les dons particuliers. Il existe des dons que l'on fait pour être protégé contre la cécité ou la paralysie, des dons pour sortir d'une situation urgente, des dons qui attirent une bénédiction visible, et des dons qui couvrent toute une famille. Je vais vous les donner l'un après l'autre.
+
+
+---
+
+# Chapitre 8 — Les dons particuliers
+
+> « Partage ton pain avec celui qui a faim… Si tu vois un homme nu, couvre-le… Alors ta lumière poindra comme l'aurore, et ta guérison germera promptement. »
+> **Ésaïe 58, versets 7 et 8**
+
+## Le roi qui cherchait un infirme
+
+David est devenu roi. Ses ennemis sont vaincus, son trône est affermi, son palais est construit. Un jour, il pose une question étrange à ceux qui l'entourent : « Reste-t-il encore quelqu'un de la maison de Saül, pour que je lui fasse du bien à cause de Jonathan ? » (2 Samuel 9, verset 1). Le roi ne cherche pas un conseiller, ni un soldat, ni un allié. **Il cherche quelqu'un à qui faire du bien.**
+
+On lui répond : « Il y a encore un fils de Jonathan, perclus des pieds » (2 Samuel 9, verset 3). Cet homme s'appelle Mephiboscheth. Quand il avait cinq ans, la nouvelle de la mort de son père et de son grand-père est arrivée. Sa nourrice l'a pris pour fuir, « et, comme elle précipitait sa fuite, il tomba et resta boiteux » (2 Samuel 4, verset 4). Mephiboscheth est donc à la fois un orphelin et un infirme.
+
+David le fait venir. L'homme tremble et se prosterne. Mais le roi lui dit : « Ne crains point, car je veux te faire du bien à cause de Jonathan, ton père. Je te rendrai toutes les terres de Saül, ton père, et tu mangeras toujours à ma table » (2 Samuel 9, verset 7). Et la Bible termine ainsi : « Mephiboscheth habitait à Jérusalem, car il mangeait toujours à la table du roi. Il était boiteux des deux pieds » (2 Samuel 9, verset 13).
+
+> **Un roi a cherché un infirme pour lui faire du bien. Voilà le cœur de ce chapitre.**
+
+Dans le chapitre précédent, je vous ai dit que chaque personne a sa vertu, et que le don correspond à celui qui le reçoit. Je vous donne maintenant les dons particuliers, l'un après l'autre. Je vais commencer par les plus simples, puis monter. Prenez de quoi écrire, et soyez attentif.
+
+## Avant de commencer : la foi, et les soins
+
+Je dois d'abord poser deux choses, pour que personne ne se trompe.
+
+La première, je vous l'ai déjà dite, mais je la répète parce qu'elle est la base de tout : **ces dons ne remplacent pas votre relation avec Dieu.** Si vous ne priez pas, si vous ne croyez pas, si vous ne menez pas une vie de sanctification, vous pouvez appliquer tout ce que je vais vous donner, et ne pas voir de résultat. La prière d'abord. Les connaissances ensuite.
+
+La seconde, c'est ceci. Les dons que vous allez découvrir sont des dons de protection. Vous les faites pour dresser une barrière, par la foi, contre la cécité, contre la paralysie, contre certaines situations. **Ce sont des actes de foi, ils ne remplacent pas les soins.** Si vous êtes malade, allez à l'hôpital. Prenez vos médicaments. Faites-vous suivre. Dieu se sert aussi des médecins. Et si un jour, malgré vos dons, la maladie vous touche, ne vous condamnez pas. Le psaume qui promet la protection à celui qui s'intéresse au pauvre dit aussi : « L'Éternel le soutient sur son lit de douleur ; tu le soulages dans toutes ses maladies » (Psaume 41, verset 4). **Dieu ne vous abandonne pas sur le lit de douleur.**
+
+Et n'attendez pas la fin du mois, ni la fin de l'année, ni une période particulière pour faire du bien. Faire du bien aux gens doit être en vous, comme une manière de vivre. Si vous êtes un homme de Dieu ou une servante de Dieu, mettez ces choses dans votre ministère, parce que c'est vous qui êtes au front pour les autres. Vous pouvez prier et marcher dans la droiture, mais il faut aussi avoir certaines armes. **C'est cela qui rend un croyant redoutable dans le monde spirituel.**
+
+## Le don contre la cécité
+
+Commençons. Si vous ne voulez jamais devenir aveugle de toute votre vie, si vous ne voulez pas être un jour atteint d'une maladie qui vous ferait perdre la vue, voici ce que vous pouvez faire.
+
+Chaque mois, prenez une somme d'argent. Ce n'est pas une grosse somme. Dans ce genre de dons, on utilise souvent des pièces de monnaie : les pièces de 10, de 25, et jusqu'à la pièce de 500 francs CFA, c'est encore mieux. Les pièces rendent la chose plus simple. Si vous vivez dans un pays où il n'y a pas de pièces, prenez un billet. Ce n'est pas grave. **Ce n'est pas la forme de l'argent qui compte, c'est la prière que vous posez dessus et la personne à qui vous le donnez.**
+
+Prenez cet argent dans vos mains, et priez ainsi :
+
+> « Seigneur, je prends cet argent en guise de sacrifice. En offrant cet argent, je me protège, moi, mon époux ou mon épouse, mes enfants, toute ma famille, jusqu'à la énième génération, contre la cécité. Que cet argent soit une barrière contre la cécité dans ma vie, dans celle de toute ma famille, et dans mon ministère. »
+
+Ensuite, allez remettre cet argent **à un aveugle**. Pas à n'importe qui : à un aveugle qui est dans le besoin et qui demande.
+
+C'est banal. C'est simple. Et c'est tellement puissant.
+
+Remarquez que j'ai parlé aussi du ministère. Il existe des ministères aveugles. Des ministères qui ne voient pas devant eux, ni derrière eux. Ce que vous faites pour vos yeux, vous pouvez le faire pour votre œuvre. **Un ministère qui voit est un ministère protégé.**
+
+La Bible nous montre qu'un homme peut vieillir sans que ses yeux s'éteignent. De Moïse, elle dit : « Moïse était âgé de cent vingt ans lorsqu'il mourut ; sa vue n'était point affaiblie, et sa vigueur n'était point passée » (Deutéronome 34, verset 7). **Cent vingt ans, et des yeux qui voient encore.** Voilà ce que vous demandez à Dieu quand vous posez ce don. Et voilà ce que le prophète Ésaïe promet à celui qui partage son pain avec celui qui a faim : « Alors ta lumière poindra comme l'aurore, et ta guérison germera promptement » (Ésaïe 58, verset 8).
+
+## Le don contre la paralysie et les accidents
+
+La deuxième chose. Pour qu'un jour vous ne soyez pas paralysé. Pour qu'en vieillissant vous ne restiez pas cloué au sol. Pour que vous ne soyez pas victime d'un accident qui vous laisserait sans force.
+
+Vous allez prendre de l'argent, de la même manière. Prenez le montant, et priez dessus. Priez longuement. Puis dites :
+
+> « Seigneur, je prends cet argent en guise de sacrifice, afin que rien ne me rende paralytique. Ni moi, ni mon conjoint, ni mes enfants, jusqu'à la énième génération. Que ce soit les enfants de mes enfants, toute ma descendance, jusqu'à la fin du monde : qu'aucun d'entre eux ne soit paralytique. Peu importe le sort que quelqu'un lancera, cela n'arrivera pas, cela n'aura pas lieu, parce que je scelle cet argent comme un sacrifice. »
+
+Ensuite, allez remettre cet argent **à un paralytique**. À quelqu'un qui est paralysé, qui se déplace à terre, et qui demande.
+
+Cette prière ne couvre pas seulement vous, mais aussi ceux qui viendront après vous. Elle s'appuie sur une parole que Dieu a mise dans la bouche même d'un devin venu pour maudire son peuple : « L'enchantement ne peut rien contre Jacob, ni la divination contre Israël » (Nombres 23, verset 23). **Ce que Dieu a couvert, le sort ne peut pas le découvrir.**
+
+## Les sourds, les boiteux et les infirmes
+
+La règle est la même pour toutes les infirmités. Pour ne pas devenir sourd, vous priez sur l'argent de la même façon, et vous allez le remettre **à un sourd**. Pour les autres infirmités, vous le remettez **à un boiteux, à un infirme**. Chaque don va à la personne qui porte la marque de ce que vous voulez éviter.
+
+Et souvenez-vous de ce que je vous ai dit : on ne donne pas à un paralytique qui a de l'argent. On donne à celui qui se promène dans les rues et qui demande. Vous en trouverez au grand marché, dans les villages, aux carrefours, aux feux rouges. **C'est à celui qui tend la main que vous remettez votre don.**
+
+La Bible place ces personnes sous une protection particulière. Dieu a dit à son peuple : « Tu ne maudiras point un sourd, et tu ne mettras devant un aveugle rien qui puisse le faire tomber ; car tu auras la crainte de ton Dieu » (Lévitique 19, verset 14). Et Job, cet homme que Dieu avait béni, se souvenait ainsi de sa vie : « J'étais l'œil de l'aveugle et le pied du boiteux. J'étais le père des misérables » (Job 29, versets 15 et 16). **Être l'œil de l'aveugle et le pied du boiteux : c'est exactement ce que vous faites quand vous posez ces dons.**
+
+## La méthode du mois
+
+Ce que je viens de vous donner, faites-le chaque mois, si vous le pouvez, pour chacun des domaines. Voici une manière simple de vous organiser :
+1. **Au début du mois**, ou au milieu, ou à la fin, quand votre salaire tombe, mettez de côté une petite somme. Par exemple 3 500 francs CFA, c'est-à-dire sept pièces de 500 francs CFA.
+2. **Le premier jour**, prenez une pièce de 500 francs CFA. Priez dessus contre la cécité, et allez la remettre à un aveugle.
+3. **Le deuxième jour**, prenez une autre pièce. Priez contre la paralysie, et remettez-la à un paralytique.
+4. **Le troisième jour**, priez pour les autres infirmités, et remettez la pièce à un boiteux ou à un infirme.
+5. **Les jours suivants**, faites de même pour un sourd, et ainsi de suite, jusqu'à ce que la somme du mois soit donnée.
+6. **Le mois suivant**, recommencez.
+
+Vous pouvez faire de cela un rituel de chaque mois. Écoutez-moi bien : **si vous voulez vivre longtemps sur la terre, il faut vivre de façon spirituelle.**
+
+## Sortir d'une situation urgente
+
+Voici maintenant un autre secret, sur le pouvoir des dons.
+
+Supposons que vous vivez une situation très compliquée. Et cette situation est urgente : vous voulez en sortir rapidement, vous voulez qu'elle change tout de suite. Peut-être que quelqu'un veut vous arracher votre terrain. Peut-être que vous avez passé une commande importante, et qu'on vous dit maintenant que cela ne va pas marcher. Vous êtes coincé, et le temps presse.
+
+Prenez une somme d'argent, et priez dessus :
+
+> « Seigneur, je veux sortir de cette situation immédiatement. »
+
+Quand vous avez fini de prier, allez remettre cet argent **à une femme qui porte un bébé.** Je dis bien un bébé. Pas un enfant qui mange déjà : **un bébé de moins de trois mois.** Si vous n'en trouvez pas autour de vous, allez au marché. Vous y trouverez une femme qui porte un nouveau-né. Remettez-lui l'argent.
+
+Je vous le promets : vous allez sortir de cette situation. Vous n'allez pas y croire.
+
+Je sais que quelqu'un va demander : « C'est écrit où, dans la Bible, qu'il faut donner de l'argent à une femme qui porte un bébé ? » Je vous réponds franchement : cette pratique précise n'est pas écrite dans la Bible. Mais le principe y est. Chaque personne porte une vertu, et le retour dépend de la vertu de celui à qui vous donnez. Un nouveau-né est au commencement de tout. Il ouvre une vie nouvelle. Et Dieu a dit, au sujet de celui qui fait du bien : « Si tu donnes ta propre subsistance à celui qui a faim, si tu rassasies l'âme indigente, ta lumière se lèvera sur l'obscurité » (Ésaïe 58, verset 10). **Une lumière qui se lève sur l'obscurité : c'est cela, sortir d'une situation.**
+
+Nos grands-parents avaient des connaissances. Aujourd'hui, nous avons tout diabolisé. Ce que je vous donne là, gardez-le, et transmettez-le. **C'est un héritage que vous laisserez à vos enfants.**
+
+## La femme qui a accouché aujourd'hui
+
+Voici un autre secret, l'un des plus forts. Il est pour celui qui veut **attirer une bénédiction tangible dans sa vie**, une bénédiction que l'on voit.
+
+Allez dans un hôpital, dans une maternité. Cherchez une femme qui a accouché **aujourd'hui**. Achetez-lui ce dont elle a besoin, pour elle-même et pour son bébé : du parfum, du talc, de la pommade, un berceau. Faites-le selon vos moyens, selon vos capacités. Vous n'êtes pas obligé de tout acheter. Mais **achetez plus de la moitié de ce dont elle a besoin.** Priez dessus. Et allez le lui donner.
+
+Si elle refuse, n'insistez pas. Laissez-la, et allez vers une autre. Dans chaque grand hôpital, il naît au moins cinq bébés par jour, parfois dix, parfois vingt.
+
+Imaginez la scène. Parmi ces femmes, il y a cette jeune fille. L'homme qui l'a mise enceinte s'est enfui. Le père de l'enfant a disparu. Sa famille n'a rien. Elle vient d'accoucher, seule, et on lui donne de la bouillie. Elle se demande comment elle va prendre soin de cet enfant. Et vous arrivez, vous, avec tout ce dont elle a besoin pour son bébé. Quand elle ouvrira la bouche pour vous dire « Que Dieu vous bénisse », vous ne finirez jamais de manger le fruit de cette parole.
+
+Et il y a plus. Ce n'est pas seulement la mère qui vous bénit. **L'esprit de l'enfant lui-même vous bénit.** Car un enfant, aussi petit soit-il, possède déjà un esprit, une âme et un corps. La Bible parle de « tout votre être, l'esprit, l'âme et le corps » (1 Thessaloniciens 5, verset 23). Et elle montre qu'un enfant, avant même de naître, réagit à ce qui est spirituel. Quand Marie a salué sa cousine Élisabeth, celle-ci a dit : « Aussitôt que la voix de ta salutation a frappé mon oreille, l'enfant a tressailli d'allégresse dans mon sein » (Luc 1, verset 44). L'ange avait dit de cet enfant, Jean-Baptiste, qu'il serait « rempli de l'Esprit-Saint dès le sein de sa mère » (Luc 1, verset 15). **Un enfant qui n'est pas encore né a tressailli d'allégresse. Pensez à ce que peut faire l'esprit d'un nouveau-né que vous avez honoré.**
+
+Je le dis clairement : **cette pratique n'est pas dans la Bible.** Ce sont des codes de la vie, de la spiritualité. Mais le principe sur lequel elle repose, lui, est dans la Bible : « Heureux celui qui s'intéresse au pauvre ! Au jour du malheur l'Éternel le délivre » (Psaume 41, verset 2). Et une jeune mère abandonnée, dans une maternité, sans rien pour son enfant, est bien la pauvre dont parle le psalmiste.
+
+## Habiller ses parents
+
+Voici maintenant le secret de la protection. Il est pour celui qui veut avancer dans la vie, ne jamais échouer, et être **protégé de façon surnaturelle**, sans effort. Pas une protection ordinaire : une protection contre laquelle certains sorts ne peuvent rien.
+
+Si vos parents sont en vie, voici ce que vous allez faire. **Habillez vos parents.** Achetez-leur des habits. Ou mieux encore : achetez un pagne, apportez-le chez le tailleur, payez la couture, et remettez-leur l'habit cousu. Si vous vivez loin, dans un autre pays, achetez l'habit à leur mesure et envoyez-le-leur. Ou bien envoyez le pagne avec l'argent de la couture. Mais il faut qu'ils soient habillés.
+
+Pourquoi cela protège-t-il ? Parce que l'habit que vous leur donnez couvre leur corps. Il les protège. Et c'est ainsi que vous êtes protégé, vous aussi. **Celui qui couvre ses parents est couvert à son tour.** Si vous habillez vos parents, vous êtes surnaturellement protégé. C'est un secret.
+
+La parole de nos parents a du poids dans le monde spirituel. Vous verrez des personnes qui ne vont même pas à l'église, qui ne font pas non plus de fétiches, et pourtant, quand on leur lance un sort, il ne les atteint pas. Pourquoi ? Souvent, parce que la bénédiction de leurs parents repose sur eux. Ce n'est pas de la religion. C'est la connaissance du monde spirituel.
+
+Et c'est le seul commandement qui porte une promesse de longue vie : « Honore ton père et ta mère, afin que tes jours se prolongent dans le pays que l'Éternel, ton Dieu, te donne » (Exode 20, verset 12). **Les jours se prolongent pour celui qui honore ses parents.**
+
+## L'habit neuf pour la femme enceinte
+
+Parlons encore de protection. Voici une autre forme de protection, simple et puissante.
+
+Achetez **un habit neuf, déjà cousu, dans un magasin de prêt-à-porter.** J'insiste : un habit neuf et déjà prêt, acheté dans un prêt-à-porter. Si vous faites autre chose, cela ne marche pas. Puis allez offrir cet habit **à une femme enceinte.** Peu importe qu'elle soit enceinte de deux mois ou de six mois. Elle porte le fruit de ses entrailles, et cela suffit. Je vous le promets : c'est une protection.
+
+Et je veux dire un mot aux maris. Si votre femme est enceinte, prenez soin d'elle. Prenez soin d'elle jusqu'à ce qu'elle ne pleure plus jamais. **Vous serez béni, et cela vous protégera, vous et toutes vos entreprises.**
+
+Il y a une dernière protection, que je vous donne gratuitement. Faites du bien aux gens. Faites tant de bien que beaucoup de personnes vous disent : « Que Dieu te bénisse, que Dieu te bénisse. » **Quand beaucoup de personnes parlent de vous en bien, cela vous confère une protection.** La Bible le dit simplement : « Il y a des bénédictions sur la tête du juste » (Proverbes 10, verset 6). Chaque « Que Dieu te bénisse » prononcé sur vous est une bénédiction de plus posée sur votre tête.
+
+## Le secret pour le père de famille
+
+J'ai gardé pour la fin le secret le plus puissant de ce chapitre. Il est pour vous qui êtes père de famille, ou mère de famille, et qui voyez que la vie est difficile. Vous faites ceci, cela ne marche pas. Vous faites cela, cela ne marche pas. Vous avez tout fait : le travail, les efforts, rien ne marche. Surtout dans les finances, et dans la stabilité de votre foyer.
+
+Je vous le dis d'emblée : **ce que je vais vous donner n'est pas biblique, mais c'est spirituel.** Il n'y a rien de démoniaque là-dedans. C'est une connaissance. Vous ne la connaissiez pas, voilà tout.
+
+Voici comment faire, étape par étape :
+1. **Achetez sept savons différents.** Des savons ordinaires, qui sentent bon. Pas des savons spirituels : des savons de toilette, avec une bonne odeur. Peu importe leur couleur, c'est l'odeur qui compte.
+2. **Râpez les sept savons**, l'un après l'autre, et mélangez-les ensemble. Ce savon n'a rien de consacré : c'est un simple savon.
+3. **Préparez un repas en famille.** Donnez l'argent, et préparez vous-mêmes la sauce, la pâte, le riz, ce que vous voulez. Mangez le soir, ensemble. Seulement votre petite famille : le père, la mère et les enfants. Pas un cousin, pas un petit frère, pas une sœur, pas un étranger.
+4. **Le père se met torse nu**, en gardant un vêtement en bas, décemment, devant ses enfants.
+5. **Après le repas, personne ne se lave les mains.** Au lieu de les laver dans l'eau, la femme et les enfants viennent essuyer leurs mains sur le corps du père, même s'il y a du piment.
+6. **En essuyant leurs mains, ils le bénissent.** Ils prononcent de bonnes paroles sur sa vie : « Papa, tu vas prospérer. Tu vas réussir. Tu sors de la pauvreté aujourd'hui. Tu vas devenir millionnaire, milliardaire. » La femme dit : « Mon mari, tu vas réussir. » Ils parlent, ils parlent, ils prophétisent de bonnes choses sur sa vie, et ils essuient bien leurs mains sur tout son corps. Ensuite seulement, ils vont se laver les mains.
+7. **Le père attend trente minutes**, avec tout cela sur le corps. L'essentiel est déjà sur lui.
+8. **Ensuite, il entre dans la douche.** Il se rince d'abord le corps à l'eau. Puis il prend une éponge neuve, achetée pour l'occasion, et il se lave avec le savon râpé des sept savons.
+9. **Il se lave avec ce savon pendant sept jours.** Après les sept jours, il peut continuer à l'utiliser s'il en reste : ce savon n'a rien de consacré.
+
+Ce que je viens de vous enseigner rend prospère.
+
+Pourquoi cela agit-il ? Pas à cause du savon. Le savon n'est qu'un savon. **Ce qui agit, ce sont les paroles de bénédiction prononcées par la famille, et l'unité de ce foyer autour de son père.** La Bible dit : « La mort et la vie sont au pouvoir de la langue » (Proverbes 18, verset 21). Quand une femme et des enfants unissent leurs voix pour bénir le père, ils déclarent la vie sur sa maison.
+
+Je dois être précis, car je sais que des pasteurs liront ces pages. Dans la Bible, c'est habituellement le père qui bénit ses enfants. Isaac a béni Jacob en disant : « Que Dieu te donne de la rosée du ciel et de la graisse de la terre, du blé et du vin en abondance ! » (Genèse 27, verset 28). Et Jacob, à la fin de sa vie, a béni ses douze fils : « Il les bénit, chacun selon sa bénédiction » (Genèse 49, verset 28). Ici, c'est la famille qui bénit le père. **Le geste est différent, mais la vérité est la même : la parole de bénédiction prononcée dans une famille a une puissance réelle.**
+
+---
+
+## Prière
+
+Seigneur, toi qui as mis dans le cœur du roi David de chercher un infirme pour lui faire du bien, mets ce même cœur en moi. Ouvre mes yeux sur l'aveugle, le paralytique, le sourd et l'infirme qui tendent la main sur mon chemin.
+
+Je te présente mes dons. Qu'ils soient une barrière contre la cécité, contre la paralysie et contre les accidents, pour moi, mon conjoint, mes enfants, et toute ma descendance jusqu'à la énième génération. Qu'aucun enchantement, aucune divination ne puisse rien contre ma maison. Je te confie aussi mon ministère : qu'il voie devant lui et derrière lui.
+
+Dans les situations urgentes, fais lever ta lumière sur mon obscurité. Accorde-moi de bénir les mères et les nouveau-nés, d'honorer et de vêtir mes parents, de prendre soin de la femme qui porte la vie. Que la bénédiction de ma famille repose sur ma maison. Et si la maladie me touche, soutiens-moi sur mon lit de douleur. Au nom de Jésus-Christ. Amen.
+
+## Déclaration
+
+Je déclare que je suis l'œil de l'aveugle et le pied du boiteux. Mes dons sont une barrière autour de ma vie et de ma descendance. L'enchantement ne peut rien contre moi, ni la divination contre ma maison. J'honore mon père et ma mère, et mes jours se prolongent sur la terre. Je bénis ceux qui portent la vie, et la bénédiction repose sur ma tête. Je sors de toute situation urgente, car la lumière de Dieu se lève sur mon obscurité. Au nom de Jésus-Christ. Amen.
+
+---
+
+## Faites le point
+
+**Pour comprendre**
+
+1. Relisez 2 Samuel 9. Qui David cherchait-il, et pourquoi ? Qu'était Mephiboscheth ?
+2. Pourquoi ces dons ne remplacent-ils ni la prière, ni les soins ? Que dit le Psaume 41, verset 4 ?
+3. À qui remet-on le don contre la cécité ? Et celui contre la paralysie ?
+4. Pourquoi parle-t-on aussi d'un « ministère aveugle » ?
+5. À qui faut-il remettre le don pour sortir d'une situation urgente ? Quel âge doit avoir le bébé ?
+6. Pourquoi l'esprit d'un nouveau-né peut-il bénir ? Relisez Luc 1, versets 41 à 44.
+7. Quel est le seul commandement qui porte une promesse de longue vie ? Citez-le.
+8. Dans le secret pour le père de famille, qu'est-ce qui agit vraiment : le savon, ou autre chose ?
+
+**Pour pratiquer**
+
+1. **Préparez votre mois.** Au prochain salaire, mettez de côté sept pièces de 500 francs CFA, ou la somme que vous pouvez. Suivez la méthode du mois, jour après jour.
+2. **Habillez vos parents.** S'ils sont en vie, achetez un pagne et payez la couture, ou envoyez-leur un habit si vous êtes loin.
+3. **Visitez une maternité.** Quand vous le pourrez, cherchez une femme qui a accouché le jour même, et offrez-lui plus de la moitié de ce dont elle a besoin.
+4. **Prenez soin de la femme enceinte.** Si votre femme attend un enfant, veillez sur elle. Sinon, offrez un habit neuf de prêt-à-porter à une femme enceinte de votre entourage.
+
+**Le verset à retenir**
+
+« Partage ton pain avec celui qui a faim… Alors ta lumière poindra comme l'aurore, et ta guérison germera promptement » (Ésaïe 58, versets 7 et 8).
+
+## Ce qu'il faut retenir
+
+- **Un roi a cherché un infirme pour lui faire du bien** (2 Samuel 9, versets 1 à 13).
+- **Ces dons sont des actes de foi.** Ils ne remplacent ni la prière, ni les soins. Dieu soutient même sur le lit de douleur (Psaume 41, verset 4).
+- **Contre la cécité**, on prie sur une petite somme et on la remet à un aveugle ; **contre la paralysie et les accidents**, à un paralytique ; pour les autres infirmités, à un sourd, à un boiteux, à un infirme. Toujours à celui qui demande.
+- **La méthode du mois** : une petite somme mise de côté, un don par jour, une infirmité par jour.
+- **Pour sortir d'une situation urgente**, on prie sur une somme et on la remet à une femme qui porte un bébé de moins de trois mois.
+- **Pour une bénédiction tangible**, on offre plus de la moitié de ce dont elle a besoin à une femme qui a accouché le jour même. L'esprit de l'enfant bénit aussi.
+- **Habiller ses parents** donne une protection surnaturelle ; honorer ses parents prolonge les jours (Exode 20, verset 12).
+- **Un habit neuf de prêt-à-porter offert à une femme enceinte** protège ; le mari qui prend soin de sa femme enceinte est protégé dans ses entreprises.
+- **Pour le père de famille en difficulté**, le repas, les mains essuyées, les bénédictions de la famille et les sept savons râpés : ce qui agit, c'est la parole de bénédiction (Proverbes 18, verset 21).
+
+## Vers le chapitre 9
+
+Vous connaissez maintenant le code et le pouvoir des dons. Vous savez ce que l'on donne, ce que les dons produisent, à qui on les donne, et quels dons particuliers poser selon ce que vous cherchez. Mais il reste une question plus haute que toutes les autres. Quand la situation dépasse tout ce que vous pouvez donner, comment faire venir Dieu lui-même ? Comment l'appeler, de telle sorte qu'il réponde ? C'est ce que nous allons découvrir dans la partie suivante : invoquer Dieu. Et la première chose à apprendre, c'est la posture.

@@ -28,7 +28,7 @@ cochée quand l'élément est écrit.
 
 - [ ] Ch. 7 : « Je vous expliquerai dans la dernière partie de ce livre
   comment le sang s'oriente » → chapitre 11.
-- [ ] Ch. 7 : annonce des dons précis (femme portant un bébé de moins de
+- [x] Ch. 7 : annonce des dons précis (femme portant un bébé de moins de
   trois mois, accouchée, femme enceinte, parents ; cécité, paralysie,
   sourds) → chapitre 8.
 
@@ -37,13 +37,18 @@ cochée quand l'élément est écrit.
 - [ ] Fiche 03 (vocal 19), à reformuler sans anecdote : quand Dieu vous
   connecte à un homme de Dieu différent, attachez-vous à lui, soyez
   obéissant, profitez-en → chapitre 11 ou 12.
-- [ ] Fiche 05 (vocaux 37-38), programme annoncé par l'auteur pour les
+- [x] Fiche 05 (vocaux 37-38), programme annoncé par l'auteur pour les
   dons : à qui faire du bien, « le combat du bien » (fait au ch. 6), des dons pour ne
   jamais être le dernier, ne jamais être aveugle, vivre longtemps, être
   protégé → chapitres 6 à 8 (vérifier dans les fiches 07 et 08 ce qui a
-  été réellement enseigné).
-- [ ] Fiche 05 (vocal 37) : faut-il prier sur l'argent envoyé pour
-  l'Église ? Réponse à chercher dans les fiches 07 à 10.
+  été réellement enseigné). Fait au ch. 8 : aveugle, protection, vivre
+  longtemps (Exode 20,12 avec les parents). « Ne jamais être le dernier »
+  n'a pas été enseigné à part : rattaché au secret de protection (« pour
+  avancer dans la vie, ne jamais échouer », vocal 64).
+- [x] Fiche 05 (vocal 37) : faut-il prier sur l'argent envoyé pour
+  l'Église ? Réponse à chercher dans les fiches 07 à 10. Cherché dans les
+  transcriptions 05 à 10 : l'auteur n'a jamais répondu. Non traité dans le
+  livre ; question remise à Joseph dans la liste finale.
 - [x] Fiche 06 (vocal 43) : faire du bien peut anéantir la malédiction ;
   la balance spirituelle ; Ésaïe 54,17 (texte exact) → chapitre 6.
 - [x] Fiche 06 (vocal 44) : garder seulement l'idée saine « faire du bien
