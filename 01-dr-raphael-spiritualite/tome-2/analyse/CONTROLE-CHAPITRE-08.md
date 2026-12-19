@@ -2,7 +2,7 @@
 
 Sources : transcription-07 (vocaux 56 à 61), transcription-08 (vocaux 62
 à 67, 70, 71). Code du plan : B7. Réponse de l'auteur : reponses-auteur-01
-(point 4, les sept savons). 4 314 mots. Relecture : « le seul commandement qui porte une promesse de longue vie » corrigé (Deutéronome 22,7 en porte une aussi). Vérification des citations :
+(point 4, les sept savons). 4 315 mots. Relecture : « le seul commandement qui porte une promesse de longue vie » corrigé (Deutéronome 22,7 en porte une aussi). Vérification des citations :
 27 références, 0 écart.
 
 ## Ce que le Docteur a dit, et où c'est dans le chapitre
