@@ -347,7 +347,7 @@ Pourquoi ce nom ? Parce que « Fils de David » n'est pas un nom ordinaire. Dieu
 
 **La foule voyait un homme de Nazareth. L'aveugle, lui, a appelé le Messie.** Il n'a pas appelé Jésus comme un simple homme qui passe. Il l'a appelé par son nom de Messie, ce que j'appelle son nom mystique. Il a appelé le surnaturel de Jésus. Et quand le surnaturel de Jésus est appelé, il doit intervenir.
 
-D'autres l'ont appelé de la même manière. Une femme cananéenne, dont la fille était tourmentée, a crié : « Aie pitié de moi, Seigneur, Fils de David ! » (Matthieu 15, verset 22). Deux aveugles l'ont suivi en criant : « Aie pitié de nous, Fils de David ! » (Matthieu 9, verset 27). **Chaque fois, le cri « Fils de David » a arrêté Jésus.**
+D'autres l'ont appelé de la même manière. Une femme cananéenne, dont la fille était tourmentée, a crié : « Aie pitié de moi, Seigneur, Fils de David ! » (Matthieu 15, verset 22). Deux aveugles l'ont suivi en criant : « Aie pitié de nous, Fils de David ! » (Matthieu 9, verset 27). **Et chaque fois, Jésus a répondu.**
 
 ## Jésus s'arrête
 
