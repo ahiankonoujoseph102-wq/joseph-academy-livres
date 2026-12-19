@@ -292,6 +292,11 @@ TOME 2 (dossier tome-2/), état au 18 décembre 2026 :
   tome-2/analyse/REGLES-DU-TOME-1.md. Modèles
   Castanou et Tunasi :
   tome-2/analyse/MODELES-PASTEURS.md.
+- ÉTAT AU 19 DÉCEMBRE 2026 : livre terminé. Chapitres 1 à 12 rédigés
+  (partie-1 à partie-4.md), passages de l'auteur remis (consigne : tout
+  mettre). Ouverture et fin : ouverture.md, fin.md. Livre entier en un
+  fichier : tome-2/manuscrit/TOME-2-COMPLET.md (Joseph fait la mise en
+  page). Questions pour l'auteur : tome-2/analyse/QUESTIONS-FINALES.md.
 - Le tome 1 interdit déjà de demander la mort
   d'un ennemi (accord de l'auteur) : tout passage
   de ce genre est retiré du tome 2.

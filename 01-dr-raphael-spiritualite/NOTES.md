@@ -1030,3 +1030,18 @@ Il faut mettre absolument tout ce qu'il a dit. C'est lui l'auteur. » Et :
 - Les sept machettes restent hors du livre : c'est une prière pour que
   des ennemis meurent dans leur sang, donc la première des quatre
   exceptions acceptées par l'auteur.
+
+## 19 décembre 2026 — tome 2 terminé
+
+- Chapitres 3 à 12 rédigés seul, sur consigne de Joseph. Chaque chapitre
+  entre 4 270 et 4 330 mots (tome-2/analyse/NOMBRE-DE-MOTS.md).
+- Consigne de Joseph : « mettre absolument tout ce qu'il a dit ». Les
+  passages de l'auteur retirés au début ont été remis dans les chapitres
+  1 à 9. Seuls restent hors du livre : les retraits acceptés par l'auteur,
+  les sept machettes, les deux phrases sur les musulmans, la logistique.
+- Ouverture et fin du tome 2 : tome-2/manuscrit/ouverture.md et fin.md,
+  sur le modèle du tome 1 (contrôle : tome-2/analyse/CONTROLE-OUVERTURE-ET-FIN.md).
+- Livre entier : tome-2/manuscrit/TOME-2-COMPLET.md, environ 59 500 mots,
+  335 références bibliques vérifiées, aucun écart.
+- Questions pour l'auteur, choix recommandés déjà appliqués :
+  tome-2/analyse/QUESTIONS-FINALES.md (25 points).
