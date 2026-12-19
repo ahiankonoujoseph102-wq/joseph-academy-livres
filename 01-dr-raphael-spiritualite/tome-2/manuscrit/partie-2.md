@@ -682,7 +682,7 @@ Pourquoi cela protège-t-il ? Parce que l'habit que vous leur donnez couvre leur
 
 La parole de nos parents a du poids dans le monde spirituel. Vous verrez des personnes qui ne vont même pas à l'église, qui ne font pas non plus de fétiches, et pourtant, quand on leur lance un sort, il ne les atteint pas. Pourquoi ? Souvent, parce que la bénédiction de leurs parents repose sur eux. Ce n'est pas de la religion. C'est la connaissance du monde spirituel.
 
-Et c'est le seul commandement qui porte une promesse de longue vie : « Honore ton père et ta mère, afin que tes jours se prolongent dans le pays que l'Éternel, ton Dieu, te donne » (Exode 20, verset 12). **Les jours se prolongent pour celui qui honore ses parents.**
+Et Dieu a attaché à ce commandement une promesse de longue vie : « Honore ton père et ta mère, afin que tes jours se prolongent dans le pays que l'Éternel, ton Dieu, te donne » (Exode 20, verset 12). **Les jours se prolongent pour celui qui honore ses parents.**
 
 ## L'habit neuf pour la femme enceinte
 
@@ -743,7 +743,7 @@ Je déclare que je suis l'œil de l'aveugle et le pied du boiteux. Mes dons sont
 4. Pourquoi parle-t-on aussi d'un « ministère aveugle » ?
 5. À qui faut-il remettre le don pour sortir d'une situation urgente ? Quel âge doit avoir le bébé ?
 6. Pourquoi l'esprit d'un nouveau-né peut-il bénir ? Relisez Luc 1, versets 41 à 44.
-7. Quel est le seul commandement qui porte une promesse de longue vie ? Citez-le.
+7. Quelle promesse Dieu a-t-il attachée au commandement d'honorer son père et sa mère ? Citez le verset.
 8. Dans le secret pour le père de famille, qu'est-ce qui agit vraiment : le savon, ou autre chose ?
 
 **Pour pratiquer**
