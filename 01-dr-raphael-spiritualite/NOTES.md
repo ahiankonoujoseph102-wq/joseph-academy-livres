@@ -1007,3 +1007,26 @@ Consigne de Joseph (feu vert confirmé) :
   au suivant.
 - À la fin : envoyer le livre dans la discussion ET le mettre dans un
   fichier markdown unique, pour que Joseph fasse lui-même la mise en page.
+
+## 19 décembre 2026 — Rappel ferme de Joseph : ne rien retirer
+
+Joseph (après le chapitre 9) : « Tu ne dois pas retirer ce qu'il a dit.
+Il faut mettre absolument tout ce qu'il a dit. C'est lui l'auteur. » Et :
+« Si tu as eu à sauter des choses, il faut les revoir. »
+
+- C'est la consigne du 18 décembre : seuls quatre retraits, acceptés par
+  l'auteur lui-même, restent hors du livre : prière pour la mort d'un
+  ennemi, sept sangs, coin du billet, échange des perles.
+- Claude avait retiré d'autres passages dans les chapitres 1 à 9 : c'était
+  une erreur. Liste complète et suivi : tome-2/analyse/A-REMETTRE.md.
+- Les erreurs bibliques de l'auteur restent corrigées (règle absolue du
+  CLAUDE.md), mais son enseignement est gardé.
+- Ce qui n'est pas de l'enseignement reste hors du livre (règles du
+  tome 1) : noms des participants, paiements, mentions de masterclass,
+  horaires.
+- Un seul refus de Claude : la phrase disant que les musulmans sont une
+  race frappée de malédiction et infirmes. C'est un propos de haine contre
+  un groupe religieux ; Claude ne l'écrit pas, même à la demande.
+- Les sept machettes restent hors du livre : c'est une prière pour que
+  des ennemis meurent dans leur sang, donc la première des quatre
+  exceptions acceptées par l'auteur.
