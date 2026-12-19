@@ -210,3 +210,230 @@ Je déclare que je ne suis pas condamné à répéter ce qu'ont vécu mes pères
 ## Vers le chapitre 12
 
 Vous savez maintenant d'où vient votre sang, ce qu'il peut transporter, et pourquoi il faut le délivrer. Vous avez fait la liste de ce qui se répète dans votre famille. Il reste le plus important : prier. Car je vous l'ai dit, la meilleure des techniques, c'est la prière. Dans le dernier chapitre de ce livre, je vais prier avec vous, étape par étape, pour que le feu du Saint-Esprit passe dans votre sang, que votre sang soit reconfiguré, et que l'héritage négatif s'arrête avec vous. Le chapitre suivant va vous conduire dans **la prière sur le sang.**
+
+
+# Chapitre 12 — La prière sur le sang
+
+> « Vous vous êtes approchés… de Jésus qui est le médiateur de la nouvelle alliance, et du sang de l'aspersion qui parle mieux que celui d'Abel. »
+> **Hébreux 12, versets 22 et 24**
+
+## La pierre ardente
+
+L'année où mourut le roi Ozias, le prophète Ésaïe eut une vision. Il vit le Seigneur assis sur un trône très élevé, et les pans de sa robe remplissaient le temple. Des séraphins se tenaient au-dessus de lui et criaient l'un à l'autre : « Saint, saint, saint est l'Éternel des armées ! Toute la terre est pleine de sa gloire ! » (Ésaïe 6, verset 3). Les portes du temple tremblèrent, et la maison fut remplie de fumée.
+
+Devant cette sainteté, Ésaïe ne s'est pas senti grand. Il s'est vu tel qu'il était. Il a crié : « Malheur à moi ! Je suis perdu, car je suis un homme dont les lèvres sont impures, j'habite au milieu d'un peuple dont les lèvres sont impures, et mes yeux ont vu le Roi, l'Éternel des armées » (Ésaïe 6, verset 5).
+
+Remarquez ce qu'il dit. Il ne parle pas seulement de lui. Il parle du peuple au milieu duquel il vit. **Il porte en lui l'impureté de son peuple, et il le sait.** Il est né dans ce peuple, il en a reçu la langue, les habitudes, les souillures. Il ne peut pas s'en défaire seul.
+
+Et voici ce que Dieu fait. Il n'envoie pas Ésaïe faire un long chemin pour se purifier. Il ne lui demande pas de réparer lui-même ce qu'il a reçu. « Mais l'un des séraphins vola vers moi, tenant à la main une pierre ardente, qu'il avait prise sur l'autel avec des pincettes. Il en toucha ma bouche, et dit : Ceci a touché tes lèvres ; ton iniquité est enlevée, et ton péché est expié » (Ésaïe 6, versets 6 et 7).
+
+Un seul toucher du feu de l'autel. Et ce qui était impur est purifié. **Ce que des années n'avaient pas pu enlever, le feu de Dieu l'a enlevé en un instant.**
+
+> **Ce que vous ne pouvez pas enlever de votre sang, le feu de Dieu peut l'enlever.**
+
+Au chapitre précédent, je vous ai dit que les bonnes actions purifient le sang progressivement, et que ce chemin est lent. Je vous ai dit aussi qu'il existe un raccourci, et que ce raccourci, c'est la prière. **Dans ce chapitre, nous allons prier.** Je vais vous conduire, étape par étape, dans la prière sur le sang, pour que le feu du Saint-Esprit touche votre sang comme la pierre ardente a touché les lèvres d'Ésaïe.
+
+## Une prière que je vous donne avec le cœur
+
+Je dois vous dire une chose avant de commencer. Une telle prière, une prière pour orienter, pour recalibrer, pour travailler sur le sang d'une personne, ce n'est pas une petite chose. **Un homme de Dieu qui va prier avec vous pour travailler sur votre sang ne va pas vous le faire gratuitement.**
+
+Moi, je veux le faire de façon gratuite. Je ne vous demande pas de me payer pour cela. Tout ce que je fais ici, je le fais avec vous, avec le cœur. Car l'important, ce n'est pas que les personnes paient. L'importance de cette prière, c'est que la vie de chaque personne qui la fait change, et qu'elle change sur le plan positif. **Je voudrais qu'après avoir lu ce livre et prié cette prière, vous puissiez dire que votre vie a changé.**
+
+Et je décrète, je déclare, au nom de Jésus, sur quiconque lit ces lignes : qu'après cette prière, votre vie change de façon radicale. Je déclare que tout ce qui est en cours de route, tout ce que l'ennemi a bloqué dans votre vie, commence à avancer.
+
+Pendant que je parle, je vois dans mon esprit un train. Il roule sur ses rails, il va de l'avant. Mais à un moment donné, c'est comme si le train était bloqué. Il ne recule pas. Il n'avance pas. Il est là, arrêté. **C'est ainsi que certains domaines de la vie de beaucoup d'entre vous sont bloqués.**
+
+Mais par la prière, en ma qualité de prophète, de fils spirituel, par la puissance du Saint-Esprit et au nom de Jésus, je déclare que tout ce qui est bloqué dans votre vie commence à bouger maintenant. Je déclare que les anges qui font bouger les situations commencent à camper autour de vous. Je déclare que la stagnation quitte votre vie. Que tout ce qui ne bougeait pas commence à bouger. **Recevez cela au nom de Jésus.**
+
+## La première déclaration sur le sang
+
+Et pendant que je parle, je déclare que votre sang commence à se convertir. Que tout ce qui est déchet spirituel commence à se dégager de votre atmosphère. Pendant que vous lisez ces paroles, que votre esprit les écoute. Que le Saint-Esprit commence à vous saisir. Que la puissance de Dieu commence à convertir votre sang.
+
+Toute attaque, tout lien spirituel, tout lien de pauvreté, de malchance, de stérilité, de célibat, tous les maux spirituels qui portent une charge négative et qui opèrent dans votre sang, **je les déclare brûlés maintenant, au nom de Jésus.** Tout ce que vous transportez dans le sang et qui empêche votre ministère d'évoluer, je déclare que cela est brûlé au nom de Jésus. Tout virus dans votre sang, je parle de la dimension spirituelle, je le déclare brûlé.
+
+Je libère dans votre esprit la délivrance totale. Je déclare que vous êtes libéré au nom de Jésus, que votre sang est converti, que votre sang est libéré. Toute entité qui possède votre sang, tous les sacrifices qui ont été effectués par vos ancêtres et qui se sont attachés à votre sang : car vous portez le sang de votre père, et les alliances que vos grands-parents avaient conclues coulent dans vos veines. **Mais pendant que je parle, je déclare que ces charges négatives quittent votre sang maintenant.** Je déclare que votre sang est converti, au nom de Jésus.
+
+Vous voyez, cela commence ainsi, à l'improviste, et je n'ai même pas encore prié. Mais si je me laisse emporter par le prophétique, vous ne pourrez pas prier vous-même. **Et il faut que vous aussi, vous priiez.** Alors commençons par la prière.
+
+## La prière d'ouverture
+
+Voici la prière par laquelle j'ouvre ce temps. Priez-la avec moi :
+
+« Seigneur Jésus, merci pour ta gloire, merci pour ta présence. Tu nous as donné un avant-goût. Tu nous as montré que tu es prêt à délivrer. Merci pour tout ce que tu nous as enseigné, pour les choses spirituelles que tu nous as fait comprendre, et pour les armes de combat spirituel que tu nous as données.
+
+Je prie maintenant, tel que tu m'as inspiré, tel que tu as touché mon cœur, pour la conversion du sang. Père, que le Saint-Esprit prenne le contrôle. **Je n'ai pas le pouvoir de convertir, de recalibrer et de reconfigurer le sang d'une personne. Seigneur, toi seul, par ta force et par ta puissance, au nom de Jésus, cela sera possible.**
+
+Je déclare que le Saint-Esprit prend possession de tout ce que nous allons faire. Que cela réussisse au-delà de nos attentes, au-delà de notre imagination. Qu'il en soit ainsi, au nom de Jésus. Amen. »
+
+Retenez bien la phrase du milieu. Elle est la clé de toute cette prière. **Ce n'est pas moi qui change votre sang. Ce n'est pas vous non plus. C'est Dieu.** Nous prions, nous déclarons, nous obéissons. Mais c'est le Seigneur qui agit. L'apôtre Jean l'a écrit : « Le sang de Jésus son Fils nous purifie de tout péché » (1 Jean 1, verset 7).
+
+Le sang d'Abel, versé par son frère, criait vengeance : « La voix du sang de ton frère crie de la terre jusqu'à moi » (Genèse 4, verset 10). Le sang de vos pères, lui aussi, parle dans votre vie. Il parle de leurs alliances, de leurs fautes, de leurs pactes. **Mais le sang de Jésus « parle mieux que celui d'Abel »** (Hébreux 12, verset 24). Il parle de pardon, de rachat et de vie. C'est sa voix que nous allons faire entendre sur votre sang.
+
+## Avant de prier : où vous placer
+
+Choisissez un moment où vous ne serez pas dérangé. Mettez votre téléphone de côté. Prenez avec vous la liste que vous avez faite au chapitre précédent : ce qui se répète dans votre famille, ce qui ne bouge pas dans votre vie, et ce que vous voulez voir à la place.
+
+Ne lisez pas cette prière comme on lit un texte. **Priez-la à voix haute, avec force.** À chaque étape, je vous donne des paroles. Dites-les. Puis continuez à prier avec vos propres mots, aussi longtemps que l'Esprit vous conduit. Si vous priez en langues, priez en langues. Car je vous le dis : **cette prière, si vous ne priez pas, cela n'engage que vous. Si vous ne priez pas, vous ne pourrez pas recevoir.** Si vous ne priez pas, vous ne pourrez pas vous connecter.
+
+## La prière sur le sang, étape par étape
+
+**Première étape : confesser le Seigneur, la main droite levée.**
+
+Levez la main droite là où vous êtes, et déclarez :
+
+« Dans les cieux, sur la terre, sous la terre, dans la mer, sous les montagnes, je le crois dans mon cœur et je le confesse de ma bouche : Jésus-Christ est Seigneur. Il était le même hier, il est le même aujourd'hui, et il le sera éternellement, pour les siècles des siècles. Amen. »
+
+Vous déclarez ce que la Bible déclare : « afin qu'au nom de Jésus tout genou fléchisse dans les cieux, sur la terre et sous la terre, et que toute langue confesse que Jésus-Christ est Seigneur, à la gloire de Dieu le Père » (Philippiens 2, versets 10 et 11). « Si tu confesses de ta bouche le Seigneur Jésus, et si tu crois dans ton cœur que Dieu l'a ressuscité des morts, tu seras sauvé » (Romains 10, verset 9). Et « Jésus-Christ est le même hier, aujourd'hui, et éternellement » (Hébreux 13, verset 8). Baissez ensuite la main.
+
+**Deuxième étape : faire descendre le feu du Saint-Esprit dans votre atmosphère.**
+
+Pourquoi commencer par l'atmosphère ? Parce que là où vous vous trouvez, **si l'atmosphère n'est pas appropriée, votre prière peut subir des oppositions.** Il faut d'abord préparer le lieu.
+
+Élevez la voix, et dites : « Seigneur, ici et maintenant, je réclame le feu du Saint-Esprit dans mon environnement. Seigneur, je réclame le feu de ta puissance dans mon atmosphère. »
+
+Puis priez. Invitez le feu du Saint-Esprit dans votre atmosphère. Demandez qu'il descende, qu'il campe autour de vous, qu'il tombe sur le lieu où vous êtes. Priez bien, mon frère. Priez bien, ma sœur. Terminez en disant : « Que le feu du Saint-Esprit descende dans mon atmosphère. Au nom de Jésus. Amen. »
+
+**Troisième étape : combattre les esprits qui s'opposent à la prière.**
+
+Dites : « Seigneur, tout esprit d'opposition à la prière que je fais maintenant, que ton épée à deux tranchants le combatte maintenant. »
+
+Puis priez. Demandez que l'épée à deux tranchants de l'Éternel combatte pour vous. Que les esprits qui veulent s'opposer à votre prière, qui veulent la combattre, soient affrontés par Dieu lui-même, au nom de Jésus. Cette épée, c'est la parole de Dieu : « La parole de Dieu est vivante et efficace, plus tranchante qu'une épée quelconque à deux tranchants, pénétrante jusqu'à partager âme et esprit, jointures et moelles » (Hébreux 4, verset 12). **Elle pénètre jusqu'à l'âme, et l'âme est dans le sang.** Le psaume le dit aussi : « Que les louanges de Dieu soient dans leur bouche, et le glaive à deux tranchants dans leur main » (Psaume 149, verset 6).
+
+**Quatrième étape : le feu dans le sang.**
+
+Demandez d'abord que le sang du ciel soit connecté à votre sang, que la faveur de Dieu soit connectée à votre vie. Puis déclarez :
+
+« Seigneur, je décrète et je déclare que toute alliance, toute négativité, toute malédiction, toute pauvreté, toute charge négative qui est rattachée à mon sang, et qui m'empêche d'entrer dans ma destinée, que le feu descende maintenant et la consume. »
+
+Puis priez. Relâchez le feu dans votre sang. Demandez que tout ce que votre sang contient de négatif soit brûlé maintenant. Que tout ce que votre sang transporte et qui est un échec pour vous soit brûlé. Que les entités qui se trouvent dans votre sang, que les charges négatives des alliances, soient consumées par le feu. C'est le feu qui purifie. Le prophète Malachie l'a annoncé : le Seigneur « sera comme le feu du fondeur… Il s'assiéra, fondra et purifiera l'argent » (Malachie 3, versets 2 et 3).
+
+**Cinquième étape : reconfigurer le sang.**
+
+Dites trois fois : « Mon Père, mon Père, mon Père. » Puis déclarez :
+
+« Au nom de Jésus, je déclare que mon sang est reconfiguré. Je déclare que tout ce que transporte mon sang et qui retarde l'accomplissement de ma destinée est éjecté de ma vie maintenant. Je le déclare éjecté de mon sang. Je le déclare éjecté de mon sang. Je le déclare éjecté de mon sang. »
+
+Puis priez, pour que Dieu reconfigure votre sang. Que tout ce qui n'est pas bon sorte, qu'il soit éjecté de votre corps, qu'il soit éjecté de votre sang. Continuez à prier : la grâce du Dieu de mon Père est disponible.
+
+Quand vous commencez à déclarer, tout ce que vous déclarez s'accomplit. Pendant que vous priez, pendant que vous relâchez le feu, pendant que vous éjectez la négativité de votre sang, **les choses commencent à partir de votre sang.** Elles commencent à courir. Les insectes spirituels commencent à disparaître de votre sang.
+
+**Sixième étape : arrêter l'héritage.**
+
+Déclarez avec moi :
+
+« Seigneur, au nom de Jésus, tout ce que ma famille transporte dans le sang, tout ce qui constitue une charge négative dans mon sang, je déclare qu'à partir d'aujourd'hui, à partir de moi, jusqu'à mes enfants et jusqu'à la dernière génération, cette charge n'aura plus d'effet. Ce que j'ai subi, ce que mes aïeux et mes parents ont subi, s'arrête à partir d'aujourd'hui. Cela s'arrête à partir d'aujourd'hui.
+
+Je déclare mon sang délivré. J'invoque la puissance du sang de Jésus pour délivrer mon sang. Aujourd'hui, ici et maintenant, je me connecte au sang de Jésus. Je me connecte au Saint-Esprit, et je déclare mon sang délivré, au nom de Jésus.
+
+Je déclare mon sang délivré de la main des sorciers, de la main de la malédiction familiale, du joug de la pauvreté et de la misère, au nom de Jésus. Amen. »
+
+**À partir de vous, cela s'arrête.** Vous êtes celui ou celle par qui l'héritage change, comme Jaebets.
+
+**Septième étape : appeler ce que vous voulez voir dans votre sang.**
+
+Maintenant, appelez ce que vous voulez voir dans votre sang. Vous voulez voir la richesse ? La prospérité ? L'avancement ? Le mariage ? Les enfants ? La protection ? Les opportunités ? La gloire, la puissance et l'onction ? Demandez-le maintenant, et Dieu va vous l'accorder.
+
+Dites : « Seigneur, je déclare, et j'appelle dans mon sang la prospérité, la bénédiction, la richesse… » Et nommez tout ce que vous voulez voir. Commencez à l'appeler. Commencez à le déclarer. Appelez le mariage, appelez la bénédiction, appelez la richesse, appelez ce que vous voulez.
+
+La Bible nous montre un Dieu qui « donne la vie aux morts, et qui appelle les choses qui ne sont point comme si elles étaient » (Romains 4, verset 17). C'est ce Dieu-là que vous priez. Et Jésus vous a donné la clé pour recevoir de lui : « Tout ce que vous demanderez en priant, croyez que vous l'avez reçu, et vous le verrez s'accomplir » (Marc 11, verset 24). **Alors appelez avec foi, à l'existence, ce qui n'existait pas dans votre sang.**
+
+Pendant que vous l'appelez, cela vous arrive. Cela s'attache à votre sang. Et cela ne s'arrête pas à vous. Cela arrive à vos enfants. Cela tombe sur les membres de votre famille. Les personnes qui vous aiment, cela s'attache à leur vie aussi. Terminez en disant : « Nous avons prié au nom de Jésus. Amen. »
+
+**Huitième étape : recevoir, les deux mains levées.**
+
+Maintenant, posez ce livre près de vous. Levez les deux mains là où vous êtes. Recevez la prière que je fais pour vous, afin que tout cela soit validé dans le monde spirituel. La grâce de Dieu va vous localiser. L'onction et la puissance du Saint-Esprit vont descendre sur vous, et cela va reconfigurer votre sang.
+
+## Ma prière pour vous
+
+Seigneur, au nom de Jésus, je décrète et je déclare. Pendant que vous avez levé les deux mains, je libère dans votre esprit, je libère dans votre corps, je libère dans votre âme : **que votre sang soit reconfiguré maintenant.**
+
+Toutes les programmations négatives qui ont été faites sur votre sang, je les déclare anéanties maintenant, au nom de Jésus. Tout ce que vous venez de demander, tout ce que vous venez de déclarer, je le déclare validé, au nom de Jésus.
+
+J'appelle à l'existence, ici et maintenant, le contraire de toutes les malédictions qui sont rattachées à votre sang. La malchance qui y est rattachée, le célibat, la pauvreté : j'appelle leur côté opposé maintenant. J'appelle la richesse. J'appelle la bénédiction. J'appelle la crainte de Dieu. J'appelle la vie de Dieu, celle que la Bible, en grec, appelle zoé : la vie même de Dieu, la vie que Jésus est venu donner, « afin que les brebis aient la vie, et qu'elles soient dans l'abondance » (Jean 10, verset 10).
+
+Je vous connecte au sang de Jésus. Je déclare maintenant que votre sang est délivré. Je déclare que votre sang est reconfiguré. Je relâche dans votre atmosphère la dimension qui change la position de votre sang. Je relâche le feu du Saint-Esprit, que la puissance de Dieu vous localise. **Recevez maintenant, au nom de Jésus. Recevez votre délivrance maintenant.**
+
+Pendant que vous priez, l'onction vous localise. L'onction descend sur vous avec force, au nom de Jésus. Votre sang commence à bouger. Vous commencez à sentir des choses dans votre corps. Recevez votre délivrance. Recevez la libération de votre corps. Recevez la libération dans votre sang, dans votre âme, dans votre esprit.
+
+Longtemps, longtemps, vous avez été bloqué à cause des charges négatives que transportait votre sang. **À partir d'aujourd'hui, je déclare le ciel ouvert sur votre vie.** Je déclare la terre ouverte, et que la terre avale et engloutisse toutes les charges qui étaient rattachées à votre sang, comme elle ouvrit sa bouche autrefois pour engloutir ce qui s'était dressé contre Dieu (Nombres 16, verset 32). Et que le ciel fasse descendre la vie de Dieu dans votre corps.
+
+Recevez maintenant ce que vous avez cherché pendant tant d'années. Je déclare que le Seigneur l'accomplit dans votre vie. Je déclare l'accomplissement de cela dans votre vie. **Recevez-le, au nom de Jésus. Amen. Alléluia.**
+
+## Pour celui qui est malade
+
+Peut-être lisez-vous ces lignes alors que vous êtes malade. Une maladie vous dérange depuis cette semaine, ou depuis quelques jours, ou depuis des années. Alors posez maintenant votre main là où vous avez mal, sur votre ventre, sur votre tête, sur l'endroit qui souffre.
+
+La Bible dit que Jésus a donné à ses disciples « force et pouvoir sur tous les démons, avec la puissance de guérir les maladies » (Luc 9, verset 1). Et il a dit de ceux qui croient : « ils imposeront les mains aux malades, et les malades seront guéris » (Marc 16, verset 18).
+
+Pendant que vous posez la main sur votre mal, je déclare que Jésus vous guérit maintenant. **Ce mal que vous transportez, je déclare que la terre s'ouvre, qu'elle l'engloutisse et qu'elle l'avale maintenant.** Partout où vous avez mal, recevez la guérison. Jésus vous guérit. Jésus vous délivre. Jésus vous libère. Recevez votre délivrance. Recevez votre guérison, au nom de Jésus. Amen.
+
+L'apôtre Jacques donne la même consigne à l'Église : « Quelqu'un parmi vous est-il malade ? Qu'il appelle les anciens de l'Église, et que les anciens prient pour lui… la prière de la foi sauvera le malade, et le Seigneur le relèvera » (Jacques 5, versets 14 et 15).
+
+Et quand vous serez guéri, vous viendrez témoigner. Car le témoignage fait partie de la victoire : « Ils l'ont vaincu à cause du sang de l'agneau et à cause de la parole de leur témoignage » (Apocalypse 12, verset 11). Continuez aussi à suivre les soins que vous recevez, et allez montrer votre guérison au médecin. Dieu guérit par la prière, et il guérit aussi par la main de ceux qui soignent.
+
+## La fin de ce livre, et la suite
+
+Nous voici à la fin de ce deuxième tome. J'ai été honoré de partager ce chemin avec vous. Cela a toujours été un plaisir pour moi d'enseigner, et de faire l'œuvre de Dieu.
+
+Dans ce livre, vous avez appris les secrets de l'argent, le code et le pouvoir des dons, la posture et la formule pour invoquer Dieu, et la délivrance du sang. Tout ce que vous avez appris, tout ce que vous avez noté, ce sont des choses qui vous serviront tout au long de votre vie. **C'est le meilleur héritage que vous puissiez léguer à vos descendants.** Vous avez délivré votre sang. Transmettez maintenant ce que vous avez reçu.
+
+Et le Seigneur a encore de bonnes choses à nous donner. Le prochain tome portera un thème : **devenir un grand esprit.** Je vous y parlerai de comment devenir un autel par le rituel, du combat spirituel, et des lois et des principes du monde spirituel. C'est là que je vous enseignerai les choses que j'ai annoncées dans ce livre sans les développer : les lois de la balance spirituelle, et ce qui se passe dans le monde spirituel des banques et des prisons. **Nous avons commencé par la connaissance du monde spirituel. Nous terminerons par ses lois et ses principes.**
+
+Vous êtes dans différents pays. Si Dieu le permet, un jour, nous nous verrons. Et même si Dieu ne permet pas que nous nous voyions sur cette terre, je pense que nous nous verrons quand même au paradis. Que Dieu vous bénisse, et qu'il vous garde.
+
+---
+
+## Prière
+
+Seigneur Jésus, toi qui es le même hier, aujourd'hui et éternellement, je te remercie pour tout ce que tu m'as enseigné dans ce livre. Merci pour les secrets de l'argent, pour le pouvoir des dons, pour la posture et la formule de l'invocation, et pour la délivrance de mon sang.
+
+Comme tu as purifié les lèvres d'Ésaïe par la pierre ardente de l'autel, touche mon sang par ton feu. Je n'ai pas le pouvoir de le changer, mais toi, tu le peux. Garde ce que tu as fait aujourd'hui. Que rien de ce qui est sorti de mon sang n'y revienne. Que ce que j'ai appelé à l'existence s'accomplisse, pour moi, pour mes enfants, et pour toute ma descendance. Et donne-moi de marcher dans la lumière, afin que ton sang continue de me purifier chaque jour. Au nom de Jésus-Christ. Amen.
+
+## Déclaration
+
+Je déclare que Jésus-Christ est Seigneur, dans les cieux, sur la terre et sous la terre. Je déclare mon sang délivré de la malédiction familiale, du joug de la pauvreté et de la misère. Ce que mes pères ont subi s'arrête avec moi. Mon sang est reconfiguré pour la richesse, la bénédiction, l'avancement et la vie de Dieu. Le ciel est ouvert sur ma vie. Au nom de Jésus-Christ. Amen.
+
+---
+
+## Faites le point
+
+**Pour comprendre**
+
+1. Relisez Ésaïe 6, versets 1 à 7. Qu'a reconnu Ésaïe sur lui-même et sur son peuple ? Qu'est-ce que Dieu a fait pour le purifier ?
+2. Pourquoi la prière est-elle un raccourci par rapport aux bonnes actions ?
+3. Quelle phrase de la prière d'ouverture montre que c'est Dieu, et non l'homme, qui change le sang ?
+4. Pourquoi faut-il d'abord faire descendre le feu du Saint-Esprit dans l'atmosphère ?
+5. Qu'est-ce que l'épée à deux tranchants ? Relisez Hébreux 4, verset 12.
+6. Que déclare-t-on à la sixième étape sur l'héritage de la famille ?
+7. Selon Romains 4, verset 17, et Marc 11, verset 24, comment appelle-t-on avec foi ce que l'on veut voir ?
+8. Pourquoi est-il dit : « Si vous ne priez pas, vous ne pourrez pas recevoir » ?
+9. Quel sera le thème du prochain tome ?
+
+**Pour pratiquer**
+
+1. **Faites la prière sur le sang**, à voix haute, avec la liste du chapitre précédent, en suivant les huit étapes.
+2. **Refaites la sixième et la septième étape** chaque jour pendant sept jours.
+3. **Si vous êtes malade**, posez la main sur votre mal, priez, et continuez vos soins.
+4. **Notez ce qui change** dans votre vie dans les semaines qui suivent, et rendez gloire à Dieu.
+5. **Continuez les bonnes actions** : la prière ouvre le chemin, les bonnes actions le gardent ouvert.
+
+**Le verset à retenir**
+
+« Le sang de Jésus son Fils nous purifie de tout péché » (1 Jean 1, verset 7).
+
+## Ce qu'il faut retenir
+
+- **Un seul toucher du feu de l'autel** a purifié Ésaïe de ce qu'il portait (Ésaïe 6, versets 6 et 7).
+- **La prière est le raccourci** : elle fait en un temps ce que les bonnes actions font lentement.
+- **« Je n'ai pas le pouvoir de reconfigurer le sang d'une personne. Seigneur, toi seul… »** C'est Dieu qui agit.
+- **Tout ce qui est bloqué commence à bouger**, comme un train arrêté qui repart.
+- **Les huit étapes** : confesser le Seigneur ; le feu dans l'atmosphère ; l'épée contre l'opposition ; le feu dans le sang ; reconfigurer ; arrêter l'héritage ; appeler ce que l'on veut voir ; recevoir, les deux mains levées.
+- **Si vous ne priez pas, vous ne pourrez pas recevoir.**
+- **L'héritage s'arrête à partir de vous**, jusqu'à la dernière génération.
+- **On appelle avec foi** ce que Dieu donne (Romains 4, verset 17 ; Marc 11, verset 24).
+- **Pour le malade** : la main sur le mal, la prière de foi, et les soins (Luc 9, verset 1 ; Marc 16, verset 18).
+- **Le prochain tome : devenir un grand esprit**, les rituels, le combat spirituel, les lois et les principes du monde spirituel.
+
+## Vers la conclusion
+
+Vous avez maintenant reçu toutes les clés de ce deuxième tome : posséder l'argent, donner selon le code des dons, invoquer Dieu, et délivrer votre sang. Mais une clé reçue doit être utilisée chaque jour. La conclusion de ce livre vous aide à rassembler tout ce que vous avez appris, et à en faire une marche de chaque jour, jusqu'à ce que nous nous retrouvions dans le prochain tome.
