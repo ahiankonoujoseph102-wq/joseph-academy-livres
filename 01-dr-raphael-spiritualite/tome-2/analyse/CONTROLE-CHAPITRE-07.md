@@ -67,9 +67,7 @@ Boaz relu avec Ruth 4,10 ; Psaume 146,9 ; Deutéronome 34,9.
 ## Choix recommandés appliqués (à signaler à Joseph à la fin)
 
 1. « Acheter l'onction, acheter la richesse » → « recevoir » (Actes 8,20).
-2. Les âges de la vie : gardé le principe en une phrase, sans les
-   tranches (chiffres qui se chevauchent dans sa parole, développement
-   jamais terminé) et sans « déjà mort » (blessant pour les familles).
+2. Annulé le 19 décembre : les âges et « déjà mort » sont remis en entier.
 
 ## Ajouts de Claude (versets vérifiés, Louis Segond 1910)
 
