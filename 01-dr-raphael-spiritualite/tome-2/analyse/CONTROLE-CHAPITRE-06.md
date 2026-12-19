@@ -69,3 +69,10 @@ sang de Jésus » (Éphésiens 2,8).
 ## Nombre de mots
 
 4 312 (cible 4 270 à 4 330).
+
+## Remis le 19 décembre (consigne de Joseph : ne rien retirer)
+
+- La promesse de l'auteur : « nous verrons cela plus en profondeur quand
+  j'enseignerai les principes et les lois du monde spirituel ».
+- Pour rester dans la cible : retiré Proverbes 3,28 (ajout de Claude).
+  Nouveau total : 4 304 mots. Références : 0 écart.

@@ -64,7 +64,7 @@ Je vais donc prendre le temps de vous expliquer chaque forme, l'une après l'aut
 
 Je ne vais pas vous réexpliquer la dîme en détail. Je l'ai fait dans le premier tome, et je vous y renvoie. Retenez seulement sa définition : **la dîme, c'est le premier dixième de votre revenu, du bénéfice de l'activité que vous menez.** Vous prenez ce dixième, vous priez dessus, et vous le remettez à un homme de Dieu ou vous le déposez à l'église. La dîme est une part fixe, qui est due. Toutes les autres formes que je vais vous présenter viennent en plus. Aucune ne la remplace.
 
-À vous, hommes de Dieu, je dis : notez ces définitions, et allez les enseigner à vos fidèles. Ainsi, ils comprendront mieux ce qu'ils font.
+À vous, hommes de Dieu, je dis : notez ces définitions, et allez les enseigner à vos fidèles. Ainsi, ils comprendront mieux ce qu'ils font. Je sais que des hommes de Dieu le font déjà. Un homme de Dieu a témoigné qu'après avoir reçu cet enseignement, il a enseigné l'invocation du sang de Jésus à ses fidèles, et le résultat a été extraordinaire.
 
 ## L'offrande : un sceau après le service
 
@@ -80,7 +80,7 @@ Dans le premier tome, je vous ai dit que l'offrande est libre, que c'est ce que 
 
 ## Le don : un bien que l'on donne librement
 
-**Le don, c'est un bien, meuble ou immeuble, qu'une personne prend librement pour le donner à une autre personne ou à une entité.** Quand je parle d'entité, cela peut être une église, une œuvre, une entreprise. Ce qui fait le don, c'est que personne ne vous a rien fait. Vous n'êtes pas en train de remercier pour un service. Vous décidez vous-même de soutenir, de façon délibérée.
+**Le don, c'est un bien, meuble ou immeuble, qu'une personne prend librement pour le donner à une autre personne ou à une entité.** Quand je parle d'entité, cela peut être un esprit, une entreprise, une église, une œuvre. Ce qui fait le don, c'est que personne ne vous a rien fait. Vous n'êtes pas en train de remercier pour un service. Vous décidez vous-même de soutenir, de façon délibérée.
 
 Par exemple, je prends dix sacs de riz, et je m'en vais les donner à un orphelinat : **je fais un don.** Une nouvelle église vient d'être construite dans le quartier, et je décide d'acheter des instruments de musique pour les lui offrir : c'est un don. Ou bien vous dites à un homme de Dieu : « Je sais que vous vous déplacez beaucoup en voiture. Je vous envoie 50 000 francs pour acheter du carburant. » C'est un don. Vous pouvez aussi lui remettre un bon d'essence. Vous pouvez faire le don d'une voiture, d'un terrain, d'une maison. Vous lui dites : « Je vous fais le don de ceci, utilisez-le comme vous voulez. » Voilà le don.
 
@@ -106,7 +106,7 @@ L'apôtre Paul a reçu ce genre de geste de la part des croyants de Philippes. I
 
 L'appel de fonds, c'est quand on veut réaliser quelque chose, et que l'on demande qui peut aider. On annonce le projet. Chacun, selon sa capacité, dit : « Moi, je décide de faire ceci. » On note votre engagement, et vous donnez selon vos moyens, ou selon ce que vous avez promis.
 
-Quand Dieu a voulu que le tabernacle soit construit dans le désert, il a fait ainsi. Moïse a dit au peuple : « Prenez sur ce qui vous appartient une offrande pour l'Éternel. Tout homme dont le cœur est bien disposé apportera » (Exode 35, verset 5). Et le peuple a tellement donné que ceux qui travaillaient sont venus dire à Moïse : « Le peuple apporte beaucoup plus qu'il ne faut pour exécuter les ouvrages que l'Éternel a ordonné de faire » (Exode 36, verset 5). **Un appel de fonds auquel chacun répond selon son cœur peut dépasser le besoin.**
+Quand Dieu a voulu que le tabernacle soit construit dans le désert, il a fait ainsi. Moïse a dit au peuple : « Prenez sur ce qui vous appartient une offrande pour l'Éternel. Tout homme dont le cœur est bien disposé apportera » (Exode 35, verset 5). **Chacun donne selon son cœur.**
 
 Une chose seulement : quand vous avez promis, tenez parole. Votre engagement n'est pas une simple phrase dite devant l'assemblée. Il est entendu.
 
@@ -277,7 +277,7 @@ Job l'avait compris. Quand il parle de ses jours de prospérité, il dit : « Ca
 
 ## La balance spirituelle
 
-Je vais maintenant vous révéler quelque chose que beaucoup ignorent. Il arrive, dans le monde spirituel, des jugements. Quelqu'un peut vouloir vous faire du mal. Mais dès que quelqu'un veut vous faire du mal, avant que cela soit validé dans le monde spirituel, il y a ce que l'on appelle **la balance spirituelle**, l'équivalence.
+Je vais maintenant vous révéler quelque chose que beaucoup ignorent. Il arrive, dans le monde spirituel, des jugements. Quelqu'un peut vouloir vous faire du mal. Nous verrons cela plus en profondeur quand j'enseignerai les principes et les lois du monde spirituel. Mais retenez déjà ceci : dès que quelqu'un veut vous faire du mal, avant que cela soit validé dans le monde spirituel, il y a ce que l'on appelle **la balance spirituelle**, l'équivalence.
 
 Sur un côté de la balance, il y a le mal qui a été préparé contre vous. Sur l'autre côté, il y a le bien que vous avez fait, et les âmes des personnes à qui vous avez fait du bien, qui ont parlé en votre faveur. **Quand on voit que vous avez fait du bien, et que les âmes de ceux que vous avez aidés ont beaucoup parlé pour vous, le malheur ne peut pas vous atteindre.**
 
@@ -305,7 +305,7 @@ Maintenant, je dois vous dire une chose qui me peine. Regardez ceux qui ne conna
 
 Il dit : « Quand j'aurai beaucoup, je donnerai. Quand mes affaires iront mieux, je ferai du bien. » Et ses affaires ne vont jamais mieux, parce qu'il attend la moisson avant d'avoir semé. L'Ecclésiaste a décrit cet homme il y a bien longtemps : « Celui qui observe le vent ne sèmera point, et celui qui regarde les nuages ne moissonnera point » (Ecclésiaste 11, verset 4). Celui qui attend le moment parfait ne sème jamais. Et celui qui ne sème jamais ne moissonnera jamais.
 
-Faire du bien aux gens n'est pas une chose que l'on fait seulement à la fin du mois, ou à la fin de l'année, ou à une période donnée. **C'est une chose que vous devez avoir en vous, dans votre manière de vivre.** Le livre des Proverbes dit : « Ne dis pas à ton prochain : Va et reviens, demain je donnerai ! Quand tu as de quoi donner » (Proverbes 3, verset 28).
+Faire du bien aux gens n'est pas une chose que l'on fait seulement à la fin du mois, ou à la fin de l'année, ou à une période donnée. **C'est une chose que vous devez avoir en vous, dans votre manière de vivre.**
 
 Vous n'avez pas besoin d'être riche. Paul parle des Églises de Macédoine, qui étaient dans une grande épreuve : « leur joie débordante et leur pauvreté profonde ont produit avec abondance de riches libéralités de leur part. Ils ont, je l'atteste, donné volontairement selon leurs moyens, et même au-delà de leurs moyens » (2 Corinthiens 8, versets 2 et 3). **Une pauvreté profonde qui produit de riches libéralités.** Ces croyants n'ont pas attendu d'être riches. Ils ont donné dans leur pauvreté, et Paul les a donnés en exemple aux croyants de Corinthe. Je vous l'ai déjà dit : décidez-vous, organisez-vous, et faites du bien comme vous le pouvez.
 

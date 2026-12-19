@@ -76,3 +76,12 @@ pas raconté de nouveau. Malachie 3,8 non repris (déjà au tome 1).
 ## Nombre de mots
 
 4 329 (cible 4 270 à 4 330). Scène d'ouverture Caïn et Abel ajoutée à la vérification du 19 décembre.
+
+## Remis le 19 décembre (consigne de Joseph : ne rien retirer)
+
+- L'entité qui reçoit le don « peut être un esprit, une entreprise, une
+  église, une œuvre ».
+- Le témoignage de l'homme de Dieu qui a enseigné l'invocation du sang de
+  Jésus à ses fidèles, avec un résultat extraordinaire.
+- Pour rester dans la cible : retiré Exode 36,5 (ajout de Claude, pas de
+  l'auteur). Nouveau total : 4 323 mots. Références : 0 écart.

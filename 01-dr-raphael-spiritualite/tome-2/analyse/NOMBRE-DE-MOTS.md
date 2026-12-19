@@ -34,8 +34,8 @@ Pour atteindre la cible, on retire d'abord ce que Claude a ajouté
 | 2 | 4 295 |
 | 3 | 4 295 |
 | 4 | 4 278 |
-| 5 | 4 329 |
-| 6 | 4 312 |
+| 5 | 4 323 |
+| 6 | 4 304 |
 | 7 | 4 306 |
 | 8 | 4 322 |
 | 9 | 4 303 |

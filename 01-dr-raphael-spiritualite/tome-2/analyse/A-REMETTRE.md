@@ -29,11 +29,11 @@ du billet, perles). Chaque ligne est cochée quand le passage est remis.
   vocal 36, dites avec décence et sans nom
 
 ## Chapitre 5
-- [ ] L'entité qui reçoit le don « peut être un esprit »
-- [ ] Le témoignage de l'homme de Dieu qui a enseigné l'invocation du sang
+- [x] L'entité qui reçoit le don « peut être un esprit »
+- [x] Le témoignage de l'homme de Dieu qui a enseigné l'invocation du sang
 
 ## Chapitre 6
-- [ ] La promesse « on verra ça dans les principes et les lois
+- [x] La promesse « on verra ça dans les principes et les lois
   spirituelles »
 
 ## Chapitre 7
