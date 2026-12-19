@@ -42,8 +42,6 @@ Moi-même, j'ai reçu peu d'enseignement sur les pratiques. Celles que je connai
 
 Il existe des pratiques spirituelles que l'on ne peut pas confier à tout le monde. Entre des mains qui ne sont pas prêtes, certaines pourraient coûter la vie à celui qui les reçoit. Je sais de quoi je parle. Mais la connaissance, elle, protège toujours. Celui qui sait comment les choses se font sait aussi comment se défendre. Il reconnaît le piège, il discerne ce qui vient de Dieu et ce qui n'en vient pas. **Celui qui a la pratique sans la connaissance marche les yeux fermés. Celui qui a la connaissance trouve toujours son chemin.** Il y a des choses, dans la vie, que vous ne saurez jamais si personne ne vous les explique. Ce livre est là pour vous les expliquer.
 
-Dieu l'a dit par la bouche du prophète Osée, et c'est sur cette parole que le premier tome s'est ouvert : « Mon peuple est détruit, parce qu'il lui manque la connaissance » (Osée 4, verset 6). Cette parole est vraie pour l'argent plus que pour tout autre domaine. Combien de croyants prient pour la prospérité, et voient l'argent leur échapper sans cesse, simplement parce qu'ils ne savent pas ce qu'ils ont entre les mains !
-
 N'oubliez jamais non plus d'où vient la force. Ce que ce livre vous enseigne n'agit pas par la puissance de celui qui l'a écrit, ni par sa connaissance à lui, mais par l'Esprit de Dieu. L'Éternel l'a déclaré à Zorobabel : « Ce n'est ni par la puissance ni par la force, mais c'est par mon esprit, dit l'Éternel des armées » (Zacharie 4, verset 6). La connaissance ouvre la porte. C'est l'Esprit qui fait entrer.
 
 Posons donc la connaissance, en commençant par le commencement : quelle place l'argent occupe-t-il dans la vie de l'homme ?
@@ -108,13 +106,9 @@ Comprendre cela, c'est comprendre pourquoi l'argent se gagne au prix d'un combat
 
 Remarquez le mot que nous employons tous : on dit « gagner » de l'argent. On ne dit pas « ramasser » de l'argent, ni « recevoir » de l'argent. On dit « gagner », comme on gagne une bataille. Ce mot dit une vérité spirituelle. **Avant que l'argent ne vienne à vous, il y a un combat.** Vous entrez dans une bataille avec l'esprit de l'argent. Celui qui ne le sait pas se bat sans armes.
 
-Ce combat ne date pas d'aujourd'hui. Depuis la chute d'Adam, la terre ne donne plus ses biens sans résistance. Dieu l'a dit à l'homme en le chassant du jardin : « C'est à force de peine que tu en tireras ta nourriture tous les jours de ta vie, il te produira des épines et des ronces » ; « C'est à la sueur de ton visage que tu mangeras du pain » (Genèse 3, versets 17 à 19). Avant la chute, Adam recevait. Après la chute, il a dû arracher. **Les épines et les ronces ne poussent pas seulement dans les champs. Elles poussent aussi sur le chemin de l'argent.** C'est pourquoi celui qui veut gagner l'argent doit combattre avec les armes de l'Esprit, et pas seulement avec la sueur de son front.
-
 Et ce combat comporte deux étapes. La première, c'est de gagner l'argent. La seconde, c'est de le garder. Car même gagné, **l'argent que l'on n'utilise pas dignement finit par disparaître.**
 
 Vous connaissez certainement, dans votre famille ou dans votre quartier, des personnes âgées dont l'histoire est étonnante. Dans leur jeunesse, elles ont été très riches. Elles ont bâti des villas, possédé des maisons, des commerces, des voitures. Tout le monde les respectait. Et aujourd'hui, elles n'arrivent même plus à payer leur loyer. Les causes peuvent être diverses. Mais l'une d'elles est presque toujours ignorée : **ces personnes n'ont jamais su que l'argent est un esprit.** Elles ont gagné la première bataille et perdu la seconde. Elles ont reçu l'argent sans savoir le garder, et la richesse s'est fait des ailes.
-
-La Bible le dit encore : « La richesse mal acquise diminue, mais celui qui amasse peu à peu l'augmente » (Proverbes 13, verset 11). L'argent ne reste pas chez celui qui le traite n'importe comment. Il reste chez celui qui sait le conduire.
 
 L'argent est un esprit que vous ne devez pas adorer. Mais vous devez savoir comment on le maîtrise. Et la maîtrise commence par une chose très simple, que presque personne ne fait : le respect.
 
@@ -136,7 +130,7 @@ Regardez ce qui se passe dans les banques. Quand vous déposez de l'argent au gu
 
 Il y a plus. Les banques, comme les prisons, sont bâties avec des esprits. Il y a, dans les banques, des esprits de l'argent. C'est pourquoi celui qui prétend disparaître par des moyens occultes ne peut pas s'en servir pour aller prendre l'argent d'une banque, ni pour s'évader d'une prison. Sinon, les banques seraient vides depuis longtemps. Je vous expliquerai comment cela fonctionne quand j'enseignerai les lois et les principes du monde spirituel.
 
-Jésus lui-même a enseigné ce respect de ce que Dieu donne. Après avoir multiplié les pains pour la foule, il ne laisse pas les restes traîner sur l'herbe. Il dit à ses disciples : « Ramassez les morceaux qui restent, afin que rien ne se perde » (Jean 6, verset 12). Le Fils de Dieu, qui venait de nourrir des milliers de personnes avec cinq pains, prend soin des morceaux. **Celui qui ne respecte pas le peu ne recevra pas le beaucoup.** Jésus l'a dit clairement : « Si donc vous n'avez pas été fidèles dans les richesses injustes, qui vous confiera les véritables ? » (Luc 16, verset 11).
+Jésus lui-même a enseigné ce respect. Après avoir multiplié les pains, il dit à ses disciples : « Ramassez les morceaux qui restent, afin que rien ne se perde » (Jean 6, verset 12). **Celui qui ne respecte pas le peu ne recevra pas le beaucoup.** Jésus l'a dit clairement : « Si donc vous n'avez pas été fidèles dans les richesses injustes, qui vous confiera les véritables ? » (Luc 16, verset 11).
 
 > **L'argent reste chez celui qui le respecte. Il quitte celui qui le méprise.**
 

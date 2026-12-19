@@ -967,3 +967,9 @@ logique du sujet, et jamais selon l'ordre des liens ou des vocaux.
 Confirmé pour le chapitre 1 : exemple, la parole sur l'argent (vocal
 du milieu) est placée en fin de chapitre ; Hébreux 11,3 (début des
 vocaux) est placé dans la section « L'argent est un esprit ».
+
+### 19 décembre 2026 — Consigne de Joseph : nombre de mots
+
+Chaque chapitre du tome 2 a à peu près le même nombre de mots que ceux
+du tome 1, plus 50 à 100 mots. Tous les chapitres à peu près égaux.
+Cible : 4 270 à 4 330 mots. Détail : tome-2/analyse/NOMBRE-DE-MOTS.md.
