@@ -26,17 +26,17 @@ Je remercie enfin tous ceux qui suivent mes enseignements. Leurs questions, leur
 
 # Avant-propos
 
-Dans le premier tome, je vous ai fait découvrir le monde spirituel. Je vous ai montré comment il fonctionne, comment se présenter à un territoire, comment ouvrir la puissance des psaumes, et comment consacrer votre dîme. **Ce deuxième tome va plus loin. Il ne vous apprend plus seulement à comprendre le monde spirituel. Il vous apprend à le posséder.**
+Il y a des sujets dont on parle beaucoup dans nos églises, et que l'on enseigne très peu. L'argent en fait partie. On en parle pour les quêtes, pour les projets, pour les offrandes. Mais combien de croyants ont appris ce qu'est l'argent, d'où vient sa force, et pourquoi il reste chez les uns et fuit les autres ? Il en est de même pour le don, pour le cri que l'on adresse à Dieu dans l'épreuve, et pour ce que chacun porte dans son sang depuis sa naissance. **On vit avec ces réalités tous les jours, et on les ignore presque toutes.**
 
-Avant que vous n'entriez dans ces pages, je dois vous dire une chose. **Personne ne peut vous donner un pouvoir.** Moi-même, je n'ai aucun pouvoir qui viendrait de moi. Je n'ai qu'un pouvoir spirituel, et c'est Dieu qui le donne. Ce que je peux vous transmettre, c'est la connaissance. Et c'est elle qui fait la différence. Il y a des pratiques que l'on ne peut pas donner à tout le monde, parce qu'elles seraient dangereuses pour celui qui les reçoit sans y être préparé. Mais celui qui a la connaissance sait se défendre. **La connaissance vaut mieux que la pratique.**
+C'est pour combler ce vide que j'ai écrit ce livre.
 
-Vous trouverez dans ce livre des choses qui vous surprendront. Certaines sont écrites dans la Bible, et je vous donne chaque fois le verset. D'autres ne sont pas écrites dans la Bible, et je vous le dis franchement, chaque fois. Ce sont des codes de la vie, des connaissances spirituelles. Nos grands-parents avaient des connaissances. Aujourd'hui, nous avons tout diabolisé. Mais ce qui est spirituel n'est pas forcément démoniaque. **Je ne suis pas religieux. Je suis spirituel.** Et tout ce que je vous donne ici se fait au nom de Jésus-Christ, par le sang de Jésus-Christ, sous la conduite du Saint-Esprit.
+Ce que je vous y transmets, je ne l'ai pas tiré de mon imagination. Une grande partie m'a été enseignée par le Saint-Esprit, dans le secret, dans le jeûne et dans la prière. Lorsqu'une chose est écrite dans la Bible, je vous donne le passage, pour que vous puissiez la vérifier vous-même. Lorsqu'elle n'y est pas écrite, je vous le dis sans détour, et je vous montre le principe biblique sur lequel elle repose. Je ne veux pas que vous croyiez quoi que ce soit parce que c'est moi qui le dis.
 
-Je dois pourtant vous mettre en garde. **Sans prière, sans foi et sans vie de sanctification, ces connaissances peuvent ne rien vous donner.** Aller à l'église n'est pas le problème. Le problème, c'est votre relation personnelle avec Dieu. Pour celui qui est fort spirituellement, ces connaissances sont des raccourcis. Pour celui qui est moyen, elles sont un complément. Pour celui qui est faible, elles sont un point d'appui. Mais pour personne, elles ne remplacent Dieu.
+Certains seront surpris par quelques pratiques. Je le comprends. Beaucoup de chrétiens ont appris à se méfier de tout ce qui touche au monde spirituel, au point de rejeter ce qui ne vient pas des ténèbres. **Je ne suis pas religieux. Je suis spirituel.** Être spirituel ne veut pas dire être démoniaque. Cela veut dire connaître les lois du monde invisible, et les mettre au service du royaume de Dieu, au nom de Jésus-Christ.
 
-Je vous parle de l'argent, des dons, de l'invocation et du sang. Ce sont des domaines où beaucoup de croyants sont vaincus sans même savoir qu'il y a un combat. Ils gagnent l'argent, et il s'envole. Ils donnent, et rien ne revient. Ils prient dans la détresse, et le ciel semble fermé. Ils font tout ce que les autres font, et ce qui réussit chez les autres échoue chez eux. **Ce n'est pas toujours un manque de foi. C'est souvent un manque de connaissance.**
+Je vous demande une seule chose : ne lisez pas ce livre comme un recueil de recettes. Une clé n'ouvre rien entre les mains de celui qui reste loin de la porte. Ce livre vous donne des clés. **La porte, c'est Dieu qui l'ouvre**, à celui qui marche avec lui.
 
-L'argent que vous laissez à vos enfants finira un jour. La connaissance que vous leur transmettez demeurera. **Ce livre est un héritage.** Recevez-le, pratiquez-le, et transmettez-le.
+Je vous confie ces pages pour vous, et pour ceux qui viendront après vous. Lisez-les la Bible ouverte. Priez sur chaque enseignement. Et que le Seigneur vous donne de posséder ce qu'il vous a déjà donné.
 
 **Docteur Raphaël AGBEDISSE**
 
@@ -65,7 +65,7 @@ Dieu avait donné. Le pays était là. Ce qui manquait, ce n'était ni la promes
 
 Beaucoup d'enfants de Dieu ressemblent à ces sept tribus. Ils connaissent Dieu. Ils ont vu sa main dans leur vie. Ils ont peut-être lu le premier tome de ce livre, et ils savent maintenant comment fonctionne le monde spirituel. Mais leur argent continue de s'envoler. Leurs dons ne produisent rien. Leur cri, au jour de la détresse, semble ne pas monter. Et ce que leurs pères ont subi, ils le subissent encore.
 
-Le premier tome vous a donné la connaissance du monde spirituel. **Ce deuxième tome vous apprend à le posséder.** Connaître le monde spirituel, c'est apprendre à lire la carte. Le posséder, c'est entrer dans le territoire et en prendre ce que Dieu vous a destiné.
+Le premier tome vous a montré le pays. **Celui-ci vous conduit à en prendre possession, domaine après domaine.**
 
 Le prophète Abdias a vu ce jour où le peuple de Dieu ne se contenterait plus de regarder son héritage : « La maison de Jacob reprendra ses possessions. » C'est ce que je prie pour vous. Que vous repreniez ce qui vous a été volé. Que vous possédiez ce qui vous a été donné. **Et que plus jamais on ne puisse vous demander : jusques à quand ?**
 
@@ -73,7 +73,7 @@ Le prophète Abdias a vu ce jour où le peuple de Dieu ne se contenterait plus d
 
 Ce livre est construit en quatre parties. Chacune vous fait posséder un domaine de votre vie.
 
-**La première partie vous fait entrer dans la mystique de l'argent.** Vous découvrirez ce qu'est réellement l'argent et pourquoi il est un esprit, comment le dominer au lieu d'être dominé par lui, pourquoi le premier argent de la journée est consacré, comment vous protéger de l'argent envoûté, et comment bâtir un autel pour monter dans vos finances sans jamais redescendre.
+**La première partie vous fait entrer dans la mystique de l'argent.** Elle vous montre la nature cachée de l'argent, la manière de le gouverner au lieu de le subir, la consécration du premier argent de la journée, la protection contre l'argent envoûté, et l'autel qui empêche de redescendre une fois que l'on est monté.
 
 **La deuxième partie vous donne le code et le pouvoir des dons.** Vous apprendrez à distinguer l'offrande, le don, le remerciement, la reconnaissance et le vœu. Vous verrez ce que les dons produisent dans le monde spirituel, pourquoi la Bible désigne sans cesse la veuve, l'orphelin et l'étranger, et quels dons particuliers protègent la santé, ouvrent une issue dans l'urgence et attirent une bénédiction que l'on voit.
 
@@ -87,13 +87,13 @@ Remarquez l'ordre. On commence par l'argent, parce que c'est là que beaucoup so
 
 Avant de commencer, je dois être clair sur quatre points.
 
-**Ce livre n'est pas un livre de magie.** Aucune pratique ne fonctionne par elle-même. L'argent consacré n'agit pas seul. Le don n'agit pas seul. La posture n'agit pas seule. Je vous le dirai plusieurs fois : **ce n'est pas le billet qui fait entrer l'argent, c'est Dieu.** Les magiciens d'Égypte aussi obtenaient des résultats. Le résultat ne prouve pas que la chose est bonne. Ce qui fait la différence, c'est la source.
+**Ce livre n'est pas un livre de magie.** Aucune pratique ne fonctionne par elle-même. L'argent consacré n'agit pas seul. Le don n'agit pas seul. La posture n'agit pas seule. Je vous le dirai plusieurs fois : **ce n'est pas le billet qui fait entrer l'argent, c'est Dieu.** Les magiciens d'Égypte, eux aussi, voyaient des choses se produire. Qu'une chose marche ne prouve donc rien. Ce qui compte, c'est d'où elle vient.
 
 **Ce livre ne remplace pas le sang de Jésus.** On est sauvé par la grâce, et non par ses dons. Le bien que vous faites vous accompagne dans vos combats, mais c'est le sang de Jésus-Christ qui rachète et qui délivre.
 
 **Ce livre ne vous apprendra pas à demander la mort de quelqu'un.** Vous y apprendrez à vous protéger, à dresser des barrières, à vous défendre dans le combat spirituel. Mais vous n'y trouverez aucune prière pour la mort d'un ennemi. **La vengeance appartient à Dieu.**
 
-**Ce livre ne remplace pas les soins.** Plusieurs pratiques touchent à la santé. Ce sont des actes de foi. Si vous êtes malade, priez, et faites-vous soigner. Dieu guérit par la prière, et il guérit aussi par la main de ceux qui soignent.
+**Ce livre ne remplace pas les soins.** Plusieurs pratiques touchent à la santé. Ce sont des actes de foi. Si vous êtes malade, priez, et faites-vous soigner. La prière et le médecin ne sont pas des ennemis.
 
 ## Un livre à posséder
 
@@ -140,7 +140,7 @@ Certaines règles reviennent tout au long du livre. Gardez-les toujours à l'esp
 - **Tout se fait au nom de Jésus-Christ**, dans une vie de prière, de foi et de sanctification.
 - **Ce n'est ni le billet, ni le geste, ni la posture qui agit. C'est Dieu.**
 - **On donne à celui qui est dans le besoin et qui demande**, et chaque personne porte sa vertu.
-- **On reçoit une grâce, on ne l'achète jamais.**
+- **Une grâce se reçoit ; elle ne s'achète pas.**
 - **L'invocation est pour le jour de la détresse.** On ne la fait pas par habitude.
 - **On ne demande jamais à Dieu la mort de quelqu'un.** On se protège, et on lui confie sa cause.
 - **Les pratiques pour la santé ne remplacent pas les soins.** Priez, et faites-vous soigner.

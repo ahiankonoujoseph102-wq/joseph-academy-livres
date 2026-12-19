@@ -1045,3 +1045,16 @@ Il faut mettre absolument tout ce qu'il a dit. C'est lui l'auteur. » Et :
   335 références bibliques vérifiées, aucun écart.
 - Questions pour l'auteur, choix recommandés déjà appliqués :
   tome-2/analyse/QUESTIONS-FINALES.md (25 points).
+
+## 19 décembre 2026 — tome 2 : répétitions entre l'ouverture et les chapitres
+
+- Joseph : l'avant-propos et l'ouverture de la partie 1 commencent par
+  les mêmes expressions. **Avis : juste, gardé.** Ce n'est pas
+  professionnel : les pages d'ouverture ne doivent pas répéter le corps.
+- Avant-propos réécrit : pourquoi ce livre, d'où vient l'enseignement,
+  « je ne suis pas religieux, je suis spirituel », la mise en garde.
+- Phrases reprises mot pour mot des chapitres retirées ou reformulées
+  dans l'introduction et la conclusion (« lire la carte », « personne ne
+  peut vous donner un pouvoir », « sans prière, sans foi… », etc.).
+  Contrôle automatique : plus aucune phrase identique. Chapitres non
+  modifiés.

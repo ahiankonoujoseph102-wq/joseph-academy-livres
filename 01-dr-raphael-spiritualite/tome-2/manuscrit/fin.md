@@ -41,7 +41,7 @@ Enfin, vous avez **délivré votre sang.** Vous savez ce que votre sang a reçu 
 
 Il y a un danger qui guette celui qui vient de recevoir beaucoup de pratiques : croire que la pratique suffit. Il consacre son premier argent, il fait ses dons, il prend la posture, et il pense avoir tout. Il cesse de prier comme avant. Il cesse de chercher la face de Dieu.
 
-Souvenez-vous de ce que je vous ai dit dès le début : **sans prière, sans foi et sans vie de sanctification, ces connaissances peuvent ne rien vous donner.** Pour le fort, elles sont des raccourcis. Pour le moyen, un complément. Pour le faible, un point d'appui. Mais elles ne remplacent jamais la relation avec Dieu.
+Une pratique sans vie avec Dieu ressemble à une lampe sans huile. Elle a la forme, mais elle n'éclaire pas. **Ce qui donne sa force à tout ce que vous avez appris, c'est votre marche quotidienne avec le Seigneur** : la prière, la foi, la sainteté.
 
 Élisée n'a pas donné à la veuve une huile magique. Il lui a donné une parole, et elle a obéi. **La puissance n'était pas dans l'huile. Elle était dans le Dieu d'Élisée.** Ce n'est pas le billet qui fait entrer l'argent. Ce n'est pas le geste qui fait descendre la réponse. Ce n'est pas vous qui changez votre sang. **C'est Dieu.** Et tout se fait au nom de Jésus-Christ.
 
@@ -55,7 +55,7 @@ Ne cherchez pas à tout faire en une fois. Ce livre n'est pas une course. C'est 
 
 **Gardez l'invocation pour le jour de la détresse.** Ne la transformez pas en habitude. Mais le jour où l'affaire menace votre vie, votre famille ou votre ministère, souvenez-vous de la posture et de la formule.
 
-**Gardez ce que Dieu a fait dans votre sang.** Refaites la prière quand vous en sentez le besoin. Continuez les bonnes actions : la prière ouvre le chemin, les bonnes actions le gardent ouvert.
+**Gardez ce que Dieu a fait dans votre sang.** Refaites la prière quand vous en sentez le besoin. Et ne cessez pas de faire le bien : c'est lui qui garde la porte ouverte après la prière.
 
 **Restez attaché à une communauté.** Ne marchez pas seul. Attachez-vous à un homme de Dieu qui a la grâce, qui vous enseigne et qui prie pour vous. Et laissez-vous corriger quand c'est nécessaire.
 
@@ -63,7 +63,7 @@ Ne cherchez pas à tout faire en une fois. Ce livre n'est pas une course. C'est 
 
 ## Transmettez ce que vous avez reçu
 
-L'argent que vous laisserez à vos enfants finira un jour. La connaissance que vous leur transmettrez demeurera. Vous avez délivré votre sang. Vous avez déclaré que ce que vos pères ont subi s'arrête avec vous. **Faites maintenant en sorte que vos enfants héritent d'autre chose que de vos combats.**
+Vous n'avez pas reçu tout cela pour vous seul. Vous avez délivré votre sang. Vous avez déclaré que ce que vos pères ont subi s'arrête avec vous. **Faites maintenant en sorte que vos enfants héritent d'autre chose que de vos combats.**
 
 Enseignez-leur à respecter l'argent sans l'adorer. Apprenez-leur à donner. Montrez-leur comment on invoque Dieu. Et priez sur leur sang comme vous avez prié sur le vôtre. La Bible le dit : « L'homme de bien a pour héritiers les enfants de ses enfants » (Proverbes 13, verset 22). **Que votre descendance hérite de votre bénédiction, et non de vos chaînes.**
 
@@ -168,7 +168,7 @@ Ces tableaux rassemblent ce qui est enseigné dans le livre. Ils servent à retr
 | 7 | Appeler avec foi ce que vous voulez voir dans votre sang |
 | 8 | Recevoir, les deux mains levées |
 
-**Rappel :** **ce n'est pas vous qui changez votre sang. C'est Dieu.** La prière ouvre le chemin ; les bonnes actions le gardent ouvert.
+**Rappel :** **c'est Dieu qui change le sang.** Faites la prière, puis continuez à faire le bien.
 
 ---
 
