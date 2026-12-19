@@ -40,6 +40,7 @@ Pour atteindre la cible, on retire d'abord ce que Claude a ajouté
 | 8 | 4 322 |
 | 9 | 4 303 |
 | 10 | 4 312 |
+| 11 | 4 274 |
 
 Chapitre 1 : retirés (ajouts de Claude, pas du Docteur) le paragraphe
 sur Genèse 3,17-19, le paragraphe sur Proverbes 13,11, le paragraphe

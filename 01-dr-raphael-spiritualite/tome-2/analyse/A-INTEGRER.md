@@ -9,7 +9,7 @@ cochée quand l'élément est écrit.
   Bible demande de faire du bien aux veuves et aux orphelins, et ce qui se
   passe spirituellement quand quelqu'un perd son conjoint ou ses
   parents » → chapitre 7.
-- [ ] Ch. 4 : « Cela rejoint ce que je vous enseignerai sur le sang : par
+- [x] Ch. 4 : « Cela rejoint ce que je vous enseignerai sur le sang : par
   les bonnes actions, on peut orienter son sang vers la richesse » →
   chapitre 11.
 - [x] Ch. 5, transition : les malheurs programmés auxquels on échappe ;
@@ -19,14 +19,14 @@ cochée quand l'élément est écrit.
   principes du monde spirituel » : promesse d'un enseignement futur
   (décision déjà prise, non traité dans le tome 2).
 
-- [ ] Ch. 6 : « Dans la dernière partie de ce livre, je vous parlerai du
+- [x] Ch. 6 : « Dans la dernière partie de ce livre, je vous parlerai du
   sang… la pauvreté et la richesse peuvent se transmettre par le sang » →
   chapitre 11.
 - [x] Ch. 6 : « Dans le chapitre suivant, je vous expliquerai pourquoi
   certaines personnes sont particulièrement porteuses de grâce » →
   chapitre 7.
 
-- [ ] Ch. 7 : « Je vous expliquerai dans la dernière partie de ce livre
+- [x] Ch. 7 : « Je vous expliquerai dans la dernière partie de ce livre
   comment le sang s'oriente » → chapitre 11.
 - [x] Ch. 7 : annonce des dons précis (femme portant un bébé de moins de
   trois mois, accouchée, femme enceinte, parents ; cécité, paralysie,
@@ -34,7 +34,7 @@ cochée quand l'élément est écrit.
 
 ## Points des sources pas encore placés
 
-- [ ] Fiche 03 (vocal 19), à reformuler sans anecdote : quand Dieu vous
+- [x] Fiche 03 (vocal 19), à reformuler sans anecdote : quand Dieu vous
   connecte à un homme de Dieu différent, attachez-vous à lui, soyez
   obéissant, profitez-en → chapitre 11 ou 12.
 - [x] Fiche 05 (vocaux 37-38), programme annoncé par l'auteur pour les
