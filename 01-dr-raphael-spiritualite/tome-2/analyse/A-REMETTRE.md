@@ -69,7 +69,7 @@ du billet, perles). Chaque ligne est cochée quand le passage est remis.
   chien aboiera, car tu deviens un esprit »
 - [x] L'homme qui monte sur l'arbre (l'auteur dit Bartimée ; la Bible dit
   Zachée, Luc 19)
-- [ ] Invocation et incantation : la différence (→ chapitre 10)
+- [x] Invocation et incantation : la différence (→ chapitre 10)
 
 ## Restent hors du livre
 - Les quatre retraits acceptés par l'auteur.

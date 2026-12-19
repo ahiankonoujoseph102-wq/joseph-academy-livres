@@ -225,3 +225,231 @@ Je déclare que je ne me présente pas devant Dieu n'importe comment. Je prie sa
 ## Vers le chapitre 10
 
 Vous savez maintenant comment vous tenir devant Dieu pour l'invoquer. Mais une posture sans parole reste muette. Que faut-il dire, une fois couché devant l'Éternel ? Quelles paroles le prophète Élie a-t-il prononcées, étendu sur l'enfant mort ? Quel cri un aveugle a-t-il poussé au bord du chemin pour que Jésus s'arrête ? Dans le chapitre suivant, je vais vous donner les deux formules pour invoquer Dieu, et vous montrer, dans la Bible, celui qui répond.
+
+
+# Chapitre 10 — La formule : les paroles qui font descendre la réponse
+
+> « L'Éternel est près de tous ceux qui l'invoquent, de tous ceux qui l'invoquent avec sincérité. »
+> **Psaume 145, verset 18**
+
+## L'enfant de la veuve
+
+Le prophète Élie loge chez une veuve. Il habite la chambre haute de sa maison. Depuis qu'il est arrivé, la farine n'a pas manqué dans le pot, ni l'huile dans la cruche. Dieu a nourri cette femme et son fils à cause de l'homme de Dieu qu'elle a reçu chez elle.
+
+Et puis, un jour, le malheur entre dans la maison. La Bible le raconte ainsi : « Après ces choses, le fils de la femme, maîtresse de la maison, devint malade, et sa maladie fut si violente qu'il ne resta plus en lui de respiration » (1 Rois 17, verset 17). L'enfant est mort. Le seul fils d'une veuve. Celui qui devait être son soutien, son avenir, son nom.
+
+La mère se tourne vers Élie, et sa douleur devient une accusation : « Qu'y a-t-il entre moi et toi, homme de Dieu ? Es-tu venu chez moi pour rappeler le souvenir de mon iniquité, et pour faire mourir mon fils ? » (1 Rois 17, verset 18). Elle ne prie pas. Elle se lamente. Elle accuse. **La situation est compliquée, et elle demande une réponse immédiate.**
+
+Élie ne discute pas. Il ne lui fait pas un enseignement. Il dit seulement : « Donne-moi ton fils. » Il prend l'enfant des bras de sa mère, il le monte dans la chambre haute où il demeure, et il le couche sur son lit (1 Rois 17, verset 19).
+
+Puis la porte se ferme, et la Bible nous fait entrer avec lui. « Puis il invoqua l'Éternel, et dit : Éternel, mon Dieu, est-ce que tu affligerais, au point de faire mourir son fils, même cette veuve chez qui j'ai été reçu comme un hôte ? » (1 Rois 17, verset 20). Ensuite, « il s'étendit trois fois sur l'enfant, invoqua l'Éternel, et dit : Éternel, mon Dieu, je t'en prie, que l'âme de cet enfant revienne au-dedans de lui ! » (1 Rois 17, verset 21).
+
+Et voici la réponse : « L'Éternel écouta la voix d'Élie, et l'âme de l'enfant revint au-dedans de lui, et il fut rendu à la vie » (1 Rois 17, verset 22). Élie descend, rend l'enfant vivant à sa mère, et lui dit : « Vois, ton fils est vivant. »
+
+> **Couché sur l'enfant, Élie a dit deux mots avant sa requête. Et l'Éternel a écouté sa voix.**
+
+Au chapitre précédent, je vous ai montré la posture d'Élie : il s'est étendu de tout son long sur l'enfant. Dans ce chapitre, je vais vous donner ce qu'il a dit. Car **l'invocation fait appel à deux choses : la posture et la formule.** Vous connaissez la posture. Voici maintenant les formules.
+
+## La première formule : « Éternel, mon Dieu »
+
+Lisez lentement ce que la Bible rapporte. « Il invoqua l'Éternel, et dit : Éternel, mon Dieu… » Avant de dire ce qu'il veut, Élie prononce d'abord ces mots : **« Éternel, mon Dieu. »** Et remarquez : la Bible a mis une virgule après ces mots. La formule vient d'abord. La requête vient ensuite.
+
+Il le fait deux fois. Au verset 20, quand il présente à Dieu la situation de la veuve : « Éternel, mon Dieu, est-ce que tu affligerais… » Et au verset 21, couché sur l'enfant, quand il présente sa demande : « Éternel, mon Dieu, je t'en prie, que l'âme de cet enfant revienne au-dedans de lui ! » **Voilà la première formule pour invoquer Dieu : « Éternel, mon Dieu. »**
+
+Certaines traductions de la Bible disent « Seigneur, mon Dieu », et parlent du « souffle » de l'enfant au lieu de son « âme ». La traduction que nous suivons dans ce livre dit « Éternel, mon Dieu ». C'est le même Dieu, et c'est le même nom. Gardez la formule telle que la Bible vous la donne.
+
+Je reprends, pour que ce soit clair. **D'abord, il faut connaître la posture** : se coucher par terre, comme je vous l'ai enseigné au chapitre précédent. Ensuite, une fois couché, **la formule** : « Éternel, mon Dieu. » Puis vient ce que vous demandez.
+
+Vous voyez que ce que je vous dis là, ce n'est pas moi qui l'invente. C'est biblique. C'est ce que le prophète Élie a fait le jour où l'enfant était mort.
+
+## Debout, c'est une prière ; couché, c'est une invocation
+
+Écoutez-moi très bien. Ce que je vais vous dire peut vous paraître bizarre.
+
+Vous pouvez dire « Éternel, mon Dieu » debout. Vous pouvez le dire en marchant, en vous levant, en vous mettant à genoux. Cela peut marcher, je ne dis pas le contraire. Dieu entend toujours ses enfants. **Mais quand vous dites « Éternel, mon Dieu » debout, c'est une prière.** Ce n'est pas encore une invocation.
+
+Vous pouvez dire, dans la prière : « Mon Dieu, mon Roi », « Dieu de mon père », « Dieu de mon alliance », « Dieu d'Abraham, d'Isaac et de Jacob ». Ce sont de belles paroles, et elles sont bibliques. Dieu lui-même a dit à Moïse : « L'Éternel, le Dieu de vos pères, le Dieu d'Abraham, le Dieu d'Isaac et le Dieu de Jacob, m'envoie vers vous. Voilà mon nom pour l'éternité » (Exode 3, verset 15). **Tout cela, c'est la prière.**
+
+Mais pour que vos paroles portent la vertu de l'invocation, pour que cela marche à cent pour cent, il faut que vous vous allongiez par terre, que vous frappiez la terre, et qu'alors vous fassiez appel à la formule. Quand vous êtes couché, et que vous dites « Éternel, mon Dieu », **tout ce que vous direz ensuite est une invocation.** Vous vous êtes allongé par terre, vous avez prononcé la formule pour invoquer Dieu : alors tout ce que vous dites ensuite prend feu au même moment.
+
+> **Quand vous dites « Éternel, mon Dieu », couché, tout ce que vous direz ensuite prend feu.**
+
+Pourquoi quelqu'un d'autre peut-il dire les mêmes mots sans obtenir le même effet que vous ? Parce que vous, vous avez compris qu'avant même de parler d'invocation, deux choses entrent en jeu : la posture et la formule. Celui qui utilise la posture sans la formule n'a pas le résultat de l'invocation. Celui qui utilise la formule sans la posture n'a pas non plus le résultat. **Mais celui qui utilise la posture et la formule, c'est lui qui a le résultat.**
+
+Voilà la première façon, et la première formule, pour invoquer Dieu. Je viens de vous le montrer dans la Bible.
+
+## Invocation et incantation
+
+Il y a deux mots que les gens confondent, et je veux que vous sachiez les séparer. Je ne vous donne pas cette distinction par hasard. **L'invocation et l'incantation.**
+
+**L'invocation, c'est faire appel à un esprit.** C'est appeler l'esprit, le faire venir.
+
+**L'incantation, c'est la formule utilisée pour mettre l'esprit invoqué en action.**
+
+Je reprends. L'invocation appelle l'esprit. La formule met en action l'esprit que l'on a appelé. C'est pour cela que vous pouvez voir certaines personnes prononcer des formules. Après avoir invoqué les esprits, elles font des formules incantatoires, pour que l'esprit se mette au travail, par exemple pour qu'une personne soit envoûtée. **L'incantation, c'est la formule utilisée pour mettre l'esprit invoqué en action.**
+
+Vous comprenez maintenant pourquoi je vous dis que l'invocation de Dieu demande une formule. Ceux qui servent les esprits de ce monde le savent : appeler ne suffit pas, il faut aussi la parole qui met en action. Le monde des ténèbres n'a rien inventé. Il imite ce qui existe dans la lumière.
+
+Mais comprenez bien la différence. Eux appellent des esprits pour les faire travailler. Vous, vous n'appelez pas un esprit pour le faire travailler à votre service. **Vous appelez l'Éternel, le Dieu vivant, et c'est lui qui décide de répondre.** Les formules incantatoires des féticheurs et des sorciers lient des esprits par des paroles. La formule que je vous donne, c'est le nom même de Dieu, tel que les hommes de la Bible l'ont prononcé. Le prophète l'a dit : « Quiconque invoquera le nom de l'Éternel sera sauvé » (Joël 2, verset 32), et l'apôtre Pierre l'a repris le jour de la Pentecôte : « Alors quiconque invoquera le nom du Seigneur sera sauvé » (Actes 2, verset 21). C'est pourquoi, quand je parle de Dieu, je dis **la formule** pour l'invoquer, et je laisse le mot « incantation » à ceux qui servent les esprits.
+
+## Une clé que beaucoup ont lue sans la voir
+
+Ce passage de 1 Rois 17, vous l'avez peut-être lu plusieurs fois. Ce n'est pas la première fois que vous lisez l'histoire d'Élie et de la veuve. Mais avez-vous compris que c'est ainsi que cela se fait ? Avez-vous compris que c'est une clé spirituelle que vous pouvez utiliser ?
+
+Répondez-vous franchement. Soit vous direz : « J'ai lu ce passage, et je savais que c'est ainsi que cela se fait. » Soit vous direz : « Je l'ai lu, mais je n'avais pas découvert le secret, la clé. »
+
+Beaucoup ne vous diront pas cela à l'église. Mais le jour où les choses vont mal dans leur propre ministère, c'est ce qu'ils font eux-mêmes. Car il y a des choses qui ne se règlent que de cette manière.
+
+La Bible ne cache rien à celui qui la lit avec lumière. Mais tout ce qui est écrit ne se voit pas à la première lecture. **Si vous n'avez pas la lumière, vous ne comprendrez jamais l'Écriture.** C'est pourquoi le psalmiste priait : « Ouvre mes yeux, pour que je contemple les merveilles de ta loi ! » (Psaume 119, verset 18).
+
+## Quand faut-il invoquer Dieu ?
+
+Je vous l'ai dit au chapitre précédent, et je vous le redis ici avec la pratique d'Élie sous les yeux : **l'invocation se fait uniquement lorsque vous voulez voir un résultat tangible, lorsque vous avez besoin d'une intervention surnaturelle.** La Bible dit : « Invoque-moi au jour de la détresse » (Psaume 50, verset 15). C'est la parole. Et la pratique, vous la voyez dans 1 Rois 17.
+
+Regardez la situation d'Élie. La femme l'accuse d'avoir fait mourir son enfant. Elle se lamente. Il faut que l'intervention surnaturelle se fasse. Il faut un résultat immédiat. Ce n'est pas le moment d'une longue prière qui attend la réponse pendant des mois. **Elle avait besoin d'une intervention surnaturelle, tout de suite, rapidement, parce que la situation était compliquée.**
+
+L'invocation se fait donc toujours lorsque vous êtes dans une situation où vous voulez un changement radical. Voici quelques-unes de ces situations :
+- **quelqu'un se lève contre vous.** Vous pouvez faire l'invocation de Dieu. Vous pouvez commander la terre ;
+- **vous êtes entré en conflit avec quelqu'un**, et l'affaire devient dangereuse ;
+- **vous êtes dans une situation très délicate**, où il faut agir rapidement, sinon tout est gâté ;
+- **une affaire de prison**, pour vous ou pour quelqu'un qui vous est cher ;
+- **une affaire qui engage votre vie, ou votre ministère**, une situation où, si Dieu n'intervient pas, ce que vous avez bâti sera perdu.
+
+## Ce que la veuve a reconnu
+
+Relisez bien la fin de l'histoire. Quand Élie a pris la posture, qu'il a prononcé la formule, et que l'enfant est revenu à la vie, la femme a dit quelque chose qu'elle n'avait jamais dit avant.
+
+Pourtant, cette femme avait déjà vu un miracle. Depuis des mois, la farine ne manquait pas dans son pot, ni l'huile dans sa cruche. Mais ce jour-là, elle dit : « Je reconnais maintenant que tu es un homme de Dieu, et que la parole de l'Éternel dans ta bouche est vérité » (1 Rois 17, verset 24).
+
+**Maintenant.** Quand l'intervention a été surnaturelle, la femme a reconnu que l'homme de Dieu était vraiment appelé. Celle qui l'accusait le matin le reconnaît le soir. Quand Dieu répond à l'invocation, ce n'est pas seulement votre problème qui est réglé. **C'est votre appel qui est confirmé devant ceux qui doutaient de vous.**
+
+Élie lui-même le savait. Plus tard, sur le mont Carmel, devant tout le peuple, il dira : « Réponds-moi, Éternel, réponds-moi, afin que ce peuple reconnaisse que c'est toi, Éternel, qui es Dieu » (1 Rois 18, verset 37). La réponse de Dieu à l'invocation fait connaître Dieu.
+
+Et ne pensez pas qu'Élie était d'une autre nature que vous. L'apôtre Jacques l'écrit : « Élie était un homme de la même nature que nous » (Jacques 5, verset 17). Ce qu'il a fait, vous pouvez le faire, avec le même Dieu.
+
+Son disciple Élisée l'avait bien appris. Des années plus tard, chez une femme de Sunem dont le fils était mort, il entra, ferma la porte et pria l'Éternel. Puis « il monta, et se coucha sur l'enfant ; il mit sa bouche sur sa bouche, ses yeux sur ses yeux, ses mains sur ses mains, et il s'étendit sur lui. Et la chair de l'enfant se réchauffa » (2 Rois 4, verset 34). Il s'étendit une seconde fois, « et l'enfant éternua sept fois, et il ouvrit les yeux » (2 Rois 4, verset 35). **Ce que le maître avait fait, le disciple l'a refait, et Dieu a répondu de la même manière.**
+
+## La deuxième formule : le cri de l'aveugle
+
+Voici maintenant la deuxième formule pour invoquer Dieu. Je vais vous la montrer, elle aussi, dans la Bible, dans l'Évangile selon Luc, au chapitre 18.
+
+Jésus approche de Jéricho. « Un aveugle était assis au bord du chemin, et mendiait. Entendant la foule passer, il demanda ce que c'était. On lui dit : C'est Jésus de Nazareth qui passe » (Luc 18, versets 35 à 37). Et voici ce qu'il fait : « Et il cria : Jésus, Fils de David, aie pitié de moi ! » (Luc 18, verset 38).
+
+Quand vous lisez cela dans votre Bible, vous remarquerez que ces paroles sont placées entre guillemets. Et nous savons tous que ce qu'on met entre guillemets a une particularité. **La deuxième formule pour invoquer Dieu, c'est : « Jésus, Fils de David. »**
+
+Ceux qui marchaient devant le reprenaient pour le faire taire. Mais lui, « il criait beaucoup plus fort : Fils de David, aie pitié de moi ! » (Luc 18, verset 39).
+
+Faites très attention à l'Écriture. Regardez ce que la foule lui a dit : « C'est Jésus de Nazareth qui passe. » Jésus de Nazareth : c'est son nom d'homme, le nom de son village. Un aveugle qui n'a jamais vu cet homme, qui ne le voit pas passer, aurait pu crier simplement : « Jésus, sauve-moi ! » ou « Jésus de Nazareth, aie pitié de moi ! » Il aurait répété ce que la foule venait de lui dire. **Mais par la révélation, il a dit autre chose. Il a dit : « Fils de David. »** Et quand on a voulu le faire taire, il n'a pas répété « Jésus ». Il a crié encore plus fort : « Fils de David ! »
+
+L'Évangile selon Marc raconte la même scène à Jéricho, et il nous donne le nom de cet aveugle : « le fils de Timée, Bartimée, mendiant aveugle, était assis au bord du chemin » (Marc 10, verset 46). Et Marc rapporte le même cri : « Fils de David, Jésus aie pitié de moi ! » (Marc 10, verset 47). On le reprenait pour le faire taire, « mais il criait beaucoup plus fort ; Fils de David, aie pitié de moi ! » (Marc 10, verset 48). **Les deux Évangiles insistent sur le même mot. Ce n'est pas un hasard.**
+
+Pourquoi ce nom ? Parce que « Fils de David » n'est pas un nom ordinaire. Dieu avait promis au roi David : « J'élèverai ta postérité après toi… et j'affermirai pour toujours le trône de son royaume » (2 Samuel 7, versets 12 et 13). Tout Israël attendait ce fils de David, le Messie promis. Quand Jésus a demandé aux pharisiens : « Que pensez-vous du Christ ? De qui est-il fils ? », ils lui ont répondu : « De David » (Matthieu 22, verset 42). Et l'Évangile de Matthieu s'ouvre sur ces mots : « Généalogie de Jésus-Christ, fils de David » (Matthieu 1, verset 1).
+
+**La foule voyait un homme de Nazareth. L'aveugle, lui, a appelé le Messie.** Il n'a pas appelé Jésus comme un simple homme qui passe. Il l'a appelé par son nom de Messie, ce que j'appelle son nom mystique. Il a appelé le surnaturel de Jésus. Et quand le surnaturel de Jésus est appelé, il doit intervenir.
+
+D'autres l'ont appelé de la même manière. Une femme cananéenne, dont la fille était tourmentée, a crié : « Aie pitié de moi, Seigneur, Fils de David ! » (Matthieu 15, verset 22). Deux aveugles l'ont suivi en criant : « Aie pitié de nous, Fils de David ! » (Matthieu 9, verset 27). **Chaque fois, le cri « Fils de David » a arrêté Jésus.**
+
+## Jésus s'arrête
+
+Regardez ce qui s'est passé ensuite. « Jésus, s'étant arrêté, ordonna qu'on le lui amène ; et, quand il se fut approché, il lui demanda : Que veux-tu que je te fasse ? » (Luc 18, versets 40 et 41).
+
+Jésus était en chemin. Une foule l'entourait. Il ne s'est pas arrêté pour tous ceux qui criaient dans la foule. Il s'est arrêté pour celui qui l'a appelé « Fils de David ». **C'est le fait de l'avoir invoqué ainsi qui l'a arrêté.** La formule a touché Jésus.
+
+Quand Élie a invoqué Dieu par la formule, Dieu a répondu. Quand l'aveugle a invoqué Jésus par la formule, Jésus a répondu. La réponse est venue aussitôt. Jésus lui a demandé : « Que veux-tu que je te fasse ? » Il a répondu : « Seigneur, que je recouvre la vue. » « Et Jésus lui dit : Recouvre la vue ; ta foi t'a sauvé. À l'instant il recouvra la vue, et suivit Jésus, en glorifiant Dieu. Tout le peuple, voyant cela, loua Dieu » (Luc 18, versets 42 et 43).
+
+Remarquez encore une chose : l'aveugle, lui aussi, était dans une situation où il fallait qu'il recouvre la vue. **C'était une situation où il avait besoin qu'un miracle se produise.** Ce n'était pas une prière de tous les jours. C'était son jour de détresse, le jour où Jésus passait près de lui et où il ne repasserait peut-être jamais.
+
+Vous lisez ce passage depuis longtemps, mais vous ne saviez peut-être pas que c'est une clé pour invoquer Dieu.
+
+## Comment utiliser la deuxième formule
+
+Quand vous êtes dans une situation où il vous faut une intervention, vous vous allongez dans la posture que je vous ai enseignée. Vous restez dans la paix. Et vous dites :
+
+> **« Jésus, Fils de David, interviens dans mon affaire. Interviens maintenant. »**
+
+Ensuite, vous présentez à Dieu ce que vous voulez voir changer : telle chose, telle chose, telle chose. Une par une, comme l'aveugle a dit clairement : « Que je recouvre la vue. » **Et cela va changer.**
+
+Prenons un exemple. Une mère apprend le soir que son fils a été arrêté et qu'il sera présenté au juge le lendemain matin, pour une affaire qu'il n'a pas commise. Elle ne va pas faire une longue prière en attendant que le temps passe. Cette nuit-là, elle entre dans sa chambre, elle se tourne vers l'est, elle se couche, le ventre et le front contre la terre, et elle frappe la terre. Puis elle dit : « Jésus, Fils de David, interviens dans l'affaire de mon fils, maintenant. Que la vérité soit connue. Que le juge voie son innocence. Que mon fils rentre à la maison. » **C'est cela, l'invocation : une situation de détresse, la posture, la formule, une requête claire.**
+
+Je ne vous trompe pas sur ce que je vous dis. Je vous le prouve dans la Bible.
+
+## Celui qui répond, c'est Dieu
+
+Je dois vous dire une chose importante, pour que personne ne se trompe. **Ce n'est pas la formule qui a ressuscité l'enfant. C'est l'Éternel.** La Bible le dit clairement : « L'Éternel écouta la voix d'Élie » (1 Rois 17, verset 22). Et ce n'est pas la formule qui a ouvert les yeux de l'aveugle. C'est Jésus, qui lui a dit : « Ta foi t'a sauvé. »
+
+La posture et la formule sont la manière de se présenter devant Dieu. Elles sont bibliques. Elles ont de la puissance. Mais elles ne remplacent ni Dieu ni la foi. **Vous n'appelez pas un esprit pour le commander. Vous appelez votre Père, et c'est lui qui répond.** L'Éternel est près de ceux qui l'invoquent, dit le psaume, « de tous ceux qui l'invoquent avec sincérité » (Psaume 145, verset 18). La sincérité du cœur fait partie de la formule.
+
+## Il existe beaucoup d'autres postures
+
+On m'a posé beaucoup de questions sur ce sujet. Pour tel souci, quelle posture faut-il prendre ? Pour le mariage ? Pour le combat ? Il y a beaucoup de postures particulières, et je ne saurais vous les citer toutes ici. Je ne peux pas me mettre à vous donner toutes les postures.
+
+**Je vous ai donné la posture universelle.** Elle regroupe toutes les postures possibles. Avec elle, et avec les deux formules que vous venez de recevoir, vous avez de quoi invoquer Dieu dans toutes les situations de détresse.
+
+J'ai envie de pratiquer cela avec vous. Je sais que certains d'entre vous seraient prêts à quitter leur pays pour venir la pratiquer avec moi. Je viendrai vers vous. Je viendrai dans vos pays, en commençant par la Côte d'Ivoire, puis le Burkina Faso, le Cameroun, le Congo, et d'autres encore.
+
+## Invoquer Dieu, étape par étape
+
+Voici comment faire, le jour où vous avez besoin d'une intervention surnaturelle :
+1. **Vérifiez que c'est un jour de détresse.** Quelqu'un se lève contre vous, une affaire menace votre vie, votre liberté, votre famille ou votre ministère, et il faut une réponse rapide.
+2. **Mettez votre cœur en ordre.** Confessez vos fautes. Pardonnez à ceux qui vous ont offensé. Venez avec sincérité.
+3. **Prenez la posture universelle** : tourné vers l'est, couché, le ventre et le front contre la terre.
+4. **Frappez la terre de la main.**
+5. **Prononcez la formule** : « Éternel, mon Dieu », ou « Jésus, Fils de David ».
+6. **Présentez votre requête clairement**, chose par chose : « Éternel, mon Dieu, que… » ou « Jésus, Fils de David, interviens dans mon affaire, maintenant : que… »
+7. **Remerciez Dieu** pour la réponse, comme l'aveugle qui a suivi Jésus en glorifiant Dieu.
+
+---
+
+## Prière
+
+Éternel, mon Dieu, je viens devant toi au jour de ma détresse. Tu as écouté la voix d'Élie couché sur l'enfant, et tu as rendu la vie à celui qui était mort. Tu t'es arrêté devant l'aveugle qui criait au bord du chemin. Arrête-toi aussi devant moi.
+
+Jésus, Fils de David, aie pitié de moi. Interviens dans mon affaire, maintenant. Ouvre mes yeux pour que je contemple les merveilles de ta parole. Donne-moi la lumière pour comprendre les clés que tu as cachées dans l'Écriture, et la foi pour les utiliser. Que personne ne me fasse taire quand je crie vers toi. Et quand tu m'auras répondu, que ceux qui doutaient reconnaissent que ta parole dans ma bouche est vérité. Au nom de Jésus-Christ. Amen.
+
+## Déclaration
+
+Je déclare que je connais la posture et la formule pour invoquer mon Dieu. Je prie sans cesse, et au jour de la détresse, j'invoque le nom de l'Éternel. Quand je dis « Éternel, mon Dieu », ce que je dis ensuite prend feu. Quand je crie « Jésus, Fils de David », Jésus s'arrête. Je ne sers aucun autre esprit. J'appelle le Dieu vivant, et il me répond. Au nom de Jésus-Christ. Amen.
+
+---
+
+## Faites le point
+
+**Pour comprendre**
+
+1. Relisez 1 Rois 17, versets 17 à 24. Quelles paroles Élie a-t-il prononcées avant sa requête ? Combien de fois ?
+2. Quelle est la différence entre dire « Éternel, mon Dieu » debout et le dire couché ?
+3. Expliquez avec vos propres mots la différence entre l'invocation et l'incantation.
+4. Pourquoi la formule de l'invocation de Dieu n'est-elle pas une formule magique ?
+5. Dans quelles situations faut-il invoquer Dieu ? Citez-en trois.
+6. Qu'a reconnu la veuve quand son fils est revenu à la vie ? Relisez 1 Rois 17, verset 24.
+7. Relisez Luc 18, versets 35 à 43. Comment la foule a-t-elle appelé Jésus ? Comment l'aveugle l'a-t-il appelé ?
+8. Pourquoi le nom « Fils de David » est-il important ? Relisez 2 Samuel 7, versets 12 et 13, et Matthieu 22, verset 42.
+9. Qui répond à l'invocation ? Relisez 1 Rois 17, verset 22, et Luc 18, verset 42.
+
+**Pour pratiquer**
+
+1. **Apprenez par cœur les deux formules** : « Éternel, mon Dieu » et « Jésus, Fils de David, interviens dans mon affaire, maintenant. »
+2. **Écrivez vos requêtes.** Pour chaque situation de détresse que vous avez notée au chapitre précédent, écrivez en une phrase claire ce que vous demandez à Dieu, comme l'aveugle : « Que je recouvre la vue. »
+3. **Relisez les deux récits** de 1 Rois 17 et de Luc 18 en demandant à Dieu la lumière, et notez ce que vous n'aviez jamais remarqué.
+4. **Le jour venu, invoquez.** Prenez la posture, prononcez la formule, présentez votre requête, et remerciez Dieu.
+
+**Le verset à retenir**
+
+« L'Éternel est près de tous ceux qui l'invoquent, de tous ceux qui l'invoquent avec sincérité » (Psaume 145, verset 18).
+
+## Ce qu'il faut retenir
+
+- **Couché sur l'enfant, Élie a dit « Éternel, mon Dieu »**, puis sa requête, et l'Éternel a écouté sa voix (1 Rois 17, versets 20 à 22).
+- **La première formule pour invoquer Dieu : « Éternel, mon Dieu. »**
+- **Debout, c'est une prière ; couché, c'est une invocation.** Quand vous dites la formule couché, tout ce que vous dites ensuite prend feu.
+- **L'invocation appelle l'esprit ; l'incantation est la formule qui met l'esprit invoqué en action.** Pour Dieu, nous parlons de la formule, et c'est Dieu qui répond.
+- **On invoque Dieu pour un changement radical** : quelqu'un se lève contre vous, un conflit, une affaire de prison, une affaire qui engage votre vie ou votre ministère.
+- **La veuve a reconnu l'homme de Dieu** quand Dieu a répondu (1 Rois 17, verset 24).
+- **La deuxième formule : « Jésus, Fils de David »** (Luc 18, verset 38). La foule disait « Jésus de Nazareth » ; l'aveugle a appelé le Messie.
+- **Jésus s'est arrêté** et a demandé : « Que veux-tu que je te fasse ? » (Luc 18, versets 40 et 41).
+- **Il existe beaucoup de postures particulières** ; la posture universelle les regroupe toutes.
+- **Celui qui répond, c'est Dieu**, à ceux qui l'invoquent avec sincérité et avec foi (Psaume 145, verset 18 ; Luc 18, verset 42).
+
+## Vers le chapitre 11
+
+Vous savez maintenant vous tenir devant Dieu et l'invoquer au jour de la détresse. Mais il y a des combats qui ne viennent pas de l'extérieur. Ils sont dans la personne elle-même, dans ce qu'elle a reçu de ses pères. Certaines familles sont toutes riches, d'autres traînent la même misère de génération en génération. Certaines maladies se répètent, certains échecs reviennent à chaque génération. Pourquoi ? Parce que quelque chose se transmet : le sang. Dans la partie suivante, je vais vous parler du sang, de l'héritage qu'il transporte, et de la manière de le délivrer. Le chapitre suivant va vous révéler **l'héritage du sang.**
