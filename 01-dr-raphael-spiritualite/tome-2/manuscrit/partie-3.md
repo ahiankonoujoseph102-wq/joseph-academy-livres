@@ -18,9 +18,9 @@ Cette troisième partie vous donne ce que la Bible montre et que l'on lit souven
 
 ## Le roi tourné contre le mur
 
-Ézéchias, roi de Juda, est malade. Gravement malade. Et un jour, le prophète Ésaïe entre dans sa chambre avec une parole terrible : « Ainsi parle l'Éternel : Donne tes ordres à ta maison, car tu vas mourir, et tu ne vivras plus » (2 Rois 20, verset 1). Ce n'est pas un médecin qui parle. C'est Dieu qui a prononcé la sentence.
+Ézéchias, roi de Juda, est malade. Gravement malade. Et un jour, le prophète Ésaïe entre dans sa chambre avec une parole terrible : « Ainsi parle l'Éternel : Donne tes ordres à ta maison, car tu vas mourir, et tu ne vivras plus » (2 Rois 20, verset 1).
 
-Que fait le roi ? Il ne fait pas venir ses conseillers. Il ne discute pas avec le prophète. La Bible dit : « Ézéchias tourna son visage contre le mur, et fit cette prière à l'Éternel » (2 Rois 20, verset 2). Il se détourne de tout, de sa chambre, de ses serviteurs, de sa couronne. Il se place face au mur, et il crie à Dieu avec d'abondantes larmes.
+Que fait le roi ? Il ne fait pas venir ses conseillers. Il ne discute pas avec le prophète. La Bible dit : « Ézéchias tourna son visage contre le mur, et fit cette prière à l'Éternel » (2 Rois 20, verset 2). Il se place face au mur, et il crie à Dieu avec d'abondantes larmes.
 
 Et voici ce qui se passe. Ésaïe vient à peine de sortir. Il n'a pas encore traversé la cour du palais. La Bible précise : « Ésaïe, qui était sorti, n'était pas encore dans la cour du milieu, lorsque la parole de l'Éternel lui fut adressée » (2 Rois 20, verset 4). Dieu le renvoie auprès du roi avec un autre message : « J'ai entendu ta prière, j'ai vu tes larmes. Voici, je te guérirai… J'ajouterai à tes jours quinze années » (2 Rois 20, versets 5 et 6).
 
@@ -28,7 +28,7 @@ Et voici ce qui se passe. Ésaïe vient à peine de sortir. Il n'a pas encore tr
 
 > **Ézéchias s'est tourné vers le mur. Dieu s'est tourné vers Ézéchias.**
 
-Ce récit est connu. On le lit pour la foi d'Ézéchias, pour ses larmes, pour les quinze années ajoutées. Mais on passe sans s'arrêter sur un détail que la Bible a pris soin d'écrire : **il a tourné son visage contre le mur.** La Bible ne gaspille pas ses mots. Si elle a noté la position du roi, c'est que cette position comptait. C'est de cela que nous allons parler dans ce chapitre.
+On lit souvent ce récit sans s'arrêter sur un détail que la Bible a pris soin d'écrire : **il a tourné son visage contre le mur.** La Bible ne gaspille pas ses mots. Si elle a noté la position du roi, c'est que cette position comptait. C'est de cela que nous allons parler dans ce chapitre.
 
 ## Une question que personne ne pose
 
@@ -46,15 +46,21 @@ Pourquoi tant de croyants lisent-ils ces passages sans voir la clé ? Parce que 
 
 Les disciples eux-mêmes ont vécu cela. Ils avaient marché trois ans avec Jésus. Ils connaissaient les Écritures. Et pourtant, après sa résurrection, il a fallu que Jésus fasse une chose de plus : « Alors il leur ouvrit l'esprit, afin qu'ils comprissent les Écritures » (Luc 24, verset 45). **Ils avaient le texte. Il leur manquait l'ouverture de l'esprit.**
 
-C'est pourquoi, avant de lire la suite, je vous invite à faire la prière du psalmiste : « Ouvre mes yeux, pour que je contemple les merveilles de ta loi ! » (Psaume 119, verset 18). Ce que vous allez découvrir n'est pas caché dans un livre secret. C'est dans votre Bible. Il vous faut seulement des yeux ouverts.
-
 ## Toute prière a une posture
 
-Regardez autour de vous. Dans toutes les traditions religieuses du monde, les hommes ont une manière de se tenir quand ils s'adressent à ce qu'ils adorent. Les uns s'assoient d'une certaine façon, les jambes croisées. D'autres se tiennent debout, puis s'abaissent, puis s'assoient, dans un ordre précis. Ils ont compris une chose que beaucoup de chrétiens ont oubliée : **on ne se présente pas devant le monde spirituel n'importe comment.**
+Regardez autour de vous. Les personnes qui pratiquent le yoga, les moines, ceux qui pratiquent la méditation transcendantale, ceux qui ne mangent plus de viande et se nourrissent autrement : ce sont des personnes qui ont poussé la curiosité très loin, et qui ont réussi à atteindre des dimensions supérieures. Prenez les moines bouddhistes. Regardez la statue du Bouddha : elle a une position bien particulière. Quand les bouddhistes, les Chinois, les Indiens veulent prier leur dieu, ils ont une manière de s'asseoir pour méditer, les pieds croisés, les deux mains jointes, et ils récitent leurs paroles. Ils ont une manière d'être dans la présence des esprits.
+
+Même les musulmans, avant de prier leur Dieu, ont une manière de se tenir debout, une manière de s'abaisser, une manière de s'asseoir, quand ils font leurs récitations. Je connais ces choses. Il y a très longtemps, j'ai suivi l'enseignement des musulmans, et il y a même une de leurs pratiques que j'utilise jusqu'à aujourd'hui. **Le monde est rempli de connaissances.**
+
+Allez plus loin encore. Vous avez peut-être vu, sur les marchés ou sur internet, le parfum qu'on appelle Onalia. Sur ce parfum est dessiné un esprit, qui porte ce nom. Le nom d'origine de cet esprit est Onael. Il a un visage de femme d'une quarantaine d'années, et six bras, trois à droite et trois à gauche. Et cet esprit a une position donnée. Les Indiens adorent aussi Ganesh, qu'ils représentent avec une tête d'éléphant, assis d'une certaine manière : lui aussi a sa posture à part. **Chaque esprit que les hommes invoquent a sa posture.**
+
+C'est pourquoi, dans le monde de la sorcellerie, ou dans le monde de la cabale juive, quand des personnes initiées veulent invoquer un esprit, elles dessinent un pentacle, un pentagramme : le pentagramme de Mars, de Mercure, de Jupiter, et d'autres. La personne s'assoit au milieu du pentagramme, d'une certaine manière, les pieds croisés, et elle récite des formules pour faire appel à l'esprit. Vous pouvez le vérifier vous-même.
+
+Pourquoi est-ce que je vous parle de tout cela ? Pas pour que vous l'imitiez. **Mais pour que vous compreniez que ces gens ont compris une chose que beaucoup de chrétiens ont oubliée : on ne se présente pas devant le monde spirituel n'importe comment.** Pour invoquer Dieu aussi, il y a une manière. Et la première chose, c'est la posture.
 
 Pourquoi ? Parce que Jésus l'a dit : « Dieu est Esprit, et il faut que ceux qui l'adorent l'adorent en esprit et en vérité » (Jean 4, verset 24). **Dieu est esprit.** Et pour invoquer un esprit, avant qu'il ne réponde, il faut prendre une position donnée. Le corps parle avant la bouche. La manière dont vous vous tenez dit déjà au monde spirituel ce que vous êtes venu faire.
 
-La Bible le confirme d'un bout à l'autre. Le psalmiste appelle le peuple : « Venez, prosternons-nous et humilions-nous, fléchissons le genou devant l'Éternel, notre créateur ! » (Psaume 95, verset 6). Salomon priait à genoux, « les mains étendues vers le ciel » (1 Rois 8, verset 54). Daniel se mettait à genoux trois fois par jour, devant des fenêtres « ouvertes dans la direction de Jérusalem » (Daniel 6, verset 10). Jésus lui-même, au jardin de Gethsémané, « s'étant mis à genoux, il pria » (Luc 22, verset 41).
+La Bible le confirme d'un bout à l'autre. Le psalmiste appelle le peuple : « Venez, prosternons-nous et humilions-nous, fléchissons le genou devant l'Éternel, notre créateur ! » (Psaume 95, verset 6). Daniel se mettait à genoux trois fois par jour, devant des fenêtres « ouvertes dans la direction de Jérusalem » (Daniel 6, verset 10). Jésus lui-même, au jardin de Gethsémané, « s'étant mis à genoux, il pria » (Luc 22, verset 41).
 
 **Les hommes de Dieu de la Bible ne priaient pas n'importe comment. Leur corps priait avec eux.**
 
@@ -70,8 +76,6 @@ Il y a donc une vraie différence entre les deux. Et la Bible elle-même la marq
 
 > **La Bible dit « priez sans cesse ». Elle ne dit pas « invoquez sans cesse ».**
 
-La prière est votre respiration de tous les jours. L'invocation est le cri que vous poussez le jour où tout bascule.
-
 ## Quand faut-il invoquer Dieu ?
 
 Puisque la Bible a fixé un moment pour l'invocation, il faut savoir le reconnaître. **L'invocation ne se fait pas au hasard.** Elle ne se fait pas chaque matin, comme une habitude.
@@ -84,31 +88,31 @@ Voici quelques-unes de ces situations :
 - **Un ministère en danger**, une œuvre de Dieu sur le point de s'effondrer.
 - **Toute situation très délicate** où vous savez que, si Dieu n'intervient pas maintenant, ce que vous avez bâti sera perdu.
 
-Imaginez un père de famille. Un matin, on vient lui dire que son fils a été arrêté, accusé de quelque chose qu'il n'a pas fait. L'affaire doit être jugée dans quelques jours. L'avocat ne donne pas d'espoir. Ce père a prié toute sa vie, chaque matin, à genoux. Mais ce jour-là n'est pas un jour comme les autres. **C'est son jour de détresse.** Ce n'est plus le moment de la prière ordinaire. C'est le moment d'invoquer l'Éternel, pour qu'il intervienne avant le jugement.
-
-David l'avait éprouvé : « Quand les justes crient, l'Éternel entend, et il les délivre de toutes leurs détresses ; l'Éternel est près de ceux qui ont le cœur brisé » (Psaume 34, versets 18 et 19). Les psaumes sont remplis de ce cri : « Dans ma détresse, j'ai invoqué l'Éternel, j'ai crié à mon Dieu ; de son palais, il a entendu ma voix » (Psaume 18, verset 7). « Dans ma détresse, c'est à l'Éternel que je crie, et il m'exauce » (Psaume 120, verset 1). **La détresse est le moment de l'invocation.** Et la promesse qui l'accompagne est claire : « je te délivrerai, et tu me glorifieras » (Psaume 50, verset 15).
+Les psaumes sont remplis de ce cri : « Dans ma détresse, j'ai invoqué l'Éternel, j'ai crié à mon Dieu ; de son palais, il a entendu ma voix » (Psaume 18, verset 7). « Dans ma détresse, c'est à l'Éternel que je crie, et il m'exauce » (Psaume 120, verset 1). **La détresse est le moment de l'invocation.** Et la promesse qui l'accompagne est claire : « je te délivrerai, et tu me glorifieras » (Psaume 50, verset 15).
 
 ## Contre le mur, pour sortir d'une situation
 
-Il existe beaucoup de postures particulières. Certains me demandent : « Pour le mariage, quelle posture ? Pour un combat, quelle posture ? » Je ne peux pas vous les citer toutes ici. Mais je veux vous en donner deux.
+Il existe beaucoup de postures particulières. Certains me demandent : « Pour le mariage, quelle posture ? Pour un combat, quelle posture ? » Je ne peux pas vous les citer toutes ici. Mais je veux vous en donner plusieurs.
 
 La première, c'est celle d'Ézéchias. **Quand vous voulez invoquer Dieu pour sortir d'une situation, la plupart du temps, il faut vous mettre contre le mur, et parler contre le mur.** Vous verrez d'ailleurs, dans certaines églises, des hommes de Dieu qui ne s'assoient pas pour prier : ils vont se placer contre le mur.
 
 Relisez ce que la Bible a retenu du roi : il « tourna son visage contre le mur, et fit cette prière à l'Éternel » (2 Rois 20, verset 2). Le prophète Ésaïe raconte la même scène, avec les mêmes mots : « Ézéchias tourna son visage contre le mur, et fit cette prière à l'Éternel » (Ésaïe 38, verset 2). **Deux livres de la Bible ont noté le même geste.** Et ce geste a été suivi d'une réponse immédiate : la sentence de mort a été changée en quinze années de vie.
 
-Écoutez aussi ce qu'Ézéchias a dit, le visage contre le mur : « Ô Éternel ! Souviens-toi que j'ai marché devant ta face avec fidélité et intégrité de cœur, et que j'ai fait ce qui est bien à tes yeux ! » (2 Rois 20, verset 3). Il ne récite pas un discours appris. Il rappelle à Dieu sa fidélité, et il pleure. **Contre le mur, il n'y a plus de façade. Il n'y a plus que la vérité d'un homme devant son Dieu.**
-
 Le mur, c'est la fin du chemin. C'est l'endroit où l'on ne peut plus avancer. Celui qui se place contre le mur dit à Dieu : « Devant moi, il n'y a plus d'issue. Toi seul peux en ouvrir une. » **Le mur ferme tout ce qui est humain, pour laisser parler seulement ce qui est divin.**
+
+## La prière dans l'arbre
+
+Il existe aussi des invocations que l'on fait avec le monde végétal. On monte dans un arbre avant le lever du soleil, et l'on prie dans l'arbre jusqu'à ce que le soleil se couche. On commence avant que le soleil ne se lève, on reste dans l'arbre, et l'on continue de prier jusqu'à son coucher. Je vous le promets : quand vous finissez cette invocation et que vous descendez de l'arbre, même un chien qui vous voit se mettra à aboyer, **parce que vous êtes devenu un esprit.**
+
+Souvenez-vous de l'homme qui est monté dans un arbre quand Jésus passait par Jéricho. La Bible le nomme : c'est Zachée. Il était petit de taille et ne pouvait pas voir Jésus à cause de la foule. Alors « il courut en avant, et monta sur un sycomore pour le voir » (Luc 19, verset 4). Et voici ce qui s'est passé : Jésus, arrivé à cet endroit, s'est arrêté au pied de cet arbre-là. « Il leva les yeux et lui dit : Zachée, hâte-toi de descendre ; car il faut que je demeure aujourd'hui dans ta maison » (Luc 19, verset 5). Et à la fin de la journée, Jésus a déclaré : « Le salut est entré aujourd'hui dans cette maison » (Luc 19, verset 9). **Il y avait une foule autour de Jésus. Mais c'est devant l'arbre qu'il s'est arrêté, et c'est l'homme de l'arbre qu'il a appelé par son nom.** Celui qui n'a pas la connaissance de ces choses lira ce récit sans comprendre ce qui s'est joué dans cet arbre. Si Dieu vous fait la grâce d'avoir l'ange de la connaissance, l'ange de la révélation, vous comprendrez ce que les autres ne comprennent pas.
 
 ## La posture universelle
 
-La seconde posture est celle que je vous donne pour toutes les invocations. Je l'appelle **la posture universelle**, parce qu'elle regroupe toutes les autres. Il y a des postures particulières, mais celle-ci, vous pouvez l'utiliser pour toute invocation que vous avez à faire.
+Mais la posture que je vous donne pour toutes les invocations est une autre. Je l'appelle **la posture universelle**, parce qu'elle regroupe toutes les autres. Il y a des postures particulières, mais celle-ci, vous pouvez l'utiliser pour toute invocation que vous avez à faire.
 
 Elle a trois éléments.
 
 **Le premier : faire face au soleil levant.** Il faut que votre tête soit tournée vers l'est, là où le soleil se lève. C'est la première base. Ceux qui ont lu le premier livre de cette collection connaissent déjà cette orientation : c'est de l'orient que le prophète Ézéchiel a vu venir la présence de Dieu. « Et voici, la gloire du Dieu d'Israël s'avançait de l'orient » (Ézéchiel 43, verset 2). Mais comprenez-moi bien. **Vous ne vous tournez pas vers le soleil pour l'adorer. Vous vous tournez vers le côté d'où vient la gloire de l'Éternel.** Le même prophète Ézéchiel a vu des hommes qui, dans le temple, se prosternaient « à l'orient devant le soleil » (Ézéchiel 8, verset 16), et Dieu l'a appelé une abomination. Eux adoraient le soleil. Vous, vous adorez l'Éternel, qui a fait le soleil.
-
-Il y a d'ailleurs une belle image dans l'Écriture. Le prophète Malachie annonce : « Mais pour vous qui craignez mon nom, se lèvera le soleil de la justice, et la guérison sera sous ses ailes » (Malachie 4, verset 2). Et quand Zacharie, le père de Jean-Baptiste, a prophétisé la venue du Messie, il a dit que « le soleil levant nous a visités d'en haut, pour éclairer ceux qui sont assis dans les ténèbres et dans l'ombre de la mort » (Luc 1, versets 78 et 79). **Le vrai soleil levant, c'est Christ.** Quand vous vous tournez vers l'est au jour de votre détresse, c'est lui que vous attendez, celui qui vient éclairer ceux qui sont assis dans les ténèbres.
 
 **Le deuxième : vous coucher par terre, le ventre contre la terre, le front contre la terre.** Pas assis. Pas à genoux. Couché, de tout votre long, le visage contre le sol.
 
@@ -122,9 +126,7 @@ Cette posture peut vous paraître étrange. Elle est pourtant partout dans la Bi
 
 Quand Israël a été battu à Aï, Josué « se prosterna jusqu'au soir le visage contre terre devant l'arche de l'Éternel » (Josué 7, verset 6). Quand le peuple a été menacé de destruction, Moïse et Aaron « tombèrent sur leur visage, et dirent : Ô Dieu, Dieu des esprits de toute chair ! » (Nombres 16, verset 22). Voyez : ils tombent sur leur visage, puis ils prononcent une parole précise. **La posture, puis la formule.** Quand une grande armée s'est avancée contre Juda, le roi « Josaphat s'inclina le visage contre terre, et tout Juda et les habitants de Jérusalem tombèrent devant l'Éternel » (2 Chroniques 20, verset 18). Quand Élie a prié pour que la pluie revienne sur le Carmel, il s'est penché « contre terre », et « il mit son visage entre ses genoux » (1 Rois 18, verset 42).
 
-Et le plus grand de tous, Jésus lui-même, dans la nuit de Gethsémané, à l'heure la plus sombre de sa vie sur la terre : « il se jeta sur sa face, et pria » (Matthieu 26, verset 39). L'évangéliste Marc le dit avec les mots mêmes de la posture : « il se jeta contre terre, et pria » (Marc 14, verset 35). **Le Fils de Dieu, au jour de sa détresse, s'est jeté le visage contre terre.**
-
-Et quand la gloire de Dieu est descendue sur le temple que Salomon venait de bâtir, le peuple n'est pas resté debout : « Tous les enfants d'Israël virent descendre le feu et la gloire de l'Éternel sur la maison ; ils s'inclinèrent le visage contre terre sur le pavé, se prosternèrent et louèrent l'Éternel » (2 Chroniques 7, verset 3). **Devant la gloire, on tombe.** Celui qui invoque la gloire doit apprendre à tomber devant elle.
+Et le plus grand de tous, Jésus lui-même, dans la nuit de Gethsémané, à l'heure la plus sombre de sa vie sur la terre : « il se jeta sur sa face, et pria » (Matthieu 26, verset 39). **Le Fils de Dieu, au jour de sa détresse, s'est jeté le visage contre terre.**
 
 Quant au geste de frapper la terre, il n'est pas étranger à la Bible non plus. Le prophète Élisée a dit au roi d'Israël : « Frappe contre terre. Et il frappa trois fois, et s'arrêta. » Et l'homme de Dieu s'est fâché : « Il fallait frapper cinq ou six fois ; alors tu aurais battu les Syriens jusqu'à leur extermination » (2 Rois 13, versets 18 et 19). **La victoire du roi a été mesurée au nombre de coups qu'il a donnés contre la terre.** Ceux qui ont lu le premier livre savent aussi que le croyant peut parler à la terre et lui commander, au nom de l'Éternel.
 
@@ -136,9 +138,9 @@ Pourquoi faut-il se coucher, et non pas rester debout ? Parce que celui qui se c
 
 Abraham, l'ami de Dieu, l'a dit ainsi en intercédant pour Sodome : « Voici, j'ai osé parler au Seigneur, moi qui ne suis que poudre et cendre » (Genèse 18, verset 27). Celui qui se couche contre la terre rejoint la poussière d'où il a été tiré. Il ne prétend à rien. Et c'est précisément devant cette humilité que Dieu se penche. « L'Éternel est élevé : il voit les humbles, et il reconnaît de loin les orgueilleux » (Psaume 138, verset 6).
 
-Remarquez ce qui se passe, dans la Bible, quand un homme tombe sur sa face. **Dieu parle.** Quand Dieu est apparu à Abram pour faire alliance avec lui, « Abram tomba sur sa face ; et Dieu lui parla » (Genèse 17, verset 3). Quand le prophète Ézéchiel a vu la gloire de l'Éternel, il a écrit : « À cette vue, je tombai sur ma face, et j'entendis la voix de quelqu'un qui parlait » (Ézéchiel 1, verset 28). Quand l'apôtre Jean a vu le Christ glorifié, il raconte : « Quand je le vis, je tombai à ses pieds comme mort. Il posa sur moi sa main droite, en disant : Ne crains point ! » (Apocalypse 1, verset 17). **L'homme tombe, et Dieu parle. L'homme se couche, et Dieu pose sa main sur lui.**
+Remarquez ce qui se passe, dans la Bible, quand un homme tombe sur sa face. **Dieu parle.** Quand Dieu est apparu à Abram pour faire alliance avec lui, « Abram tomba sur sa face ; et Dieu lui parla » (Genèse 17, verset 3). Quand l'apôtre Jean a vu le Christ glorifié, il raconte : « Quand je le vis, je tombai à ses pieds comme mort. Il posa sur moi sa main droite, en disant : Ne crains point ! » (Apocalypse 1, verset 17). **L'homme tombe, et Dieu parle. L'homme se couche, et Dieu pose sa main sur lui.**
 
-La promesse est écrite : « Humiliez-vous donc sous la puissante main de Dieu, afin qu'il vous élève au temps convenable » (1 Pierre 5, verset 6). Et Dieu a dit à Salomon : « Si mon peuple sur qui est invoqué mon nom s'humilie, prie, et cherche ma face… je l'exaucerai des cieux » (2 Chroniques 7, verset 14). Jésus l'a enseigné avec la parabole du publicain. Cet homme, « se tenant à distance, n'osait même pas lever les yeux au ciel ; mais il se frappait la poitrine ». Et Jésus conclut : « celui-ci descendit dans sa maison justifié… Car quiconque s'élève sera abaissé, et celui qui s'abaisse sera élevé » (Luc 18, versets 13 et 14). **Celui qui s'abaisse devant Dieu est celui que Dieu relève.**
+La promesse est écrite : « Humiliez-vous donc sous la puissante main de Dieu, afin qu'il vous élève au temps convenable » (1 Pierre 5, verset 6). Et Dieu a dit à Salomon : « Si mon peuple sur qui est invoqué mon nom s'humilie, prie, et cherche ma face… je l'exaucerai des cieux » (2 Chroniques 7, verset 14). **Celui qui s'abaisse devant Dieu est celui que Dieu relève.**
 
 ## Le prophète couché sur l'enfant
 
@@ -192,7 +194,7 @@ Je déclare que je ne me présente pas devant Dieu n'importe comment. Je prie sa
 6. Pourquoi se tourner vers l'est n'est-il pas une adoration du soleil ? Relisez Ézéchiel 43, verset 2, et Ézéchiel 8, verset 16.
 7. Citez trois hommes de la Bible qui se sont prosternés le visage contre terre.
 8. Pourquoi la posture seule ne suffit-elle pas ?
-9. Que se passe-t-il, dans la Bible, quand un homme tombe sur sa face devant Dieu ? Relisez Genèse 17, verset 3, et Ézéchiel 1, verset 28.
+9. Qui est monté dans un arbre quand Jésus passait à Jéricho ? Devant qui Jésus s'est-il arrêté ? Relisez Luc 19, versets 1 à 10.
 
 **Pour pratiquer**
 
@@ -214,7 +216,8 @@ Je déclare que je ne me présente pas devant Dieu n'importe comment. Je prie sa
 - **On prie sans cesse ; on invoque au jour de la détresse**, quand il faut une intervention surnaturelle immédiate.
 - **Pour sortir d'une situation**, on tourne son visage contre le mur, comme Ézéchias.
 - **La posture universelle** : face à l'est, vers l'Éternel et jamais vers le soleil ; couché, le ventre et le front contre la terre ; en frappant la terre ; en prononçant la formule.
-- **Il faut la lumière pour voir la clé** : Jésus a ouvert l'esprit de ses disciples, afin qu'ils comprennent les Écritures (Luc 24, verset 45).
+- **Chaque tradition a sa posture pour appeler les esprits** ; pour invoquer Dieu aussi, il y a une manière.
+- **La prière dans l'arbre**, du lever au coucher du soleil ; Jésus s'est arrêté devant l'arbre de Zachée (Luc 19, versets 4 et 5).
 - **Se coucher, c'est s'humilier** : l'homme tombe sur sa face, et Dieu parle ; celui qui s'abaisse est élevé (1 Pierre 5, verset 6).
 - **Josué, Moïse, Josaphat, Élie et Jésus lui-même** se sont prosternés le visage contre terre.
 - **La posture sans la formule ne suffit pas, ni la formule sans la posture.** Et c'est Dieu qui répond.

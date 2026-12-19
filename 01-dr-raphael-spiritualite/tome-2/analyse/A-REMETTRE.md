@@ -60,16 +60,16 @@ du billet, perles). Chaque ligne est cochée quand le passage est remis.
 - [ ] « À un certain âge, on est déjà mort »
 
 ## Chapitre 9
-- [ ] Yoga, moines, méditation transcendantale, végétariens, bouddhistes,
+- [x] Yoga, moines, méditation transcendantale, végétariens, bouddhistes,
   Chinois, Indiens, musulmans : chacun a sa posture
-- [ ] « J'ai pratiqué des choses musulmanes ; j'en utilise encore une »
-- [ ] L'esprit Onalia / Onael et le parfum ; les divinités indiennes
-- [ ] Pentagrammes, cabale, sorcellerie : postures d'invocation des esprits
-- [ ] La prière dans un arbre du lever au coucher du soleil ; « même un
+- [x] « J'ai pratiqué des choses musulmanes ; j'en utilise encore une »
+- [x] L'esprit Onalia / Onael et le parfum ; les divinités indiennes
+- [x] Pentagrammes, cabale, sorcellerie : postures d'invocation des esprits
+- [x] La prière dans un arbre du lever au coucher du soleil ; « même un
   chien aboiera, car tu deviens un esprit »
-- [ ] L'homme qui monte sur l'arbre (l'auteur dit Bartimée ; la Bible dit
+- [x] L'homme qui monte sur l'arbre (l'auteur dit Bartimée ; la Bible dit
   Zachée, Luc 19)
-- [ ] Invocation et incantation : la différence
+- [ ] Invocation et incantation : la différence (→ chapitre 10)
 
 ## Restent hors du livre
 - Les quatre retraits acceptés par l'auteur.

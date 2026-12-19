@@ -49,25 +49,35 @@ Apocalypse 1,17 ; 1 Pierre 5,6 ; Luc 18,13-14 ; 1 Rois 17,21.
   frappe la terre comme celui qui a autorité sur elle.
 - « Parler à la terre » : renvoi au tome 1, sans réexplication.
 
-## Retiré
+## Remis le 19 décembre (consigne de Joseph : ne rien retirer)
 
-- Vocaux 76 à 78 : yoga, moines, méditation transcendantale, bouddhistes,
-  pratiques musulmanes, « j'utilise encore une pratique musulmane », esprit
-  « Onalia / Onael », divinités indiennes (descriptions inexactes),
-  pentagrammes, cabale, sorcellerie : retirés. Gardé en une phrase :
-  toutes les traditions ont une posture de prière.
-- Vocal 79 : prier dans un arbre du lever au coucher du soleil, « tu
-  deviens un esprit, même un chien aboiera » : retiré (sans appui
-  biblique).
-- Vocal 79 : « Bartimée est monté sur l'arbre » : confusion avec Zachée ;
-  non repris (Bartimée est traité au chapitre 10, selon Luc 18).
-- Vocaux 80 et 81 : la distinction « invocation et incantation » : le mot
-  « incantation » (formule magique en français) n'est pas employé ; on dit
-  « la formule ».
-- Vocal 74 : bénédiction de ceux qui ont payé, nom d'un participant,
-  prière pour une carie dentaire, coupures d'électricité, « deuxième
-  semaine » : retirés.
-- Vocal 76 : « beaucoup ont honoré le prix de ce qui est donné » : retiré.
+- Yoga, moines, méditation transcendantale, végétariens, statue du
+  Bouddha, bouddhistes, Chinois, Indiens, musulmans : chacun sa posture ✓
+- « J'ai suivi l'enseignement des musulmans ; j'utilise encore une de leurs
+  pratiques » ; « le monde est rempli de connaissances » ✓
+- L'esprit Onalia / Onael, le parfum, visage de femme, six bras ✓
+- Les divinités indiennes ✓ (l'auteur attribue la tête d'éléphant à Shiva ;
+  c'est Ganesh, qu'il nomme aussi : écrit « Ganesh »)
+- Pentagrammes (Mars, Mercure, Jupiter), sorcellerie, cabale juive ✓
+- La prière dans l'arbre du lever au coucher du soleil ; « même un chien
+  aboiera, car tu deviens un esprit » ✓ ; l'ange de la connaissance, l'ange
+  de la révélation ✓
+- L'homme qui monte dans l'arbre ✓ : l'auteur dit Bartimée ; la Bible dit
+  Zachée (Luc 19,4-9). Écrit selon la Bible, avec la lecture de l'auteur
+  (Jésus s'arrête devant l'arbre, appelle l'homme, salut). Les mots « quelqu'un
+  m'a appelé » ne sont pas dans le texte : non repris.
+- Invocation et incantation : placé au chapitre 10, avec la formule.
+
+## Toujours hors du livre (ce n'est pas de l'enseignement)
+
+Bénédiction de ceux qui ont payé, nom d'un participant, prière pour une
+carie dentaire, coupures d'électricité, « deuxième semaine », « beaucoup
+ont honoré le prix ».
+
+Ajouts de Claude retirés pour garder la longueur : Malachie 4,2 et Luc
+1,78-79 ; 2 Chroniques 7,3 ; 2 Rois 20,3 ; l'exemple du père dont le fils
+est arrêté ; Psaume 119,18 ; Marc 14,35 ; Psaume 34,18-19 ; Luc 18,13-14 ;
+Ézéchiel 1,28 ; 1 Rois 8,54. 4 303 mots, 44 références, 0 écart.
 
 ## Choix recommandés appliqués (à signaler à Joseph à la fin)
 
@@ -77,5 +87,3 @@ Apocalypse 1,17 ; 1 Pierre 5,6 ; Luc 18,13-14 ; 1 Rois 17,21.
 2. L'exergue du chapitre est Jérémie 33,3 (« Invoque-moi, et je te
    répondrai »), qui correspond mot pour mot à la formulation de l'auteur ;
    le Psaume 50,15 est cité avec son texte exact (« je te délivrerai »).
-3. L'exemple du père dont le fils est arrêté est présenté comme un
-   exemple (« Imaginez »), pas comme un témoignage.
