@@ -46,4 +46,4 @@ Hébreux 12,16 (Ésaü), Proverbes 14,15, Proverbes 25,28, 2 Corinthiens 10,5,
 Romains 12,2, Proverbes 4,23, Galates 5,22, Proverbes 16,32,
 1 Corinthiens 6,12. Exemple de la commerçante : présenté comme exemple.
 
-Nombre de mots : 4 300 environ (cible 4 270 à 4 330).
+Nombre de mots : 4 285 (cible 4 270 à 4 330).
