@@ -994,3 +994,16 @@ Docteur a dit, réorganisation logique, 4 270 à 4 330 mots. Pour chaque
 question ouverte, Claude applique le choix recommandé et la note dans
 le fichier de contrôle du chapitre ; la liste est remise à Joseph à la
 fin.
+
+### 19 décembre 2026 — Vérifier avant d'avancer ; fichier final pour la mise en page
+
+Consigne de Joseph (feu vert confirmé) :
+- Tout faire de A à Z, mais étape par étape, pour ne rien oublier et ne
+  sauter aucune consigne.
+- Avant de continuer : revérifier tous les chapitres déjà écrits (1 à 5),
+  chercher ce qui a été sauté, oublié ou mal fait, et corriger
+  directement.
+- Ensuite, vérifier chaque chapitre dès qu'il est fini, avant de passer
+  au suivant.
+- À la fin : envoyer le livre dans la discussion ET le mettre dans un
+  fichier markdown unique, pour que Joseph fasse lui-même la mise en page.
