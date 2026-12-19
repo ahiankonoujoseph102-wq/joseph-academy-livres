@@ -195,3 +195,185 @@ Je déclare que ma relation avec Dieu est la base de toute ma vie. Je ne cherche
 ## Vers le chapitre 6
 
 Vous savez maintenant ce que vous donnez. Mais pourquoi donner ? Qu'est-ce que ces actes produisent réellement dans le monde spirituel ? Pourquoi certaines personnes échappent-elles à des malheurs qui avaient été programmés contre elles ? Et pourquoi le chrétien est-il le seul à attendre d'être riche avant de semer ? C'est ce que nous allons découvrir maintenant.
+
+---
+
+# Chapitre 6 — Ce que les dons produisent
+
+> « Jette ton pain sur la face des eaux, car avec le temps tu le retrouveras ; donnes-en une part à sept et même à huit, car tu ne sais pas quel malheur peut arriver sur la terre. »
+> **Ecclésiaste 11, versets 1 et 2**
+
+## La femme dont les tuniques ont parlé
+
+À Joppé, au temps des apôtres, vivait une femme que tout le monde connaissait. La Bible la présente en une phrase : « Il y avait à Joppé, parmi les disciples, une femme nommée Tabitha, ce qui signifie Dorcas : elle faisait beaucoup de bonnes œuvres et d'aumônes » (Actes 9, verset 36). Elle cousait des vêtements, et elle les donnait aux veuves.
+
+Un jour, Tabitha tomba malade et mourut. On lava son corps et on le déposa dans une chambre haute. Les disciples envoyèrent chercher Pierre, qui se trouvait non loin de là. Quand il arriva, il vit une scène que l'on n'oublie pas : « Toutes les veuves l'entourèrent en pleurant, et lui montrèrent les tuniques et les vêtements que faisait Dorcas pendant qu'elle était avec elles » (Actes 9, verset 39).
+
+Regardez bien ce qui se passe. Tabitha ne peut plus parler. Elle est étendue, sans vie. Mais d'autres parlent pour elle. Les femmes qu'elle a habillées sont là, et elles tiennent dans leurs mains le bien qu'elle leur a fait. Chaque tunique est un témoignage. Alors Pierre fit sortir tout le monde, se mit à genoux et pria. Puis il dit : « Tabitha, lève-toi ! Elle ouvrit les yeux, et ayant vu Pierre, elle s'assit » (Actes 9, verset 40).
+
+> **Quand vous ne pouvez plus parler pour vous-même, le bien que vous avez fait parle à votre place.**
+
+Dans le chapitre précédent, vous avez appris à distinguer les formes du don. Je vous ai dit que je les regrouperais toutes sous un seul mot : les dons. Il faut maintenant répondre à la question que tout le monde se pose : **quelle est l'importance de toutes ces choses dans la vie d'une personne ? Que produisent-elles réellement ?**
+
+## Ce que veut dire faire du bien
+
+Avant d'aller plus loin, il faut que vous sachiez ce que j'appelle faire du bien. Beaucoup pensent que faire du bien, c'est seulement donner de l'argent. Non. **Faire du bien, c'est poser de bonnes actions.** Et quand je parle de bonnes actions, voici ce que je veux dire : aider les gens, prier pour les gens, intercéder pour eux, être du bon côté avec les gens, aimer les gens, les aider comme vous le pouvez. C'est aussi faire des dons quand vous voyez les personnes âgées, les orphelins, les démunis, et leur faire du bien.
+
+Remarquez que la moitié de cette liste ne demande pas d'argent. Prier pour quelqu'un ne coûte rien. Intercéder pour une famille en difficulté ne coûte rien. Aimer, être du bon côté avec les gens, cela ne se paie pas en francs. L'apôtre Paul demande que l'on fasse « des prières, des supplications, des requêtes, des actions de grâces, pour tous les hommes » (1 Timothée 2, verset 1). **La prière pour les autres est déjà un don.** Celui qui dit qu'il ne peut pas faire de bien parce qu'il n'a pas d'argent ne connaît pas encore toute la richesse qu'il porte.
+
+Mais ne vous arrêtez pas là non plus. La même Écriture dit aux riches « de faire du bien, d'être riches en bonnes œuvres, d'avoir de la libéralité, de la générosité, et de s'amasser ainsi pour l'avenir un trésor placé sur un fondement solide » (1 Timothée 6, versets 18 et 19). Les bonnes paroles et les bonnes œuvres marchent ensemble. Et Paul ajoute : « Ainsi donc, pendant que nous en avons l'occasion, pratiquons le bien envers tous » (Galates 6, verset 10). **Pendant que nous en avons l'occasion.** Le bien ne se remet pas à plus tard. C'est pourquoi j'appelle cela **le combat du bien** : chaque jour, l'occasion se présente, et chaque jour il faut choisir de la saisir.
+
+## Le pouvoir de Dieu activé
+
+Écoutez-moi très bien. Ces actes ont une importance. **Ils activent le pouvoir de Dieu à faire davantage pour les gens.** Si vous êtes quelqu'un qui pratique les dons, le repas partagé, le remerciement, si vous honorez vos engagements et posez ces actions prophétiques, des choses se mettent en mouvement dans votre vie.
+
+Faire du bien a beaucoup d'avantages, beaucoup de prérogatives. Je vais vous les donner l'un après l'autre :
+1. **l'Esprit de Dieu travaille avec vous dans une dimension plus rapide ;**
+2. **vous collectez des grâces, vous vous connectez à des grâces ;**
+3. **vous avez accès à des choses qui étaient auparavant impossibles, et vous entrez dans des dimensions que vous n'espériez pas ;**
+4. **vous évitez des malheurs ;**
+5. **vous acquérez certaines connaissances ;**
+6. **des portes s'ouvrent pour vous, sur le plan spirituel et sur le plan financier.**
+
+Prenons-les l'un après l'autre, pour que vous compreniez ce qui se passe dans le monde spirituel quand vous donnez.
+
+## L'Esprit de Dieu agit plus vite
+
+Le premier avantage, c'est que **l'Esprit de Dieu peut travailler avec vous dans une dimension plus rapide.** Il y a des personnes qui prient depuis longtemps pour une chose, et la chose tarde. Il y en a d'autres pour qui Dieu agit vite. La différence n'est pas toujours dans la prière. Elle est parfois dans les mains.
+
+La Bible le montre avec Corneille. C'était un officier romain à Césarée, un étranger au peuple d'Israël. Mais l'Écriture dit de lui : « Cet homme était pieux et craignait Dieu, avec toute sa maison ; il faisait beaucoup d'aumônes au peuple, et priait Dieu continuellement » (Actes 10, verset 2). Un jour, un ange entra chez lui et lui dit : « Tes prières et tes aumônes sont montées devant Dieu, et il s'en est souvenu » (Actes 10, verset 4). **Ses prières, et ses aumônes.** Les deux sont montées ensemble. Les deux ont parlé ensemble.
+
+Et voyez la rapidité. Dès que l'ange est parti, Corneille envoie ses serviteurs chercher Pierre à Joppé. Ils y arrivent le lendemain. Le jour d'après, Pierre part avec eux, et le jour suivant, il entre dans la maison de Corneille (Actes 10, versets 7 à 24). En quelques jours, tout est accompli. Et « comme Pierre prononçait encore ces mots, le Saint-Esprit descendit sur tous ceux qui écoutaient la parole » (Actes 10, verset 44). Il n'a même pas fini de parler. **Les dons de Corneille étaient montés avant lui, et ils ont préparé le chemin.** C'est ainsi que l'Esprit de Dieu agit plus vite dans la vie de celui qui donne.
+
+Le prophète Ésaïe l'avait annoncé bien avant Corneille. Parlant de celui qui partage son pain avec l'affamé et qui couvre celui qui est nu, il dit : « Alors tu appelleras, et l'Éternel répondra ; tu crieras, et il dira : Me voici ! » (Ésaïe 58, verset 9). Il n'est pas écrit : « Tu appelleras, et l'Éternel répondra un jour. » Il est écrit : « Il dira : Me voici ! » **Celui qui répond aux cris des pauvres voit Dieu répondre à ses propres cris.** Et Ésaïe ajoute : « Si tu donnes ta propre subsistance à celui qui a faim, si tu rassasies l'âme indigente, ta lumière se lèvera sur l'obscurité, et tes ténèbres seront comme le midi » (Ésaïe 58, verset 10). Les ténèbres deviennent comme le midi. Ce qui était obscur dans votre vie s'éclaire.
+
+## Des grâces, des connaissances, et l'impossible
+
+Le deuxième avantage, c'est que **les dons vous permettent de collecter des grâces, de vous connecter à des grâces.** Chaque personne que vous aidez, chaque œuvre que vous soutenez porte quelque chose de Dieu. Quand vous donnez, vous entrez en contact avec cette grâce. Dans le chapitre suivant, je vous expliquerai pourquoi certaines personnes sont particulièrement porteuses de grâce, et ce qui se passe quand vous leur faites du bien.
+
+Le troisième avantage, c'est que **les dons vous donnent accès à des choses qui étaient auparavant impossibles.** Ils vous permettent d'entrer dans des dimensions que vous n'espériez pas. Des portes qui étaient fermées depuis des années s'ouvrent. Des personnes que vous n'auriez jamais pu approcher vous reçoivent. Des niveaux que vous croyiez réservés aux autres deviennent les vôtres. Le psalmiste le dit du juste qui donne : « Il fait des largesses, il donne aux indigents ; sa justice subsiste à jamais ; sa tête s'élève avec gloire » (Psaume 112, verset 9). **Sa tête s'élève.** Celui qui donne ne reste pas en bas.
+
+Le cinquième avantage rejoint celui-ci : **les dons vous permettent d'acquérir certaines connaissances.** Souvenez-vous d'Abraham, dont je vous ai parlé à propos de la capacité de richesse. C'est en servant les trois hommes qui passaient devant sa tente qu'il est entré dans les secrets de Dieu. **Celui qui donne reçoit souvent plus que ce qu'il attendait : il reçoit de la lumière.**
+
+## Des portes ouvertes, spirituelles et financières
+
+Le sixième avantage, c'est que **les dons ouvrent des portes sur le plan spirituel, et ils ouvrent des portes sur le plan financier.** Ne séparez pas ces deux choses. Le don qui touche le ciel finit toujours par toucher la terre.
+
+La Bible le dit avec une grande clarté : « Celui qui a pitié du pauvre prête à l'Éternel, qui lui rendra selon son œuvre » (Proverbes 19, verset 17). Comprenez bien ce verset. Quand vous donnez au pauvre, vous ne perdez pas votre argent. **Vous le prêtez à Dieu.** Et Dieu n'est le débiteur de personne : il rend. Le livre des Proverbes ajoute : « Celui qui donne au pauvre n'éprouve pas la disette, mais celui qui ferme les yeux est chargé de malédictions » (Proverbes 28, verset 27). Deux chemins. Celui qui donne ne manque pas. Celui qui ferme les yeux sur la misère des autres attire sur lui ce qu'il voulait éviter.
+
+Imaginez deux commerçantes du même marché, qui vendent la même marchandise. La première dit : « Je donnerai quand mes affaires iront mieux. » La seconde décide de donner chaque semaine, selon ses moyens, même peu : un repas partagé à une vieille femme seule, un peu de riz à une famille démunie du quartier, quelques pièces au mendiant qu'elle croise chaque matin. Elle ne le fait pas pour être vue. Elle prête à l'Éternel. Ce n'est qu'un exemple, mais regardez ce que dit la Parole : la première a gardé son argent, et elle reste là où elle est. La seconde a prêté à Celui qui rend. **Le jour où les portes s'ouvriront, elles ne s'ouvriront pas devant celle qui a gardé, mais devant celle qui a semé.**
+
+## La bénédiction de ceux que vous aidez
+
+Il me faut maintenant vous expliquer **comment** tout cela fonctionne. Écoutez-moi très bien. Quand vous faites du bien à un homme ou à une femme, à une veuve ou à un orphelin, la personne vous dit : « Merci. Que Dieu te bénisse. » **Ce « Que Dieu te bénisse » n'est pas une simple politesse. C'est une parole qui va parler en votre faveur.**
+
+Ce n'est pas pour rien que les gens disent : « Que Dieu te bénisse, que Dieu te bénisse, que Dieu te bénisse. » Quand beaucoup de personnes parlent de vous en bien, **cela vous confère une protection.** Si vous voulez une forte protection, faites du bien aux gens, afin que beaucoup de bouches prononcent des bénédictions sur votre vie.
+
+Job l'avait compris. Quand il parle de ses jours de prospérité, il dit : « Car je sauvais le pauvre qui implorait du secours, et l'orphelin qui manquait d'appui. La bénédiction du malheureux venait sur moi ; je remplissais de joie le cœur de la veuve » (Job 29, versets 12 et 13). **La bénédiction du malheureux venait sur moi.** Le pauvre n'avait rien à donner à Job. Mais il avait une bouche, et cette bouche bénissait. Et la bénédiction du malheureux montait jusqu'à Dieu.
+
+« L'homme dont le regard est bienveillant sera béni, parce qu'il donne de son pain au pauvre » (Proverbes 22, verset 9). Il sera béni. Par qui ? Par celui qui a mangé son pain, et par Dieu, qui entend.
+
+Écoutez donc ceci : si vous ne faites pas de bien aux gens, vous n'avancerez pas. **Il faut faire du bien. Il faut faire des sacrifices.**
+
+## La balance spirituelle
+
+Je vais maintenant vous révéler quelque chose que beaucoup ignorent. Il arrive, dans le monde spirituel, des jugements. Quelqu'un peut vouloir vous faire du mal. Mais dès que quelqu'un veut vous faire du mal, avant que cela soit validé dans le monde spirituel, il y a ce que l'on appelle **la balance spirituelle**, l'équivalence.
+
+Sur un côté de la balance, il y a le mal qui a été préparé contre vous. Sur l'autre côté, il y a le bien que vous avez fait, et les âmes des personnes à qui vous avez fait du bien, qui ont parlé en votre faveur. **Quand on voit que vous avez fait du bien, et que les âmes de ceux que vous avez aidés ont beaucoup parlé pour vous, le malheur ne peut pas vous atteindre.**
+
+Peut-être qu'on avait programmé un accident contre vous. Mais parce que vous avez aidé les gens, parce que leur cœur et leur âme ont parlé en votre faveur, les bénédictions qu'ils ont libérées sur vous pèsent plus lourd que le mal qui voulait vous condamner à cet accident. Et vous échappez. C'est ainsi que beaucoup de personnes sont en bonne santé. **Il y a beaucoup de personnes qui ont échappé à des malheurs à cause du bien qu'elles avaient fait.** Elles ne le savent même pas. Le jour où le malheur devait arriver, il n'est pas arrivé, et elles n'ont jamais su pourquoi.
+
+La Bible confirme ce que je vous dis. « Heureux celui qui s'intéresse au pauvre ! Au jour du malheur l'Éternel le délivre ; l'Éternel le garde et lui conserve la vie. Il est heureux sur la terre, et tu ne le livres pas au bon plaisir de ses ennemis » (Psaume 41, versets 2 et 3). Lisez lentement : **au jour du malheur, l'Éternel le délivre.** Le malheur venait. Mais il y avait un pauvre que cet homme avait aidé. Le livre des Proverbes le dit encore : « Au jour de la colère, la richesse ne sert à rien ; mais la justice délivre de la mort » (Proverbes 11, verset 4). Et l'Ecclésiaste vous conseille de donner « une part à sept et même à huit, car tu ne sais pas quel malheur peut arriver sur la terre » (Ecclésiaste 11, verset 2). **Vous ne savez pas quel malheur peut arriver. Donnez avant qu'il arrive.**
+
+Le prophète Ésaïe va dans le même sens : « Toute arme forgée contre toi sera sans effet ; et toute langue qui s'élèvera en justice contre toi, tu la condamneras » (Ésaïe 54, verset 17). Une langue s'élève pour vous accuser dans le jugement. Mais elle ne l'emporte pas. Le bien que vous avez fait se tient devant elle.
+
+Jésus lui-même a posé cette loi dans son premier grand enseignement : « Heureux les miséricordieux, car ils obtiendront miséricorde ! » (Matthieu 5, verset 7). Celui qui fait miséricorde aux autres trouve miséricorde le jour où il en a besoin. **Ce que vous avez donné dans les jours de paix revient vers vous dans les jours de combat.**
+
+Comprenez bien une chose. **Le don ne remplace pas le sang de Jésus.** Vous n'êtes pas sauvé par vos œuvres : « c'est par la grâce que vous êtes sauvés, par le moyen de la foi » (Éphésiens 2, verset 8). Mais celui qui est sauvé par la grâce vit encore sur une terre où il y a des combats, des attaques et des jugements. Et là, le bien qu'il fait se tient à ses côtés.
+
+## Renverser la tendance
+
+Il y a plus encore. **Faire du bien aux âmes peut aller jusqu'à anéantir la malédiction dans votre vie.** Dans la dernière partie de ce livre, je vous parlerai du sang que vous avez hérité de vos pères, et je vous montrerai que la pauvreté et la richesse peuvent se transmettre par le sang. Retenez déjà ceci : **quand vous posez ces actes, ils peuvent renverser la tendance.**
+
+Il y a des familles où tout échoue, génération après génération. Il y a des vies où, quoi que l'on fasse, les mêmes malheurs reviennent. Le bien que l'on fait est l'une des voies par lesquelles Dieu brise ces chaînes. Le prophète Daniel a donné ce conseil à un roi qui allait être frappé : « Mets un terme à tes péchés en pratiquant la justice, et à tes iniquités en usant de compassion envers les malheureux, et ton bonheur pourra se prolonger » (Daniel 4, verset 27). **La compassion envers les malheureux peut prolonger le bonheur d'un homme.** Si elle peut le prolonger, elle peut aussi changer la direction d'une vie.
+
+Et ce changement ne s'arrête pas à vous. Écoutez le témoignage de David, à la fin de sa vie : « J'ai été jeune, j'ai vieilli ; et je n'ai point vu le juste abandonné, ni sa postérité mendiant son pain. Toujours il est compatissant, et il prête ; et sa postérité est bénie » (Psaume 37, versets 25 et 26). **Toujours il est compatissant, et sa postérité est bénie.** Le bien que vous faites aujourd'hui ne bénit pas seulement votre vie. Il bénit vos enfants, et les enfants de vos enfants. Là où une malédiction descendait de génération en génération, une bénédiction peut commencer à descendre.
+
+## Le chrétien qui attend d'être riche
+
+Maintenant, je dois vous dire une chose qui me peine. Regardez ceux qui ne connaissent pas Dieu, ceux qui servent d'autres puissances. Ils font des sacrifices sans arrêt. Ils ne demandent pas s'ils en ont les moyens. Ils donnent, parce qu'ils savent que dans le monde spirituel rien ne se reçoit sans rien poser. **Mais le chrétien est le seul qui attend d'être riche avant de semer.**
+
+Il dit : « Quand j'aurai beaucoup, je donnerai. Quand mes affaires iront mieux, je ferai du bien. » Et ses affaires ne vont jamais mieux, parce qu'il attend la moisson avant d'avoir semé. L'Ecclésiaste a décrit cet homme il y a bien longtemps : « Celui qui observe le vent ne sèmera point, et celui qui regarde les nuages ne moissonnera point » (Ecclésiaste 11, verset 4). Celui qui attend le moment parfait ne sème jamais. Et celui qui ne sème jamais ne moissonnera jamais.
+
+Faire du bien aux gens n'est pas une chose que l'on fait seulement à la fin du mois, ou à la fin de l'année, ou à une période donnée. **C'est une chose que vous devez avoir en vous, dans votre manière de vivre.** Le livre des Proverbes dit : « Ne dis pas à ton prochain : Va et reviens, demain je donnerai ! Quand tu as de quoi donner » (Proverbes 3, verset 28).
+
+Vous n'avez pas besoin d'être riche. Paul parle des Églises de Macédoine, qui étaient dans une grande épreuve : « leur joie débordante et leur pauvreté profonde ont produit avec abondance de riches libéralités de leur part. Ils ont, je l'atteste, donné volontairement selon leurs moyens, et même au-delà de leurs moyens » (2 Corinthiens 8, versets 2 et 3). **Une pauvreté profonde qui produit de riches libéralités.** Ces croyants n'ont pas attendu d'être riches. Ils ont donné dans leur pauvreté, et Paul les a donnés en exemple aux croyants de Corinthe. Je vous l'ai déjà dit : décidez-vous, organisez-vous, et faites du bien comme vous le pouvez.
+
+## Semer après chaque action spirituelle
+
+Il y a une loi que je veux que vous reteniez pour toute votre vie. **Quel que soit le travail spirituel que vous faites, à la fin de ce travail, il faut faire un don, il faut faire un sacrifice.** Après un jeûne, faites un don. Après une action prophétique, faites un don. Quand vous avez fini de recevoir un enseignement qui vous a ouvert les yeux, c'est une action prophétique, c'est une connaissance que vous venez d'accueillir : faites un sacrifice.
+
+Pourquoi ? Parce que le travail spirituel ouvre quelque chose, et le don le scelle. Vous l'avez vu dans le chapitre précédent avec l'offrande : elle vient après le service, pour sceller ce qui a été reçu. Il en est de même ici. Le jeûne a ouvert une porte ; le don la maintient ouverte.
+
+Le roi David l'a vécu. Une plaie frappait Israël. David voulut bâtir un autel sur l'aire d'Aravna. Aravna lui proposa de tout lui donner gratuitement, mais David refusa : « Je n'offrirai point à l'Éternel, mon Dieu, des holocaustes qui ne me coûtent rien » (2 Samuel 24, verset 24). Il paya, il bâtit l'autel, et il offrit ses sacrifices. « Alors l'Éternel fut apaisé envers le pays, et la plaie se retira d'Israël » (2 Samuel 24, verset 25). David avait prié. Mais **la plaie s'est retirée quand le sacrifice a été posé.**
+
+Le problème n'est pas que quelqu'un vienne vous dire : fais ceci, fais cela. Le problème, c'est d'avoir la connaissance, de savoir pourquoi vous le faites. Maintenant, vous le savez. Et à vous qui êtes hommes de Dieu, je redis ceci : **si vous ne maîtrisez pas le côté des dons, vous penserez que la prière seule donne la solution à toute chose.** Enseignez ces choses à ceux que Dieu vous a confiés. Car l'Écriture dit : « Et n'oubliez pas la bienfaisance et la libéralité, car c'est à de tels sacrifices que Dieu prend plaisir » (Hébreux 13, verset 16).
+
+---
+
+## Prière
+
+Seigneur, Dieu de toute grâce, je te remercie pour la lumière que tu m'as donnée. Je comprends aujourd'hui que le bien que je fais ne se perd pas, et qu'il monte devant toi comme les aumônes de Corneille. Pardonne-moi pour toutes les fois où j'ai attendu d'être riche pour semer, et pour toutes les fois où j'ai fermé les yeux sur la misère de mon prochain.
+
+Ouvre mes mains. Donne-moi un cœur qui donne avec joie, sans attendre le moment parfait. Que l'Esprit de Dieu agisse plus vite dans ma vie. Connecte-moi à tes grâces. Que les bénédictions de ceux que j'aide parlent en ma faveur au jour du malheur. Que tout mal programmé contre moi soit sans effet. Brise par ta puissance toute malédiction qui a pesé sur ma famille. Et après chaque jeûne, chaque prière, chaque enseignement reçu, rappelle-moi de sceller ce que tu m'as donné. Au nom de Jésus-Christ. Amen.
+
+## Déclaration
+
+Je déclare que je ne suis pas de ceux qui attendent d'être riches pour semer. Je donne selon mes moyens, et même au-delà. Ce que je donne au pauvre, je le prête à l'Éternel, et il me le rendra. Les bénédictions de ceux que j'aide parlent pour moi. Au jour du malheur, l'Éternel me délivre. Toute arme forgée contre moi sera sans effet. Des portes s'ouvrent devant moi, sur le plan spirituel et sur le plan financier. Ma tête s'élève avec gloire. Au nom de Jésus-Christ. Amen.
+
+---
+
+## Faites le point
+
+**Pour comprendre**
+
+1. Relisez Actes 9, versets 36 à 41. Qui a parlé pour Tabitha quand elle ne pouvait plus parler ? Qu'est-ce que cela vous apprend ?
+2. Citez les six avantages des dons donnés dans ce chapitre. Lequel vous touche le plus aujourd'hui, et pourquoi ?
+3. Relisez Actes 10, versets 1 à 4. Qu'est-ce qui est monté devant Dieu dans la vie de Corneille ?
+4. Expliquez avec vos propres mots ce qu'est la balance spirituelle. Que dit le Psaume 41, versets 2 et 3, à celui qui s'intéresse au pauvre ?
+5. Pourquoi le chrétien est-il souvent le seul à attendre d'être riche avant de semer ? Que dit Ecclésiaste 11, verset 4, de cette attitude ?
+6. Pourquoi faut-il faire un don après chaque travail spirituel ? Que nous apprend l'histoire de David en 2 Samuel 24, versets 18 à 25 ?
+7. Citez trois manières de faire du bien qui ne demandent pas d'argent.
+
+**Pour pratiquer**
+
+1. **N'attendez plus.** Cette semaine, avant la fin du mois, faites un bien concret à une personne dans le besoin, avec ce que vous avez aujourd'hui.
+2. **Scellez votre dernier travail spirituel.** Pensez au dernier jeûne, à la dernière prière particulière ou au dernier enseignement qui vous a marqué. Préparez un don, présentez-le à Dieu en disant pourquoi vous le faites, et donnez-le.
+3. **Faites de la bienfaisance une habitude.** Dans votre cahier, écrivez comment vous allez faire du bien chaque semaine, selon vos moyens. Tenez cet engagement pendant trois mois, puis notez ce qui a changé dans votre vie.
+4. **Recevez la bénédiction.** Quand quelqu'un que vous avez aidé vous dit « Que Dieu te bénisse », répondez « Amen », et recevez cette parole avec foi.
+
+**Le verset à retenir**
+
+« Celui qui a pitié du pauvre prête à l'Éternel, qui lui rendra selon son œuvre » (Proverbes 19, verset 17).
+
+## Ce qu'il faut retenir
+
+- **Le bien que vous avez fait parle pour vous**, comme les tuniques de Tabitha ont parlé pour elle.
+- **Faire du bien, c'est poser de bonnes actions** : aider, prier, intercéder, aimer, donner aux personnes âgées, aux orphelins et aux démunis.
+- **Les dons activent le pouvoir de Dieu à faire davantage.** Ils ont six avantages :
+  1. l'Esprit de Dieu agit plus vite ;
+  2. vous vous connectez à des grâces ;
+  3. vous accédez à l'impossible ;
+  4. vous évitez des malheurs ;
+  5. vous acquérez des connaissances ;
+  6. des portes s'ouvrent, spirituelles et financières.
+- **« Que Dieu te bénisse »** est une parole qui parle en votre faveur. Quand beaucoup parlent de vous en bien, cela vous confère une protection.
+- **La balance spirituelle** : avant qu'un mal soit validé contre vous, le bien que vous avez fait et les âmes que vous avez aidées pèsent en votre faveur (Psaume 41, versets 2 et 3).
+- **Le don ne remplace pas le sang de Jésus** : on est sauvé par la grâce. Mais le bien que l'on fait accompagne le croyant dans ses combats.
+- **Faire du bien peut renverser la tendance** et anéantir la malédiction.
+- **Le chrétien ne doit pas attendre d'être riche pour semer.**
+- **Après chaque travail spirituel, faites un don** pour sceller ce que Dieu a ouvert.
+
+## Vers le chapitre 7
+
+Vous savez maintenant ce que vous donnez et ce que vos dons produisent. Mais à qui faut-il donner ? La Bible ne laisse pas cette question sans réponse. Elle nomme, encore et encore, les mêmes personnes : l'étranger, l'orphelin, la veuve, l'opprimé. Pourquoi elles ? Que se passe-t-il dans le monde spirituel quand une femme perd son mari, ou quand un enfant perd ses parents ? C'est un mystère que peu de personnes connaissent, et je vais vous l'ouvrir maintenant.

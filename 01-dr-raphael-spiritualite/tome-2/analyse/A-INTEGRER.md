@@ -12,12 +12,19 @@ cochée quand l'élément est écrit.
 - [ ] Ch. 4 : « Cela rejoint ce que je vous enseignerai sur le sang : par
   les bonnes actions, on peut orienter son sang vers la richesse » →
   chapitre 11.
-- [ ] Ch. 5, transition : les malheurs programmés auxquels on échappe ;
+- [x] Ch. 5, transition : les malheurs programmés auxquels on échappe ;
   « le chrétien est le seul qui attend d'être riche avant de semer » →
   chapitre 6.
 - [x] Ch. 1 : banques et prisons, « quand j'enseignerai les lois et les
   principes du monde spirituel » : promesse d'un enseignement futur
   (décision déjà prise, non traité dans le tome 2).
+
+- [ ] Ch. 6 : « Dans la dernière partie de ce livre, je vous parlerai du
+  sang… la pauvreté et la richesse peuvent se transmettre par le sang » →
+  chapitre 11.
+- [ ] Ch. 6 : « Dans le chapitre suivant, je vous expliquerai pourquoi
+  certaines personnes sont particulièrement porteuses de grâce » →
+  chapitre 7.
 
 ## Points des sources pas encore placés
 
@@ -25,13 +32,13 @@ cochée quand l'élément est écrit.
   connecte à un homme de Dieu différent, attachez-vous à lui, soyez
   obéissant, profitez-en → chapitre 11 ou 12.
 - [ ] Fiche 05 (vocaux 37-38), programme annoncé par l'auteur pour les
-  dons : à qui faire du bien, « le combat du bien », des dons pour ne
+  dons : à qui faire du bien, « le combat du bien » (fait au ch. 6), des dons pour ne
   jamais être le dernier, ne jamais être aveugle, vivre longtemps, être
   protégé → chapitres 6 à 8 (vérifier dans les fiches 07 et 08 ce qui a
   été réellement enseigné).
 - [ ] Fiche 05 (vocal 37) : faut-il prier sur l'argent envoyé pour
   l'Église ? Réponse à chercher dans les fiches 07 à 10.
-- [ ] Fiche 06 (vocal 43) : faire du bien peut anéantir la malédiction ;
+- [x] Fiche 06 (vocal 43) : faire du bien peut anéantir la malédiction ;
   la balance spirituelle ; Ésaïe 54,17 (texte exact) → chapitre 6.
 - [ ] Fiche 06 (vocal 44) : garder seulement l'idée saine « faire du bien
   à celui avec qui on est en désaccord » (Proverbes 25,21 ; Romains
