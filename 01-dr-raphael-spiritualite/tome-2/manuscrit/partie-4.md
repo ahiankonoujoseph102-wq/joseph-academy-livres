@@ -26,7 +26,7 @@ Beaucoup d'hommes auraient accepté ce destin. Ils se seraient dit : « C'est ai
 
 Il n'a pas demandé à Dieu de changer sa mère. Il n'a pas demandé à Dieu de changer son passé. **Il a demandé à Dieu de changer la suite.** Qu'il étende ses limites. Qu'il le préserve du malheur. Que la douleur qui était sur son nom ne soit pas sa vie.
 
-Et la Bible conclut en une phrase : « Et Dieu accorda ce qu'il avait demandé. » Celui qui était né dans la douleur est devenu, dit le même verset, « plus considéré que ses frères ».
+Et la Bible conclut en une phrase : « Et Dieu accorda ce qu'il avait demandé. » Celui qui était né dans la douleur était déjà, dit le récit, « plus considéré que ses frères » (1 Chroniques 4, verset 9).
 
 > **Ce que vous avez reçu à la naissance n'est pas obligé d'être ce que vous transmettrez.**
 
@@ -72,7 +72,7 @@ Et je tiens à vous rappeler ceci : au commencement, Dieu n'a pas créé l'âme.
 
 Le souffle, en grec, se dit pneuma. C'est le même mot qui veut dire le vent, l'air, l'esprit. C'est de lui que vient le mot « pneumatique », et le pneu de nos voitures, qui est rempli d'air.
 
-Quand le corps a été formé et que Dieu a soufflé dedans, une troisième partie est apparue, née de la jonction des deux premières. **L'âme est née de la rencontre du corps et de l'esprit.** C'est pour cela que la Bible ne dit pas que Dieu créa l'âme : elle dit que l'homme devint une âme vivante.
+Quand le corps a été formé et que Dieu a soufflé dedans, une troisième partie est apparue, née de la jonction des deux premières. **L'âme est née de la rencontre du corps et de l'esprit.** C'est pour cela que la Bible ne dit pas que Dieu créa l'âme : elle dit que l'homme devint un être vivant.
 
 Et il en est de même pour chaque enfant. Quand votre père et votre mère s'unissent, l'esprit entre dans le corps qui se forme dans le sein de la femme. Et c'est de là que naît l'âme. **C'est la jonction du corps et de l'esprit qui forme l'âme.**
 
