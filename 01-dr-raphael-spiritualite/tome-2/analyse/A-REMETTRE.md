@@ -45,19 +45,19 @@ du billet, perles). Chaque ligne est cochée quand le passage est remis.
 - [ ] Les tranches d'âge chiffrées ; « à un certain âge, on est déjà mort »
 
 ## Chapitre 8
-- [ ] « Toute personne qui se lève contre moi, qu'elle devienne aveugle »
+- [x] « Toute personne qui se lève contre moi, qu'elle devienne aveugle »
   (et paralytique)
-- [ ] Les pièces : « les païens ne sacrifient pas avec des billets »
-- [ ] « Ce que ta mère maudit, même Dieu ne le débloque pas » ; Dieu a
+- [x] Les pièces : « les païens ne sacrifient pas avec des billets »
+- [x] « Ce que ta mère maudit, même Dieu ne le débloque pas » ; Dieu a
   conféré des pouvoirs aux mamans
-- [ ] Les dons pour exceller dans le prophétique, que l'Esprit ne
+- [x] Les dons pour exceller dans le prophétique, que l'Esprit ne
   l'autorise pas à donner
-- [ ] La parole de connaissance sur une plaie incurable
-- [ ] De grands hommes de Dieu connaissent ces secrets et les gardent
+- [x] La parole de connaissance sur une plaie incurable
+- [x] De grands hommes de Dieu connaissent ces secrets et les gardent
   pour eux et leur famille
-- [ ] « Quand tu l'auras fait, tu me chercheras pour me faire du bien »
-- [ ] « Si c'est pour faire un prêt… » (phrase incertaine)
-- [ ] « À un certain âge, on est déjà mort »
+- [x] « Quand tu l'auras fait, tu me chercheras pour me faire du bien »
+- [x] « Si c'est pour faire un prêt… » (phrase incertaine)
+- [x] « À un certain âge, on est déjà mort » (→ chapitre 7)
 
 ## Chapitre 9
 - [x] Yoga, moines, méditation transcendantale, végétariens, bouddhistes,

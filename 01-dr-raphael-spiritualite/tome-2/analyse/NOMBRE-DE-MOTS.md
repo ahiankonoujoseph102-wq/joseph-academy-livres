@@ -37,7 +37,7 @@ Pour atteindre la cible, on retire d'abord ce que Claude a ajouté
 | 5 | 4 329 |
 | 6 | 4 312 |
 | 7 | 4 307 |
-| 8 | 4 315 |
+| 8 | 4 322 |
 | 9 | 4 303 |
 
 Chapitre 1 : retirés (ajouts de Claude, pas du Docteur) le paragraphe

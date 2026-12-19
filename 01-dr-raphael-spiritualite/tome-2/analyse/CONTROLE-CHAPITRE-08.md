@@ -57,34 +57,54 @@ Psaume 41,2 et 41,4 ; Deutéronome 34,7 ; Nombres 23,23 ; Lévitique 19,14 ;
 Job 29,15-16 ; 1 Thessaloniciens 5,23 ; Luc 1,15 et 1,44 ; Exode 20,12 ;
 Proverbes 10,6 ; Proverbes 18,21 ; Genèse 27,28 ; Genèse 49,28.
 
-## Retiré
+## Remis le 19 décembre (consigne de Joseph : ne rien retirer)
 
-- Vocal 60 : « toute personne qui se lève contre moi, qu'elle devienne
-  aveugle » ; vocal 59 : « il a fini dans son cercueil » : retirés (règle
-  du tome 1, Romains 12,14).
-- Vocal 59 : « depuis quand un païen fait sacrifice avec des billets » :
-  la justification par les païens est retirée, la pratique des pièces est
-  gardée.
-- Vocal 59 : « les États-Unis n'ont pas de pièces » : rendu par « un pays
-  où il n'y a pas de pièces » (le dollar existe en pièces ; l'affirmation
-  était inexacte).
-- Vocal 62 : la phrase sur le prêt (« si c'est pour même faire un prêt,
-  pas contracter un prêt ») : sens incertain dans l'enregistrement, non
-  reprise ; remplacée par « selon vos moyens ».
-- Vocal 63 : les dons pour exceller dans le prophétique que l'Esprit
-  n'autorise pas à donner ; la parole de connaissance sur une plaie
-  incurable ; « il faut que chacun paie encore » : retirés.
-- Vocal 64 : propos sur les musulmans : retirés.
-- Vocaux 64 et 66 : les perles des anciens : retirées (accord de l'auteur).
-- Vocal 67 : « la meilleure des masterclass », comparaison avec d'autres
-  hommes de Dieu, la fille présente, « gratuit » (gardé seulement « je vous
-  la donne gratuitement » au sens d'un dernier conseil) : retirés.
-- Vocaux 68 et 69 : les sept machettes : retirées entièrement.
-- Vocal 70 : la mention de l'Église du christianisme céleste : retirée
-  (consigne de l'auteur) ; le rituel est gardé.
-- Vocal 56 : « cela vaut ce que tu as payé pour les trois masterclass »,
-  « tu vas me chercher pour me faire du bien » : retirés.
-- Vocal 57 : « à un certain âge, on est déjà mort » : non repris.
+- « Que toute personne qui se lèvera contre moi devienne aveugle » ; le
+  code des combats ; « qui pense te vaincre ? qu'il ose » ✓ (« il finira
+  dans son cercueil » reste hors du livre : mort d'un ennemi, retrait
+  accepté par l'auteur)
+- Paralysie : « peu importe ce que la personne lancera pour que je
+  devienne paralytique » ; « c'est le combat spirituel » ✓
+- Les pièces : les païens ne sacrifient pas avec des billets ; l'argent
+  rouge, pièces de 5, 10, 25 francs CFA ✓
+- « Nous sommes la génération Joël » ✓ (Joël 2,28)
+- « Celui qui demande où c'est écrit… c'est l'ennemi » ✓
+- Quatrième secret : gâter une femme enceinte ; don au pouvoir
+  exceptionnel ; bénédiction sans précédent ✓
+- Le prêt : rendu par « même s'il fallait emprunter pour le faire,
+  faites-le » (phrase mal enregistrée : à confirmer par l'auteur)
+- Jean 21,25, tel que l'auteur l'utilise ✓
+- Les dons pour exceller dans le prophétique, que l'Esprit ne l'autorise
+  pas à donner ✓
+- La parole de connaissance sur la plaie incurable ✓
+- Les grands hommes de Dieu gardent ces secrets pour eux et leur famille ;
+  « il y en a encore beaucoup d'autres » ✓
+- Protection par les parents, la maman, le mari ; sans gris-gris ; « nos
+  parents sont comme nos dieux sur la terre » ; « ce que ta maman maudit,
+  même Dieu ne le débloque pas » ; Dieu a conféré son pouvoir aux mamans ✓
+  (l'auteur disait « la Bible me l'a dit » : la Bible ne le dit pas ; écrit
+  comme son enseignement, sans l'attribuer à la Bible)
+- Père de famille : « testé, confirmé, approuvé » ; « tu me chercheras pour
+  me faire du bien » ✓
+- « Les États-Unis n'ont pas de pièces » : faux (le dollar existe en
+  pièces) ; laissé en « un pays où il n'y a pas de pièces ».
+- « À un certain âge, on est déjà mort » : remis au chapitre 7 (les âges).
+
+## Toujours hors du livre
+
+- Les sept machettes : prière pour que des ennemis « baignent dans leur
+  sang » ; retrait accepté par l'auteur (mort d'un ennemi).
+- Les perles : retrait accepté par l'auteur.
+- « La race musulmane est frappée d'une malédiction », « regardez comme les
+  musulmans sont infirmes » : Claude refuse de l'écrire (propos de haine
+  contre un groupe religieux).
+- La mention de l'Église céleste : consigne de l'auteur.
+- Paiements, « meilleure masterclass », « gratuit », la fille présente.
+
+Ajouts de Claude retirés pour garder la longueur : Nombres 23,23 ;
+Lévitique 19,14 ; Luc 1,15 et 44 ; Proverbes 10,6 ; Genèse 27,28 ; Ésaïe
+58,8 et 58,10 ; Proverbes 18,21 dans le résumé. 4 322 mots, 18
+références, 0 écart.
 
 ## Choix recommandés appliqués (à signaler à Joseph à la fin)
 
