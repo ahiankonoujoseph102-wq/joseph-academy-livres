@@ -2802,7 +2802,7 @@ Ces tableaux rassemblent ce qui est enseigné dans le livre. Ils servent à retr
 
 # À propos de l'auteur
 
-![](../../sources/photos/photo-auteur-5.png){width=6cm}
+*[Insérer ici la photo de l’auteur : photo-auteur-5.png, la même que dans le tome 1]*
 
 **Docteur Raphaël AGBEDISSE**
 
