@@ -5,7 +5,7 @@
 
 Tout au long de ce livre, je vous ai annoncé cette dernière partie. Je vous ai dit que la pauvreté et la richesse peuvent se transmettre par le sang. Je vous ai dit que, par les bonnes actions, on peut orienter son sang vers la richesse. Je vous ai promis de vous expliquer comment le sang s'oriente. **Le moment est venu.**
 
-Vous pouvez connaître tous les secrets de l'argent, faire tous les dons, invoquer Dieu avec la bonne posture et la bonne formule, et pourtant sentir qu'une force vous retient. Ce que les autres font une fois et qui réussit, vous le faites dix fois et cela échoue. Parfois, ce n'est pas un démon. Parfois, ce n'est pas un sorcier. **C'est le sang.**
+Vous pouvez connaître tous les secrets de l'argent, faire tous les dons, invoquer Dieu avec la bonne posture et la bonne formule, et pourtant sentir qu'une force vous retient. Ce que les autres font une fois et qui réussit, vous le faites dix fois et cela échoue. On accuse alors le voisin, la belle-famille, un collègue jaloux. **Mais la cause est parfois plus proche : elle coule dans vos veines.**
 
 Dans cette quatrième partie, je vais d'abord vous montrer d'où vient votre sang, et ce qu'il transporte. Puis je vais prier avec vous pour qu'il soit délivré. Car le sang de vos pères vous a donné la vie. Mais le sang de Jésus-Christ peut vous racheter de tout ce que vous avez hérité d'eux.
 
@@ -38,9 +38,9 @@ Vous avez entendu parler de la malédiction familiale. On dit que telles personn
 
 Regardez certaines familles. Je prends l'exemple de familles connues, comme la famille Lawson ou la famille Johnson. Dans ce genre de familles, vous allez voir que les gens sont presque toujours riches. Pas un ou deux. La majorité. Pourquoi ? **C'est lié au sang. La bénédiction financière est aussi transportée, parfois, par le sang.**
 
-Il y a même des personnes que j'appellerais « maudites par la richesse ». Ce qu'elles font, même quand elles ne sont pas sérieuses, prospère. Elles ne travaillent pas plus que les autres, elles ne sont pas plus intelligentes que les autres, et pourtant tout ce qu'elles touchent réussit. Pourquoi ? C'est le sang. **Vous transportez la bénédiction. Ce que les autres mettent du temps à faire, vous, vous le faites d'un coup, et cela marche. Un coup, cela marche. Un autre coup, cela marche encore.**
+Il y a même des personnes que j'appellerais « maudites par la richesse ». Ce qu'elles font, même quand elles ne sont pas sérieuses, prospère. Elles ne travaillent pas plus que les autres, elles ne sont pas plus intelligentes que les autres, et pourtant tout ce qu'elles touchent réussit. Pourquoi ? C'est le sang. Si c'est votre cas, **vous transportez la bénédiction. Ce que les autres mettent du temps à faire, vous, vous le faites d'un coup, et cela marche. Un coup, cela marche. Un autre coup, cela marche encore.**
 
-Et il y a beaucoup de personnes qui sont frappées par la malédiction de la pauvreté. De la même manière, si vous transportez le sang de la pauvreté, chaque chose que vous faites échoue. Ce que les gens font et qui réussit pour tout le monde, si c'est vous qui le faites, cela ne marche pas. **Ce n'est pas sorcier. C'est votre sang.**
+Et il y a beaucoup de personnes qui sont frappées par la malédiction de la pauvreté. De la même manière, si vous transportez le sang de la pauvreté, chaque chose que vous faites échoue. Ce que les gens font et qui réussit pour tout le monde, si c'est vous qui le faites, cela ne marche pas. **Ce n'est pas un mystère. C'est votre sang.**
 
 Prenons un exemple. Deux femmes vendent le même pagne au même marché, l'une à côté de l'autre, au même prix de 15 000 francs CFA. Elles se lèvent à la même heure, elles parlent aux mêmes clients. À la fin du mois, l'une a vendu tout son stock et en a racheté deux fois plus. L'autre a encore la moitié de ses pagnes, et elle doit rembourser ce qu'elle a emprunté pour les acheter. Elle change de marché, elle change de produit, elle change d'associée. Partout, c'est le même résultat. Elle accuse la jalousie de ses voisines. **Mais si elle regardait sa famille, elle verrait peut-être que sa mère et sa grand-mère ont vécu exactement la même chose.**
 
@@ -70,7 +70,7 @@ Pour comprendre pourquoi le sang porte tant de choses, il faut revenir au commen
 
 Et je tiens à vous rappeler ceci : au commencement, Dieu n'a pas créé l'âme. Regardez ce que dit la Genèse : « L'Éternel Dieu forma l'homme de la poussière de la terre, il souffla dans ses narines un souffle de vie et l'homme devint un être vivant » (Genèse 2, verset 7). Lisez lentement. **Dieu forma** le corps. **Dieu souffla** l'esprit. Et alors, **l'homme devint** un être vivant.
 
-Le souffle, en grec, se dit pneuma. C'est le même mot qui veut dire le vent, l'air, l'esprit. C'est de lui que vient le mot « pneumatique », et le pneu de nos voitures, qui est rempli d'air.
+Dans le Nouveau Testament, écrit en grec, le souffle et l'esprit se disent du même mot : pneuma. Ce mot veut dire à la fois le vent, l'air et l'esprit. C'est de lui que vient le mot « pneumatique », et le pneu de nos voitures, qui est rempli d'air.
 
 Quand le corps a été formé et que Dieu a soufflé dedans, une troisième partie est apparue, née de la jonction des deux premières. **L'âme est née de la rencontre du corps et de l'esprit.** C'est pour cela que la Bible ne dit pas que Dieu créa l'âme : elle dit que l'homme devint un être vivant.
 
@@ -118,7 +118,7 @@ Voici maintenant la bonne nouvelle. **Votre sang, vous pouvez le dominer.**
 
 De la même façon que la pollution du sang a été faite par des actions, vous pouvez poser des actions contraires à ce qui a pollué votre sang, pour le purifier spirituellement. Vous pouvez alors le changer, le restaurer, le recalibrer, et même **orienter votre sang vers la richesse.** Et de la même façon que le sang a été pollué progressivement, vous pouvez le désactiver progressivement.
 
-Comment ? Premièrement, **en posant de bonnes actions.** Quand je parle de bonnes actions, c'est quoi ? C'est aider les gens. Prier pour les gens. Intercéder pour eux. Être du bon côté avec les gens. Aimer les gens. Faire des dons. Quand vous voyez les vieux, les orphelins, les démunis, leur faire du bien. C'est tout ce que je vous ai enseigné dans la deuxième partie de ce livre.
+Comment ? Premièrement, **en posant de bonnes actions.** De quelles bonnes actions s'agit-il ? Aider les gens. Prier pour les gens. Intercéder pour eux. Être du bon côté avec les gens. Aimer les gens. Faire des dons. Quand vous voyez les vieux, les orphelins, les démunis, leur faire du bien. C'est tout ce que je vous ai enseigné dans la deuxième partie de ce livre.
 
 Et voici ce qui se passe. Quand vous ouvrez votre cœur et que vous faites du bien autour de vous, votre âme, qui est dans le sang, enregistre les bonnes œuvres que vous faites. Cela entre dans l'âme, et cela entre directement dans le sang. **C'est comme une lutte qui se livre dans votre sang.** D'un côté, la pollution que vous avez héritée. De l'autre, le bien que vous faites. Plus vous faites du bien, plus vous augmentez le volume du bien face à la pollution.
 
@@ -130,7 +130,7 @@ Mais je le reconnais : ce chemin est lent. Et si vous n'avez pas d'argent, comme
 
 Avant de prier, je veux vous dire une chose, car elle compte dans ce combat. Je ne parle pas de moi, je parle en général. **Si Dieu vous donne le privilège de rencontrer quelqu'un, et que votre esprit est convaincu que celui-là est différent, attachez-vous à lui.**
 
-Je l'ai vécu. Je suis allé un jour voir un père spirituel. Un homme qui avait plus de douze mille, quinze mille, vingt mille personnes derrière lui. Pensez-vous qu'on le voit facilement ? Je suis resté longtemps. Il m'a vu, il a dit au protocole : « Laissez-le partir. » Je suis parti. Il a fallu deux mois avant que je le revoie. Mais le jour où je suis revenu et que je l'ai vu, je ne l'ai pas lâché.
+Je l'ai vécu. Je suis allé un jour voir un père spirituel. Un homme suivi par des milliers de personnes : douze mille, quinze mille, vingt mille peut-être. Pensez-vous qu'on le voit facilement ? Je suis resté longtemps. Il m'a vu, il a dit au protocole : « Laissez-le partir. » Je suis parti. Il a fallu deux mois avant que je le revoie. Mais le jour où je suis revenu et que je l'ai vu, je ne l'ai pas lâché.
 
 Il faut être intelligent. Quand Dieu vous connecte à une telle personne, profitez-en. Ne soyez pas têtu. Soyez obéissant. Faites comme si vous ne saviez rien, mais sachez ce que vous voulez.
 
@@ -237,7 +237,7 @@ Au chapitre précédent, je vous ai dit que les bonnes actions purifient le sang
 
 Je dois vous dire une chose avant de commencer. Une telle prière, une prière pour orienter, pour recalibrer, pour travailler sur le sang d'une personne, ce n'est pas une petite chose. **Un homme de Dieu qui va prier avec vous pour travailler sur votre sang ne va pas vous le faire gratuitement.**
 
-Moi, je veux le faire de façon gratuite. Je ne vous demande pas de me payer pour cela. Tout ce que je fais ici, je le fais avec vous, avec le cœur. Car l'important, ce n'est pas que les personnes paient. L'importance de cette prière, c'est que la vie de chaque personne qui la fait change, et qu'elle change sur le plan positif. **Je voudrais qu'après avoir lu ce livre et prié cette prière, vous puissiez dire que votre vie a changé.**
+Moi, je vous la donne gratuitement. Je ne vous demande pas de me payer pour cela. Tout ce que je fais ici, je le fais avec vous, avec le cœur. Car l'important, ce n'est pas que les personnes paient. L'importance de cette prière, c'est que la vie de chaque personne qui la fait change, et qu'elle change sur le plan positif. **Je voudrais qu'après avoir lu ce livre et prié cette prière, vous puissiez dire que votre vie a changé.**
 
 Et je décrète, je déclare, au nom de Jésus, sur quiconque lit ces lignes : qu'après cette prière, votre vie change de façon radicale. Je déclare que tout ce qui est en cours de route, tout ce que l'ennemi a bloqué dans votre vie, commence à avancer.
 
@@ -269,11 +269,13 @@ Retenez bien la phrase du milieu. Elle est la clé de toute cette prière. **Ce 
 
 Le sang d'Abel, versé par son frère, criait vengeance : « La voix du sang de ton frère crie de la terre jusqu'à moi » (Genèse 4, verset 10). Le sang de vos pères, lui aussi, parle dans votre vie. Il parle de leurs alliances, de leurs fautes, de leurs pactes. **Mais le sang de Jésus « parle mieux que celui d'Abel »** (Hébreux 12, verset 24). Il parle de pardon, de rachat et de vie. C'est sa voix que nous allons faire entendre sur votre sang.
 
+La nuit de la sortie d'Égypte, Dieu avait dit à son peuple : « Le sang vous servira de signe sur les maisons où vous serez ; je verrai le sang, et je passerai par-dessus vous » (Exode 12, verset 13). **Là où le sang de l'agneau est appliqué, le destructeur passe sans entrer.**
+
 ## Avant de prier : où vous placer
 
 Choisissez un moment où vous ne serez pas dérangé. Mettez votre téléphone de côté. Prenez avec vous la liste que vous avez faite au chapitre précédent : ce qui se répète dans votre famille, ce qui ne bouge pas dans votre vie, et ce que vous voulez voir à la place.
 
-Ne lisez pas cette prière comme on lit un texte. **Priez-la à voix haute, avec force.** À chaque étape, je vous donne des paroles. Dites-les. Puis continuez à prier avec vos propres mots, aussi longtemps que l'Esprit vous conduit. Si vous priez en langues, priez en langues. Car je vous le dis : **cette prière, si vous ne priez pas, cela n'engage que vous. Si vous ne priez pas, vous ne pourrez pas recevoir.** Si vous ne priez pas, vous ne pourrez pas vous connecter.
+Ne lisez pas cette prière comme on lit un texte. **Priez-la à voix haute, avec force.** À chaque étape, je vous donne des paroles. Dites-les. Puis continuez à prier avec vos propres mots, aussi longtemps que l'Esprit vous conduit. Si vous priez en langues, priez en langues. Car je vous le dis : **si vous ne priez pas, vous ne pourrez pas recevoir.** Vous ne pourrez pas vous connecter. Et cela n'engage que vous.
 
 ## La prière sur le sang, étape par étape
 
@@ -313,7 +315,7 @@ Dites trois fois : « Mon Père, mon Père, mon Père. » Puis déclarez :
 
 « Au nom de Jésus, je déclare que mon sang est reconfiguré. Je déclare que tout ce que transporte mon sang et qui retarde l'accomplissement de ma destinée est éjecté de ma vie maintenant. Je le déclare éjecté de mon sang. Je le déclare éjecté de mon sang. Je le déclare éjecté de mon sang. »
 
-Puis priez, pour que Dieu reconfigure votre sang. Que tout ce qui n'est pas bon sorte, qu'il soit éjecté de votre corps, qu'il soit éjecté de votre sang. Continuez à prier : la grâce du Dieu de mon Père est disponible.
+Puis priez, pour que Dieu reconfigure votre sang. Que tout ce qui n'est pas bon sorte, qu'il soit éjecté de votre corps, qu'il soit éjecté de votre sang. Continuez à prier : « La grâce du Dieu de mon Père est disponible. »
 
 Quand vous commencez à déclarer, tout ce que vous déclarez s'accomplit. Pendant que vous priez, pendant que vous relâchez le feu, pendant que vous éjectez la négativité de votre sang, **les choses commencent à partir de votre sang.** Elles commencent à courir. Les insectes spirituels commencent à disparaître de votre sang.
 
@@ -327,7 +329,7 @@ Je déclare mon sang délivré. J'invoque la puissance du sang de Jésus pour d�
 
 Je déclare mon sang délivré de la main des sorciers, de la main de la malédiction familiale, du joug de la pauvreté et de la misère, au nom de Jésus. Amen. »
 
-**À partir de vous, cela s'arrête.** Vous êtes celui ou celle par qui l'héritage change, comme Jaebets.
+**À partir de vous, cela s'arrête.** Vous êtes celui ou celle par qui l'héritage change, comme Jaebets. Dieu l'avait déjà dit par le prophète Ézéchiel : « Le fils ne portera pas l'iniquité de son père » (Ézéchiel 18, verset 20). **Ce que la parole annonçait, le sang de Jésus l'accomplit dans votre vie.**
 
 **Septième étape : appeler ce que vous voulez voir dans votre sang.**
 
@@ -375,9 +377,9 @@ Et quand vous serez guéri, vous viendrez témoigner. Car le témoignage fait pa
 
 Nous voici à la fin de ce deuxième tome. J'ai été honoré de partager ce chemin avec vous. Cela a toujours été un plaisir pour moi d'enseigner, et de faire l'œuvre de Dieu.
 
-Dans ce livre, vous avez appris les secrets de l'argent, le code et le pouvoir des dons, la posture et la formule pour invoquer Dieu, et la délivrance du sang. Tout ce que vous avez appris, tout ce que vous avez noté, ce sont des choses qui vous serviront tout au long de votre vie. **C'est le meilleur héritage que vous puissiez léguer à vos descendants.** Vous avez délivré votre sang. Transmettez maintenant ce que vous avez reçu.
+Tout ce que vous avez appris dans ces pages, tout ce que vous avez noté, vous servira tout au long de votre vie. **C'est le meilleur héritage que vous puissiez léguer à vos descendants.**
 
-Et le Seigneur a encore de bonnes choses à nous donner. Le prochain tome portera un thème : **devenir un grand esprit.** Je vous y parlerai de comment devenir un autel par le rituel, du combat spirituel, et des lois et des principes du monde spirituel. C'est là que je vous enseignerai les choses que j'ai annoncées dans ce livre sans les développer : les lois de la balance spirituelle, et ce qui se passe dans le monde spirituel des banques et des prisons. **Nous avons commencé par la connaissance du monde spirituel. Nous terminerons par ses lois et ses principes.**
+Et le Seigneur a encore de bonnes choses à nous donner. Le prochain tome portera un thème : **devenir un grand esprit.** Je vous y parlerai de la manière de devenir un autel par le rituel, du combat spirituel, et des lois et des principes du monde spirituel. C'est là que je vous enseignerai les choses que j'ai annoncées dans ce livre sans les développer : les lois de la balance spirituelle, et ce qui se passe dans le monde spirituel des banques et des prisons. **Nous avons commencé par la connaissance du monde spirituel. Nous terminerons par ses lois et ses principes.**
 
 Vous êtes dans différents pays. Si Dieu le permet, un jour, nous nous verrons. Et même si Dieu ne permet pas que nous nous voyions sur cette terre, je pense que nous nous verrons quand même au paradis. Que Dieu vous bénisse, et qu'il vous garde.
 
@@ -385,7 +387,7 @@ Vous êtes dans différents pays. Si Dieu le permet, un jour, nous nous verrons.
 
 ## Prière
 
-Seigneur Jésus, toi qui es le même hier, aujourd'hui et éternellement, je te remercie pour tout ce que tu m'as enseigné dans ce livre. Merci pour les secrets de l'argent, pour le pouvoir des dons, pour la posture et la formule de l'invocation, et pour la délivrance de mon sang.
+Seigneur Jésus, toi qui es le même hier, aujourd'hui et éternellement, je te remercie pour tout ce que tu m'as enseigné dans ce livre, et pour la délivrance de mon sang.
 
 Comme tu as purifié les lèvres d'Ésaïe par la pierre ardente de l'autel, touche mon sang par ton feu. Je n'ai pas le pouvoir de le changer, mais toi, tu le peux. Garde ce que tu as fait aujourd'hui. Que rien de ce qui est sorti de mon sang n'y revienne. Que ce que j'ai appelé à l'existence s'accomplisse, pour moi, pour mes enfants, et pour toute ma descendance. Et donne-moi de marcher dans la lumière, afin que ton sang continue de me purifier chaque jour. Au nom de Jésus-Christ. Amen.
 
@@ -436,4 +438,4 @@ Je déclare que Jésus-Christ est Seigneur, dans les cieux, sur la terre et sous
 
 ## Vers la conclusion
 
-Vous avez maintenant reçu toutes les clés de ce deuxième tome : posséder l'argent, donner selon le code des dons, invoquer Dieu, et délivrer votre sang. Mais une clé reçue doit être utilisée chaque jour. La conclusion de ce livre vous aide à rassembler tout ce que vous avez appris, et à en faire une marche de chaque jour, jusqu'à ce que nous nous retrouvions dans le prochain tome.
+Vous avez maintenant reçu toutes les clés de ce deuxième tome. Mais une clé reçue doit servir chaque jour. La conclusion de ce livre vous aide à faire de ces enseignements une marche quotidienne, jusqu'à ce que nous nous retrouvions dans le prochain tome.

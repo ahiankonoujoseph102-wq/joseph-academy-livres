@@ -5,9 +5,9 @@
 
 Dans les deux premières parties, vous avez appris à gérer l'argent selon les codes du monde spirituel, puis à donner selon le code et le pouvoir des dons. Tout cela se vit dans la durée. On ouvre une mesure de prospérité, on sème, on fait du bien, et le fruit vient en son temps. Mais il y a des jours où l'on n'a pas le temps d'attendre. Un enfant est mourant. Un procès s'ouvre demain. Un ministère est en train de s'effondrer. **Ce jour-là, il faut que Dieu lui-même intervienne, et tout de suite.**
 
-La Bible a un mot pour ce moment : elle l'appelle « le jour de la détresse ». Et elle a un mot pour ce que le croyant doit faire ce jour-là : **invoquer.** Beaucoup de chrétiens disent qu'ils invoquent Dieu. Très peu se sont demandé comment on l'invoque. Ils prient, et c'est une bonne chose. Mais l'invocation n'est pas exactement la prière.
+La Bible a un mot pour ce moment : elle l'appelle « le jour de la détresse ». Et elle a un mot pour ce que le croyant doit faire ce jour-là : **invoquer.** Ce mot revient sans cesse dans les psaumes. **Et la Bible ne le confond pas avec la prière de chaque jour** : elle le réserve au cri de celui qui n'a plus d'autre issue que Dieu.
 
-Cette troisième partie vous donne ce que la Bible montre et que l'on lit souvent sans le voir. Vous découvrirez d'abord **la posture**, c'est-à-dire la manière de se tenir devant Dieu pour l'invoquer. Vous recevrez ensuite **la formule**, les paroles exactes que des hommes de la Bible ont prononcées, et qui ont fait intervenir Dieu sur le champ. **Ce que vous allez lire, vous l'avez peut-être lu cent fois. Mais vous ne saviez pas que c'était une clé.**
+Cette troisième partie vous donne ce que la Bible montre et que l'on lit souvent sans le voir. Vous découvrirez d'abord **la posture**, c'est-à-dire la manière de se tenir devant Dieu pour l'invoquer. Vous recevrez ensuite **la formule**, les paroles exactes que des hommes de la Bible ont prononcées, et qui ont fait intervenir Dieu sur le champ. **Ces deux chapitres ne vous apportent pas une religion nouvelle. Ils vous apprennent à faire ce que les hommes de Dieu de la Bible ont fait avant vous.**
 
 ---
 
@@ -28,13 +28,13 @@ Et voici ce qui se passe. Ésaïe vient à peine de sortir. Il n'a pas encore tr
 
 > **Ézéchias s'est tourné vers le mur. Dieu s'est tourné vers Ézéchias.**
 
-On lit souvent ce récit sans s'arrêter sur un détail que la Bible a pris soin d'écrire : **il a tourné son visage contre le mur.** La Bible ne gaspille pas ses mots. Si elle a noté la position du roi, c'est que cette position comptait. C'est de cela que nous allons parler dans ce chapitre.
+On lit souvent ce récit sans s'arrêter sur un détail que la Bible a pris soin d'écrire : **il a tourné son visage contre le mur.** La Bible ne gaspille pas ses mots. Si elle a noté la position du roi, c'est que cette position comptait. **Ce détail est la porte de ce chapitre.**
 
 ## Une question que personne ne pose
 
 La Bible dit : « Invoque-moi au jour de la détresse » (Psaume 50, verset 15). Elle dit aussi : « Demandez, et l'on vous donnera ; cherchez, et vous trouverez ; frappez, et l'on vous ouvrira » (Matthieu 7, verset 7). Vous connaissez ces versets. Vous les avez entendus, peut-être même prêchés.
 
-Mais vous êtes-vous déjà posé cette question : **comment dois-je invoquer Dieu ?** Pas « est-ce que je dois l'invoquer », mais « comment ». Non, la plupart d'entre nous ne se la sont jamais posée. Nous disons : « J'invoque Dieu », et nous continuons à prier comme nous avons toujours prié.
+Mais vous êtes-vous déjà posé cette question : **comment dois-je invoquer Dieu ?** Pas « est-ce que je dois l'invoquer », mais « comment ». La plupart d'entre nous ne se la sont jamais posée. Nous disons : « J'invoque Dieu », et nous continuons à prier comme nous avons toujours prié.
 
 Ce que je vais vous donner n'est pas une chose que vous ignorez. Vous la connaissez très bien. Vous l'avez lue dans votre Bible. Mais vous ne saviez pas que c'était **une formule pour invoquer Dieu**. Et je vais vous le montrer dans l'Écriture, pas à partir de mes idées. Ce que je dis là n'est pas contraire à la Bible : c'est la Bible elle-même, lue avec la lumière.
 
@@ -164,7 +164,7 @@ Et si vous voulez sortir d'une situation qui vous enferme, rappelez-vous la post
 
 ## La posture ne suffit pas seule
 
-Je dois vous dire une dernière chose avant de terminer. La posture est indispensable, mais **la posture seule ne suffit pas.** Celui qui prend la posture sans prononcer la formule n'obtient pas le résultat de l'invocation. Il a seulement prié couché. Les mêmes paroles, dites debout, restent une prière ; dites dans la posture, elles deviennent une invocation. Et celui qui prononce la formule sans prendre la posture n'obtient pas non plus le résultat de l'invocation. **C'est celui qui unit la posture et la formule qui obtient le résultat.**
+Je dois vous dire une dernière chose avant de terminer. La posture est indispensable, mais **la posture seule ne suffit pas.** Celui qui prend la posture sans prononcer la formule n'obtient pas le résultat de l'invocation : il a seulement prié couché. Et celui qui prononce la formule sans prendre la posture n'obtient pas non plus ce résultat : les mêmes paroles, dites debout, restent une prière ; dites dans la posture, elles deviennent une invocation. **C'est celui qui unit la posture et la formule qui obtient le résultat.**
 
 Retenez aussi ceci : l'invocation n'est pas une technique qui fonctionne toute seule, sans Dieu. Quand Ézéchias s'est tourné contre le mur, ce n'est pas le mur qui l'a guéri. C'est l'Éternel qui a dit : « J'ai entendu ta prière, j'ai vu tes larmes » (2 Rois 20, verset 5). **La posture vous place devant Dieu. C'est Dieu qui répond.**
 
@@ -260,7 +260,7 @@ Certaines traductions de la Bible disent « Seigneur, mon Dieu », et parlent du
 
 Je reprends, pour que ce soit clair. **D'abord, il faut connaître la posture** : se coucher par terre, comme je vous l'ai enseigné au chapitre précédent. Ensuite, une fois couché, **la formule** : « Éternel, mon Dieu. » Puis vient ce que vous demandez.
 
-Vous voyez que ce que je vous dis là, ce n'est pas moi qui l'invente. C'est biblique. C'est ce que le prophète Élie a fait le jour où l'enfant était mort.
+Ce n'est donc pas une idée personnelle. C'est biblique. C'est ce que le prophète Élie a fait le jour où l'enfant était mort.
 
 ## Debout, c'est une prière ; couché, c'est une invocation
 
@@ -274,9 +274,9 @@ Mais pour que vos paroles portent la vertu de l'invocation, pour que cela marche
 
 > **Quand vous dites « Éternel, mon Dieu », couché, tout ce que vous direz ensuite prend feu.**
 
-Pourquoi quelqu'un d'autre peut-il dire les mêmes mots sans obtenir le même effet que vous ? Parce que vous, vous avez compris qu'avant même de parler d'invocation, deux choses entrent en jeu : la posture et la formule. Celui qui utilise la posture sans la formule n'a pas le résultat de l'invocation. Celui qui utilise la formule sans la posture n'a pas non plus le résultat. **Mais celui qui utilise la posture et la formule, c'est lui qui a le résultat.**
+Pourquoi quelqu'un d'autre peut-il dire les mêmes mots sans obtenir le même effet que vous ? Parce qu'il les dit sans la posture, ou qu'il prend la posture sans les dire. Vous, vous savez maintenant que les deux vont ensemble. **C'est celui qui unit la posture et la formule qui a le résultat.**
 
-Voilà la première façon, et la première formule, pour invoquer Dieu. Je viens de vous le montrer dans la Bible.
+C'est la première formule pour invoquer Dieu, et vous venez de la voir dans la Bible.
 
 ## Invocation et incantation
 
@@ -286,7 +286,7 @@ Il y a deux mots que les gens confondent, et je veux que vous sachiez les sépar
 
 **L'incantation, c'est la formule utilisée pour mettre l'esprit invoqué en action.**
 
-Je reprends. L'invocation appelle l'esprit. La formule met en action l'esprit que l'on a appelé. C'est pour cela que vous pouvez voir certaines personnes prononcer des formules. Après avoir invoqué les esprits, elles font des formules incantatoires, pour que l'esprit se mette au travail, par exemple pour qu'une personne soit envoûtée. **L'incantation, c'est la formule utilisée pour mettre l'esprit invoqué en action.**
+Je reprends. L'invocation appelle l'esprit. La formule met en action l'esprit que l'on a appelé. C'est pour cela que vous pouvez voir certaines personnes prononcer des formules. Après avoir invoqué les esprits, elles font des formules incantatoires, pour que l'esprit se mette au travail, par exemple pour qu'une personne soit envoûtée. **L'incantation ne fait pas venir l'esprit : elle le fait agir.**
 
 Vous comprenez maintenant pourquoi je vous dis que l'invocation de Dieu demande une formule. Ceux qui servent les esprits de ce monde le savent : appeler ne suffit pas, il faut aussi la parole qui met en action. Le monde des ténèbres n'a rien inventé. Il imite ce qui existe dans la lumière.
 
@@ -300,20 +300,17 @@ Répondez-vous franchement. Soit vous direz : « J'ai lu ce passage, et je savai
 
 Beaucoup ne vous diront pas cela à l'église. Mais le jour où les choses vont mal dans leur propre ministère, c'est ce qu'ils font eux-mêmes. Car il y a des choses qui ne se règlent que de cette manière.
 
-La Bible ne cache rien à celui qui la lit avec lumière. Mais tout ce qui est écrit ne se voit pas à la première lecture. **Si vous n'avez pas la lumière, vous ne comprendrez jamais l'Écriture.** C'est pourquoi le psalmiste priait : « Ouvre mes yeux, pour que je contemple les merveilles de ta loi ! » (Psaume 119, verset 18).
+La Bible ne cache rien à celui qui la lit avec lumière. Mais tout ce qui est écrit ne se voit pas à la première lecture. **Cette lumière ne vient pas de l'intelligence. Elle vient de Dieu.** C'est pourquoi le psalmiste priait : « Ouvre mes yeux, pour que je contemple les merveilles de ta loi ! » (Psaume 119, verset 18).
 
-## Quand faut-il invoquer Dieu ?
+## Le jour de détresse d'Élie
 
-Je vous l'ai dit au chapitre précédent, et je vous le redis ici avec la pratique d'Élie sous les yeux : **l'invocation se fait uniquement lorsque vous voulez voir un résultat tangible, lorsque vous avez besoin d'une intervention surnaturelle.** La Bible dit : « Invoque-moi au jour de la détresse » (Psaume 50, verset 15). C'est la parole. Et la pratique, vous la voyez dans 1 Rois 17.
+Je vous ai montré au chapitre précédent que l'invocation est réservée au jour de la détresse. **Elle se fait uniquement lorsque vous voulez voir un résultat tangible, lorsque vous avez besoin d'une intervention surnaturelle.** Le psaume vous a donné la parole. 1 Rois 17 vous en donne la pratique.
 
 Regardez la situation d'Élie. La femme l'accuse d'avoir fait mourir son enfant. Elle se lamente. Il faut que l'intervention surnaturelle se fasse. Il faut un résultat immédiat. Ce n'est pas le moment d'une longue prière qui attend la réponse pendant des mois. **Elle avait besoin d'une intervention surnaturelle, tout de suite, rapidement, parce que la situation était compliquée.**
 
-L'invocation se fait donc toujours lorsque vous êtes dans une situation où vous voulez un changement radical. Voici quelques-unes de ces situations :
-- **quelqu'un se lève contre vous.** Vous pouvez faire l'invocation de Dieu. Vous pouvez commander la terre ;
-- **vous êtes entré en conflit avec quelqu'un**, et l'affaire devient dangereuse ;
-- **vous êtes dans une situation très délicate**, où il faut agir rapidement, sinon tout est gâté ;
-- **une affaire de prison**, pour vous ou pour quelqu'un qui vous est cher ;
-- **une affaire qui engage votre vie, ou votre ministère**, une situation où, si Dieu n'intervient pas, ce que vous avez bâti sera perdu.
+L'invocation se fait donc toujours lorsque vous voulez un changement radical. Ce jour de détresse, vous le reconnaîtrez dans votre propre vie : quelqu'un se lève contre vous, un conflit devient dangereux, une affaire de prison menace un proche, une situation très délicate engage votre vie ou votre ministère, et tout sera gâté si rien ne change. **Ce jour-là, vous pouvez invoquer Dieu, et vous pouvez commander la terre.**
+
+Et Dieu lui-même s'est engagé à répondre à ce cri : « Il m'invoquera, et je lui répondrai ; je serai avec lui dans la détresse, je le délivrerai et je le glorifierai » (Psaume 91, verset 15). Remarquez l'ordre des paroles. **D'abord l'homme invoque. Ensuite Dieu répond.** La réponse ne vient pas avant le cri.
 
 ## Ce que la veuve a reconnu
 
@@ -335,7 +332,7 @@ Voici maintenant la deuxième formule pour invoquer Dieu. Je vais vous la montre
 
 Jésus approche de Jéricho. « Un aveugle était assis au bord du chemin, et mendiait. Entendant la foule passer, il demanda ce que c'était. On lui dit : C'est Jésus de Nazareth qui passe » (Luc 18, versets 35 à 37). Et voici ce qu'il fait : « Et il cria : Jésus, Fils de David, aie pitié de moi ! » (Luc 18, verset 38).
 
-Quand vous lisez cela dans votre Bible, vous remarquerez que ces paroles sont placées entre guillemets. Et nous savons tous que ce qu'on met entre guillemets a une particularité. **La deuxième formule pour invoquer Dieu, c'est : « Jésus, Fils de David. »**
+Quand vous lisez cela dans votre Bible, vous remarquerez que ces paroles sont placées entre guillemets. Ce sont ses mots exacts, rapportés tels qu'il les a criés. **La deuxième formule pour invoquer Dieu, c'est : « Jésus, Fils de David. »**
 
 Ceux qui marchaient devant le reprenaient pour le faire taire. Mais lui, « il criait beaucoup plus fort : Fils de David, aie pitié de moi ! » (Luc 18, verset 39).
 
@@ -355,11 +352,13 @@ Regardez ce qui s'est passé ensuite. « Jésus, s'étant arrêté, ordonna qu'o
 
 Jésus était en chemin. Une foule l'entourait. Il ne s'est pas arrêté pour tous ceux qui criaient dans la foule. Il s'est arrêté pour celui qui l'a appelé « Fils de David ». **C'est le fait de l'avoir invoqué ainsi qui l'a arrêté.** La formule a touché Jésus.
 
+L'Évangile selon Marc ajoute un détail qui touche le cœur : « Jésus s'arrêta, et dit : Appelez-le. Ils appelèrent l'aveugle, en lui disant : Prends courage, lève-toi, il t'appelle. L'aveugle jeta son manteau, et, se levant d'un bond, vint vers Jésus » (Marc 10, versets 49 et 50). **Celui qui appelait au bord du chemin est appelé à son tour.**
+
 Quand Élie a invoqué Dieu par la formule, Dieu a répondu. Quand l'aveugle a invoqué Jésus par la formule, Jésus a répondu. La réponse est venue aussitôt. Jésus lui a demandé : « Que veux-tu que je te fasse ? » Il a répondu : « Seigneur, que je recouvre la vue. » « Et Jésus lui dit : Recouvre la vue ; ta foi t'a sauvé. À l'instant il recouvra la vue, et suivit Jésus, en glorifiant Dieu. Tout le peuple, voyant cela, loua Dieu » (Luc 18, versets 42 et 43).
 
-Remarquez encore une chose : l'aveugle, lui aussi, était dans une situation où il fallait qu'il recouvre la vue. **C'était une situation où il avait besoin qu'un miracle se produise.** Ce n'était pas une prière de tous les jours. C'était son jour de détresse, le jour où Jésus passait près de lui et où il ne repasserait peut-être jamais.
+Remarquez encore une chose : **l'aveugle, lui aussi, avait besoin d'un miracle.** Ce n'était pas une prière de tous les jours. C'était son jour de détresse, le jour où Jésus passait près de lui et où il ne repasserait peut-être jamais.
 
-Vous lisez ce passage depuis longtemps, mais vous ne saviez peut-être pas que c'est une clé pour invoquer Dieu.
+**Un cri juste, au bon moment, a arrêté le Fils de Dieu sur son chemin.**
 
 ## Comment utiliser la deuxième formule
 
@@ -371,7 +370,7 @@ Ensuite, vous présentez à Dieu ce que vous voulez voir changer : telle chose, 
 
 Prenons un exemple. Une mère apprend le soir que son fils a été arrêté et qu'il sera présenté au juge le lendemain matin, pour une affaire qu'il n'a pas commise. Elle ne va pas faire une longue prière en attendant que le temps passe. Cette nuit-là, elle entre dans sa chambre, elle se tourne vers l'est, elle se couche, le ventre et le front contre la terre, et elle frappe la terre. Puis elle dit : « Jésus, Fils de David, interviens dans l'affaire de mon fils, maintenant. Que la vérité soit connue. Que le juge voie son innocence. Que mon fils rentre à la maison. » **C'est cela, l'invocation : une situation de détresse, la posture, la formule, une requête claire.**
 
-Je ne vous trompe pas sur ce que je vous dis. Je vous le prouve dans la Bible.
+Je ne vous donne rien que la Bible ne montre.
 
 ## Celui qui répond, c'est Dieu
 
@@ -381,7 +380,7 @@ La posture et la formule sont la manière de se présenter devant Dieu. Elles so
 
 ## Il existe beaucoup d'autres postures
 
-On m'a posé beaucoup de questions sur ce sujet. Pour tel souci, quelle posture faut-il prendre ? Pour le mariage ? Pour le combat ? Il y a beaucoup de postures particulières, et je ne saurais vous les citer toutes ici. Je ne peux pas me mettre à vous donner toutes les postures.
+Je vous l'ai dit au chapitre précédent : on me demande souvent quelle posture prendre pour le mariage, pour le combat, pour tel ou tel souci. Il existe beaucoup de postures particulières, et ce livre ne peut pas les contenir toutes.
 
 **Je vous ai donné la posture universelle.** Elle regroupe toutes les postures possibles. Avec elle, et avec les deux formules que vous venez de recevoir, vous avez de quoi invoquer Dieu dans toutes les situations de détresse.
 
@@ -420,7 +419,7 @@ Je déclare que je connais la posture et la formule pour invoquer mon Dieu. Je p
 2. Quelle est la différence entre dire « Éternel, mon Dieu » debout et le dire couché ?
 3. Expliquez avec vos propres mots la différence entre l'invocation et l'incantation.
 4. Pourquoi la formule de l'invocation de Dieu n'est-elle pas une formule magique ?
-5. Dans quelles situations faut-il invoquer Dieu ? Citez-en trois.
+5. Pourquoi la mort de l'enfant était-elle, pour Élie, un jour de détresse ?
 6. Qu'a reconnu la veuve quand son fils est revenu à la vie ? Relisez 1 Rois 17, verset 24.
 7. Relisez Luc 18, versets 35 à 43. Comment la foule a-t-elle appelé Jésus ? Comment l'aveugle l'a-t-il appelé ?
 8. Pourquoi le nom « Fils de David » est-il important ? Relisez 2 Samuel 7, versets 12 et 13, et Matthieu 22, verset 42.

@@ -1058,3 +1058,17 @@ Il faut mettre absolument tout ce qu'il a dit. C'est lui l'auteur. » Et :
   peut vous donner un pouvoir », « sans prière, sans foi… », etc.).
   Contrôle automatique : plus aucune phrase identique. Chapitres non
   modifiés.
+
+## 19 décembre 2026 — tome 2 : relecture complète
+
+- Joseph : « reprends le temps de vérifier tout le tome 2… tout ce qui
+  n'est pas professionnel, pas cohérent, pas fort, tu corriges ».
+- Fait : les 12 chapitres, les intros de partie, l'ouverture et la fin
+  relus en entier. Détail de chaque correction :
+  tome-2/analyse/RELECTURE-COMPLETE.md.
+- Principe : la forme est corrigée (répétitions, oral, incohérences,
+  une erreur de fait), les paroles de l'auteur restent.
+- Même défaut que l'avant-propos trouvé aux intros des parties 3 et 4 et
+  entre les chapitres 9 et 10 : corrigé.
+- Contrôles : 338 références, 0 écart ; renvois au tome 1 tous exacts ;
+  12 chapitres entre 4 270 et 4 330 mots.

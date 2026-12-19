@@ -141,7 +141,7 @@ Certaines règles reviennent tout au long du livre. Gardez-les toujours à l'esp
 - **Ce n'est ni le billet, ni le geste, ni la posture qui agit. C'est Dieu.**
 - **On donne à celui qui est dans le besoin et qui demande**, et chaque personne porte sa vertu.
 - **Une grâce se reçoit ; elle ne s'achète pas.**
-- **L'invocation est pour le jour de la détresse.** On ne la fait pas par habitude.
+- **N'invoquez Dieu qu'au jour de la détresse.** L'invocation ne se fait pas par habitude.
 - **On ne demande jamais à Dieu la mort de quelqu'un.** On se protège, et on lui confie sa cause.
 - **Les pratiques pour la santé ne remplacent pas les soins.** Priez, et faites-vous soigner.
 

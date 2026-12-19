@@ -30,19 +30,22 @@ Pour atteindre la cible, on retire d'abord ce que Claude a ajouté
 ## Tome 2
 | Chapitre | Mots |
 |---|---|
-| 1 | 4 316 |
-| 2 | 4 274 |
-| 3 | 4 276 |
-| 4 | 4 323 |
-| 5 | 4 323 |
-| 6 | 4 304 |
-| 7 | 4 306 |
-| 8 | 4 322 |
-| 9 | 4 303 |
-| 10 | 4 312 |
-| 11 | 4 278 |
-| 12 | 4 321 |
+| 1 | 4 303 |
+| 2 | 4 270 |
+| 3 | 4 321 |
+| 4 | 4 320 |
+| 5 | 4 293 |
+| 6 | 4 318 |
+| 7 | 4 304 |
+| 8 | 4 316 |
+| 9 | 4 298 |
+| 10 | 4 291 |
+| 11 | 4 290 |
+| 12 | 4 307 |
 
 Chapitre 1 : retirés (ajouts de Claude, pas du Docteur) le paragraphe
 sur Genèse 3,17-19, le paragraphe sur Proverbes 13,11, le paragraphe
 sur Osée 4,6 ; paragraphe sur Jean 6,12 raccourci.
+
+Comptage mis à jour le 19 décembre 2026, après la relecture complète
+(voir analyse/RELECTURE-COMPLETE.md).

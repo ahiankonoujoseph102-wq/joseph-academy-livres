@@ -56,7 +56,7 @@ Je le vis moi-même. Je ne suis pas milliardaire. Je ne suis pas Bill Gates. Mai
 
 Ce qui est vrai pour l'homme est vrai pour les nations. Les États-Unis d'Amérique se sont proclamés première puissance mondiale. Aujourd'hui, la Chine leur dispute cette place. Mais personne ne peut nier le poids des États-Unis dans l'économie du monde. **Les nations qui ont l'argent sont celles qui se disent les plus puissantes.** Leur force, leur influence, leur voix dans les grandes décisions, tout cela repose sur l'argent. **L'argent apporte une puissance. Celui qui en a exerce une autorité dans ce monde. Celui qui n'en a pas subit l'autorité des autres.**
 
-Comprenez bien : l'argent ne fait pas tout. Il n'achète ni le salut, ni la paix du cœur, ni l'amour véritable. Mais il est le moteur de presque tout ce que nous utilisons. **L'argent ne fait pas tout, mais sans lui, presque rien ne se fait.** Il est aujourd'hui le moteur de la vie et le moteur de l'évolution du monde.
+Comprenez bien : l'argent n'achète ni le salut, ni la paix du cœur, ni l'amour véritable. Mais il est le moteur de presque tout ce que nous utilisons. **L'argent ne fait pas tout, mais sans lui, presque rien ne se fait.** Il est aujourd'hui le moteur de la vie et le moteur de l'évolution du monde.
 
 Si l'argent tient une telle place, comment se fait-il que tant de chrétiens le regardent avec méfiance, comme une chose sale ?
 
@@ -80,7 +80,7 @@ Souvenez-vous de ce que le premier tome vous a enseigné : « C'est par la foi q
 
 Jésus lui-même l'a montré en parlant de Mamon comme d'un maître. Et la Bible décrit la richesse comme une chose vivante, qui a sa volonté propre : « Veux-tu poursuivre du regard ce qui va disparaître ? Car la richesse se fait des ailes, et comme l'aigle, elle prend son vol vers les cieux » (Proverbes 23, verset 5). La richesse ne reste pas immobile. Elle vient, et elle s'envole. Elle se pose chez l'un et quitte l'autre.
 
-Comment fonctionne cet esprit ? Tout esprit agit selon l'énergie qu'il trouve autour d'une personne. **La puissance de l'énergie spirituelle qui vous entoure se mesure à la richesse financière que vous pouvez avoir.** Et c'est l'énergie que vous dégagez qui attire l'argent vers vous.
+Comment fonctionne cet esprit ? Tout esprit agit selon l'énergie qu'il trouve autour d'une personne. **La richesse financière que vous pouvez avoir se mesure à la puissance de l'énergie spirituelle qui vous entoure.** Et c'est l'énergie que vous dégagez qui attire l'argent vers vous.
 
 Prenez l'image d'un aimant et d'un morceau de fer. Un aimant attire le fer. Mais si vous prenez un tout petit aimant et que vous le posez près d'une grosse pièce de fer, rien ne se passe. La pièce est trop lourde pour lui. Pour attirer une grande quantité de fer, il faut un aimant puissant. **Il en va de même avec l'argent : c'est la puissance spirituelle que vous portez en vous qui attire l'argent vers vous.** L'argent est comme le fer. Votre vie spirituelle est comme l'aimant. Une petite puissance spirituelle n'attire que de petites sommes. Une grande puissance spirituelle attire de grandes sommes.
 
@@ -94,7 +94,7 @@ Il en découle une loi capitale : **pour posséder l'argent, il faut dominer l'e
 
 Observez ce qui se passe quand une personne voit pour la première fois une somme qu'elle n'a jamais comptée. Imaginez quelqu'un qui n'a jamais compté vingt millions de francs CFA, et à qui l'on remet soudain une enveloppe pleine, ou une valise dont on lui dit qu'elle contient cent millions. Que va-t-il ressentir ? La peur, souvent. Le vertige. Les mains qui tremblent. Ou au contraire une excitation qui le submerge, qui lui fait perdre son calme et son jugement. Si c'est un homme, il arrive même que son corps réagisse comme devant une femme : il est excité. D'ordinaire, c'est la femme qui excite l'homme. **Mais l'argent, comme le pouvoir, est une énergie qui peut exciter.** Homme ou femme, chacun peut en être victime.
 
-D'où vient cette réaction ? Le papier ne fait peur à personne. Une valise remplie de feuilles blanches ne fait trembler aucune main. **Ce qui agit sur l'homme à ce moment-là, ce n'est pas le papier. C'est l'esprit de l'argent.** L'argent a un pouvoir sur les émotions. Il réveille la peur, l'orgueil, la convoitise, l'agitation. Homme ou femme, celui qui ne maîtrise pas l'énergie de l'argent devient sa victime au moment même où il le reçoit.
+D'où vient cette réaction ? Le papier ne fait peur à personne. Une valise remplie de feuilles blanches ne fait trembler aucune main. **Ce qui agit sur l'homme à ce moment-là, ce n'est pas le papier. C'est l'esprit de l'argent.** L'argent a un pouvoir sur les émotions. Il réveille la peur, l'orgueil, la convoitise, l'agitation. Celui qui ne maîtrise pas l'énergie de l'argent devient sa victime au moment même où il le reçoit.
 
 Il y a un autre signe, encore plus parlant. **Chaque fois qu'une somme arrive, des décisions surgissent dans la tête.** Avant l'argent, tout était calme. Dès qu'il arrive, les idées se bousculent : acheter ceci, changer cela, aider untel, faire plaisir à un autre. Ce n'est pas un hasard. C'est l'esprit de l'argent qui commence à parler. Nous verrons au chapitre suivant comment reprendre la main dans ce moment précis.
 
@@ -128,7 +128,7 @@ Ne pensez pas que l'ordre soit une petite chose aux yeux de Dieu. L'apôtre Paul
 
 Regardez ce qui se passe dans les banques. Quand vous déposez de l'argent au guichet, l'employé vous demande toujours de bien disposer vos billets, tous dans le même sens. Il ne le fait pas pour que ce soit joli, ni par simple habitude. L'esprit de l'argent sait pourquoi. **Les banques respectent la mystique de l'argent.** Ceux qui gèrent l'argent des autres ont compris que l'argent se traite avec ordre. Tant que vous ne disposez pas votre argent ainsi, vous pouvez le perdre.
 
-Il y a plus. Les banques, comme les prisons, sont bâties avec des esprits. Il y a, dans les banques, des esprits de l'argent. C'est pourquoi celui qui prétend disparaître par des moyens occultes ne peut pas s'en servir pour aller prendre l'argent d'une banque, ni pour s'évader d'une prison. Sinon, les banques seraient vides depuis longtemps. Je vous expliquerai comment cela fonctionne quand j'enseignerai les lois et les principes du monde spirituel.
+Il y a plus. Les banques, comme les prisons, sont bâties avec des esprits. Il y a, dans les banques, des esprits de l'argent. C'est pourquoi celui qui prétend disparaître par des moyens occultes ne peut pas s'en servir pour aller prendre l'argent d'une banque, ni pour s'évader d'une prison. Sinon, les banques seraient vides depuis longtemps. Je vous expliquerai comment cela fonctionne dans le prochain tome, consacré aux lois et aux principes du monde spirituel.
 
 Jésus lui-même a enseigné ce respect. Après avoir multiplié les pains, il dit à ses disciples : « Ramassez les morceaux qui restent, afin que rien ne se perde » (Jean 6, verset 12). **Celui qui ne respecte pas le peu ne recevra pas le beaucoup.**
 
@@ -138,7 +138,7 @@ Ces trois gestes préparent votre portefeuille. Il reste à préparer votre bouc
 
 ## La parole qui appelle l'argent
 
-Je vais maintenant vous confier un secret que j'hésite toujours à donner. Il existe une parole à prononcer sur l'argent, chaque fois qu'il arrive dans votre vie : chaque fois qu'on vous en donne, chaque fois que vous en gagnez, chaque fois qu'il vous rend visite. Si vous avez gagné 10 000 francs, vous la prononcez sur ces 10 000 francs. Cette parole n'a pas pour but de faire apparaître l'argent de manière magique. **Elle a pour but que l'argent que vous recevez appelle son prochain.** Que le billet de 10 000 francs qui entre aujourd'hui ouvre la route à celui qui viendra demain.
+Voici maintenant un secret que je ne donne pas facilement. Il existe une parole à prononcer sur l'argent, chaque fois qu'il arrive dans votre vie : chaque fois qu'on vous en donne, chaque fois que vous en gagnez, chaque fois qu'il vous rend visite. Si vous avez gagné 10 000 francs, vous la prononcez sur ces 10 000 francs. Cette parole n'a pas pour but de faire apparaître l'argent de manière magique. **Elle a pour but que l'argent que vous recevez appelle son prochain.** Que le billet de 10 000 francs qui entre aujourd'hui ouvre la route à celui qui viendra demain.
 
 Cette parole, je l'ai donnée en entier dans mon livre *Le Pouvoir des prières mystiques*. Je vous invite à vous y reporter : vous y trouverez le texte exact, avec la manière de le prononcer.
 
@@ -191,7 +191,7 @@ Je déclare que l'argent n'est pas mon maître. Jésus-Christ est mon seul Maît
 
 ## Vers le chapitre 2
 
-Vous savez maintenant que l'argent est un esprit, et que celui qui ne le domine pas finit par être dominé par lui. Vous avez vu que, chaque fois qu'une somme arrive, des décisions surgissent dans la tête, et que c'est souvent à ce moment-là que tout se perd. Mais comment reprendre la main ? Où se livre ce combat, et avec quelle arme ? La réponse tient en un mot, et elle est plus simple que vous ne le pensez. C'est ce que le chapitre suivant va vous révéler : **dominer l'argent.**
+Vous savez maintenant que l'argent est un esprit, et que celui qui ne le domine pas finit par être dominé par lui. Vous avez vu que, chaque fois qu'une somme arrive, des décisions surgissent dans la tête, et que c'est souvent à ce moment-là que tout se perd. Mais comment reprendre la main ? Où se livre ce combat, et avec quelle arme ? La réponse est plus simple que vous ne le pensez. C'est ce que le chapitre suivant va vous révéler : **dominer l'argent.**
 
 
 ---
@@ -219,7 +219,7 @@ Cette histoire se répète tous les jours, dans nos familles et dans nos quartie
 
 Dans le chapitre précédent, vous avez appris que l'argent est un esprit. Une question se pose alors : **comment faut-il garder l'argent pour avancer ? Comment faut-il le gérer pour qu'il produise quelque chose dans votre vie ?** Car l'esprit de l'argent vous rend visite. Il vient, à un moment ou à un autre, dans la vie de chacun. Mais quand il vient, il y a une manière de le recevoir pour que sa visite soit productive. Et il y a une manière de le recevoir qui le fait repartir aussitôt, sans rien laisser derrière lui.
 
-La première manière, la plus importante, tient en deux mots : **dominer l'argent.** Il faut dominer l'argent. Je vais vous expliquer comment.
+La première manière, la plus importante, tient en deux mots : **dominer l'argent.** Je vais vous expliquer comment.
 
 Si vous ne maîtrisez pas cela, vous pouvez être riche aujourd'hui, et demain vous serez pauvre. Vous connaissez des personnes à qui c'est arrivé. Elles ont connu une saison d'abondance, puis tout a disparu, et elles ne savent pas dire où l'argent est parti.
 
@@ -257,11 +257,11 @@ Comprenez bien ce qui se joue à ce moment-là. **Notre pensée elle-même attir
 
 Voici comment les choses se passent, la plupart du temps. Vous recevez une somme : cinq millions, dix millions, cent millions, peu importe le montant. Et voilà que d'autres projets arrivent. Ils n'étaient pas prévus. Ils n'existaient pas la veille. Mais ils sont là, dans votre esprit, ils se présentent les uns après les autres.
 
-Peut-être n'êtes-vous pas encore arrivé au niveau où vous pouvez vous acheter certaines choses. Mais quand l'argent est là, des pensées viennent pour que vous achetiez des choses futiles, des choses de peu de valeur. Vous commencez à faire tout ce qui vous passe par la tête. Et quand l'esprit de l'argent arrive à vous dominer, vous faites des dépenses inutiles. Dès que certains trouvent de l'argent, ils vont le dépenser auprès des filles. Je sais que des personnes mûres lisent ce livre, et que certaines font cela.
+Peut-être n'êtes-vous pas encore arrivé au niveau où vous pouvez vous acheter certaines choses. Mais quand l'argent est là, des pensées viennent pour que vous achetiez des choses futiles, des choses de peu de valeur. Vous commencez à faire tout ce qui vous passe par la tête. Et quand l'esprit de l'argent arrive à vous dominer, vous faites des dépenses inutiles. Dès que certains trouvent de l'argent, ils vont le dépenser auprès des filles. Je m'adresse ici à des adultes : certains se reconnaîtront.
 
 Cette énergie est trompeuse. Elle vous dit : « Il en reste encore. Il en reste encore. Il en reste encore. » Vous dépensez une fois, et il en reste. Vous dépensez une deuxième fois, et il en reste toujours. Alors vous continuez. Puis un jour, vous regardez, et vous avez déjà dépensé les trois quarts. Le projet est toujours là, devant vous, mais il ne vous reste qu'un quart de la somme, qui ne peut même pas couvrir les charges.
 
-Parfois, c'est pire encore. C'est quand vous avez fini de dépenser presque les neuf dixièmes, ou les huit dixièmes, que vos yeux s'ouvrent. Votre visage s'allonge. Et vous vous dites : « Mais qu'est-ce que j'ai fait avec cet argent ? C'est cela que je voulais faire, et je n'ai pas pu le faire. » **C'est l'esprit de l'argent.** Il vous a poussé à des dépenses viles, à des choses illusoires, et c'est après que vient le regret. Et c'est souvent à ce moment-là, quand il est trop tard, que l'on vient prier. Comprenez-le : quand vous êtes en train de dépenser ainsi, vous êtes poussé par les esprits de famille. **Il faut dominer l'argent : c'est un esprit.**
+Parfois, c'est pire encore. C'est quand vous avez fini de dépenser presque les huit ou neuf dixièmes, que vos yeux s'ouvrent. Votre visage s'allonge. Et vous vous dites : « Mais qu'est-ce que j'ai fait avec cet argent ? C'est cela que je voulais faire, et je n'ai pas pu le faire. » **C'est l'esprit de l'argent.** Il vous a poussé à des dépenses viles, à des choses illusoires, et c'est après que vient le regret. Et c'est souvent à ce moment-là, quand il est trop tard, que l'on vient prier. Comprenez-le : quand vous dépensez ainsi, ce ne sont pas seulement vos envies qui parlent ; ce sont souvent les esprits de famille qui vous poussent. **Il faut dominer l'argent : c'est un esprit.**
 
 Ce que je décris ici, ce n'est pas une théorie. Cela arrive. Cela est déjà arrivé à beaucoup d'entre vous qui lisez ces lignes. Une femme m'a témoigné, après avoir entendu cet enseignement, que c'est exactement ce qu'elle vivait : quand elle reçoit de l'argent, elle fait des dépenses, et après, elle regrette. Elle ne manquait pas d'argent. Elle manquait de domination.
 
@@ -348,7 +348,7 @@ Je déclare qu'à partir d'aujourd'hui, Dieu me donne la capacité, l'intelligen
 1. **Écrivez le but avant que l'argent n'arrive.** Dans votre cahier, ouvrez une page intitulée « Pour quoi cet argent viendra ». Notez la prochaine somme que vous attendez (un salaire, une vente, un paiement) et écrivez en face ce pour quoi elle doit servir en premier. Quand elle arrive, faites cela d'abord.
 2. **Passez chaque envie au crible.** Pendant trente jours, chaque fois qu'une idée de dépense non prévue se présente, notez-la dans votre cahier. Posez-vous la question : « Est-ce pour cela que cet argent est venu ? » Si la réponse est non, attendez au moins sept jours avant de décider.
 3. **Relisez votre page « Ce que l'argent me fait ».** Reprenez les notes du chapitre précédent. Repérez les dépenses que vous avez regrettées. Écrivez à côté de chacune ce que vous auriez dû faire d'abord.
-4. **Priez et déclarez.** Pendant sept jours, chaque matin, faites la prière et la déclaration de ce chapitre à voix haute. Et chaque fois que vous recevez de l'argent, redites la déclaration avant toute dépense.
+4. **Priez et déclarez.** Cette semaine encore, chaque matin, faites la prière et la déclaration de ce chapitre à voix haute. Et chaque fois que vous recevez de l'argent, redites la déclaration avant toute dépense.
 
 **Le verset à retenir**
 
@@ -395,19 +395,17 @@ Voilà le secret que nous allons découvrir dans ce chapitre. Il concerne le tou
 
 ## La loi du premier poisson
 
-Je vais vous confier un secret, en particulier à vous qui êtes entrepreneurs, commerçants, ou qui vendez quelque chose chaque jour. Dans la formation prophétique, il existe ce que l'on appelle **la loi du premier poisson.**
+Je vais vous confier un secret, en particulier à vous qui êtes entrepreneurs, commerçants, ou qui vendez quelque chose chaque jour. Dans la formation prophétique, il existe ce que l'on appelle **la loi du premier poisson.** Ce nom vient d'un ordre que Jésus a donné à Pierre, le jour où il fallait payer l'impôt du temple : « va à la mer, jette l'hameçon, et tire le premier poisson qui viendra ; ouvre-lui la bouche, et tu trouveras un statère » (Matthieu 17, verset 27). **C'est le premier poisson qui portait la provision.**
 
 Quand on commence à initier quelqu'un au prophétique, le premier exercice qu'on lui donne est simple. On lui montre une personne et on lui dit : « Entre dans l'esprit, et dis ce que tu vois. » Et la toute première chose qui lui vient à l'esprit, il doit la dire. Parfois c'est juste. Parfois c'est faux. Parfois, ce n'est que sa propre pensée qui a parlé. C'est ainsi qu'il s'habitue. Et quand il grandit, il apprend à faire la différence entre ce qui lui vient de l'Esprit et ce que sa propre pensée lui donne. Cela vient au fur et à mesure.
 
-Je me rappelle très bien le temps où l'on me formait comme visionnaire. Cela fait des années. On entrait dans des forêts pour prier. Parfois, on allait au bord de la mer très tôt le matin, et l'on priait jusqu'à ce que le soleil se lève. Il fallait se concentrer, entrer en esprit, afin de pouvoir parler au soleil, calculer, voir les choses sur le soleil, c'est-à-dire ce que le soleil transporte. **Il faut être capable de voir cela.** Dois-je organiser une école des prophètes ? Je n'en ai pas le temps. Mais vous comprenez ce que je dis.
+Je me rappelle très bien le temps où l'on me formait comme visionnaire. Cela fait des années. On entrait dans des forêts pour prier. Parfois, on allait au bord de la mer très tôt le matin, et l'on priait jusqu'à ce que le soleil se lève. Il fallait se concentrer, entrer en esprit, afin de pouvoir parler au soleil, calculer, voir les choses sur le soleil, c'est-à-dire ce que le soleil transporte. **Il faut être capable de voir cela.** Je ne peux pas ouvrir ici une école des prophètes pour vous enseigner tout cela. Mais vous comprenez ce que je veux dire.
 
-Cette même loi du premier s'applique lorsque vous faites une activité et que vous vendez. **La première personne qui viendra acheter chez vous, cet argent-là, ne le mélangez pas.** Le premier argent de la journée, la première vente, le premier client : ne le mélangez jamais avec le reste de ce que vous allez recevoir.
+Cette même loi du premier s'applique lorsque vous faites une activité et que vous vendez. **L'argent que vous donne votre premier client, ne le mélangez pas.** Le premier argent de la journée, la première vente, le premier client : ne le mélangez jamais avec le reste de ce que vous allez recevoir.
 
 Gardez-le quelque part, à part. Attendez que la journée finisse. Ensuite, vous pouvez utiliser cet argent. Peut-être avez-vous besoin de payer vos employés, ou des charges, ou une personne qui vous a rendu un service : vous prenez cet argent et vous payez la personne. **Mais pendant la journée, le premier argent ne se mélange pas, et il ne se dépense pas.**
 
-Si vous êtes commerçant, le premier argent qui vous vient, ne le touchez pas pour vos dépenses. Mettez-le de côté. C'est une loi.
-
-Prenez l'exemple d'un conducteur de taxi-moto. Sa première course du matin lui rapporte 500 francs. Selon cette loi, il ne met pas ces 500 francs avec la monnaie qu'il utilise pour l'essence ou pour son repas. Il les met à part, dans une poche ou dans une petite boîte. Il les garde ainsi toute la journée. Le soir, il les reprend et les utilise. Le geste est simple. Il ne coûte rien. Mais il dit dans le monde spirituel : **le premier est pour Dieu.**
+Prenez l'exemple d'un conducteur de taxi-moto. Sa première course du matin lui rapporte 500 francs. Selon cette loi, il ne met pas ces 500 francs avec la monnaie qu'il utilise pour l'essence ou pour son repas. Il les met à part, dans une poche ou dans une petite boîte. Il les garde ainsi toute la journée. Le soir, il les reprend et les utilise. Mais ce geste dit dans le monde spirituel : **le premier est pour Dieu.**
 
 ## Pourquoi le premier argent est consacré
 
@@ -443,9 +441,7 @@ Beaucoup de lecteurs de ce livre vivent hors d'Afrique, en Europe ou ailleurs. L
 
 La réponse est simple. Quand vous recevez un premier paiement par carte, il existe des moyens de transfert. En Europe, on n'a pas qu'un seul compte : on peut avoir plusieurs banques, plusieurs comptes. **Transférez rapidement ce premier paiement sur un autre compte**, pour le mettre à part. De cette manière, il ne se mélange pas au reste. Prenez cette précaution, et la loi s'applique de la même façon.
 
-Ce principe vaut pour toute forme d'argent : billets, transfert par téléphone, virement. Le moyen change. La loi reste la même. **Le premier se met à part.**
-
-Le principe est le même pour celui qui reçoit son argent par transfert sur son téléphone. Le premier transfert reçu dans la journée pour votre activité, ne le dépensez pas aussitôt. Laissez-le de côté, ou envoyez-le sur un autre compte, et utilisez-le le soir. Les moyens modernes ne changent rien à la loi. **L'esprit de l'argent ne regarde pas la forme de l'argent. Il regarde ce que vous en faites.**
+Le principe est le même pour celui qui reçoit son argent par transfert sur son téléphone. Le premier transfert reçu dans la journée pour votre activité, ne le dépensez pas aussitôt. Laissez-le de côté, ou envoyez-le sur un autre compte, et utilisez-le le soir. Billets, carte, transfert par téléphone, virement : le moyen change, la loi reste la même. **L'esprit de l'argent ne regarde pas la forme de l'argent. Il regarde ce que vous en faites.**
 
 Vous savez maintenant comment ouvrir la porte à l'argent. Mais il faut aussi savoir la garder. Car tout l'argent qui entre dans votre main n'y entre pas avec de bonnes intentions.
 
@@ -491,7 +487,7 @@ Quand vous recevez l'argent entre vos mains, vous parlez sur cet argent. Vous di
 
 Remarquez bien les mots : **toute consécration faite sur cet argent.** Vous ne savez pas qui a parlé sur ce billet, ni ce qui a été dit. Vous n'avez pas besoin de le savoir. Vous désactivez tout ce qui a pu y être déposé.
 
-Et pourquoi commencer par « Ici et maintenant » ? Vous avez rencontré cette parole dans le premier tome, quand je vous ai appris à activer l'eau. « Ici et maintenant » est une formule spirituelle. **Elle prédispose déjà l'atmosphère à ce que vous allez dire ensuite.** Elle fixe votre parole dans le lieu où vous êtes et dans le moment présent. C'est pourquoi, dans le monde spirituel, quand on veut se présenter ou parler avec autorité, on commence toujours par « Ici et maintenant ». C'est même une formule que j'ai donnée en 2021 à ceux qui veulent sortir de leur corps de façon volontaire. Quand on parle de sortie du corps, vous êtes dupliqué. **Satan n'a rien créé : ce qu'il utilise, ce sont des photocopies.**
+Et pourquoi commencer par « Ici et maintenant » ? Vous avez rencontré cette parole dans le premier tome, quand je vous ai appris à activer l'eau. « Ici et maintenant » est une formule spirituelle. **Elle prédispose déjà l'atmosphère à ce que vous allez dire ensuite.** Elle fixe votre parole dans le lieu où vous êtes et dans le moment présent. C'est pourquoi, dans le monde spirituel, quand on veut se présenter ou parler avec autorité, on commence toujours par « Ici et maintenant ». C'est même une formule que j'ai donnée en 2021 à ceux qui veulent sortir de leur corps de façon volontaire. Dans la sortie du corps, la personne est en quelque sorte dupliquée. Et retenez ceci : **Satan n'a rien créé ; ce qu'il utilise, ce ne sont que des photocopies** de ce que Dieu a fait.
 
 Ensuite, c'est fini. Vous pouvez utiliser cet argent sans crainte. Supposons que quelqu'un vous doit de l'argent, et que vous savez que cette personne pratique la sorcellerie ou fréquente le féticheur. Vous savez que l'argent qu'elle va vous rendre est chargé. Vous le recevez, vous prononcez cette parole, et vous l'utilisez. **Il n'y a rien qui va vous arriver.**
 
@@ -508,6 +504,8 @@ Voici donc les deux barrières, que vous devez retenir :
 Vous vous demandez peut-être comment une parole et le sang de Jésus peuvent l'emporter sur ce qu'un féticheur a préparé dans l'ombre. Écoutez ce que dit la Bible de ceux qui ont vaincu l'accusateur : « Ils l'ont vaincu à cause du sang de l'agneau et à cause de la parole de leur témoignage » (Apocalypse 12, verset 11). Le sang et la parole. Ce sont exactement les deux armes que vous venez de recevoir : **le sang sur vos mains, et la parole sur l'argent.**
 
 Le prophète Ésaïe l'avait annoncé : « Toute arme forgée contre toi sera sans effet » (Ésaïe 54, verset 17). Un billet envoûté est une arme forgée. **Devant le sang de Jésus, elle reste sans effet.**
+
+Un homme de Dieu a témoigné qu'après avoir reçu cet enseignement, il a enseigné l'invocation du sang de Jésus dans son église, et que le résultat a été extraordinaire.
 
 Ne prenez pas ces techniques à la légère, mais ne les transformez pas non plus en peur. Le croyant qui consacre ses mains chaque matin et qui parle sur l'argent qu'il reçoit n'a pas à soupçonner chaque client. Il travaille en paix. Il reçoit, il vend, il échange, et son argent reste le sien.
 
@@ -604,7 +602,7 @@ Je veux vous apprendre comment monter en finance. Supposons que vous gagnez un m
 
 Beaucoup de personnes connaissent ces saisons. Un mois, le commerce marche très bien. Une année, les contrats arrivent. Puis, sans savoir pourquoi, tout revient au niveau d'avant, et parfois plus bas encore. Elles ont goûté à un niveau supérieur, mais elles n'ont pas su le garder. **La saison est passée, et elle n'a rien laissé derrière elle.**
 
-Prenons un exemple. Vous gagnez 10 000 francs. Quelque temps après, vous commencez à gagner 12 000. Comment faire pour ne jamais régresser vers 10 000, ou même vers 9 000 ? Autrement dit, comment maintenir un standard ? Si vous gagnez au moins 20 000 aujourd'hui, et que vous faites ce que je vais vous enseigner, vous verrez que vous ne descendrez plus. Ce sera soit égal, soit supérieur à 20 000. Et le jour où cela dépasse, où cela monte à 22 000, vous faites la même chose. Vous verrez que cela ne descendra plus, mais que cela montera de façon progressive.
+Prenons un exemple. Vous gagnez 10 000 francs. Quelque temps après, vous commencez à gagner 12 000. Comment faire pour ne jamais régresser vers 10 000, ou même vers 9 000 ? Autrement dit, comment maintenir un standard ? Prenons un autre niveau. Si vous gagnez au moins 20 000 aujourd'hui, et que vous faites ce que je vais vous enseigner, vous verrez que vous ne descendrez plus. Ce sera soit égal, soit supérieur à 20 000. Et le jour où cela dépasse, où cela monte à 22 000, vous faites la même chose. Vous verrez que cela ne descendra plus, mais que cela montera de façon progressive.
 
 **Chaque nouveau niveau devient votre nouveau plancher.** Vous ne repartez plus de zéro à chaque saison. Vous partez du niveau que vous avez scellé. C'est ce que la Bible dit d'Isaac : « Isaac sema dans ce pays, et il recueillit cette année le centuple ; car l'Éternel le bénit. Cet homme devint riche, et il alla s'enrichissant de plus en plus, jusqu'à ce qu'il devint fort riche » (Genèse 26, versets 12 et 13). Il ne monte pas puis redescend. **Il va s'enrichissant de plus en plus.** C'est le chemin que Dieu veut pour vous.
 
@@ -653,7 +651,7 @@ Et vous qui êtes salarié, ne pensez pas que cette loi n'est pas pour vous. Qua
 
 ## Ne bâtissez pas sur le sable
 
-Un avertissement maintenant, et il est sérieux. **L'endroit où vous bâtissez compte.** Si vous bâtissez votre autel chez une personne qui n'a pas la grâce, l'autel s'écroule. Il coule. **Rien qu'avec moi, je l'ai vu : cela a coulé.**
+Un avertissement maintenant, et il est sérieux. **L'endroit où vous bâtissez compte.** Si vous bâtissez votre autel chez une personne qui n'a pas la grâce, l'autel s'écroule. Il coule. **Je l'ai vu de mes propres yeux : de tels autels ont coulé.**
 
 Vous ne pouvez pas prétendre construire un grand bâtiment, un immeuble neuf, sur une terre sablonneuse, au bord de la plage, là où le sol ne tient pas. Vous ne pouvez pas. Avant de bâtir, il faut savoir chez qui et où vous bâtissez cet autel.
 
@@ -675,7 +673,7 @@ Comprenez-moi bien : le travail est nécessaire, et la Bible condamne la paresse
 
 Et voici la bonne nouvelle : **cette capacité se modifie.** Il y a une manière de l'élargir. Par quel mécanisme ? **Par le mécanisme des dons, des offrandes, et du bien que l'on fait aux autres.** Si vous voulez élargir votre mesure de prospérité, il va falloir que vous fassiez du bien aux gens : aux veuves, aux orphelins, aux démunis. Ces personnes-là, nous les appelons **des détenteurs de grâce.** Je vous expliquerai dans la partie suivante pourquoi la Bible demande de faire du bien aux veuves et aux orphelins, et ce qui se passe spirituellement quand quelqu'un perd son conjoint ou ses parents. Vous n'en avez peut-être jamais entendu parler.
 
-Il y a des dimensions de grâce, des limites de prospérité, que vous ne pourrez pas dépasser si vous n'élargissez pas votre mesure. Et pour l'élargir, vous devez faire du bien aux veuves et aux orphelins. Le livre des Proverbes l'affirme : « Tel, qui donne libéralement, devient plus riche ; et tel, qui épargne à l'excès, ne fait que s'appauvrir. L'âme bienfaisante sera rassasiée, et celui qui arrose sera lui-même arrosé » (Proverbes 11, versets 24 et 25). Et encore : « Les présents d'un homme lui élargissent la voie, et lui donnent accès auprès des grands » (Proverbes 18, verset 16). **Les présents élargissent la voie.** C'est exactement de cela qu'il s'agit.
+Il y a des dimensions de grâce, des limites de prospérité, que vous ne pourrez pas dépasser si vous n'élargissez pas votre mesure. Et pour l'élargir, vous devez faire du bien aux veuves et aux orphelins. Le livre des Proverbes l'affirme : « Tel, qui donne libéralement, devient plus riche ; et tel, qui épargne à l'excès, ne fait que s'appauvrir. L'âme bienfaisante sera rassasiée, et celui qui arrose sera lui-même arrosé » (Proverbes 11, versets 24 et 25). **Les présents élargissent la voie.** C'est exactement de cela qu'il s'agit.
 
 N'oubliez pas non plus l'Église. C'est là aussi que vous pouvez élargir votre mesure, et même vous connecter à des onctions. Si vous pouvez acheter des chaises, parlez dessus et allez les offrir. Si vous pouvez acheter un terrain, parlez dessus et faites-le. Si vous pouvez acheter des instruments, parlez dessus et offrez-les. **Cela va élargir votre mesure de prospérité.**
 
@@ -689,7 +687,7 @@ Certains disent qu'ils ne sont pas encore assez riches pour faire du bien. Écou
 
 Votre mesure de prospérité dépend aussi de votre domaine. Vous devez savoir dans quel secteur vous allez travailler, dans quel domaine vous, vous pouvez réussir. **Et il faut bien faire votre travail.**
 
-Si vous êtes homme de Dieu, concentrez-vous sur le ministère. Si vous cuisinez, il faut bien cuisiner. Si vous êtes banquier, peu importe votre secteur d'activité : accrochez-vous, et soyez excellent. Vous deviendrez riche en travaillant dans votre domaine et en étant excellent. **Vous pouvez prier en langues, vous pouvez jeûner : si vous n'êtes pas excellent, vous n'avancerez pas.** Le livre des Proverbes le dit : « Si tu vois un homme habile dans son ouvrage, il se tient auprès des rois ; il ne se tient pas auprès des gens obscurs » (Proverbes 22, verset 29). Et devenir riche, c'est aussi un choix que l'on fait.
+Si vous êtes homme de Dieu, concentrez-vous sur le ministère. Si vous cuisinez, il faut bien cuisiner. Si vous êtes banquier, soyez un excellent banquier. Peu importe votre secteur d'activité : accrochez-vous, et soyez excellent. Vous deviendrez riche en travaillant dans votre domaine et en étant excellent. **Vous pouvez prier en langues, vous pouvez jeûner : si vous n'êtes pas excellent, vous n'avancerez pas.** Le livre des Proverbes le dit : « Si tu vois un homme habile dans son ouvrage, il se tient auprès des rois ; il ne se tient pas auprès des gens obscurs » (Proverbes 22, verset 29). Et devenir riche, c'est aussi un choix que l'on fait.
 
 J'ajoute une chose. Si vous êtes salarié, je vous redis ce que je vous ai dit dans le premier tome, quand je vous ai parlé de la dîme : ne vous contentez pas de votre salaire. J'ai observé les personnes riches d'aujourd'hui : ce sont des personnes qui ont entrepris. **C'est l'esprit d'entreprise qui vous rendra riche, qui vous rendra grand.**
 
@@ -701,7 +699,7 @@ Et si vous voulez entreprendre, dans quelque domaine que ce soit, cherchez le so
 
 Que chacun soit donc stable dans son domaine, et qu'il cherche à être excellent. Si Dieu vous confie un grand ministère, faites-le. Si c'est un petit ministère, faites-le, et faites-le bien. Dans la parabole des talents, le maître dit à celui qui a fait fructifier ce qu'il avait reçu : « C'est bien, bon et fidèle serviteur ; tu as été fidèle en peu de chose, je te confierai beaucoup » (Matthieu 25, verset 21). Si vous avez aujourd'hui un petit ministère, concentrez-vous sur les petits. Aimez-les, enseignez-les, priez pour eux. **Et Dieu vous confiera des directeurs, des cadres d'entreprise, des ministres, des présidents.** Que cette grâce vous soit accordée.
 
-Et à vous qui êtes portés par un homme de Dieu, je dis ceci : les hommes de Dieu se sacrifient beaucoup. **Un homme de Dieu qui prie pour vous mérite votre respect. Il mérite votre prière. Il mérite vos offrandes, vos actions, votre soutien.** Vous ne pouvez pas vouloir que quelqu'un soit à genoux par terre, devant sa Bible, en train de parler au Seigneur pour vous, pendant que vous, au même moment, vous êtes dans les plaisirs avec votre conjoint. Lui prie en langues pour vous jusqu'au matin. Et vous ne voulez même pas qu'il mange. Tout ce que vous lui donnez, c'est : « Que Dieu vous bénisse. » Pensez-vous qu'il mange cela ? S'il va chez son propriétaire et lui dit « Que Dieu vous bénisse », son loyer sera-t-il payé ? Soyez réalistes. **Un homme de Dieu qui prie pour vous mérite votre dignité, et même votre souffrance pour lui.** Décidez de lui faire du bien.
+Et à vous qui êtes portés par un homme de Dieu, je dis ceci : les hommes de Dieu se sacrifient beaucoup. **Un homme de Dieu qui prie pour vous mérite votre respect. Il mérite votre prière. Il mérite vos offrandes, vos actions, votre soutien.** Vous ne pouvez pas vouloir que quelqu'un soit à genoux par terre, devant sa Bible, en train de parler au Seigneur pour vous, pendant que vous, au même moment, vous êtes dans les plaisirs avec votre conjoint. Lui prie en langues pour vous jusqu'au matin. Et vous ne voulez même pas qu'il mange. Tout ce que vous lui donnez, c'est : « Que Dieu vous bénisse. » Peut-il se nourrir de cela ? S'il va chez son propriétaire et lui dit « Que Dieu vous bénisse », son loyer sera-t-il payé ? Soyez réalistes. **Un homme de Dieu qui prie pour vous mérite que vous le traitiez dignement, et même que vous fassiez des sacrifices pour lui.** Décidez de lui faire du bien.
 
 Car s'il est bien dans sa peau, il sera bien concentré sur sa mission. Si personne ne le soutient, l'homme de Dieu lui-même devra chercher de l'argent, chercher un emploi, travailler pour mieux s'occuper de lui-même. Pensez-vous qu'il aura alors le temps de s'occuper de ses fidèles ? Non. Bien sûr, un homme de Dieu peut avoir des activités à côté, que d'autres gèrent pour lui ; c'est même la meilleure des choses. Mais regardez : il n'y a pas un grand homme de Dieu dans ce monde qui n'ait pas des personnes qui le soutiennent. Les pères spirituels qui ont plus de 5 000 membres, et des extensions innombrables dans le monde, pensez-vous que personne ne les soutient ? **Sans soutien, rien ne peut avancer.** Que Dieu nous bénisse.
 

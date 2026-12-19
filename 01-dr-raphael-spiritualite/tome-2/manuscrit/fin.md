@@ -69,7 +69,7 @@ Enseignez-leur à respecter l'argent sans l'adorer. Apprenez-leur à donner. Mon
 
 ## Ce n'est qu'une étape
 
-Ce livre est le deuxième tome. Le premier vous a fait connaître le monde spirituel. Celui-ci vous a appris à le posséder. Le prochain tome portera sur un thème : **devenir un grand esprit.** Il y sera question de devenir un autel par le rituel, du combat spirituel, et des lois et des principes du monde spirituel.
+Ce livre est le deuxième tome. Le premier vous a fait connaître le monde spirituel. Celui-ci vous a appris à le posséder. Je vous ai dit, à la fin du dernier chapitre, ce que le troisième vous apportera : **devenir un grand esprit.**
 
 Mais ne l'attendez pas pour commencer. Ce que vous avez reçu ici suffit pour transformer votre vie, si vous le pratiquez. La veuve n'a pas attendu d'avoir plus d'huile. **Elle a commencé à verser avec ce qu'elle avait.** Faites de même.
 

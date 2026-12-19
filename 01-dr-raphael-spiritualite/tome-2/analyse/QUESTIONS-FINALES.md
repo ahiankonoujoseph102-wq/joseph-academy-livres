@@ -90,3 +90,14 @@ l'auteur confirme ou corrige.
     l'Église, les veuves ou les orphelins ? La question a été posée pendant
     l'enseignement, mais il n'a pas répondu. Elle n'est pas traitée dans le
     livre.
+
+## H. Ajouts après la relecture complète (19 décembre 2026)
+
+26. **Le mot « pneuma » (chapitre 11).** Le texte disait que le souffle
+    de Genèse 2,7 « se dit pneuma en grec ». La Genèse est écrite en
+    hébreu. Nous avons écrit : « Dans le Nouveau Testament, écrit en
+    grec, le souffle et l'esprit se disent du même mot : pneuma. »
+    Choix appliqué. L'auteur peut confirmer.
+27. **L'exemple des 10 000, 12 000, 20 000 et 22 000 francs (chapitre 4).**
+    Ses chiffres sont gardés ; nous avons seulement ajouté « Prenons un
+    autre niveau » entre les deux exemples. L'auteur peut confirmer.

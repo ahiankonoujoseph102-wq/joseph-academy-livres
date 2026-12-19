@@ -32,9 +32,9 @@ Avant de vous ouvrir le code des dons, je dois poser une fondation. Sans elle, t
 
 Écoutez-moi très bien. **Si vous ne priez pas, si vous ne croyez pas en Dieu, si vous n'avez pas la foi, si vous ne menez pas une vie de sanctification, tout ce que je vous donne ici, vous pouvez l'appliquer, mais cela peut ne pas vous donner de résultat.** La base de toute chose, c'est d'être quelqu'un de prière, quelqu'un qui croit en Dieu. La Bible le dit sans détour : « Or sans la foi il est impossible de lui être agréable ; car il faut que celui qui s'approche de Dieu croie que Dieu existe, et qu'il est le rémunérateur de ceux qui le cherchent » (Hébreux 11, verset 6). Et Jésus a dit : « Je suis le cep, vous êtes les sarments. Celui qui demeure en moi et en qui je demeure porte beaucoup de fruit, car sans moi vous ne pouvez rien faire » (Jean 15, verset 5).
 
-Vous allez voir que beaucoup d'hommes de Dieu ne donnent pas trop de connaissances. Savez-vous pourquoi ? Parce que les fidèles se focalisent souvent sur les recettes, sur les connaissances, sur les secrets spirituels, et ne veulent pas prier. Or, aller à l'église n'est pas le problème. **Le problème, c'est votre relation personnelle avec Dieu.** Je le redis : votre relation personnelle avec Dieu.
+Vous allez voir que beaucoup d'hommes de Dieu ne transmettent pas beaucoup de connaissances. Savez-vous pourquoi ? Parce que les fidèles se focalisent souvent sur les recettes, sur les connaissances, sur les secrets spirituels, et ne veulent pas prier. Or, aller à l'église n'est pas le problème. **Le problème, c'est votre relation personnelle avec Dieu.** Je le redis : votre relation personnelle avec Dieu.
 
-Il y a des personnes qui se réveillent le matin et prononcent quelques mots en courant, comme on fait un échauffement avant le sport, puis elles s'en vont. Ce n'est pas cela, la vie de prière. Priez, c'est bien. Mais votre prière doit être vraie, et elle doit être accompagnée de connaissances spirituelles.
+Il y a des personnes qui se réveillent le matin et prononcent quelques mots en courant, comme on fait un échauffement avant le sport, puis elles s'en vont. Ce n'est pas cela, la vie de prière. Prier, c'est bien. Mais votre prière doit être vraie, et elle doit être accompagnée de connaissances spirituelles.
 
 Alors, à quoi servent ces connaissances, si la prière reste la base ? Je vais vous le dire simplement. **Pour ceux qui sont forts spirituellement, ces connaissances sont des raccourcis. Pour ceux qui sont moyens, elles sont un complément. Et pour ceux qui sont au plus bas, elles sont un point d'appui.**
 
@@ -64,7 +64,7 @@ Je vais donc prendre le temps de vous expliquer chaque forme, l'une après l'aut
 
 Je ne vais pas vous réexpliquer la dîme en détail. Je l'ai fait dans le premier tome, et je vous y renvoie. Retenez seulement sa définition : **la dîme, c'est le premier dixième de votre revenu, du bénéfice de l'activité que vous menez.** Vous prenez ce dixième, vous priez dessus, et vous le remettez à un homme de Dieu ou vous le déposez à l'église. La dîme est une part fixe, qui est due. Toutes les autres formes que je vais vous présenter viennent en plus. Aucune ne la remplace.
 
-À vous, hommes de Dieu, je dis : notez ces définitions, et allez les enseigner à vos fidèles. Ainsi, ils comprendront mieux ce qu'ils font. Je sais que des hommes de Dieu le font déjà. Un homme de Dieu a témoigné qu'après avoir reçu cet enseignement, il a enseigné l'invocation du sang de Jésus à ses fidèles, et le résultat a été extraordinaire.
+À vous, hommes de Dieu, je dis : notez ces définitions, et allez les enseigner à vos fidèles. Ainsi, ils comprendront mieux ce qu'ils font. Je sais que des hommes de Dieu le font déjà.
 
 ## L'offrande : un sceau après le service
 
@@ -74,7 +74,7 @@ Par exemple, un homme de Dieu vient de prier pour vous. Ou bien vous venez de re
 
 Que veut dire sceller ? Cela veut dire que la chose a déjà été donnée, qu'elle a déjà été conçue, mais qu'il faut maintenant la sceller. Le sceau ne crée pas la lettre. Il la ferme, il l'authentifie, il la protège. **L'offrande vient sceller ce que vous avez reçu.** L'apôtre Paul donnait la même règle : « Que celui à qui l'on enseigne la parole fasse part de tous ses biens à celui qui l'enseigne » (Galates 6, verset 6). L'enseignement vient d'abord ; le partage vient ensuite.
 
-C'est pourquoi je vous dis ceci : **l'offrande ne vient pas avant le service. L'offrande est donnée après le service.** Dites-le à votre voisin : l'offrande, c'est après le service.
+C'est pourquoi je vous dis ceci : **l'offrande ne vient pas avant le service. L'offrande est donnée après le service.** Retenez-le bien : l'offrande vient après le service.
 
 Dans le premier tome, je vous ai dit que l'offrande est libre, que c'est ce que vous décidez de donner en plus de la dîme, selon votre cœur. C'est toujours vrai. Ce que j'ajoute ici n'enlève rien à cela : je vous montre **à quel moment** l'offrande prend tout son sens. Elle reste libre dans son montant. Mais elle trouve sa place après le service, comme un sceau sur ce que Dieu vous a donné par le moyen d'un homme.
 
@@ -253,11 +253,11 @@ Le deuxième avantage, c'est que **les dons vous permettent de collecter des gr�
 
 Le troisième avantage, c'est que **les dons vous donnent accès à des choses qui étaient auparavant impossibles.** Ils vous permettent d'entrer dans des dimensions que vous n'espériez pas. Des portes qui étaient fermées depuis des années s'ouvrent. Des personnes que vous n'auriez jamais pu approcher vous reçoivent. Des niveaux que vous croyiez réservés aux autres deviennent les vôtres. Le psalmiste le dit du juste qui donne : « Il fait des largesses, il donne aux indigents ; sa justice subsiste à jamais ; sa tête s'élève avec gloire » (Psaume 112, verset 9). **Sa tête s'élève.** Celui qui donne ne reste pas en bas.
 
-Le cinquième avantage rejoint celui-ci : **les dons vous permettent d'acquérir certaines connaissances.** Souvenez-vous d'Abraham, dont je vous ai parlé à propos de la capacité de richesse. C'est en servant les trois hommes qui passaient devant sa tente qu'il est entré dans les secrets de Dieu. **Celui qui donne reçoit souvent plus que ce qu'il attendait : il reçoit de la lumière.**
+Le quatrième avantage rejoint celui-ci : **les dons vous permettent d'acquérir certaines connaissances.** Souvenez-vous d'Abraham, dont je vous ai parlé à propos de la capacité de richesse. C'est en servant les trois hommes qui passaient devant sa tente qu'il est entré dans les secrets de Dieu. **Celui qui donne reçoit souvent plus que ce qu'il attendait : il reçoit de la lumière.**
 
 ## Des portes ouvertes, spirituelles et financières
 
-Le sixième avantage, c'est que **les dons ouvrent des portes sur le plan spirituel, et ils ouvrent des portes sur le plan financier.** Ne séparez pas ces deux choses. Le don qui touche le ciel finit toujours par toucher la terre.
+Le cinquième avantage, c'est que **les dons ouvrent des portes sur le plan spirituel, et ils ouvrent des portes sur le plan financier.** Ne séparez pas ces deux choses. Le don qui touche le ciel finit toujours par toucher la terre.
 
 La Bible le dit avec une grande clarté : « Celui qui a pitié du pauvre prête à l'Éternel, qui lui rendra selon son œuvre » (Proverbes 19, verset 17). Comprenez bien ce verset. Quand vous donnez au pauvre, vous ne perdez pas votre argent. **Vous le prêtez à Dieu.** Et Dieu n'est le débiteur de personne : il rend. Le livre des Proverbes ajoute : « Celui qui donne au pauvre n'éprouve pas la disette, mais celui qui ferme les yeux est chargé de malédictions » (Proverbes 28, verset 27). Deux chemins. Celui qui donne ne manque pas. Celui qui ferme les yeux sur la misère des autres attire sur lui ce qu'il voulait éviter.
 
@@ -277,9 +277,9 @@ Job l'avait compris. Quand il parle de ses jours de prospérité, il dit : « Ca
 
 ## La balance spirituelle
 
-Je vais maintenant vous révéler quelque chose que beaucoup ignorent. Il arrive, dans le monde spirituel, des jugements. Quelqu'un peut vouloir vous faire du mal. Nous verrons cela plus en profondeur quand j'enseignerai les principes et les lois du monde spirituel. Mais retenez déjà ceci : dès que quelqu'un veut vous faire du mal, avant que cela soit validé dans le monde spirituel, il y a ce que l'on appelle **la balance spirituelle**, l'équivalence.
+Je vais maintenant vous révéler quelque chose que beaucoup ignorent. Il arrive, dans le monde spirituel, des jugements. Quelqu'un peut vouloir vous faire du mal. Nous verrons cela plus en profondeur dans le prochain tome, consacré aux lois et aux principes du monde spirituel. Mais retenez déjà ceci : dès que quelqu'un veut vous faire du mal, avant que cela soit validé dans le monde spirituel, il y a ce que l'on appelle **la balance spirituelle**, l'équivalence.
 
-Sur un côté de la balance, il y a le mal qui a été préparé contre vous. Sur l'autre côté, il y a le bien que vous avez fait, et les âmes des personnes à qui vous avez fait du bien, qui ont parlé en votre faveur. **Quand on voit que vous avez fait du bien, et que les âmes de ceux que vous avez aidés ont beaucoup parlé pour vous, le malheur ne peut pas vous atteindre.**
+**C'est le sixième avantage des dons : ils vous évitent des malheurs.** Sur un côté de la balance, il y a le mal qui a été préparé contre vous. Sur l'autre côté, il y a le bien que vous avez fait, et les âmes des personnes à qui vous avez fait du bien, qui ont parlé en votre faveur. **Quand on voit que vous avez fait du bien, et que les âmes de ceux que vous avez aidés ont beaucoup parlé pour vous, le malheur ne peut pas vous atteindre.**
 
 Peut-être qu'on avait programmé un accident contre vous. Mais parce que vous avez aidé les gens, parce que leur cœur et leur âme ont parlé en votre faveur, les bénédictions qu'ils ont libérées sur vous pèsent plus lourd que le mal qui voulait vous condamner à cet accident. Et vous échappez. C'est ainsi que beaucoup de personnes sont en bonne santé. **Il y a beaucoup de personnes qui ont échappé à des malheurs à cause du bien qu'elles avaient fait.** Elles ne le savent même pas. Le jour où le malheur devait arriver, il n'est pas arrivé, et elles n'ont jamais su pourquoi.
 
@@ -364,9 +364,9 @@ Je déclare que je ne suis pas de ceux qui attendent d'être riches pour semer. 
   1. l'Esprit de Dieu agit plus vite ;
   2. vous vous connectez à des grâces ;
   3. vous accédez à l'impossible ;
-  4. vous évitez des malheurs ;
-  5. vous acquérez des connaissances ;
-  6. des portes s'ouvrent, spirituelles et financières.
+  4. vous acquérez des connaissances ;
+  5. des portes s'ouvrent, spirituelles et financières ;
+  6. vous évitez des malheurs.
 - **« Que Dieu te bénisse »** est une parole qui parle en votre faveur. Quand beaucoup parlent de vous en bien, cela vous confère une protection.
 - **La balance spirituelle** : avant qu'un mal soit validé contre vous, le bien que vous avez fait et les âmes que vous avez aidées pèsent en votre faveur (Psaume 41, versets 2 et 3).
 - **Le don ne remplace pas le sang de Jésus** : on est sauvé par la grâce. Mais le bien que l'on fait accompagne le croyant dans ses combats.
@@ -445,7 +445,7 @@ Il faut comprendre le mécanisme du monde spirituel. Quand une femme perd son ma
 
 Pensez à ce que cela veut dire. Peut-être que cet homme était destiné à devenir un président, un ministre, un grand cadre. Il est mort de façon prématurée. Toutes les bonnes choses qui devaient lui arriver sont passées dans la vie de sa femme. Et si cet homme était un puissant homme de Dieu, l'onction et la puissance qu'il portait sont entrées dans la vie de sa femme. **Quand vous commencez à faire du bien à cette femme, vous bénéficiez de ces grâces.** Peut-être même que l'onction que cet homme portait, vous ne l'aviez pas. Mais parce que vous vous connectez à sa veuve en lui faisant du bien, vous pouvez recevoir une part de cette onction, et travailler avec elle.
 
-Je vous le dis honnêtement : **la Bible n'a pas précisé ce mécanisme.** Moi-même, je ne le savais pas. C'est le Saint-Esprit qui me l'a appris. Vous ne le trouverez pas dans un livre, ni dans une prédication. Mais la Bible montre bien que la grâce qui repose sur une personne peut passer sur une autre. Quand le prophète Élie allait être enlevé, Élisée lui a demandé : « Qu'il y ait sur moi, je te prie, une double portion de ton esprit ! » (2 Rois 2, verset 9). Et après le départ d'Élie, les fils des prophètes ont dit : « L'esprit d'Élie repose sur Élisée ! » (2 Rois 2, verset 15). **La grâce ne meurt pas avec celui qui la portait.**
+Je vous le dis clairement : **la Bible n'a pas précisé ce mécanisme.** Moi-même, je ne le savais pas avant que l'Esprit me l'enseigne. Vous ne le trouverez pas dans un livre, ni dans une prédication. Mais la Bible montre bien que la grâce qui repose sur une personne peut passer sur une autre. Quand le prophète Élie allait être enlevé, Élisée lui a demandé : « Qu'il y ait sur moi, je te prie, une double portion de ton esprit ! » (2 Rois 2, verset 9). Et après le départ d'Élie, les fils des prophètes ont dit : « L'esprit d'Élie repose sur Élisée ! » (2 Rois 2, verset 15). **La grâce ne meurt pas avec celui qui la portait.**
 
 ## Recevoir, jamais acheter
 
@@ -576,21 +576,21 @@ David le fait venir. L'homme tremble et se prosterne. Mais le roi lui dit : « N
 
 > **Un roi a cherché un infirme pour lui faire du bien. Voilà le cœur de ce chapitre.**
 
-Dans le chapitre précédent, je vous ai dit que chaque personne a sa vertu, et que le don correspond à celui qui le reçoit. Je vous donne maintenant les dons particuliers, l'un après l'autre. Je vais commencer par les plus simples, puis monter. Prenez de quoi écrire, et soyez attentif.
+Dans le chapitre précédent, je vous ai dit que chaque personne a sa vertu, et que le don correspond à celui qui le reçoit. Je vous donne maintenant les dons particuliers, l'un après l'autre. Je commencerai par les plus simples, puis nous monterons. Prenez de quoi écrire, et soyez attentif.
 
 ## Avant de commencer : la foi, et les soins
 
-La première, je vous l'ai déjà dite, mais je la répète parce qu'elle est la base de tout : **ces dons ne remplacent pas votre relation avec Dieu.** Si vous ne priez pas, si vous ne croyez pas, si vous ne menez pas une vie de sanctification, vous pouvez appliquer tout ce que je vais vous donner, et ne pas voir de résultat. La prière d'abord. Les connaissances ensuite.
+Deux choses avant de commencer. La première, je vous l'ai déjà dite, mais je la répète parce qu'elle est la base de tout : **ces dons ne remplacent pas votre relation avec Dieu.** Si vous ne priez pas, si vous ne croyez pas, si vous ne menez pas une vie de sanctification, vous pouvez appliquer tout ce que je vais vous donner, et ne pas voir de résultat. La prière d'abord. Les connaissances ensuite.
 
 La seconde, c'est ceci. Les dons que vous allez découvrir sont des dons de protection. Vous les faites pour dresser une barrière, par la foi, contre la cécité, contre la paralysie, contre certaines situations. **Ce sont des actes de foi, ils ne remplacent pas les soins.** Si vous êtes malade, allez à l'hôpital. Et si un jour, malgré vos dons, la maladie vous touche, ne vous condamnez pas. Le psaume dit : « L'Éternel le soutient sur son lit de douleur ; tu le soulages dans toutes ses maladies » (Psaume 41, verset 4). **Dieu ne vous abandonne pas sur le lit de douleur.**
 
-Et n'attendez pas la fin du mois, ni la fin de l'année, ni une période particulière pour faire du bien. Faire du bien aux gens doit être en vous, comme une manière de vivre. Si vous êtes un homme de Dieu ou une servante de Dieu, mettez ces choses dans votre ministère, parce que c'est vous qui êtes au front pour les autres. Vous pouvez prier et marcher dans la droiture, mais il faut aussi avoir certaines armes. **C'est cela qui rend un croyant redoutable dans le monde spirituel.**
+Et n'attendez pas la fin du mois, ni la fin de l'année, ni une période particulière pour faire du bien. Faire du bien aux gens doit être en vous, comme une manière de vivre. Et vous qui êtes hommes et servantes de Dieu, souvenez-vous de ce que je vous ai dit : ces armes ont leur place dans votre ministère. **C'est cela qui rend un croyant redoutable dans le monde spirituel.**
 
 ## Le don contre la cécité
 
 Commençons. Si vous ne voulez jamais devenir aveugle de toute votre vie, si vous ne voulez pas être un jour atteint d'une maladie qui vous ferait perdre la vue, voici ce que vous pouvez faire.
 
-Chaque mois, prenez une somme d'argent. Ce n'est pas une grosse somme. Dans ce genre de dons, on utilise souvent des pièces de monnaie. Regardez ceux qui sont dans le monde : pour faire leurs sacrifices, ils utilisent des pièces. Depuis quand avez-vous vu un païen faire un sacrifice avec des billets ? Les pièces rendent la chose plus simple, surtout l'argent rouge : les pièces de 5, de 10, de 25 francs CFA. À la rigueur, vous pouvez prendre la pièce de 500 francs CFA, c'est encore mieux. Si vous vivez dans un pays où il n'y a pas de pièces, prenez un billet. Ce n'est pas grave. **Ce n'est pas la forme de l'argent qui compte, c'est la prière que vous posez dessus et la personne à qui vous le donnez.**
+Chaque mois, prenez une somme d'argent. Ce n'est pas une grosse somme. Dans ce genre de dons, on utilise souvent des pièces de monnaie. Regardez ceux qui sont dans le monde : pour faire leurs sacrifices, ils utilisent des pièces. Avez-vous déjà vu un païen faire un sacrifice avec des billets ? Les pièces rendent la chose plus simple, surtout l'argent rouge : les pièces de 5, de 10, de 25 francs CFA. À la rigueur, vous pouvez prendre la pièce de 500 francs CFA, c'est encore mieux. Si vous vivez dans un pays où il n'y a pas de pièces, prenez un billet. Ce n'est pas grave. **Ce n'est pas la forme de l'argent qui compte, c'est la prière que vous posez dessus et la personne à qui vous le donnez.**
 
 Prenez cet argent dans vos mains, et priez ainsi :
 
@@ -600,7 +600,7 @@ Ensuite, allez remettre cet argent **à un aveugle**. Pas à n'importe qui : à 
 
 Et quand vous prenez cet argent pour l'aveugle, vous pouvez aussi prier ainsi : **« Que toute personne qui se lèvera contre moi devienne aveugle. »** Celui qui vous attaque rencontre la barrière que vous avez posée. Vous entrez là dans le code des combats spirituels. Qui pense pouvoir vous vaincre ? Qu'il ose.
 
-C'est banal. C'est simple. Et c'est tellement puissant.
+Cela paraît banal. C'est simple. Et c'est tellement puissant.
 
 Remarquez que j'ai parlé aussi du ministère. Il existe des ministères aveugles. Des ministères qui ne voient pas devant eux, ni derrière eux. Ce que vous faites pour vos yeux, vous pouvez le faire pour votre œuvre. **Un ministère qui voit est un ministère protégé.**
 
@@ -618,13 +618,13 @@ C'est cela, le combat spirituel.
 
 Ensuite, allez remettre cet argent **à un paralytique**. À quelqu'un qui est paralysé, qui se déplace à terre, et qui demande.
 
-Cette prière ne couvre pas seulement vous, mais aussi ceux qui viendront après vous.
+Cette prière ne couvre pas seulement votre personne : elle couvre aussi ceux qui viendront après vous.
 
 ## Les sourds, les boiteux et les infirmes
 
 La règle est la même pour toutes les infirmités. Pour ne pas devenir sourd, vous priez sur l'argent de la même façon, et vous allez le remettre **à un sourd**. Pour les autres infirmités, vous le remettez **à un boiteux, à un infirme**. Chaque don va à la personne qui porte la marque de ce que vous voulez éviter.
 
-Et souvenez-vous de ce que je vous ai dit : on ne donne pas à un paralytique qui a de l'argent. On donne à celui qui se promène dans les rues et qui demande. Vous en trouverez au grand marché, dans les villages, aux carrefours, aux feux rouges. **C'est à celui qui tend la main que vous remettez votre don.**
+Et souvenez-vous de ce que je vous ai dit : on ne donne pas à un paralytique qui a de l'argent. On donne à celui qui se promène dans les rues et qui demande. **C'est à celui qui tend la main que vous remettez votre don.**
 
 Job, cet homme que Dieu avait béni, se souvenait ainsi de sa vie : « J'étais l'œil de l'aveugle et le pied du boiteux. J'étais le père des misérables » (Job 29, versets 15 et 16). **Être l'œil de l'aveugle et le pied du boiteux : c'est exactement ce que vous faites quand vous posez ces dons.**
 
@@ -652,7 +652,7 @@ Prenez une somme d'argent, et priez dessus :
 
 Quand vous avez fini de prier, allez remettre cet argent **à une femme qui porte un bébé.** Je dis bien un bébé. Pas un enfant qui mange déjà : **un bébé de moins de trois mois.** Si vous n'en trouvez pas autour de vous, allez au marché. Vous y trouverez une femme qui porte un nouveau-né. Remettez-lui l'argent.
 
-Je vous le promets : vous allez sortir de cette situation. Vous n'allez pas y croire.
+Je vous le promets : vous allez sortir de cette situation. Vous en serez vous-même étonné.
 
 Je sais que quelqu'un va demander : « C'est écrit où, dans la Bible, qu'il faut donner de l'argent à une femme qui porte un bébé ? » Je vous réponds franchement : cette pratique précise n'est pas écrite dans la Bible. Celui qui vous pousse à rester là-dessus, c'est l'ennemi, qui veut vous empêcher de recevoir. Le principe, lui, est dans la Bible. Chaque personne porte une vertu, et le retour dépend de la vertu de celui à qui vous donnez. Un nouveau-né est au commencement de tout. Il ouvre une vie nouvelle.
 
@@ -660,7 +660,7 @@ Nos grands-parents avaient des connaissances. Aujourd'hui, nous avons tout diabo
 
 ## La femme qui a accouché aujourd'hui
 
-Voici un autre secret, l'un des plus forts, un don au pouvoir exceptionnel. Il est pour celui qui veut **attirer une bénédiction tangible dans sa vie**, une bénédiction sans précédent, que l'on voit. Pour cela, vous devez gâter une femme enceinte. Ou, si vous êtes pressé, allez à l'hôpital.
+Voici un autre secret, l'un des plus forts, un don au pouvoir exceptionnel. Il est pour celui qui veut **attirer une bénédiction tangible dans sa vie**, une bénédiction sans précédent, que l'on voit. Pour cela, vous pouvez combler de soins une femme enceinte. Ou, si vous êtes pressé, allez à l'hôpital.
 
 Allez dans un hôpital, dans une maternité. Cherchez une femme qui a accouché **aujourd'hui**. Achetez-lui ce dont elle a besoin, pour elle-même et pour son bébé : du parfum, du talc, de la pommade, un berceau. Faites-le selon vos moyens, selon vos capacités. Vous n'êtes pas obligé de tout acheter. Mais **achetez plus de la moitié de ce dont elle a besoin.** Priez dessus. Et allez le lui donner. Écoutez-moi : même s'il fallait emprunter pour le faire, faites-le. C'est une bénédiction.
 
@@ -678,7 +678,7 @@ Il y a encore d'autres dons. Il y a, par exemple, des dons que l'on fait pour ex
 
 Et pendant que j'enseignais ces choses, l'Esprit m'a montré quelqu'un. Il y a peut-être, dans votre famille, une personne qui souffre d'une plaie qui ne guérit pas, une plaie incurable, dans la bouche, au pied, ou ailleurs. Je voyais dans mon esprit des asticots, un pied en train de pourrir. Si c'est vous, ou si c'est quelqu'un de votre famille, ne restez pas seul avec cela : faites-vous connaître auprès d'un homme de Dieu, et faites-vous soigner.
 
-De grands hommes de Dieu connaissent des secrets comme ceux de ce chapitre. Mais ce sont des choses qu'ils pratiquent pour eux-mêmes et pour leur famille, et ils ne vous les donneront pas. Ce que je vous donne là, il y en a encore beaucoup d'autres.
+De grands hommes de Dieu connaissent des secrets comme ceux de ce chapitre. Mais ce sont des choses qu'ils pratiquent pour eux-mêmes et pour leur famille, et ils ne vous les donneront pas. Et ce que je vous donne ici n'est qu'une partie : il en existe encore beaucoup d'autres.
 
 ## Habiller ses parents
 
@@ -700,7 +700,7 @@ Achetez **un habit neuf, déjà cousu, dans un magasin de prêt-à-porter.** J'i
 
 Et je veux dire un mot aux maris. Si votre femme est enceinte, prenez soin d'elle. Prenez soin d'elle jusqu'à ce qu'elle ne pleure plus jamais. **Vous serez béni, et cela vous protégera, vous et toutes vos entreprises.**
 
-Il y a une dernière protection, que je vous donne gratuitement. Faites du bien aux gens. Faites tant de bien que beaucoup de personnes vous disent : « Que Dieu te bénisse, que Dieu te bénisse. » **Quand beaucoup de personnes parlent de vous en bien, cela vous confère une protection.**
+Il y a une dernière protection, et elle ne coûte rien. Je vous l'ai déjà montrée en parlant des avantages des dons, mais elle a sa place ici : faites du bien aux gens. Faites tant de bien que beaucoup de personnes vous disent : « Que Dieu te bénisse, que Dieu te bénisse. » **Les bénédictions de beaucoup de bouches deviennent un rempart autour de vous.**
 
 ## Le secret pour le père de famille
 

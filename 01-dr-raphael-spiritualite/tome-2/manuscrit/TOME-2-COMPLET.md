@@ -151,7 +151,7 @@ Certaines règles reviennent tout au long du livre. Gardez-les toujours à l'esp
 - **Ce n'est ni le billet, ni le geste, ni la posture qui agit. C'est Dieu.**
 - **On donne à celui qui est dans le besoin et qui demande**, et chaque personne porte sa vertu.
 - **Une grâce se reçoit ; elle ne s'achète pas.**
-- **L'invocation est pour le jour de la détresse.** On ne la fait pas par habitude.
+- **N'invoquez Dieu qu'au jour de la détresse.** L'invocation ne se fait pas par habitude.
 - **On ne demande jamais à Dieu la mort de quelqu'un.** On se protège, et on lui confie sa cause.
 - **Les pratiques pour la santé ne remplacent pas les soins.** Priez, et faites-vous soigner.
 
@@ -174,7 +174,6 @@ Ce livre peut être étudié en groupe de prière, en cellule de maison ou en fa
 Ce livre ne remplace ni votre église, ni votre pasteur, ni votre médecin. Il vous donne des clés pour posséder ce que Dieu vous a donné. Continuez de vous attacher à une communauté et à un homme de Dieu qui vous enseigne. **Dieu agit par la prière, et il agit aussi par les hommes qu'il place sur votre chemin.**
 
 Le pays est devant vous. Il est temps d'en prendre possession.
-
 
 ---
 
@@ -236,7 +235,7 @@ Je le vis moi-même. Je ne suis pas milliardaire. Je ne suis pas Bill Gates. Mai
 
 Ce qui est vrai pour l'homme est vrai pour les nations. Les États-Unis d'Amérique se sont proclamés première puissance mondiale. Aujourd'hui, la Chine leur dispute cette place. Mais personne ne peut nier le poids des États-Unis dans l'économie du monde. **Les nations qui ont l'argent sont celles qui se disent les plus puissantes.** Leur force, leur influence, leur voix dans les grandes décisions, tout cela repose sur l'argent. **L'argent apporte une puissance. Celui qui en a exerce une autorité dans ce monde. Celui qui n'en a pas subit l'autorité des autres.**
 
-Comprenez bien : l'argent ne fait pas tout. Il n'achète ni le salut, ni la paix du cœur, ni l'amour véritable. Mais il est le moteur de presque tout ce que nous utilisons. **L'argent ne fait pas tout, mais sans lui, presque rien ne se fait.** Il est aujourd'hui le moteur de la vie et le moteur de l'évolution du monde.
+Comprenez bien : l'argent n'achète ni le salut, ni la paix du cœur, ni l'amour véritable. Mais il est le moteur de presque tout ce que nous utilisons. **L'argent ne fait pas tout, mais sans lui, presque rien ne se fait.** Il est aujourd'hui le moteur de la vie et le moteur de l'évolution du monde.
 
 Si l'argent tient une telle place, comment se fait-il que tant de chrétiens le regardent avec méfiance, comme une chose sale ?
 
@@ -260,7 +259,7 @@ Souvenez-vous de ce que le premier tome vous a enseigné : « C'est par la foi q
 
 Jésus lui-même l'a montré en parlant de Mamon comme d'un maître. Et la Bible décrit la richesse comme une chose vivante, qui a sa volonté propre : « Veux-tu poursuivre du regard ce qui va disparaître ? Car la richesse se fait des ailes, et comme l'aigle, elle prend son vol vers les cieux » (Proverbes 23, verset 5). La richesse ne reste pas immobile. Elle vient, et elle s'envole. Elle se pose chez l'un et quitte l'autre.
 
-Comment fonctionne cet esprit ? Tout esprit agit selon l'énergie qu'il trouve autour d'une personne. **La puissance de l'énergie spirituelle qui vous entoure se mesure à la richesse financière que vous pouvez avoir.** Et c'est l'énergie que vous dégagez qui attire l'argent vers vous.
+Comment fonctionne cet esprit ? Tout esprit agit selon l'énergie qu'il trouve autour d'une personne. **La richesse financière que vous pouvez avoir se mesure à la puissance de l'énergie spirituelle qui vous entoure.** Et c'est l'énergie que vous dégagez qui attire l'argent vers vous.
 
 Prenez l'image d'un aimant et d'un morceau de fer. Un aimant attire le fer. Mais si vous prenez un tout petit aimant et que vous le posez près d'une grosse pièce de fer, rien ne se passe. La pièce est trop lourde pour lui. Pour attirer une grande quantité de fer, il faut un aimant puissant. **Il en va de même avec l'argent : c'est la puissance spirituelle que vous portez en vous qui attire l'argent vers vous.** L'argent est comme le fer. Votre vie spirituelle est comme l'aimant. Une petite puissance spirituelle n'attire que de petites sommes. Une grande puissance spirituelle attire de grandes sommes.
 
@@ -274,7 +273,7 @@ Il en découle une loi capitale : **pour posséder l'argent, il faut dominer l'e
 
 Observez ce qui se passe quand une personne voit pour la première fois une somme qu'elle n'a jamais comptée. Imaginez quelqu'un qui n'a jamais compté vingt millions de francs CFA, et à qui l'on remet soudain une enveloppe pleine, ou une valise dont on lui dit qu'elle contient cent millions. Que va-t-il ressentir ? La peur, souvent. Le vertige. Les mains qui tremblent. Ou au contraire une excitation qui le submerge, qui lui fait perdre son calme et son jugement. Si c'est un homme, il arrive même que son corps réagisse comme devant une femme : il est excité. D'ordinaire, c'est la femme qui excite l'homme. **Mais l'argent, comme le pouvoir, est une énergie qui peut exciter.** Homme ou femme, chacun peut en être victime.
 
-D'où vient cette réaction ? Le papier ne fait peur à personne. Une valise remplie de feuilles blanches ne fait trembler aucune main. **Ce qui agit sur l'homme à ce moment-là, ce n'est pas le papier. C'est l'esprit de l'argent.** L'argent a un pouvoir sur les émotions. Il réveille la peur, l'orgueil, la convoitise, l'agitation. Homme ou femme, celui qui ne maîtrise pas l'énergie de l'argent devient sa victime au moment même où il le reçoit.
+D'où vient cette réaction ? Le papier ne fait peur à personne. Une valise remplie de feuilles blanches ne fait trembler aucune main. **Ce qui agit sur l'homme à ce moment-là, ce n'est pas le papier. C'est l'esprit de l'argent.** L'argent a un pouvoir sur les émotions. Il réveille la peur, l'orgueil, la convoitise, l'agitation. Celui qui ne maîtrise pas l'énergie de l'argent devient sa victime au moment même où il le reçoit.
 
 Il y a un autre signe, encore plus parlant. **Chaque fois qu'une somme arrive, des décisions surgissent dans la tête.** Avant l'argent, tout était calme. Dès qu'il arrive, les idées se bousculent : acheter ceci, changer cela, aider untel, faire plaisir à un autre. Ce n'est pas un hasard. C'est l'esprit de l'argent qui commence à parler. Nous verrons au chapitre suivant comment reprendre la main dans ce moment précis.
 
@@ -308,7 +307,7 @@ Ne pensez pas que l'ordre soit une petite chose aux yeux de Dieu. L'apôtre Paul
 
 Regardez ce qui se passe dans les banques. Quand vous déposez de l'argent au guichet, l'employé vous demande toujours de bien disposer vos billets, tous dans le même sens. Il ne le fait pas pour que ce soit joli, ni par simple habitude. L'esprit de l'argent sait pourquoi. **Les banques respectent la mystique de l'argent.** Ceux qui gèrent l'argent des autres ont compris que l'argent se traite avec ordre. Tant que vous ne disposez pas votre argent ainsi, vous pouvez le perdre.
 
-Il y a plus. Les banques, comme les prisons, sont bâties avec des esprits. Il y a, dans les banques, des esprits de l'argent. C'est pourquoi celui qui prétend disparaître par des moyens occultes ne peut pas s'en servir pour aller prendre l'argent d'une banque, ni pour s'évader d'une prison. Sinon, les banques seraient vides depuis longtemps. Je vous expliquerai comment cela fonctionne quand j'enseignerai les lois et les principes du monde spirituel.
+Il y a plus. Les banques, comme les prisons, sont bâties avec des esprits. Il y a, dans les banques, des esprits de l'argent. C'est pourquoi celui qui prétend disparaître par des moyens occultes ne peut pas s'en servir pour aller prendre l'argent d'une banque, ni pour s'évader d'une prison. Sinon, les banques seraient vides depuis longtemps. Je vous expliquerai comment cela fonctionne dans le prochain tome, consacré aux lois et aux principes du monde spirituel.
 
 Jésus lui-même a enseigné ce respect. Après avoir multiplié les pains, il dit à ses disciples : « Ramassez les morceaux qui restent, afin que rien ne se perde » (Jean 6, verset 12). **Celui qui ne respecte pas le peu ne recevra pas le beaucoup.**
 
@@ -318,7 +317,7 @@ Ces trois gestes préparent votre portefeuille. Il reste à préparer votre bouc
 
 ## La parole qui appelle l'argent
 
-Je vais maintenant vous confier un secret que j'hésite toujours à donner. Il existe une parole à prononcer sur l'argent, chaque fois qu'il arrive dans votre vie : chaque fois qu'on vous en donne, chaque fois que vous en gagnez, chaque fois qu'il vous rend visite. Si vous avez gagné 10 000 francs, vous la prononcez sur ces 10 000 francs. Cette parole n'a pas pour but de faire apparaître l'argent de manière magique. **Elle a pour but que l'argent que vous recevez appelle son prochain.** Que le billet de 10 000 francs qui entre aujourd'hui ouvre la route à celui qui viendra demain.
+Voici maintenant un secret que je ne donne pas facilement. Il existe une parole à prononcer sur l'argent, chaque fois qu'il arrive dans votre vie : chaque fois qu'on vous en donne, chaque fois que vous en gagnez, chaque fois qu'il vous rend visite. Si vous avez gagné 10 000 francs, vous la prononcez sur ces 10 000 francs. Cette parole n'a pas pour but de faire apparaître l'argent de manière magique. **Elle a pour but que l'argent que vous recevez appelle son prochain.** Que le billet de 10 000 francs qui entre aujourd'hui ouvre la route à celui qui viendra demain.
 
 Cette parole, je l'ai donnée en entier dans mon livre *Le Pouvoir des prières mystiques*. Je vous invite à vous y reporter : vous y trouverez le texte exact, avec la manière de le prononcer.
 
@@ -371,7 +370,7 @@ Je déclare que l'argent n'est pas mon maître. Jésus-Christ est mon seul Maît
 
 ## Vers le chapitre 2
 
-Vous savez maintenant que l'argent est un esprit, et que celui qui ne le domine pas finit par être dominé par lui. Vous avez vu que, chaque fois qu'une somme arrive, des décisions surgissent dans la tête, et que c'est souvent à ce moment-là que tout se perd. Mais comment reprendre la main ? Où se livre ce combat, et avec quelle arme ? La réponse tient en un mot, et elle est plus simple que vous ne le pensez. C'est ce que le chapitre suivant va vous révéler : **dominer l'argent.**
+Vous savez maintenant que l'argent est un esprit, et que celui qui ne le domine pas finit par être dominé par lui. Vous avez vu que, chaque fois qu'une somme arrive, des décisions surgissent dans la tête, et que c'est souvent à ce moment-là que tout se perd. Mais comment reprendre la main ? Où se livre ce combat, et avec quelle arme ? La réponse est plus simple que vous ne le pensez. C'est ce que le chapitre suivant va vous révéler : **dominer l'argent.**
 
 
 ---
@@ -399,7 +398,7 @@ Cette histoire se répète tous les jours, dans nos familles et dans nos quartie
 
 Dans le chapitre précédent, vous avez appris que l'argent est un esprit. Une question se pose alors : **comment faut-il garder l'argent pour avancer ? Comment faut-il le gérer pour qu'il produise quelque chose dans votre vie ?** Car l'esprit de l'argent vous rend visite. Il vient, à un moment ou à un autre, dans la vie de chacun. Mais quand il vient, il y a une manière de le recevoir pour que sa visite soit productive. Et il y a une manière de le recevoir qui le fait repartir aussitôt, sans rien laisser derrière lui.
 
-La première manière, la plus importante, tient en deux mots : **dominer l'argent.** Il faut dominer l'argent. Je vais vous expliquer comment.
+La première manière, la plus importante, tient en deux mots : **dominer l'argent.** Je vais vous expliquer comment.
 
 Si vous ne maîtrisez pas cela, vous pouvez être riche aujourd'hui, et demain vous serez pauvre. Vous connaissez des personnes à qui c'est arrivé. Elles ont connu une saison d'abondance, puis tout a disparu, et elles ne savent pas dire où l'argent est parti.
 
@@ -437,11 +436,11 @@ Comprenez bien ce qui se joue à ce moment-là. **Notre pensée elle-même attir
 
 Voici comment les choses se passent, la plupart du temps. Vous recevez une somme : cinq millions, dix millions, cent millions, peu importe le montant. Et voilà que d'autres projets arrivent. Ils n'étaient pas prévus. Ils n'existaient pas la veille. Mais ils sont là, dans votre esprit, ils se présentent les uns après les autres.
 
-Peut-être n'êtes-vous pas encore arrivé au niveau où vous pouvez vous acheter certaines choses. Mais quand l'argent est là, des pensées viennent pour que vous achetiez des choses futiles, des choses de peu de valeur. Vous commencez à faire tout ce qui vous passe par la tête. Et quand l'esprit de l'argent arrive à vous dominer, vous faites des dépenses inutiles. Dès que certains trouvent de l'argent, ils vont le dépenser auprès des filles. Je sais que des personnes mûres lisent ce livre, et que certaines font cela.
+Peut-être n'êtes-vous pas encore arrivé au niveau où vous pouvez vous acheter certaines choses. Mais quand l'argent est là, des pensées viennent pour que vous achetiez des choses futiles, des choses de peu de valeur. Vous commencez à faire tout ce qui vous passe par la tête. Et quand l'esprit de l'argent arrive à vous dominer, vous faites des dépenses inutiles. Dès que certains trouvent de l'argent, ils vont le dépenser auprès des filles. Je m'adresse ici à des adultes : certains se reconnaîtront.
 
 Cette énergie est trompeuse. Elle vous dit : « Il en reste encore. Il en reste encore. Il en reste encore. » Vous dépensez une fois, et il en reste. Vous dépensez une deuxième fois, et il en reste toujours. Alors vous continuez. Puis un jour, vous regardez, et vous avez déjà dépensé les trois quarts. Le projet est toujours là, devant vous, mais il ne vous reste qu'un quart de la somme, qui ne peut même pas couvrir les charges.
 
-Parfois, c'est pire encore. C'est quand vous avez fini de dépenser presque les neuf dixièmes, ou les huit dixièmes, que vos yeux s'ouvrent. Votre visage s'allonge. Et vous vous dites : « Mais qu'est-ce que j'ai fait avec cet argent ? C'est cela que je voulais faire, et je n'ai pas pu le faire. » **C'est l'esprit de l'argent.** Il vous a poussé à des dépenses viles, à des choses illusoires, et c'est après que vient le regret. Et c'est souvent à ce moment-là, quand il est trop tard, que l'on vient prier. Comprenez-le : quand vous êtes en train de dépenser ainsi, vous êtes poussé par les esprits de famille. **Il faut dominer l'argent : c'est un esprit.**
+Parfois, c'est pire encore. C'est quand vous avez fini de dépenser presque les huit ou neuf dixièmes, que vos yeux s'ouvrent. Votre visage s'allonge. Et vous vous dites : « Mais qu'est-ce que j'ai fait avec cet argent ? C'est cela que je voulais faire, et je n'ai pas pu le faire. » **C'est l'esprit de l'argent.** Il vous a poussé à des dépenses viles, à des choses illusoires, et c'est après que vient le regret. Et c'est souvent à ce moment-là, quand il est trop tard, que l'on vient prier. Comprenez-le : quand vous dépensez ainsi, ce ne sont pas seulement vos envies qui parlent ; ce sont souvent les esprits de famille qui vous poussent. **Il faut dominer l'argent : c'est un esprit.**
 
 Ce que je décris ici, ce n'est pas une théorie. Cela arrive. Cela est déjà arrivé à beaucoup d'entre vous qui lisez ces lignes. Une femme m'a témoigné, après avoir entendu cet enseignement, que c'est exactement ce qu'elle vivait : quand elle reçoit de l'argent, elle fait des dépenses, et après, elle regrette. Elle ne manquait pas d'argent. Elle manquait de domination.
 
@@ -528,7 +527,7 @@ Je déclare qu'à partir d'aujourd'hui, Dieu me donne la capacité, l'intelligen
 1. **Écrivez le but avant que l'argent n'arrive.** Dans votre cahier, ouvrez une page intitulée « Pour quoi cet argent viendra ». Notez la prochaine somme que vous attendez (un salaire, une vente, un paiement) et écrivez en face ce pour quoi elle doit servir en premier. Quand elle arrive, faites cela d'abord.
 2. **Passez chaque envie au crible.** Pendant trente jours, chaque fois qu'une idée de dépense non prévue se présente, notez-la dans votre cahier. Posez-vous la question : « Est-ce pour cela que cet argent est venu ? » Si la réponse est non, attendez au moins sept jours avant de décider.
 3. **Relisez votre page « Ce que l'argent me fait ».** Reprenez les notes du chapitre précédent. Repérez les dépenses que vous avez regrettées. Écrivez à côté de chacune ce que vous auriez dû faire d'abord.
-4. **Priez et déclarez.** Pendant sept jours, chaque matin, faites la prière et la déclaration de ce chapitre à voix haute. Et chaque fois que vous recevez de l'argent, redites la déclaration avant toute dépense.
+4. **Priez et déclarez.** Cette semaine encore, chaque matin, faites la prière et la déclaration de ce chapitre à voix haute. Et chaque fois que vous recevez de l'argent, redites la déclaration avant toute dépense.
 
 **Le verset à retenir**
 
@@ -575,19 +574,17 @@ Voilà le secret que nous allons découvrir dans ce chapitre. Il concerne le tou
 
 ## La loi du premier poisson
 
-Je vais vous confier un secret, en particulier à vous qui êtes entrepreneurs, commerçants, ou qui vendez quelque chose chaque jour. Dans la formation prophétique, il existe ce que l'on appelle **la loi du premier poisson.**
+Je vais vous confier un secret, en particulier à vous qui êtes entrepreneurs, commerçants, ou qui vendez quelque chose chaque jour. Dans la formation prophétique, il existe ce que l'on appelle **la loi du premier poisson.** Ce nom vient d'un ordre que Jésus a donné à Pierre, le jour où il fallait payer l'impôt du temple : « va à la mer, jette l'hameçon, et tire le premier poisson qui viendra ; ouvre-lui la bouche, et tu trouveras un statère » (Matthieu 17, verset 27). **C'est le premier poisson qui portait la provision.**
 
 Quand on commence à initier quelqu'un au prophétique, le premier exercice qu'on lui donne est simple. On lui montre une personne et on lui dit : « Entre dans l'esprit, et dis ce que tu vois. » Et la toute première chose qui lui vient à l'esprit, il doit la dire. Parfois c'est juste. Parfois c'est faux. Parfois, ce n'est que sa propre pensée qui a parlé. C'est ainsi qu'il s'habitue. Et quand il grandit, il apprend à faire la différence entre ce qui lui vient de l'Esprit et ce que sa propre pensée lui donne. Cela vient au fur et à mesure.
 
-Je me rappelle très bien le temps où l'on me formait comme visionnaire. Cela fait des années. On entrait dans des forêts pour prier. Parfois, on allait au bord de la mer très tôt le matin, et l'on priait jusqu'à ce que le soleil se lève. Il fallait se concentrer, entrer en esprit, afin de pouvoir parler au soleil, calculer, voir les choses sur le soleil, c'est-à-dire ce que le soleil transporte. **Il faut être capable de voir cela.** Dois-je organiser une école des prophètes ? Je n'en ai pas le temps. Mais vous comprenez ce que je dis.
+Je me rappelle très bien le temps où l'on me formait comme visionnaire. Cela fait des années. On entrait dans des forêts pour prier. Parfois, on allait au bord de la mer très tôt le matin, et l'on priait jusqu'à ce que le soleil se lève. Il fallait se concentrer, entrer en esprit, afin de pouvoir parler au soleil, calculer, voir les choses sur le soleil, c'est-à-dire ce que le soleil transporte. **Il faut être capable de voir cela.** Je ne peux pas ouvrir ici une école des prophètes pour vous enseigner tout cela. Mais vous comprenez ce que je veux dire.
 
-Cette même loi du premier s'applique lorsque vous faites une activité et que vous vendez. **La première personne qui viendra acheter chez vous, cet argent-là, ne le mélangez pas.** Le premier argent de la journée, la première vente, le premier client : ne le mélangez jamais avec le reste de ce que vous allez recevoir.
+Cette même loi du premier s'applique lorsque vous faites une activité et que vous vendez. **L'argent que vous donne votre premier client, ne le mélangez pas.** Le premier argent de la journée, la première vente, le premier client : ne le mélangez jamais avec le reste de ce que vous allez recevoir.
 
 Gardez-le quelque part, à part. Attendez que la journée finisse. Ensuite, vous pouvez utiliser cet argent. Peut-être avez-vous besoin de payer vos employés, ou des charges, ou une personne qui vous a rendu un service : vous prenez cet argent et vous payez la personne. **Mais pendant la journée, le premier argent ne se mélange pas, et il ne se dépense pas.**
 
-Si vous êtes commerçant, le premier argent qui vous vient, ne le touchez pas pour vos dépenses. Mettez-le de côté. C'est une loi.
-
-Prenez l'exemple d'un conducteur de taxi-moto. Sa première course du matin lui rapporte 500 francs. Selon cette loi, il ne met pas ces 500 francs avec la monnaie qu'il utilise pour l'essence ou pour son repas. Il les met à part, dans une poche ou dans une petite boîte. Il les garde ainsi toute la journée. Le soir, il les reprend et les utilise. Le geste est simple. Il ne coûte rien. Mais il dit dans le monde spirituel : **le premier est pour Dieu.**
+Prenez l'exemple d'un conducteur de taxi-moto. Sa première course du matin lui rapporte 500 francs. Selon cette loi, il ne met pas ces 500 francs avec la monnaie qu'il utilise pour l'essence ou pour son repas. Il les met à part, dans une poche ou dans une petite boîte. Il les garde ainsi toute la journée. Le soir, il les reprend et les utilise. Mais ce geste dit dans le monde spirituel : **le premier est pour Dieu.**
 
 ## Pourquoi le premier argent est consacré
 
@@ -623,9 +620,7 @@ Beaucoup de lecteurs de ce livre vivent hors d'Afrique, en Europe ou ailleurs. L
 
 La réponse est simple. Quand vous recevez un premier paiement par carte, il existe des moyens de transfert. En Europe, on n'a pas qu'un seul compte : on peut avoir plusieurs banques, plusieurs comptes. **Transférez rapidement ce premier paiement sur un autre compte**, pour le mettre à part. De cette manière, il ne se mélange pas au reste. Prenez cette précaution, et la loi s'applique de la même façon.
 
-Ce principe vaut pour toute forme d'argent : billets, transfert par téléphone, virement. Le moyen change. La loi reste la même. **Le premier se met à part.**
-
-Le principe est le même pour celui qui reçoit son argent par transfert sur son téléphone. Le premier transfert reçu dans la journée pour votre activité, ne le dépensez pas aussitôt. Laissez-le de côté, ou envoyez-le sur un autre compte, et utilisez-le le soir. Les moyens modernes ne changent rien à la loi. **L'esprit de l'argent ne regarde pas la forme de l'argent. Il regarde ce que vous en faites.**
+Le principe est le même pour celui qui reçoit son argent par transfert sur son téléphone. Le premier transfert reçu dans la journée pour votre activité, ne le dépensez pas aussitôt. Laissez-le de côté, ou envoyez-le sur un autre compte, et utilisez-le le soir. Billets, carte, transfert par téléphone, virement : le moyen change, la loi reste la même. **L'esprit de l'argent ne regarde pas la forme de l'argent. Il regarde ce que vous en faites.**
 
 Vous savez maintenant comment ouvrir la porte à l'argent. Mais il faut aussi savoir la garder. Car tout l'argent qui entre dans votre main n'y entre pas avec de bonnes intentions.
 
@@ -671,7 +666,7 @@ Quand vous recevez l'argent entre vos mains, vous parlez sur cet argent. Vous di
 
 Remarquez bien les mots : **toute consécration faite sur cet argent.** Vous ne savez pas qui a parlé sur ce billet, ni ce qui a été dit. Vous n'avez pas besoin de le savoir. Vous désactivez tout ce qui a pu y être déposé.
 
-Et pourquoi commencer par « Ici et maintenant » ? Vous avez rencontré cette parole dans le premier tome, quand je vous ai appris à activer l'eau. « Ici et maintenant » est une formule spirituelle. **Elle prédispose déjà l'atmosphère à ce que vous allez dire ensuite.** Elle fixe votre parole dans le lieu où vous êtes et dans le moment présent. C'est pourquoi, dans le monde spirituel, quand on veut se présenter ou parler avec autorité, on commence toujours par « Ici et maintenant ». C'est même une formule que j'ai donnée en 2021 à ceux qui veulent sortir de leur corps de façon volontaire. Quand on parle de sortie du corps, vous êtes dupliqué. **Satan n'a rien créé : ce qu'il utilise, ce sont des photocopies.**
+Et pourquoi commencer par « Ici et maintenant » ? Vous avez rencontré cette parole dans le premier tome, quand je vous ai appris à activer l'eau. « Ici et maintenant » est une formule spirituelle. **Elle prédispose déjà l'atmosphère à ce que vous allez dire ensuite.** Elle fixe votre parole dans le lieu où vous êtes et dans le moment présent. C'est pourquoi, dans le monde spirituel, quand on veut se présenter ou parler avec autorité, on commence toujours par « Ici et maintenant ». C'est même une formule que j'ai donnée en 2021 à ceux qui veulent sortir de leur corps de façon volontaire. Dans la sortie du corps, la personne est en quelque sorte dupliquée. Et retenez ceci : **Satan n'a rien créé ; ce qu'il utilise, ce ne sont que des photocopies** de ce que Dieu a fait.
 
 Ensuite, c'est fini. Vous pouvez utiliser cet argent sans crainte. Supposons que quelqu'un vous doit de l'argent, et que vous savez que cette personne pratique la sorcellerie ou fréquente le féticheur. Vous savez que l'argent qu'elle va vous rendre est chargé. Vous le recevez, vous prononcez cette parole, et vous l'utilisez. **Il n'y a rien qui va vous arriver.**
 
@@ -688,6 +683,8 @@ Voici donc les deux barrières, que vous devez retenir :
 Vous vous demandez peut-être comment une parole et le sang de Jésus peuvent l'emporter sur ce qu'un féticheur a préparé dans l'ombre. Écoutez ce que dit la Bible de ceux qui ont vaincu l'accusateur : « Ils l'ont vaincu à cause du sang de l'agneau et à cause de la parole de leur témoignage » (Apocalypse 12, verset 11). Le sang et la parole. Ce sont exactement les deux armes que vous venez de recevoir : **le sang sur vos mains, et la parole sur l'argent.**
 
 Le prophète Ésaïe l'avait annoncé : « Toute arme forgée contre toi sera sans effet » (Ésaïe 54, verset 17). Un billet envoûté est une arme forgée. **Devant le sang de Jésus, elle reste sans effet.**
+
+Un homme de Dieu a témoigné qu'après avoir reçu cet enseignement, il a enseigné l'invocation du sang de Jésus dans son église, et que le résultat a été extraordinaire.
 
 Ne prenez pas ces techniques à la légère, mais ne les transformez pas non plus en peur. Le croyant qui consacre ses mains chaque matin et qui parle sur l'argent qu'il reçoit n'a pas à soupçonner chaque client. Il travaille en paix. Il reçoit, il vend, il échange, et son argent reste le sien.
 
@@ -784,7 +781,7 @@ Je veux vous apprendre comment monter en finance. Supposons que vous gagnez un m
 
 Beaucoup de personnes connaissent ces saisons. Un mois, le commerce marche très bien. Une année, les contrats arrivent. Puis, sans savoir pourquoi, tout revient au niveau d'avant, et parfois plus bas encore. Elles ont goûté à un niveau supérieur, mais elles n'ont pas su le garder. **La saison est passée, et elle n'a rien laissé derrière elle.**
 
-Prenons un exemple. Vous gagnez 10 000 francs. Quelque temps après, vous commencez à gagner 12 000. Comment faire pour ne jamais régresser vers 10 000, ou même vers 9 000 ? Autrement dit, comment maintenir un standard ? Si vous gagnez au moins 20 000 aujourd'hui, et que vous faites ce que je vais vous enseigner, vous verrez que vous ne descendrez plus. Ce sera soit égal, soit supérieur à 20 000. Et le jour où cela dépasse, où cela monte à 22 000, vous faites la même chose. Vous verrez que cela ne descendra plus, mais que cela montera de façon progressive.
+Prenons un exemple. Vous gagnez 10 000 francs. Quelque temps après, vous commencez à gagner 12 000. Comment faire pour ne jamais régresser vers 10 000, ou même vers 9 000 ? Autrement dit, comment maintenir un standard ? Prenons un autre niveau. Si vous gagnez au moins 20 000 aujourd'hui, et que vous faites ce que je vais vous enseigner, vous verrez que vous ne descendrez plus. Ce sera soit égal, soit supérieur à 20 000. Et le jour où cela dépasse, où cela monte à 22 000, vous faites la même chose. Vous verrez que cela ne descendra plus, mais que cela montera de façon progressive.
 
 **Chaque nouveau niveau devient votre nouveau plancher.** Vous ne repartez plus de zéro à chaque saison. Vous partez du niveau que vous avez scellé. C'est ce que la Bible dit d'Isaac : « Isaac sema dans ce pays, et il recueillit cette année le centuple ; car l'Éternel le bénit. Cet homme devint riche, et il alla s'enrichissant de plus en plus, jusqu'à ce qu'il devint fort riche » (Genèse 26, versets 12 et 13). Il ne monte pas puis redescend. **Il va s'enrichissant de plus en plus.** C'est le chemin que Dieu veut pour vous.
 
@@ -833,7 +830,7 @@ Et vous qui êtes salarié, ne pensez pas que cette loi n'est pas pour vous. Qua
 
 ## Ne bâtissez pas sur le sable
 
-Un avertissement maintenant, et il est sérieux. **L'endroit où vous bâtissez compte.** Si vous bâtissez votre autel chez une personne qui n'a pas la grâce, l'autel s'écroule. Il coule. **Rien qu'avec moi, je l'ai vu : cela a coulé.**
+Un avertissement maintenant, et il est sérieux. **L'endroit où vous bâtissez compte.** Si vous bâtissez votre autel chez une personne qui n'a pas la grâce, l'autel s'écroule. Il coule. **Je l'ai vu de mes propres yeux : de tels autels ont coulé.**
 
 Vous ne pouvez pas prétendre construire un grand bâtiment, un immeuble neuf, sur une terre sablonneuse, au bord de la plage, là où le sol ne tient pas. Vous ne pouvez pas. Avant de bâtir, il faut savoir chez qui et où vous bâtissez cet autel.
 
@@ -855,7 +852,7 @@ Comprenez-moi bien : le travail est nécessaire, et la Bible condamne la paresse
 
 Et voici la bonne nouvelle : **cette capacité se modifie.** Il y a une manière de l'élargir. Par quel mécanisme ? **Par le mécanisme des dons, des offrandes, et du bien que l'on fait aux autres.** Si vous voulez élargir votre mesure de prospérité, il va falloir que vous fassiez du bien aux gens : aux veuves, aux orphelins, aux démunis. Ces personnes-là, nous les appelons **des détenteurs de grâce.** Je vous expliquerai dans la partie suivante pourquoi la Bible demande de faire du bien aux veuves et aux orphelins, et ce qui se passe spirituellement quand quelqu'un perd son conjoint ou ses parents. Vous n'en avez peut-être jamais entendu parler.
 
-Il y a des dimensions de grâce, des limites de prospérité, que vous ne pourrez pas dépasser si vous n'élargissez pas votre mesure. Et pour l'élargir, vous devez faire du bien aux veuves et aux orphelins. Le livre des Proverbes l'affirme : « Tel, qui donne libéralement, devient plus riche ; et tel, qui épargne à l'excès, ne fait que s'appauvrir. L'âme bienfaisante sera rassasiée, et celui qui arrose sera lui-même arrosé » (Proverbes 11, versets 24 et 25). Et encore : « Les présents d'un homme lui élargissent la voie, et lui donnent accès auprès des grands » (Proverbes 18, verset 16). **Les présents élargissent la voie.** C'est exactement de cela qu'il s'agit.
+Il y a des dimensions de grâce, des limites de prospérité, que vous ne pourrez pas dépasser si vous n'élargissez pas votre mesure. Et pour l'élargir, vous devez faire du bien aux veuves et aux orphelins. Le livre des Proverbes l'affirme : « Tel, qui donne libéralement, devient plus riche ; et tel, qui épargne à l'excès, ne fait que s'appauvrir. L'âme bienfaisante sera rassasiée, et celui qui arrose sera lui-même arrosé » (Proverbes 11, versets 24 et 25). **Les présents élargissent la voie.** C'est exactement de cela qu'il s'agit.
 
 N'oubliez pas non plus l'Église. C'est là aussi que vous pouvez élargir votre mesure, et même vous connecter à des onctions. Si vous pouvez acheter des chaises, parlez dessus et allez les offrir. Si vous pouvez acheter un terrain, parlez dessus et faites-le. Si vous pouvez acheter des instruments, parlez dessus et offrez-les. **Cela va élargir votre mesure de prospérité.**
 
@@ -869,7 +866,7 @@ Certains disent qu'ils ne sont pas encore assez riches pour faire du bien. Écou
 
 Votre mesure de prospérité dépend aussi de votre domaine. Vous devez savoir dans quel secteur vous allez travailler, dans quel domaine vous, vous pouvez réussir. **Et il faut bien faire votre travail.**
 
-Si vous êtes homme de Dieu, concentrez-vous sur le ministère. Si vous cuisinez, il faut bien cuisiner. Si vous êtes banquier, peu importe votre secteur d'activité : accrochez-vous, et soyez excellent. Vous deviendrez riche en travaillant dans votre domaine et en étant excellent. **Vous pouvez prier en langues, vous pouvez jeûner : si vous n'êtes pas excellent, vous n'avancerez pas.** Le livre des Proverbes le dit : « Si tu vois un homme habile dans son ouvrage, il se tient auprès des rois ; il ne se tient pas auprès des gens obscurs » (Proverbes 22, verset 29). Et devenir riche, c'est aussi un choix que l'on fait.
+Si vous êtes homme de Dieu, concentrez-vous sur le ministère. Si vous cuisinez, il faut bien cuisiner. Si vous êtes banquier, soyez un excellent banquier. Peu importe votre secteur d'activité : accrochez-vous, et soyez excellent. Vous deviendrez riche en travaillant dans votre domaine et en étant excellent. **Vous pouvez prier en langues, vous pouvez jeûner : si vous n'êtes pas excellent, vous n'avancerez pas.** Le livre des Proverbes le dit : « Si tu vois un homme habile dans son ouvrage, il se tient auprès des rois ; il ne se tient pas auprès des gens obscurs » (Proverbes 22, verset 29). Et devenir riche, c'est aussi un choix que l'on fait.
 
 J'ajoute une chose. Si vous êtes salarié, je vous redis ce que je vous ai dit dans le premier tome, quand je vous ai parlé de la dîme : ne vous contentez pas de votre salaire. J'ai observé les personnes riches d'aujourd'hui : ce sont des personnes qui ont entrepris. **C'est l'esprit d'entreprise qui vous rendra riche, qui vous rendra grand.**
 
@@ -881,7 +878,7 @@ Et si vous voulez entreprendre, dans quelque domaine que ce soit, cherchez le so
 
 Que chacun soit donc stable dans son domaine, et qu'il cherche à être excellent. Si Dieu vous confie un grand ministère, faites-le. Si c'est un petit ministère, faites-le, et faites-le bien. Dans la parabole des talents, le maître dit à celui qui a fait fructifier ce qu'il avait reçu : « C'est bien, bon et fidèle serviteur ; tu as été fidèle en peu de chose, je te confierai beaucoup » (Matthieu 25, verset 21). Si vous avez aujourd'hui un petit ministère, concentrez-vous sur les petits. Aimez-les, enseignez-les, priez pour eux. **Et Dieu vous confiera des directeurs, des cadres d'entreprise, des ministres, des présidents.** Que cette grâce vous soit accordée.
 
-Et à vous qui êtes portés par un homme de Dieu, je dis ceci : les hommes de Dieu se sacrifient beaucoup. **Un homme de Dieu qui prie pour vous mérite votre respect. Il mérite votre prière. Il mérite vos offrandes, vos actions, votre soutien.** Vous ne pouvez pas vouloir que quelqu'un soit à genoux par terre, devant sa Bible, en train de parler au Seigneur pour vous, pendant que vous, au même moment, vous êtes dans les plaisirs avec votre conjoint. Lui prie en langues pour vous jusqu'au matin. Et vous ne voulez même pas qu'il mange. Tout ce que vous lui donnez, c'est : « Que Dieu vous bénisse. » Pensez-vous qu'il mange cela ? S'il va chez son propriétaire et lui dit « Que Dieu vous bénisse », son loyer sera-t-il payé ? Soyez réalistes. **Un homme de Dieu qui prie pour vous mérite votre dignité, et même votre souffrance pour lui.** Décidez de lui faire du bien.
+Et à vous qui êtes portés par un homme de Dieu, je dis ceci : les hommes de Dieu se sacrifient beaucoup. **Un homme de Dieu qui prie pour vous mérite votre respect. Il mérite votre prière. Il mérite vos offrandes, vos actions, votre soutien.** Vous ne pouvez pas vouloir que quelqu'un soit à genoux par terre, devant sa Bible, en train de parler au Seigneur pour vous, pendant que vous, au même moment, vous êtes dans les plaisirs avec votre conjoint. Lui prie en langues pour vous jusqu'au matin. Et vous ne voulez même pas qu'il mange. Tout ce que vous lui donnez, c'est : « Que Dieu vous bénisse. » Peut-il se nourrir de cela ? S'il va chez son propriétaire et lui dit « Que Dieu vous bénisse », son loyer sera-t-il payé ? Soyez réalistes. **Un homme de Dieu qui prie pour vous mérite que vous le traitiez dignement, et même que vous fassiez des sacrifices pour lui.** Décidez de lui faire du bien.
 
 Car s'il est bien dans sa peau, il sera bien concentré sur sa mission. Si personne ne le soutient, l'homme de Dieu lui-même devra chercher de l'argent, chercher un emploi, travailler pour mieux s'occuper de lui-même. Pensez-vous qu'il aura alors le temps de s'occuper de ses fidèles ? Non. Bien sûr, un homme de Dieu peut avoir des activités à côté, que d'autres gèrent pour lui ; c'est même la meilleure des choses. Mais regardez : il n'y a pas un grand homme de Dieu dans ce monde qui n'ait pas des personnes qui le soutiennent. Les pères spirituels qui ont plus de 5 000 membres, et des extensions innombrables dans le monde, pensez-vous que personne ne les soutient ? **Sans soutien, rien ne peut avancer.** Que Dieu nous bénisse.
 
@@ -936,7 +933,6 @@ Je déclare que chaque niveau que Dieu me donne devient mon nouveau plancher. Je
 
 Vous avez maintenant traversé toute la mystique de l'argent. Vous savez ce qu'est l'argent, comment le dominer, comment ouvrir sa porte et la garder, et comment monter sans redescendre. Mais une clé revient sans cesse, et nous n'avons fait que l'entrevoir : **le don.** Pourquoi le bien que l'on fait aux veuves et aux orphelins élargit-il la mesure de prospérité ? Pourquoi chaque forme de don a-t-elle son propre effet ? Qui sont ces détenteurs de grâce ? C'est ce que la partie suivante va vous révéler : **le code et le pouvoir des dons.**
 
-
 ---
 
 # PARTIE 2 — LE CODE ET LE POUVOIR DES DONS
@@ -973,9 +969,9 @@ Avant de vous ouvrir le code des dons, je dois poser une fondation. Sans elle, t
 
 Écoutez-moi très bien. **Si vous ne priez pas, si vous ne croyez pas en Dieu, si vous n'avez pas la foi, si vous ne menez pas une vie de sanctification, tout ce que je vous donne ici, vous pouvez l'appliquer, mais cela peut ne pas vous donner de résultat.** La base de toute chose, c'est d'être quelqu'un de prière, quelqu'un qui croit en Dieu. La Bible le dit sans détour : « Or sans la foi il est impossible de lui être agréable ; car il faut que celui qui s'approche de Dieu croie que Dieu existe, et qu'il est le rémunérateur de ceux qui le cherchent » (Hébreux 11, verset 6). Et Jésus a dit : « Je suis le cep, vous êtes les sarments. Celui qui demeure en moi et en qui je demeure porte beaucoup de fruit, car sans moi vous ne pouvez rien faire » (Jean 15, verset 5).
 
-Vous allez voir que beaucoup d'hommes de Dieu ne donnent pas trop de connaissances. Savez-vous pourquoi ? Parce que les fidèles se focalisent souvent sur les recettes, sur les connaissances, sur les secrets spirituels, et ne veulent pas prier. Or, aller à l'église n'est pas le problème. **Le problème, c'est votre relation personnelle avec Dieu.** Je le redis : votre relation personnelle avec Dieu.
+Vous allez voir que beaucoup d'hommes de Dieu ne transmettent pas beaucoup de connaissances. Savez-vous pourquoi ? Parce que les fidèles se focalisent souvent sur les recettes, sur les connaissances, sur les secrets spirituels, et ne veulent pas prier. Or, aller à l'église n'est pas le problème. **Le problème, c'est votre relation personnelle avec Dieu.** Je le redis : votre relation personnelle avec Dieu.
 
-Il y a des personnes qui se réveillent le matin et prononcent quelques mots en courant, comme on fait un échauffement avant le sport, puis elles s'en vont. Ce n'est pas cela, la vie de prière. Priez, c'est bien. Mais votre prière doit être vraie, et elle doit être accompagnée de connaissances spirituelles.
+Il y a des personnes qui se réveillent le matin et prononcent quelques mots en courant, comme on fait un échauffement avant le sport, puis elles s'en vont. Ce n'est pas cela, la vie de prière. Prier, c'est bien. Mais votre prière doit être vraie, et elle doit être accompagnée de connaissances spirituelles.
 
 Alors, à quoi servent ces connaissances, si la prière reste la base ? Je vais vous le dire simplement. **Pour ceux qui sont forts spirituellement, ces connaissances sont des raccourcis. Pour ceux qui sont moyens, elles sont un complément. Et pour ceux qui sont au plus bas, elles sont un point d'appui.**
 
@@ -1005,7 +1001,7 @@ Je vais donc prendre le temps de vous expliquer chaque forme, l'une après l'aut
 
 Je ne vais pas vous réexpliquer la dîme en détail. Je l'ai fait dans le premier tome, et je vous y renvoie. Retenez seulement sa définition : **la dîme, c'est le premier dixième de votre revenu, du bénéfice de l'activité que vous menez.** Vous prenez ce dixième, vous priez dessus, et vous le remettez à un homme de Dieu ou vous le déposez à l'église. La dîme est une part fixe, qui est due. Toutes les autres formes que je vais vous présenter viennent en plus. Aucune ne la remplace.
 
-À vous, hommes de Dieu, je dis : notez ces définitions, et allez les enseigner à vos fidèles. Ainsi, ils comprendront mieux ce qu'ils font. Je sais que des hommes de Dieu le font déjà. Un homme de Dieu a témoigné qu'après avoir reçu cet enseignement, il a enseigné l'invocation du sang de Jésus à ses fidèles, et le résultat a été extraordinaire.
+À vous, hommes de Dieu, je dis : notez ces définitions, et allez les enseigner à vos fidèles. Ainsi, ils comprendront mieux ce qu'ils font. Je sais que des hommes de Dieu le font déjà.
 
 ## L'offrande : un sceau après le service
 
@@ -1015,7 +1011,7 @@ Par exemple, un homme de Dieu vient de prier pour vous. Ou bien vous venez de re
 
 Que veut dire sceller ? Cela veut dire que la chose a déjà été donnée, qu'elle a déjà été conçue, mais qu'il faut maintenant la sceller. Le sceau ne crée pas la lettre. Il la ferme, il l'authentifie, il la protège. **L'offrande vient sceller ce que vous avez reçu.** L'apôtre Paul donnait la même règle : « Que celui à qui l'on enseigne la parole fasse part de tous ses biens à celui qui l'enseigne » (Galates 6, verset 6). L'enseignement vient d'abord ; le partage vient ensuite.
 
-C'est pourquoi je vous dis ceci : **l'offrande ne vient pas avant le service. L'offrande est donnée après le service.** Dites-le à votre voisin : l'offrande, c'est après le service.
+C'est pourquoi je vous dis ceci : **l'offrande ne vient pas avant le service. L'offrande est donnée après le service.** Retenez-le bien : l'offrande vient après le service.
 
 Dans le premier tome, je vous ai dit que l'offrande est libre, que c'est ce que vous décidez de donner en plus de la dîme, selon votre cœur. C'est toujours vrai. Ce que j'ajoute ici n'enlève rien à cela : je vous montre **à quel moment** l'offrande prend tout son sens. Elle reste libre dans son montant. Mais elle trouve sa place après le service, comme un sceau sur ce que Dieu vous a donné par le moyen d'un homme.
 
@@ -1194,11 +1190,11 @@ Le deuxième avantage, c'est que **les dons vous permettent de collecter des gr�
 
 Le troisième avantage, c'est que **les dons vous donnent accès à des choses qui étaient auparavant impossibles.** Ils vous permettent d'entrer dans des dimensions que vous n'espériez pas. Des portes qui étaient fermées depuis des années s'ouvrent. Des personnes que vous n'auriez jamais pu approcher vous reçoivent. Des niveaux que vous croyiez réservés aux autres deviennent les vôtres. Le psalmiste le dit du juste qui donne : « Il fait des largesses, il donne aux indigents ; sa justice subsiste à jamais ; sa tête s'élève avec gloire » (Psaume 112, verset 9). **Sa tête s'élève.** Celui qui donne ne reste pas en bas.
 
-Le cinquième avantage rejoint celui-ci : **les dons vous permettent d'acquérir certaines connaissances.** Souvenez-vous d'Abraham, dont je vous ai parlé à propos de la capacité de richesse. C'est en servant les trois hommes qui passaient devant sa tente qu'il est entré dans les secrets de Dieu. **Celui qui donne reçoit souvent plus que ce qu'il attendait : il reçoit de la lumière.**
+Le quatrième avantage rejoint celui-ci : **les dons vous permettent d'acquérir certaines connaissances.** Souvenez-vous d'Abraham, dont je vous ai parlé à propos de la capacité de richesse. C'est en servant les trois hommes qui passaient devant sa tente qu'il est entré dans les secrets de Dieu. **Celui qui donne reçoit souvent plus que ce qu'il attendait : il reçoit de la lumière.**
 
 ## Des portes ouvertes, spirituelles et financières
 
-Le sixième avantage, c'est que **les dons ouvrent des portes sur le plan spirituel, et ils ouvrent des portes sur le plan financier.** Ne séparez pas ces deux choses. Le don qui touche le ciel finit toujours par toucher la terre.
+Le cinquième avantage, c'est que **les dons ouvrent des portes sur le plan spirituel, et ils ouvrent des portes sur le plan financier.** Ne séparez pas ces deux choses. Le don qui touche le ciel finit toujours par toucher la terre.
 
 La Bible le dit avec une grande clarté : « Celui qui a pitié du pauvre prête à l'Éternel, qui lui rendra selon son œuvre » (Proverbes 19, verset 17). Comprenez bien ce verset. Quand vous donnez au pauvre, vous ne perdez pas votre argent. **Vous le prêtez à Dieu.** Et Dieu n'est le débiteur de personne : il rend. Le livre des Proverbes ajoute : « Celui qui donne au pauvre n'éprouve pas la disette, mais celui qui ferme les yeux est chargé de malédictions » (Proverbes 28, verset 27). Deux chemins. Celui qui donne ne manque pas. Celui qui ferme les yeux sur la misère des autres attire sur lui ce qu'il voulait éviter.
 
@@ -1218,9 +1214,9 @@ Job l'avait compris. Quand il parle de ses jours de prospérité, il dit : « Ca
 
 ## La balance spirituelle
 
-Je vais maintenant vous révéler quelque chose que beaucoup ignorent. Il arrive, dans le monde spirituel, des jugements. Quelqu'un peut vouloir vous faire du mal. Nous verrons cela plus en profondeur quand j'enseignerai les principes et les lois du monde spirituel. Mais retenez déjà ceci : dès que quelqu'un veut vous faire du mal, avant que cela soit validé dans le monde spirituel, il y a ce que l'on appelle **la balance spirituelle**, l'équivalence.
+Je vais maintenant vous révéler quelque chose que beaucoup ignorent. Il arrive, dans le monde spirituel, des jugements. Quelqu'un peut vouloir vous faire du mal. Nous verrons cela plus en profondeur dans le prochain tome, consacré aux lois et aux principes du monde spirituel. Mais retenez déjà ceci : dès que quelqu'un veut vous faire du mal, avant que cela soit validé dans le monde spirituel, il y a ce que l'on appelle **la balance spirituelle**, l'équivalence.
 
-Sur un côté de la balance, il y a le mal qui a été préparé contre vous. Sur l'autre côté, il y a le bien que vous avez fait, et les âmes des personnes à qui vous avez fait du bien, qui ont parlé en votre faveur. **Quand on voit que vous avez fait du bien, et que les âmes de ceux que vous avez aidés ont beaucoup parlé pour vous, le malheur ne peut pas vous atteindre.**
+**C'est le sixième avantage des dons : ils vous évitent des malheurs.** Sur un côté de la balance, il y a le mal qui a été préparé contre vous. Sur l'autre côté, il y a le bien que vous avez fait, et les âmes des personnes à qui vous avez fait du bien, qui ont parlé en votre faveur. **Quand on voit que vous avez fait du bien, et que les âmes de ceux que vous avez aidés ont beaucoup parlé pour vous, le malheur ne peut pas vous atteindre.**
 
 Peut-être qu'on avait programmé un accident contre vous. Mais parce que vous avez aidé les gens, parce que leur cœur et leur âme ont parlé en votre faveur, les bénédictions qu'ils ont libérées sur vous pèsent plus lourd que le mal qui voulait vous condamner à cet accident. Et vous échappez. C'est ainsi que beaucoup de personnes sont en bonne santé. **Il y a beaucoup de personnes qui ont échappé à des malheurs à cause du bien qu'elles avaient fait.** Elles ne le savent même pas. Le jour où le malheur devait arriver, il n'est pas arrivé, et elles n'ont jamais su pourquoi.
 
@@ -1305,9 +1301,9 @@ Je déclare que je ne suis pas de ceux qui attendent d'être riches pour semer. 
   1. l'Esprit de Dieu agit plus vite ;
   2. vous vous connectez à des grâces ;
   3. vous accédez à l'impossible ;
-  4. vous évitez des malheurs ;
-  5. vous acquérez des connaissances ;
-  6. des portes s'ouvrent, spirituelles et financières.
+  4. vous acquérez des connaissances ;
+  5. des portes s'ouvrent, spirituelles et financières ;
+  6. vous évitez des malheurs.
 - **« Que Dieu te bénisse »** est une parole qui parle en votre faveur. Quand beaucoup parlent de vous en bien, cela vous confère une protection.
 - **La balance spirituelle** : avant qu'un mal soit validé contre vous, le bien que vous avez fait et les âmes que vous avez aidées pèsent en votre faveur (Psaume 41, versets 2 et 3).
 - **Le don ne remplace pas le sang de Jésus** : on est sauvé par la grâce. Mais le bien que l'on fait accompagne le croyant dans ses combats.
@@ -1386,7 +1382,7 @@ Il faut comprendre le mécanisme du monde spirituel. Quand une femme perd son ma
 
 Pensez à ce que cela veut dire. Peut-être que cet homme était destiné à devenir un président, un ministre, un grand cadre. Il est mort de façon prématurée. Toutes les bonnes choses qui devaient lui arriver sont passées dans la vie de sa femme. Et si cet homme était un puissant homme de Dieu, l'onction et la puissance qu'il portait sont entrées dans la vie de sa femme. **Quand vous commencez à faire du bien à cette femme, vous bénéficiez de ces grâces.** Peut-être même que l'onction que cet homme portait, vous ne l'aviez pas. Mais parce que vous vous connectez à sa veuve en lui faisant du bien, vous pouvez recevoir une part de cette onction, et travailler avec elle.
 
-Je vous le dis honnêtement : **la Bible n'a pas précisé ce mécanisme.** Moi-même, je ne le savais pas. C'est le Saint-Esprit qui me l'a appris. Vous ne le trouverez pas dans un livre, ni dans une prédication. Mais la Bible montre bien que la grâce qui repose sur une personne peut passer sur une autre. Quand le prophète Élie allait être enlevé, Élisée lui a demandé : « Qu'il y ait sur moi, je te prie, une double portion de ton esprit ! » (2 Rois 2, verset 9). Et après le départ d'Élie, les fils des prophètes ont dit : « L'esprit d'Élie repose sur Élisée ! » (2 Rois 2, verset 15). **La grâce ne meurt pas avec celui qui la portait.**
+Je vous le dis clairement : **la Bible n'a pas précisé ce mécanisme.** Moi-même, je ne le savais pas avant que l'Esprit me l'enseigne. Vous ne le trouverez pas dans un livre, ni dans une prédication. Mais la Bible montre bien que la grâce qui repose sur une personne peut passer sur une autre. Quand le prophète Élie allait être enlevé, Élisée lui a demandé : « Qu'il y ait sur moi, je te prie, une double portion de ton esprit ! » (2 Rois 2, verset 9). Et après le départ d'Élie, les fils des prophètes ont dit : « L'esprit d'Élie repose sur Élisée ! » (2 Rois 2, verset 15). **La grâce ne meurt pas avec celui qui la portait.**
 
 ## Recevoir, jamais acheter
 
@@ -1517,21 +1513,21 @@ David le fait venir. L'homme tremble et se prosterne. Mais le roi lui dit : « N
 
 > **Un roi a cherché un infirme pour lui faire du bien. Voilà le cœur de ce chapitre.**
 
-Dans le chapitre précédent, je vous ai dit que chaque personne a sa vertu, et que le don correspond à celui qui le reçoit. Je vous donne maintenant les dons particuliers, l'un après l'autre. Je vais commencer par les plus simples, puis monter. Prenez de quoi écrire, et soyez attentif.
+Dans le chapitre précédent, je vous ai dit que chaque personne a sa vertu, et que le don correspond à celui qui le reçoit. Je vous donne maintenant les dons particuliers, l'un après l'autre. Je commencerai par les plus simples, puis nous monterons. Prenez de quoi écrire, et soyez attentif.
 
 ## Avant de commencer : la foi, et les soins
 
-La première, je vous l'ai déjà dite, mais je la répète parce qu'elle est la base de tout : **ces dons ne remplacent pas votre relation avec Dieu.** Si vous ne priez pas, si vous ne croyez pas, si vous ne menez pas une vie de sanctification, vous pouvez appliquer tout ce que je vais vous donner, et ne pas voir de résultat. La prière d'abord. Les connaissances ensuite.
+Deux choses avant de commencer. La première, je vous l'ai déjà dite, mais je la répète parce qu'elle est la base de tout : **ces dons ne remplacent pas votre relation avec Dieu.** Si vous ne priez pas, si vous ne croyez pas, si vous ne menez pas une vie de sanctification, vous pouvez appliquer tout ce que je vais vous donner, et ne pas voir de résultat. La prière d'abord. Les connaissances ensuite.
 
 La seconde, c'est ceci. Les dons que vous allez découvrir sont des dons de protection. Vous les faites pour dresser une barrière, par la foi, contre la cécité, contre la paralysie, contre certaines situations. **Ce sont des actes de foi, ils ne remplacent pas les soins.** Si vous êtes malade, allez à l'hôpital. Et si un jour, malgré vos dons, la maladie vous touche, ne vous condamnez pas. Le psaume dit : « L'Éternel le soutient sur son lit de douleur ; tu le soulages dans toutes ses maladies » (Psaume 41, verset 4). **Dieu ne vous abandonne pas sur le lit de douleur.**
 
-Et n'attendez pas la fin du mois, ni la fin de l'année, ni une période particulière pour faire du bien. Faire du bien aux gens doit être en vous, comme une manière de vivre. Si vous êtes un homme de Dieu ou une servante de Dieu, mettez ces choses dans votre ministère, parce que c'est vous qui êtes au front pour les autres. Vous pouvez prier et marcher dans la droiture, mais il faut aussi avoir certaines armes. **C'est cela qui rend un croyant redoutable dans le monde spirituel.**
+Et n'attendez pas la fin du mois, ni la fin de l'année, ni une période particulière pour faire du bien. Faire du bien aux gens doit être en vous, comme une manière de vivre. Et vous qui êtes hommes et servantes de Dieu, souvenez-vous de ce que je vous ai dit : ces armes ont leur place dans votre ministère. **C'est cela qui rend un croyant redoutable dans le monde spirituel.**
 
 ## Le don contre la cécité
 
 Commençons. Si vous ne voulez jamais devenir aveugle de toute votre vie, si vous ne voulez pas être un jour atteint d'une maladie qui vous ferait perdre la vue, voici ce que vous pouvez faire.
 
-Chaque mois, prenez une somme d'argent. Ce n'est pas une grosse somme. Dans ce genre de dons, on utilise souvent des pièces de monnaie. Regardez ceux qui sont dans le monde : pour faire leurs sacrifices, ils utilisent des pièces. Depuis quand avez-vous vu un païen faire un sacrifice avec des billets ? Les pièces rendent la chose plus simple, surtout l'argent rouge : les pièces de 5, de 10, de 25 francs CFA. À la rigueur, vous pouvez prendre la pièce de 500 francs CFA, c'est encore mieux. Si vous vivez dans un pays où il n'y a pas de pièces, prenez un billet. Ce n'est pas grave. **Ce n'est pas la forme de l'argent qui compte, c'est la prière que vous posez dessus et la personne à qui vous le donnez.**
+Chaque mois, prenez une somme d'argent. Ce n'est pas une grosse somme. Dans ce genre de dons, on utilise souvent des pièces de monnaie. Regardez ceux qui sont dans le monde : pour faire leurs sacrifices, ils utilisent des pièces. Avez-vous déjà vu un païen faire un sacrifice avec des billets ? Les pièces rendent la chose plus simple, surtout l'argent rouge : les pièces de 5, de 10, de 25 francs CFA. À la rigueur, vous pouvez prendre la pièce de 500 francs CFA, c'est encore mieux. Si vous vivez dans un pays où il n'y a pas de pièces, prenez un billet. Ce n'est pas grave. **Ce n'est pas la forme de l'argent qui compte, c'est la prière que vous posez dessus et la personne à qui vous le donnez.**
 
 Prenez cet argent dans vos mains, et priez ainsi :
 
@@ -1541,7 +1537,7 @@ Ensuite, allez remettre cet argent **à un aveugle**. Pas à n'importe qui : à 
 
 Et quand vous prenez cet argent pour l'aveugle, vous pouvez aussi prier ainsi : **« Que toute personne qui se lèvera contre moi devienne aveugle. »** Celui qui vous attaque rencontre la barrière que vous avez posée. Vous entrez là dans le code des combats spirituels. Qui pense pouvoir vous vaincre ? Qu'il ose.
 
-C'est banal. C'est simple. Et c'est tellement puissant.
+Cela paraît banal. C'est simple. Et c'est tellement puissant.
 
 Remarquez que j'ai parlé aussi du ministère. Il existe des ministères aveugles. Des ministères qui ne voient pas devant eux, ni derrière eux. Ce que vous faites pour vos yeux, vous pouvez le faire pour votre œuvre. **Un ministère qui voit est un ministère protégé.**
 
@@ -1559,13 +1555,13 @@ C'est cela, le combat spirituel.
 
 Ensuite, allez remettre cet argent **à un paralytique**. À quelqu'un qui est paralysé, qui se déplace à terre, et qui demande.
 
-Cette prière ne couvre pas seulement vous, mais aussi ceux qui viendront après vous.
+Cette prière ne couvre pas seulement votre personne : elle couvre aussi ceux qui viendront après vous.
 
 ## Les sourds, les boiteux et les infirmes
 
 La règle est la même pour toutes les infirmités. Pour ne pas devenir sourd, vous priez sur l'argent de la même façon, et vous allez le remettre **à un sourd**. Pour les autres infirmités, vous le remettez **à un boiteux, à un infirme**. Chaque don va à la personne qui porte la marque de ce que vous voulez éviter.
 
-Et souvenez-vous de ce que je vous ai dit : on ne donne pas à un paralytique qui a de l'argent. On donne à celui qui se promène dans les rues et qui demande. Vous en trouverez au grand marché, dans les villages, aux carrefours, aux feux rouges. **C'est à celui qui tend la main que vous remettez votre don.**
+Et souvenez-vous de ce que je vous ai dit : on ne donne pas à un paralytique qui a de l'argent. On donne à celui qui se promène dans les rues et qui demande. **C'est à celui qui tend la main que vous remettez votre don.**
 
 Job, cet homme que Dieu avait béni, se souvenait ainsi de sa vie : « J'étais l'œil de l'aveugle et le pied du boiteux. J'étais le père des misérables » (Job 29, versets 15 et 16). **Être l'œil de l'aveugle et le pied du boiteux : c'est exactement ce que vous faites quand vous posez ces dons.**
 
@@ -1593,7 +1589,7 @@ Prenez une somme d'argent, et priez dessus :
 
 Quand vous avez fini de prier, allez remettre cet argent **à une femme qui porte un bébé.** Je dis bien un bébé. Pas un enfant qui mange déjà : **un bébé de moins de trois mois.** Si vous n'en trouvez pas autour de vous, allez au marché. Vous y trouverez une femme qui porte un nouveau-né. Remettez-lui l'argent.
 
-Je vous le promets : vous allez sortir de cette situation. Vous n'allez pas y croire.
+Je vous le promets : vous allez sortir de cette situation. Vous en serez vous-même étonné.
 
 Je sais que quelqu'un va demander : « C'est écrit où, dans la Bible, qu'il faut donner de l'argent à une femme qui porte un bébé ? » Je vous réponds franchement : cette pratique précise n'est pas écrite dans la Bible. Celui qui vous pousse à rester là-dessus, c'est l'ennemi, qui veut vous empêcher de recevoir. Le principe, lui, est dans la Bible. Chaque personne porte une vertu, et le retour dépend de la vertu de celui à qui vous donnez. Un nouveau-né est au commencement de tout. Il ouvre une vie nouvelle.
 
@@ -1601,7 +1597,7 @@ Nos grands-parents avaient des connaissances. Aujourd'hui, nous avons tout diabo
 
 ## La femme qui a accouché aujourd'hui
 
-Voici un autre secret, l'un des plus forts, un don au pouvoir exceptionnel. Il est pour celui qui veut **attirer une bénédiction tangible dans sa vie**, une bénédiction sans précédent, que l'on voit. Pour cela, vous devez gâter une femme enceinte. Ou, si vous êtes pressé, allez à l'hôpital.
+Voici un autre secret, l'un des plus forts, un don au pouvoir exceptionnel. Il est pour celui qui veut **attirer une bénédiction tangible dans sa vie**, une bénédiction sans précédent, que l'on voit. Pour cela, vous pouvez combler de soins une femme enceinte. Ou, si vous êtes pressé, allez à l'hôpital.
 
 Allez dans un hôpital, dans une maternité. Cherchez une femme qui a accouché **aujourd'hui**. Achetez-lui ce dont elle a besoin, pour elle-même et pour son bébé : du parfum, du talc, de la pommade, un berceau. Faites-le selon vos moyens, selon vos capacités. Vous n'êtes pas obligé de tout acheter. Mais **achetez plus de la moitié de ce dont elle a besoin.** Priez dessus. Et allez le lui donner. Écoutez-moi : même s'il fallait emprunter pour le faire, faites-le. C'est une bénédiction.
 
@@ -1619,7 +1615,7 @@ Il y a encore d'autres dons. Il y a, par exemple, des dons que l'on fait pour ex
 
 Et pendant que j'enseignais ces choses, l'Esprit m'a montré quelqu'un. Il y a peut-être, dans votre famille, une personne qui souffre d'une plaie qui ne guérit pas, une plaie incurable, dans la bouche, au pied, ou ailleurs. Je voyais dans mon esprit des asticots, un pied en train de pourrir. Si c'est vous, ou si c'est quelqu'un de votre famille, ne restez pas seul avec cela : faites-vous connaître auprès d'un homme de Dieu, et faites-vous soigner.
 
-De grands hommes de Dieu connaissent des secrets comme ceux de ce chapitre. Mais ce sont des choses qu'ils pratiquent pour eux-mêmes et pour leur famille, et ils ne vous les donneront pas. Ce que je vous donne là, il y en a encore beaucoup d'autres.
+De grands hommes de Dieu connaissent des secrets comme ceux de ce chapitre. Mais ce sont des choses qu'ils pratiquent pour eux-mêmes et pour leur famille, et ils ne vous les donneront pas. Et ce que je vous donne ici n'est qu'une partie : il en existe encore beaucoup d'autres.
 
 ## Habiller ses parents
 
@@ -1641,7 +1637,7 @@ Achetez **un habit neuf, déjà cousu, dans un magasin de prêt-à-porter.** J'i
 
 Et je veux dire un mot aux maris. Si votre femme est enceinte, prenez soin d'elle. Prenez soin d'elle jusqu'à ce qu'elle ne pleure plus jamais. **Vous serez béni, et cela vous protégera, vous et toutes vos entreprises.**
 
-Il y a une dernière protection, que je vous donne gratuitement. Faites du bien aux gens. Faites tant de bien que beaucoup de personnes vous disent : « Que Dieu te bénisse, que Dieu te bénisse. » **Quand beaucoup de personnes parlent de vous en bien, cela vous confère une protection.**
+Il y a une dernière protection, et elle ne coûte rien. Je vous l'ai déjà montrée en parlant des avantages des dons, mais elle a sa place ici : faites du bien aux gens. Faites tant de bien que beaucoup de personnes vous disent : « Que Dieu te bénisse, que Dieu te bénisse. » **Les bénédictions de beaucoup de bouches deviennent un rempart autour de vous.**
 
 ## Le secret pour le père de famille
 
@@ -1721,7 +1717,6 @@ Je déclare que je suis l'œil de l'aveugle et le pied du boiteux. Mes dons sont
 
 Vous connaissez maintenant le code et le pouvoir des dons. Vous savez ce que l'on donne, ce que les dons produisent, à qui on les donne, et quels dons particuliers poser selon ce que vous cherchez. Mais il reste une question plus haute que toutes les autres. Quand la situation dépasse tout ce que vous pouvez donner, comment faire venir Dieu lui-même ? Comment l'appeler, de telle sorte qu'il réponde ? C'est ce que nous allons découvrir dans la partie suivante : invoquer Dieu. Et la première chose à apprendre, c'est la posture.
 
-
 ---
 
 # PARTIE 3 — INVOQUER DIEU
@@ -1731,9 +1726,9 @@ Vous connaissez maintenant le code et le pouvoir des dons. Vous savez ce que l'o
 
 Dans les deux premières parties, vous avez appris à gérer l'argent selon les codes du monde spirituel, puis à donner selon le code et le pouvoir des dons. Tout cela se vit dans la durée. On ouvre une mesure de prospérité, on sème, on fait du bien, et le fruit vient en son temps. Mais il y a des jours où l'on n'a pas le temps d'attendre. Un enfant est mourant. Un procès s'ouvre demain. Un ministère est en train de s'effondrer. **Ce jour-là, il faut que Dieu lui-même intervienne, et tout de suite.**
 
-La Bible a un mot pour ce moment : elle l'appelle « le jour de la détresse ». Et elle a un mot pour ce que le croyant doit faire ce jour-là : **invoquer.** Beaucoup de chrétiens disent qu'ils invoquent Dieu. Très peu se sont demandé comment on l'invoque. Ils prient, et c'est une bonne chose. Mais l'invocation n'est pas exactement la prière.
+La Bible a un mot pour ce moment : elle l'appelle « le jour de la détresse ». Et elle a un mot pour ce que le croyant doit faire ce jour-là : **invoquer.** Ce mot revient sans cesse dans les psaumes. **Et la Bible ne le confond pas avec la prière de chaque jour** : elle le réserve au cri de celui qui n'a plus d'autre issue que Dieu.
 
-Cette troisième partie vous donne ce que la Bible montre et que l'on lit souvent sans le voir. Vous découvrirez d'abord **la posture**, c'est-à-dire la manière de se tenir devant Dieu pour l'invoquer. Vous recevrez ensuite **la formule**, les paroles exactes que des hommes de la Bible ont prononcées, et qui ont fait intervenir Dieu sur le champ. **Ce que vous allez lire, vous l'avez peut-être lu cent fois. Mais vous ne saviez pas que c'était une clé.**
+Cette troisième partie vous donne ce que la Bible montre et que l'on lit souvent sans le voir. Vous découvrirez d'abord **la posture**, c'est-à-dire la manière de se tenir devant Dieu pour l'invoquer. Vous recevrez ensuite **la formule**, les paroles exactes que des hommes de la Bible ont prononcées, et qui ont fait intervenir Dieu sur le champ. **Ces deux chapitres ne vous apportent pas une religion nouvelle. Ils vous apprennent à faire ce que les hommes de Dieu de la Bible ont fait avant vous.**
 
 ---
 
@@ -1754,13 +1749,13 @@ Et voici ce qui se passe. Ésaïe vient à peine de sortir. Il n'a pas encore tr
 
 > **Ézéchias s'est tourné vers le mur. Dieu s'est tourné vers Ézéchias.**
 
-On lit souvent ce récit sans s'arrêter sur un détail que la Bible a pris soin d'écrire : **il a tourné son visage contre le mur.** La Bible ne gaspille pas ses mots. Si elle a noté la position du roi, c'est que cette position comptait. C'est de cela que nous allons parler dans ce chapitre.
+On lit souvent ce récit sans s'arrêter sur un détail que la Bible a pris soin d'écrire : **il a tourné son visage contre le mur.** La Bible ne gaspille pas ses mots. Si elle a noté la position du roi, c'est que cette position comptait. **Ce détail est la porte de ce chapitre.**
 
 ## Une question que personne ne pose
 
 La Bible dit : « Invoque-moi au jour de la détresse » (Psaume 50, verset 15). Elle dit aussi : « Demandez, et l'on vous donnera ; cherchez, et vous trouverez ; frappez, et l'on vous ouvrira » (Matthieu 7, verset 7). Vous connaissez ces versets. Vous les avez entendus, peut-être même prêchés.
 
-Mais vous êtes-vous déjà posé cette question : **comment dois-je invoquer Dieu ?** Pas « est-ce que je dois l'invoquer », mais « comment ». Non, la plupart d'entre nous ne se la sont jamais posée. Nous disons : « J'invoque Dieu », et nous continuons à prier comme nous avons toujours prié.
+Mais vous êtes-vous déjà posé cette question : **comment dois-je invoquer Dieu ?** Pas « est-ce que je dois l'invoquer », mais « comment ». La plupart d'entre nous ne se la sont jamais posée. Nous disons : « J'invoque Dieu », et nous continuons à prier comme nous avons toujours prié.
 
 Ce que je vais vous donner n'est pas une chose que vous ignorez. Vous la connaissez très bien. Vous l'avez lue dans votre Bible. Mais vous ne saviez pas que c'était **une formule pour invoquer Dieu**. Et je vais vous le montrer dans l'Écriture, pas à partir de mes idées. Ce que je dis là n'est pas contraire à la Bible : c'est la Bible elle-même, lue avec la lumière.
 
@@ -1890,7 +1885,7 @@ Et si vous voulez sortir d'une situation qui vous enferme, rappelez-vous la post
 
 ## La posture ne suffit pas seule
 
-Je dois vous dire une dernière chose avant de terminer. La posture est indispensable, mais **la posture seule ne suffit pas.** Celui qui prend la posture sans prononcer la formule n'obtient pas le résultat de l'invocation. Il a seulement prié couché. Les mêmes paroles, dites debout, restent une prière ; dites dans la posture, elles deviennent une invocation. Et celui qui prononce la formule sans prendre la posture n'obtient pas non plus le résultat de l'invocation. **C'est celui qui unit la posture et la formule qui obtient le résultat.**
+Je dois vous dire une dernière chose avant de terminer. La posture est indispensable, mais **la posture seule ne suffit pas.** Celui qui prend la posture sans prononcer la formule n'obtient pas le résultat de l'invocation : il a seulement prié couché. Et celui qui prononce la formule sans prendre la posture n'obtient pas non plus ce résultat : les mêmes paroles, dites debout, restent une prière ; dites dans la posture, elles deviennent une invocation. **C'est celui qui unit la posture et la formule qui obtient le résultat.**
 
 Retenez aussi ceci : l'invocation n'est pas une technique qui fonctionne toute seule, sans Dieu. Quand Ézéchias s'est tourné contre le mur, ce n'est pas le mur qui l'a guéri. C'est l'Éternel qui a dit : « J'ai entendu ta prière, j'ai vu tes larmes » (2 Rois 20, verset 5). **La posture vous place devant Dieu. C'est Dieu qui répond.**
 
@@ -1986,7 +1981,7 @@ Certaines traductions de la Bible disent « Seigneur, mon Dieu », et parlent du
 
 Je reprends, pour que ce soit clair. **D'abord, il faut connaître la posture** : se coucher par terre, comme je vous l'ai enseigné au chapitre précédent. Ensuite, une fois couché, **la formule** : « Éternel, mon Dieu. » Puis vient ce que vous demandez.
 
-Vous voyez que ce que je vous dis là, ce n'est pas moi qui l'invente. C'est biblique. C'est ce que le prophète Élie a fait le jour où l'enfant était mort.
+Ce n'est donc pas une idée personnelle. C'est biblique. C'est ce que le prophète Élie a fait le jour où l'enfant était mort.
 
 ## Debout, c'est une prière ; couché, c'est une invocation
 
@@ -2000,9 +1995,9 @@ Mais pour que vos paroles portent la vertu de l'invocation, pour que cela marche
 
 > **Quand vous dites « Éternel, mon Dieu », couché, tout ce que vous direz ensuite prend feu.**
 
-Pourquoi quelqu'un d'autre peut-il dire les mêmes mots sans obtenir le même effet que vous ? Parce que vous, vous avez compris qu'avant même de parler d'invocation, deux choses entrent en jeu : la posture et la formule. Celui qui utilise la posture sans la formule n'a pas le résultat de l'invocation. Celui qui utilise la formule sans la posture n'a pas non plus le résultat. **Mais celui qui utilise la posture et la formule, c'est lui qui a le résultat.**
+Pourquoi quelqu'un d'autre peut-il dire les mêmes mots sans obtenir le même effet que vous ? Parce qu'il les dit sans la posture, ou qu'il prend la posture sans les dire. Vous, vous savez maintenant que les deux vont ensemble. **C'est celui qui unit la posture et la formule qui a le résultat.**
 
-Voilà la première façon, et la première formule, pour invoquer Dieu. Je viens de vous le montrer dans la Bible.
+C'est la première formule pour invoquer Dieu, et vous venez de la voir dans la Bible.
 
 ## Invocation et incantation
 
@@ -2012,7 +2007,7 @@ Il y a deux mots que les gens confondent, et je veux que vous sachiez les sépar
 
 **L'incantation, c'est la formule utilisée pour mettre l'esprit invoqué en action.**
 
-Je reprends. L'invocation appelle l'esprit. La formule met en action l'esprit que l'on a appelé. C'est pour cela que vous pouvez voir certaines personnes prononcer des formules. Après avoir invoqué les esprits, elles font des formules incantatoires, pour que l'esprit se mette au travail, par exemple pour qu'une personne soit envoûtée. **L'incantation, c'est la formule utilisée pour mettre l'esprit invoqué en action.**
+Je reprends. L'invocation appelle l'esprit. La formule met en action l'esprit que l'on a appelé. C'est pour cela que vous pouvez voir certaines personnes prononcer des formules. Après avoir invoqué les esprits, elles font des formules incantatoires, pour que l'esprit se mette au travail, par exemple pour qu'une personne soit envoûtée. **L'incantation ne fait pas venir l'esprit : elle le fait agir.**
 
 Vous comprenez maintenant pourquoi je vous dis que l'invocation de Dieu demande une formule. Ceux qui servent les esprits de ce monde le savent : appeler ne suffit pas, il faut aussi la parole qui met en action. Le monde des ténèbres n'a rien inventé. Il imite ce qui existe dans la lumière.
 
@@ -2026,20 +2021,17 @@ Répondez-vous franchement. Soit vous direz : « J'ai lu ce passage, et je savai
 
 Beaucoup ne vous diront pas cela à l'église. Mais le jour où les choses vont mal dans leur propre ministère, c'est ce qu'ils font eux-mêmes. Car il y a des choses qui ne se règlent que de cette manière.
 
-La Bible ne cache rien à celui qui la lit avec lumière. Mais tout ce qui est écrit ne se voit pas à la première lecture. **Si vous n'avez pas la lumière, vous ne comprendrez jamais l'Écriture.** C'est pourquoi le psalmiste priait : « Ouvre mes yeux, pour que je contemple les merveilles de ta loi ! » (Psaume 119, verset 18).
+La Bible ne cache rien à celui qui la lit avec lumière. Mais tout ce qui est écrit ne se voit pas à la première lecture. **Cette lumière ne vient pas de l'intelligence. Elle vient de Dieu.** C'est pourquoi le psalmiste priait : « Ouvre mes yeux, pour que je contemple les merveilles de ta loi ! » (Psaume 119, verset 18).
 
-## Quand faut-il invoquer Dieu ?
+## Le jour de détresse d'Élie
 
-Je vous l'ai dit au chapitre précédent, et je vous le redis ici avec la pratique d'Élie sous les yeux : **l'invocation se fait uniquement lorsque vous voulez voir un résultat tangible, lorsque vous avez besoin d'une intervention surnaturelle.** La Bible dit : « Invoque-moi au jour de la détresse » (Psaume 50, verset 15). C'est la parole. Et la pratique, vous la voyez dans 1 Rois 17.
+Je vous ai montré au chapitre précédent que l'invocation est réservée au jour de la détresse. **Elle se fait uniquement lorsque vous voulez voir un résultat tangible, lorsque vous avez besoin d'une intervention surnaturelle.** Le psaume vous a donné la parole. 1 Rois 17 vous en donne la pratique.
 
 Regardez la situation d'Élie. La femme l'accuse d'avoir fait mourir son enfant. Elle se lamente. Il faut que l'intervention surnaturelle se fasse. Il faut un résultat immédiat. Ce n'est pas le moment d'une longue prière qui attend la réponse pendant des mois. **Elle avait besoin d'une intervention surnaturelle, tout de suite, rapidement, parce que la situation était compliquée.**
 
-L'invocation se fait donc toujours lorsque vous êtes dans une situation où vous voulez un changement radical. Voici quelques-unes de ces situations :
-- **quelqu'un se lève contre vous.** Vous pouvez faire l'invocation de Dieu. Vous pouvez commander la terre ;
-- **vous êtes entré en conflit avec quelqu'un**, et l'affaire devient dangereuse ;
-- **vous êtes dans une situation très délicate**, où il faut agir rapidement, sinon tout est gâté ;
-- **une affaire de prison**, pour vous ou pour quelqu'un qui vous est cher ;
-- **une affaire qui engage votre vie, ou votre ministère**, une situation où, si Dieu n'intervient pas, ce que vous avez bâti sera perdu.
+L'invocation se fait donc toujours lorsque vous voulez un changement radical. Ce jour de détresse, vous le reconnaîtrez dans votre propre vie : quelqu'un se lève contre vous, un conflit devient dangereux, une affaire de prison menace un proche, une situation très délicate engage votre vie ou votre ministère, et tout sera gâté si rien ne change. **Ce jour-là, vous pouvez invoquer Dieu, et vous pouvez commander la terre.**
+
+Et Dieu lui-même s'est engagé à répondre à ce cri : « Il m'invoquera, et je lui répondrai ; je serai avec lui dans la détresse, je le délivrerai et je le glorifierai » (Psaume 91, verset 15). Remarquez l'ordre des paroles. **D'abord l'homme invoque. Ensuite Dieu répond.** La réponse ne vient pas avant le cri.
 
 ## Ce que la veuve a reconnu
 
@@ -2061,7 +2053,7 @@ Voici maintenant la deuxième formule pour invoquer Dieu. Je vais vous la montre
 
 Jésus approche de Jéricho. « Un aveugle était assis au bord du chemin, et mendiait. Entendant la foule passer, il demanda ce que c'était. On lui dit : C'est Jésus de Nazareth qui passe » (Luc 18, versets 35 à 37). Et voici ce qu'il fait : « Et il cria : Jésus, Fils de David, aie pitié de moi ! » (Luc 18, verset 38).
 
-Quand vous lisez cela dans votre Bible, vous remarquerez que ces paroles sont placées entre guillemets. Et nous savons tous que ce qu'on met entre guillemets a une particularité. **La deuxième formule pour invoquer Dieu, c'est : « Jésus, Fils de David. »**
+Quand vous lisez cela dans votre Bible, vous remarquerez que ces paroles sont placées entre guillemets. Ce sont ses mots exacts, rapportés tels qu'il les a criés. **La deuxième formule pour invoquer Dieu, c'est : « Jésus, Fils de David. »**
 
 Ceux qui marchaient devant le reprenaient pour le faire taire. Mais lui, « il criait beaucoup plus fort : Fils de David, aie pitié de moi ! » (Luc 18, verset 39).
 
@@ -2081,11 +2073,13 @@ Regardez ce qui s'est passé ensuite. « Jésus, s'étant arrêté, ordonna qu'o
 
 Jésus était en chemin. Une foule l'entourait. Il ne s'est pas arrêté pour tous ceux qui criaient dans la foule. Il s'est arrêté pour celui qui l'a appelé « Fils de David ». **C'est le fait de l'avoir invoqué ainsi qui l'a arrêté.** La formule a touché Jésus.
 
+L'Évangile selon Marc ajoute un détail qui touche le cœur : « Jésus s'arrêta, et dit : Appelez-le. Ils appelèrent l'aveugle, en lui disant : Prends courage, lève-toi, il t'appelle. L'aveugle jeta son manteau, et, se levant d'un bond, vint vers Jésus » (Marc 10, versets 49 et 50). **Celui qui appelait au bord du chemin est appelé à son tour.**
+
 Quand Élie a invoqué Dieu par la formule, Dieu a répondu. Quand l'aveugle a invoqué Jésus par la formule, Jésus a répondu. La réponse est venue aussitôt. Jésus lui a demandé : « Que veux-tu que je te fasse ? » Il a répondu : « Seigneur, que je recouvre la vue. » « Et Jésus lui dit : Recouvre la vue ; ta foi t'a sauvé. À l'instant il recouvra la vue, et suivit Jésus, en glorifiant Dieu. Tout le peuple, voyant cela, loua Dieu » (Luc 18, versets 42 et 43).
 
-Remarquez encore une chose : l'aveugle, lui aussi, était dans une situation où il fallait qu'il recouvre la vue. **C'était une situation où il avait besoin qu'un miracle se produise.** Ce n'était pas une prière de tous les jours. C'était son jour de détresse, le jour où Jésus passait près de lui et où il ne repasserait peut-être jamais.
+Remarquez encore une chose : **l'aveugle, lui aussi, avait besoin d'un miracle.** Ce n'était pas une prière de tous les jours. C'était son jour de détresse, le jour où Jésus passait près de lui et où il ne repasserait peut-être jamais.
 
-Vous lisez ce passage depuis longtemps, mais vous ne saviez peut-être pas que c'est une clé pour invoquer Dieu.
+**Un cri juste, au bon moment, a arrêté le Fils de Dieu sur son chemin.**
 
 ## Comment utiliser la deuxième formule
 
@@ -2097,7 +2091,7 @@ Ensuite, vous présentez à Dieu ce que vous voulez voir changer : telle chose, 
 
 Prenons un exemple. Une mère apprend le soir que son fils a été arrêté et qu'il sera présenté au juge le lendemain matin, pour une affaire qu'il n'a pas commise. Elle ne va pas faire une longue prière en attendant que le temps passe. Cette nuit-là, elle entre dans sa chambre, elle se tourne vers l'est, elle se couche, le ventre et le front contre la terre, et elle frappe la terre. Puis elle dit : « Jésus, Fils de David, interviens dans l'affaire de mon fils, maintenant. Que la vérité soit connue. Que le juge voie son innocence. Que mon fils rentre à la maison. » **C'est cela, l'invocation : une situation de détresse, la posture, la formule, une requête claire.**
 
-Je ne vous trompe pas sur ce que je vous dis. Je vous le prouve dans la Bible.
+Je ne vous donne rien que la Bible ne montre.
 
 ## Celui qui répond, c'est Dieu
 
@@ -2107,7 +2101,7 @@ La posture et la formule sont la manière de se présenter devant Dieu. Elles so
 
 ## Il existe beaucoup d'autres postures
 
-On m'a posé beaucoup de questions sur ce sujet. Pour tel souci, quelle posture faut-il prendre ? Pour le mariage ? Pour le combat ? Il y a beaucoup de postures particulières, et je ne saurais vous les citer toutes ici. Je ne peux pas me mettre à vous donner toutes les postures.
+Je vous l'ai dit au chapitre précédent : on me demande souvent quelle posture prendre pour le mariage, pour le combat, pour tel ou tel souci. Il existe beaucoup de postures particulières, et ce livre ne peut pas les contenir toutes.
 
 **Je vous ai donné la posture universelle.** Elle regroupe toutes les postures possibles. Avec elle, et avec les deux formules que vous venez de recevoir, vous avez de quoi invoquer Dieu dans toutes les situations de détresse.
 
@@ -2146,7 +2140,7 @@ Je déclare que je connais la posture et la formule pour invoquer mon Dieu. Je p
 2. Quelle est la différence entre dire « Éternel, mon Dieu » debout et le dire couché ?
 3. Expliquez avec vos propres mots la différence entre l'invocation et l'incantation.
 4. Pourquoi la formule de l'invocation de Dieu n'est-elle pas une formule magique ?
-5. Dans quelles situations faut-il invoquer Dieu ? Citez-en trois.
+5. Pourquoi la mort de l'enfant était-elle, pour Élie, un jour de détresse ?
 6. Qu'a reconnu la veuve quand son fils est revenu à la vie ? Relisez 1 Rois 17, verset 24.
 7. Relisez Luc 18, versets 35 à 43. Comment la foule a-t-elle appelé Jésus ? Comment l'aveugle l'a-t-il appelé ?
 8. Pourquoi le nom « Fils de David » est-il important ? Relisez 2 Samuel 7, versets 12 et 13, et Matthieu 22, verset 42.
@@ -2180,7 +2174,6 @@ Je déclare que je connais la posture et la formule pour invoquer mon Dieu. Je p
 
 Vous savez maintenant vous tenir devant Dieu et l'invoquer au jour de la détresse. Mais il y a des combats qui ne viennent pas de l'extérieur. Ils sont dans la personne elle-même, dans ce qu'elle a reçu de ses pères. Certaines familles sont toutes riches, d'autres traînent la même misère de génération en génération. Certaines maladies se répètent, certains échecs reviennent à chaque génération. Pourquoi ? Parce que quelque chose se transmet : le sang. Dans la partie suivante, je vais vous parler du sang, de l'héritage qu'il transporte, et de la manière de le délivrer. Le chapitre suivant va vous révéler **l'héritage du sang.**
 
-
 ---
 
 # PARTIE 4 — DÉLIVRER SON SANG
@@ -2190,7 +2183,7 @@ Vous savez maintenant vous tenir devant Dieu et l'invoquer au jour de la détres
 
 Tout au long de ce livre, je vous ai annoncé cette dernière partie. Je vous ai dit que la pauvreté et la richesse peuvent se transmettre par le sang. Je vous ai dit que, par les bonnes actions, on peut orienter son sang vers la richesse. Je vous ai promis de vous expliquer comment le sang s'oriente. **Le moment est venu.**
 
-Vous pouvez connaître tous les secrets de l'argent, faire tous les dons, invoquer Dieu avec la bonne posture et la bonne formule, et pourtant sentir qu'une force vous retient. Ce que les autres font une fois et qui réussit, vous le faites dix fois et cela échoue. Parfois, ce n'est pas un démon. Parfois, ce n'est pas un sorcier. **C'est le sang.**
+Vous pouvez connaître tous les secrets de l'argent, faire tous les dons, invoquer Dieu avec la bonne posture et la bonne formule, et pourtant sentir qu'une force vous retient. Ce que les autres font une fois et qui réussit, vous le faites dix fois et cela échoue. On accuse alors le voisin, la belle-famille, un collègue jaloux. **Mais la cause est parfois plus proche : elle coule dans vos veines.**
 
 Dans cette quatrième partie, je vais d'abord vous montrer d'où vient votre sang, et ce qu'il transporte. Puis je vais prier avec vous pour qu'il soit délivré. Car le sang de vos pères vous a donné la vie. Mais le sang de Jésus-Christ peut vous racheter de tout ce que vous avez hérité d'eux.
 
@@ -2223,9 +2216,9 @@ Vous avez entendu parler de la malédiction familiale. On dit que telles personn
 
 Regardez certaines familles. Je prends l'exemple de familles connues, comme la famille Lawson ou la famille Johnson. Dans ce genre de familles, vous allez voir que les gens sont presque toujours riches. Pas un ou deux. La majorité. Pourquoi ? **C'est lié au sang. La bénédiction financière est aussi transportée, parfois, par le sang.**
 
-Il y a même des personnes que j'appellerais « maudites par la richesse ». Ce qu'elles font, même quand elles ne sont pas sérieuses, prospère. Elles ne travaillent pas plus que les autres, elles ne sont pas plus intelligentes que les autres, et pourtant tout ce qu'elles touchent réussit. Pourquoi ? C'est le sang. **Vous transportez la bénédiction. Ce que les autres mettent du temps à faire, vous, vous le faites d'un coup, et cela marche. Un coup, cela marche. Un autre coup, cela marche encore.**
+Il y a même des personnes que j'appellerais « maudites par la richesse ». Ce qu'elles font, même quand elles ne sont pas sérieuses, prospère. Elles ne travaillent pas plus que les autres, elles ne sont pas plus intelligentes que les autres, et pourtant tout ce qu'elles touchent réussit. Pourquoi ? C'est le sang. Si c'est votre cas, **vous transportez la bénédiction. Ce que les autres mettent du temps à faire, vous, vous le faites d'un coup, et cela marche. Un coup, cela marche. Un autre coup, cela marche encore.**
 
-Et il y a beaucoup de personnes qui sont frappées par la malédiction de la pauvreté. De la même manière, si vous transportez le sang de la pauvreté, chaque chose que vous faites échoue. Ce que les gens font et qui réussit pour tout le monde, si c'est vous qui le faites, cela ne marche pas. **Ce n'est pas sorcier. C'est votre sang.**
+Et il y a beaucoup de personnes qui sont frappées par la malédiction de la pauvreté. De la même manière, si vous transportez le sang de la pauvreté, chaque chose que vous faites échoue. Ce que les gens font et qui réussit pour tout le monde, si c'est vous qui le faites, cela ne marche pas. **Ce n'est pas un mystère. C'est votre sang.**
 
 Prenons un exemple. Deux femmes vendent le même pagne au même marché, l'une à côté de l'autre, au même prix de 15 000 francs CFA. Elles se lèvent à la même heure, elles parlent aux mêmes clients. À la fin du mois, l'une a vendu tout son stock et en a racheté deux fois plus. L'autre a encore la moitié de ses pagnes, et elle doit rembourser ce qu'elle a emprunté pour les acheter. Elle change de marché, elle change de produit, elle change d'associée. Partout, c'est le même résultat. Elle accuse la jalousie de ses voisines. **Mais si elle regardait sa famille, elle verrait peut-être que sa mère et sa grand-mère ont vécu exactement la même chose.**
 
@@ -2255,7 +2248,7 @@ Pour comprendre pourquoi le sang porte tant de choses, il faut revenir au commen
 
 Et je tiens à vous rappeler ceci : au commencement, Dieu n'a pas créé l'âme. Regardez ce que dit la Genèse : « L'Éternel Dieu forma l'homme de la poussière de la terre, il souffla dans ses narines un souffle de vie et l'homme devint un être vivant » (Genèse 2, verset 7). Lisez lentement. **Dieu forma** le corps. **Dieu souffla** l'esprit. Et alors, **l'homme devint** un être vivant.
 
-Le souffle, en grec, se dit pneuma. C'est le même mot qui veut dire le vent, l'air, l'esprit. C'est de lui que vient le mot « pneumatique », et le pneu de nos voitures, qui est rempli d'air.
+Dans le Nouveau Testament, écrit en grec, le souffle et l'esprit se disent du même mot : pneuma. Ce mot veut dire à la fois le vent, l'air et l'esprit. C'est de lui que vient le mot « pneumatique », et le pneu de nos voitures, qui est rempli d'air.
 
 Quand le corps a été formé et que Dieu a soufflé dedans, une troisième partie est apparue, née de la jonction des deux premières. **L'âme est née de la rencontre du corps et de l'esprit.** C'est pour cela que la Bible ne dit pas que Dieu créa l'âme : elle dit que l'homme devint un être vivant.
 
@@ -2303,7 +2296,7 @@ Voici maintenant la bonne nouvelle. **Votre sang, vous pouvez le dominer.**
 
 De la même façon que la pollution du sang a été faite par des actions, vous pouvez poser des actions contraires à ce qui a pollué votre sang, pour le purifier spirituellement. Vous pouvez alors le changer, le restaurer, le recalibrer, et même **orienter votre sang vers la richesse.** Et de la même façon que le sang a été pollué progressivement, vous pouvez le désactiver progressivement.
 
-Comment ? Premièrement, **en posant de bonnes actions.** Quand je parle de bonnes actions, c'est quoi ? C'est aider les gens. Prier pour les gens. Intercéder pour eux. Être du bon côté avec les gens. Aimer les gens. Faire des dons. Quand vous voyez les vieux, les orphelins, les démunis, leur faire du bien. C'est tout ce que je vous ai enseigné dans la deuxième partie de ce livre.
+Comment ? Premièrement, **en posant de bonnes actions.** De quelles bonnes actions s'agit-il ? Aider les gens. Prier pour les gens. Intercéder pour eux. Être du bon côté avec les gens. Aimer les gens. Faire des dons. Quand vous voyez les vieux, les orphelins, les démunis, leur faire du bien. C'est tout ce que je vous ai enseigné dans la deuxième partie de ce livre.
 
 Et voici ce qui se passe. Quand vous ouvrez votre cœur et que vous faites du bien autour de vous, votre âme, qui est dans le sang, enregistre les bonnes œuvres que vous faites. Cela entre dans l'âme, et cela entre directement dans le sang. **C'est comme une lutte qui se livre dans votre sang.** D'un côté, la pollution que vous avez héritée. De l'autre, le bien que vous faites. Plus vous faites du bien, plus vous augmentez le volume du bien face à la pollution.
 
@@ -2315,7 +2308,7 @@ Mais je le reconnais : ce chemin est lent. Et si vous n'avez pas d'argent, comme
 
 Avant de prier, je veux vous dire une chose, car elle compte dans ce combat. Je ne parle pas de moi, je parle en général. **Si Dieu vous donne le privilège de rencontrer quelqu'un, et que votre esprit est convaincu que celui-là est différent, attachez-vous à lui.**
 
-Je l'ai vécu. Je suis allé un jour voir un père spirituel. Un homme qui avait plus de douze mille, quinze mille, vingt mille personnes derrière lui. Pensez-vous qu'on le voit facilement ? Je suis resté longtemps. Il m'a vu, il a dit au protocole : « Laissez-le partir. » Je suis parti. Il a fallu deux mois avant que je le revoie. Mais le jour où je suis revenu et que je l'ai vu, je ne l'ai pas lâché.
+Je l'ai vécu. Je suis allé un jour voir un père spirituel. Un homme suivi par des milliers de personnes : douze mille, quinze mille, vingt mille peut-être. Pensez-vous qu'on le voit facilement ? Je suis resté longtemps. Il m'a vu, il a dit au protocole : « Laissez-le partir. » Je suis parti. Il a fallu deux mois avant que je le revoie. Mais le jour où je suis revenu et que je l'ai vu, je ne l'ai pas lâché.
 
 Il faut être intelligent. Quand Dieu vous connecte à une telle personne, profitez-en. Ne soyez pas têtu. Soyez obéissant. Faites comme si vous ne saviez rien, mais sachez ce que vous voulez.
 
@@ -2422,7 +2415,7 @@ Au chapitre précédent, je vous ai dit que les bonnes actions purifient le sang
 
 Je dois vous dire une chose avant de commencer. Une telle prière, une prière pour orienter, pour recalibrer, pour travailler sur le sang d'une personne, ce n'est pas une petite chose. **Un homme de Dieu qui va prier avec vous pour travailler sur votre sang ne va pas vous le faire gratuitement.**
 
-Moi, je veux le faire de façon gratuite. Je ne vous demande pas de me payer pour cela. Tout ce que je fais ici, je le fais avec vous, avec le cœur. Car l'important, ce n'est pas que les personnes paient. L'importance de cette prière, c'est que la vie de chaque personne qui la fait change, et qu'elle change sur le plan positif. **Je voudrais qu'après avoir lu ce livre et prié cette prière, vous puissiez dire que votre vie a changé.**
+Moi, je vous la donne gratuitement. Je ne vous demande pas de me payer pour cela. Tout ce que je fais ici, je le fais avec vous, avec le cœur. Car l'important, ce n'est pas que les personnes paient. L'importance de cette prière, c'est que la vie de chaque personne qui la fait change, et qu'elle change sur le plan positif. **Je voudrais qu'après avoir lu ce livre et prié cette prière, vous puissiez dire que votre vie a changé.**
 
 Et je décrète, je déclare, au nom de Jésus, sur quiconque lit ces lignes : qu'après cette prière, votre vie change de façon radicale. Je déclare que tout ce qui est en cours de route, tout ce que l'ennemi a bloqué dans votre vie, commence à avancer.
 
@@ -2454,11 +2447,13 @@ Retenez bien la phrase du milieu. Elle est la clé de toute cette prière. **Ce 
 
 Le sang d'Abel, versé par son frère, criait vengeance : « La voix du sang de ton frère crie de la terre jusqu'à moi » (Genèse 4, verset 10). Le sang de vos pères, lui aussi, parle dans votre vie. Il parle de leurs alliances, de leurs fautes, de leurs pactes. **Mais le sang de Jésus « parle mieux que celui d'Abel »** (Hébreux 12, verset 24). Il parle de pardon, de rachat et de vie. C'est sa voix que nous allons faire entendre sur votre sang.
 
+La nuit de la sortie d'Égypte, Dieu avait dit à son peuple : « Le sang vous servira de signe sur les maisons où vous serez ; je verrai le sang, et je passerai par-dessus vous » (Exode 12, verset 13). **Là où le sang de l'agneau est appliqué, le destructeur passe sans entrer.**
+
 ## Avant de prier : où vous placer
 
 Choisissez un moment où vous ne serez pas dérangé. Mettez votre téléphone de côté. Prenez avec vous la liste que vous avez faite au chapitre précédent : ce qui se répète dans votre famille, ce qui ne bouge pas dans votre vie, et ce que vous voulez voir à la place.
 
-Ne lisez pas cette prière comme on lit un texte. **Priez-la à voix haute, avec force.** À chaque étape, je vous donne des paroles. Dites-les. Puis continuez à prier avec vos propres mots, aussi longtemps que l'Esprit vous conduit. Si vous priez en langues, priez en langues. Car je vous le dis : **cette prière, si vous ne priez pas, cela n'engage que vous. Si vous ne priez pas, vous ne pourrez pas recevoir.** Si vous ne priez pas, vous ne pourrez pas vous connecter.
+Ne lisez pas cette prière comme on lit un texte. **Priez-la à voix haute, avec force.** À chaque étape, je vous donne des paroles. Dites-les. Puis continuez à prier avec vos propres mots, aussi longtemps que l'Esprit vous conduit. Si vous priez en langues, priez en langues. Car je vous le dis : **si vous ne priez pas, vous ne pourrez pas recevoir.** Vous ne pourrez pas vous connecter. Et cela n'engage que vous.
 
 ## La prière sur le sang, étape par étape
 
@@ -2498,7 +2493,7 @@ Dites trois fois : « Mon Père, mon Père, mon Père. » Puis déclarez :
 
 « Au nom de Jésus, je déclare que mon sang est reconfiguré. Je déclare que tout ce que transporte mon sang et qui retarde l'accomplissement de ma destinée est éjecté de ma vie maintenant. Je le déclare éjecté de mon sang. Je le déclare éjecté de mon sang. Je le déclare éjecté de mon sang. »
 
-Puis priez, pour que Dieu reconfigure votre sang. Que tout ce qui n'est pas bon sorte, qu'il soit éjecté de votre corps, qu'il soit éjecté de votre sang. Continuez à prier : la grâce du Dieu de mon Père est disponible.
+Puis priez, pour que Dieu reconfigure votre sang. Que tout ce qui n'est pas bon sorte, qu'il soit éjecté de votre corps, qu'il soit éjecté de votre sang. Continuez à prier : « La grâce du Dieu de mon Père est disponible. »
 
 Quand vous commencez à déclarer, tout ce que vous déclarez s'accomplit. Pendant que vous priez, pendant que vous relâchez le feu, pendant que vous éjectez la négativité de votre sang, **les choses commencent à partir de votre sang.** Elles commencent à courir. Les insectes spirituels commencent à disparaître de votre sang.
 
@@ -2512,7 +2507,7 @@ Je déclare mon sang délivré. J'invoque la puissance du sang de Jésus pour d�
 
 Je déclare mon sang délivré de la main des sorciers, de la main de la malédiction familiale, du joug de la pauvreté et de la misère, au nom de Jésus. Amen. »
 
-**À partir de vous, cela s'arrête.** Vous êtes celui ou celle par qui l'héritage change, comme Jaebets.
+**À partir de vous, cela s'arrête.** Vous êtes celui ou celle par qui l'héritage change, comme Jaebets. Dieu l'avait déjà dit par le prophète Ézéchiel : « Le fils ne portera pas l'iniquité de son père » (Ézéchiel 18, verset 20). **Ce que la parole annonçait, le sang de Jésus l'accomplit dans votre vie.**
 
 **Septième étape : appeler ce que vous voulez voir dans votre sang.**
 
@@ -2560,9 +2555,9 @@ Et quand vous serez guéri, vous viendrez témoigner. Car le témoignage fait pa
 
 Nous voici à la fin de ce deuxième tome. J'ai été honoré de partager ce chemin avec vous. Cela a toujours été un plaisir pour moi d'enseigner, et de faire l'œuvre de Dieu.
 
-Dans ce livre, vous avez appris les secrets de l'argent, le code et le pouvoir des dons, la posture et la formule pour invoquer Dieu, et la délivrance du sang. Tout ce que vous avez appris, tout ce que vous avez noté, ce sont des choses qui vous serviront tout au long de votre vie. **C'est le meilleur héritage que vous puissiez léguer à vos descendants.** Vous avez délivré votre sang. Transmettez maintenant ce que vous avez reçu.
+Tout ce que vous avez appris dans ces pages, tout ce que vous avez noté, vous servira tout au long de votre vie. **C'est le meilleur héritage que vous puissiez léguer à vos descendants.**
 
-Et le Seigneur a encore de bonnes choses à nous donner. Le prochain tome portera un thème : **devenir un grand esprit.** Je vous y parlerai de comment devenir un autel par le rituel, du combat spirituel, et des lois et des principes du monde spirituel. C'est là que je vous enseignerai les choses que j'ai annoncées dans ce livre sans les développer : les lois de la balance spirituelle, et ce qui se passe dans le monde spirituel des banques et des prisons. **Nous avons commencé par la connaissance du monde spirituel. Nous terminerons par ses lois et ses principes.**
+Et le Seigneur a encore de bonnes choses à nous donner. Le prochain tome portera un thème : **devenir un grand esprit.** Je vous y parlerai de la manière de devenir un autel par le rituel, du combat spirituel, et des lois et des principes du monde spirituel. C'est là que je vous enseignerai les choses que j'ai annoncées dans ce livre sans les développer : les lois de la balance spirituelle, et ce qui se passe dans le monde spirituel des banques et des prisons. **Nous avons commencé par la connaissance du monde spirituel. Nous terminerons par ses lois et ses principes.**
 
 Vous êtes dans différents pays. Si Dieu le permet, un jour, nous nous verrons. Et même si Dieu ne permet pas que nous nous voyions sur cette terre, je pense que nous nous verrons quand même au paradis. Que Dieu vous bénisse, et qu'il vous garde.
 
@@ -2570,7 +2565,7 @@ Vous êtes dans différents pays. Si Dieu le permet, un jour, nous nous verrons.
 
 ## Prière
 
-Seigneur Jésus, toi qui es le même hier, aujourd'hui et éternellement, je te remercie pour tout ce que tu m'as enseigné dans ce livre. Merci pour les secrets de l'argent, pour le pouvoir des dons, pour la posture et la formule de l'invocation, et pour la délivrance de mon sang.
+Seigneur Jésus, toi qui es le même hier, aujourd'hui et éternellement, je te remercie pour tout ce que tu m'as enseigné dans ce livre, et pour la délivrance de mon sang.
 
 Comme tu as purifié les lèvres d'Ésaïe par la pierre ardente de l'autel, touche mon sang par ton feu. Je n'ai pas le pouvoir de le changer, mais toi, tu le peux. Garde ce que tu as fait aujourd'hui. Que rien de ce qui est sorti de mon sang n'y revienne. Que ce que j'ai appelé à l'existence s'accomplisse, pour moi, pour mes enfants, et pour toute ma descendance. Et donne-moi de marcher dans la lumière, afin que ton sang continue de me purifier chaque jour. Au nom de Jésus-Christ. Amen.
 
@@ -2621,8 +2616,7 @@ Je déclare que Jésus-Christ est Seigneur, dans les cieux, sur la terre et sous
 
 ## Vers la conclusion
 
-Vous avez maintenant reçu toutes les clés de ce deuxième tome : posséder l'argent, donner selon le code des dons, invoquer Dieu, et délivrer votre sang. Mais une clé reçue doit être utilisée chaque jour. La conclusion de ce livre vous aide à rassembler tout ce que vous avez appris, et à en faire une marche de chaque jour, jusqu'à ce que nous nous retrouvions dans le prochain tome.
-
+Vous avez maintenant reçu toutes les clés de ce deuxième tome. Mais une clé reçue doit servir chaque jour. La conclusion de ce livre vous aide à faire de ces enseignements une marche quotidienne, jusqu'à ce que nous nous retrouvions dans le prochain tome.
 
 ---
 
@@ -2697,7 +2691,7 @@ Enseignez-leur à respecter l'argent sans l'adorer. Apprenez-leur à donner. Mon
 
 ## Ce n'est qu'une étape
 
-Ce livre est le deuxième tome. Le premier vous a fait connaître le monde spirituel. Celui-ci vous a appris à le posséder. Le prochain tome portera sur un thème : **devenir un grand esprit.** Il y sera question de devenir un autel par le rituel, du combat spirituel, et des lois et des principes du monde spirituel.
+Ce livre est le deuxième tome. Le premier vous a fait connaître le monde spirituel. Celui-ci vous a appris à le posséder. Je vous ai dit, à la fin du dernier chapitre, ce que le troisième vous apportera : **devenir un grand esprit.**
 
 Mais ne l'attendez pas pour commencer. Ce que vous avez reçu ici suffit pour transformer votre vie, si vous le pratiquez. La veuve n'a pas attendu d'avoir plus d'huile. **Elle a commencé à verser avec ce qu'elle avait.** Faites de même.
 
