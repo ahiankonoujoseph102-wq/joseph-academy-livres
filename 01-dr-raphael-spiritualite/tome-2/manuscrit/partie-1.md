@@ -370,3 +370,212 @@ Je déclare qu'à partir d'aujourd'hui, Dieu me donne la capacité, l'intelligen
 ## Vers le chapitre 3
 
 Vous savez maintenant que l'argent se domine par la pensée, et qu'il faut faire d'abord ce pour quoi Dieu l'a envoyé. Mais il existe un autre danger, plus caché encore. Il arrive qu'un argent entre dans votre main déjà chargé, déjà travaillé par d'autres dans l'invisible. Vous le recevez sans le savoir, et il emporte avec lui ce que vous aviez. Comment le reconnaître ? Comment s'en protéger ? Et pourquoi le tout premier argent de la journée mérite-t-il une attention particulière ? C'est ce que le chapitre suivant va vous révéler : **le premier argent et l'argent envoûté.**
+
+
+---
+
+# Chapitre 3 — Le premier argent et l'argent envoûté
+
+> « Or, si les prémices sont saintes, la masse l'est aussi ; et si la racine est sainte, les branches le sont aussi. »
+> **Romains 11, verset 16**
+
+## La première ville et toutes les autres
+
+Quand le peuple d'Israël entre enfin dans le pays que Dieu lui a promis, la première ville qui se dresse devant lui est Jéricho. Ses murailles sont hautes, ses portes sont fermées. Le peuple tourne autour d'elle pendant sept jours, selon l'ordre de l'Éternel, et au septième jour, les murailles s'écroulent.
+
+Mais avant même la victoire, Josué donne au peuple une instruction précise : « La ville sera dévouée à l'Éternel par interdit, elle et tout ce qui s'y trouve » (Josué 6, verset 17). Et il ajoute : « Tout l'argent et tout l'or, tous les objets d'airain et de fer, seront consacrés à l'Éternel, et entreront dans le trésor de l'Éternel » (Josué 6, verset 19). Personne ne doit rien prendre pour lui. La première ville, avec toutes ses richesses, appartient à Dieu.
+
+Un homme n'a pas respecté cette parole. Il s'appelait Acan. « Les enfants d'Israël commirent une infidélité au sujet des choses dévouées par interdit. Acan, fils de Carmi, fils de Zabdi, fils de Zérach, de la tribu de Juda, prit des choses dévouées » (Josué 7, verset 1). Il a mélangé à ses propres biens ce qui avait été consacré. Et la ville suivante, Aï, une petite ville que l'on pensait prendre sans peine, a mis Israël en déroute.
+
+Puis l'ordre a été rétabli. Et regardez ce que Dieu dit alors pour la ville d'Aï : « Tu traiteras Aï et son roi comme tu as traité Jéricho et son roi ; seulement vous garderez pour vous le butin et le bétail » (Josué 8, verset 2). La première ville était pour Dieu. **Les suivantes, le peuple pouvait en profiter.** Parce que la première avait été consacrée, toutes les autres étaient ouvertes.
+
+Remarquez aussi l'avertissement de Josué, avant même la chute de Jéricho : « Gardez-vous seulement de ce qui sera dévoué par interdit ; car si vous preniez de ce que vous aurez dévoué par interdit, vous mettriez le camp d'Israël en interdit et vous y jetteriez le trouble » (Josué 6, verset 18). Le danger n'était pas de manquer de biens. Le danger était de **mélanger** ce qui était consacré avec ce qui ne l'était pas. Acan n'a pas seulement pris un peu d'or. Il a mélangé. Et ce mélange a fermé la porte de la ville suivante.
+
+> **Ce qui est consacré en premier ouvre la porte à tout ce qui vient après.**
+
+Voilà le secret que nous allons découvrir dans ce chapitre. Il concerne le tout premier argent que vous recevez, et il concerne aussi l'argent que d'autres ont préparé contre vous. Car l'argent a une entrée, et cette entrée se garde.
+
+## La loi du premier poisson
+
+Je vais vous confier un secret, en particulier à vous qui êtes entrepreneurs, commerçants, ou qui vendez quelque chose chaque jour. Dans la formation prophétique, il existe ce que l'on appelle **la loi du premier poisson.**
+
+Quand on commence à initier quelqu'un au prophétique, le premier exercice qu'on lui donne est simple. On lui montre une personne et on lui dit : « Entre dans l'esprit, et dis ce que tu vois. » Et la toute première chose qui lui vient à l'esprit, il doit la dire. Parfois c'est juste. Parfois c'est faux. Parfois, ce n'est que sa propre pensée qui a parlé. C'est ainsi qu'il s'habitue. Et quand il grandit, il apprend à faire la différence entre ce qui lui vient de l'Esprit et ce que sa propre pensée lui donne. Cela vient au fur et à mesure.
+
+Cette même loi du premier s'applique lorsque vous faites une activité et que vous vendez. **La première personne qui viendra acheter chez vous, cet argent-là, ne le mélangez pas.** Le premier argent de la journée, la première vente, le premier client : ne le mélangez jamais avec le reste de ce que vous allez recevoir.
+
+Gardez-le quelque part, à part. Attendez que la journée finisse. Ensuite, vous pouvez utiliser cet argent. Peut-être avez-vous besoin de payer vos employés, ou des charges, ou une personne qui vous a rendu un service : vous prenez cet argent et vous payez la personne. **Mais pendant la journée, le premier argent ne se mélange pas, et il ne se dépense pas.**
+
+Si vous êtes commerçant, le premier argent qui vous vient, ne le touchez pas pour vos dépenses. Mettez-le de côté. C'est une loi.
+
+Prenez l'exemple d'un conducteur de taxi-moto. Sa première course du matin lui rapporte 500 francs. Selon cette loi, il ne met pas ces 500 francs avec la monnaie qu'il utilise pour l'essence ou pour son repas. Il les met à part, dans une poche ou dans une petite boîte. Il les garde ainsi toute la journée. Le soir, il les reprend et les utilise. Le geste est simple. Il ne coûte rien. Mais il dit dans le monde spirituel : **le premier est pour Dieu.**
+
+## Pourquoi le premier argent est consacré
+
+Vous me demanderez peut-être : pourquoi ? Pourquoi garder ce premier argent à part ? Et pourquoi peut-on ensuite l'utiliser le soir ? Je vais vous l'expliquer simplement, sans entrer dans des explications trop profondes.
+
+Il existe ce que l'on appelle **la loi des prémices**, la loi de la consécration. Vous verrez que dans certaines coutumes, et même dans la Bible, des hommes ont offert à Dieu ce qu'ils avaient de premier, jusqu'à leur premier enfant. Dieu l'a demandé à Israël : « Consacre-moi tout premier-né, tout premier-né parmi les enfants d'Israël, tant des hommes que des animaux : il m'appartient » (Exode 13, verset 2). Abel, déjà, offrait à Dieu « des premiers-nés de son troupeau », et « l'Éternel porta un regard favorable sur Abel et sur son offrande » (Genèse 4, verset 4).
+
+C'est la première raison. La deuxième raison, c'est que **Dieu est le premier en toute chose.** Il le dit lui-même : « Je suis l'alpha et l'oméga, dit le Seigneur Dieu, celui qui est, qui était, et qui vient, le Tout-Puissant » (Apocalypse 1, verset 8). Et l'apôtre Paul écrit de Jésus-Christ qu'il est « le commencement, le premier-né d'entre les morts, afin d'être en tout le premier » (Colossiens 1, verset 18). Dieu est l'Alpha, le premier. On estime donc que le premier montant que l'on reçoit est le sacrifice que l'on offre à Dieu.
+
+Vous avez vu dans le premier tome que l'Écriture le dit depuis toujours : « Honore l'Éternel avec tes biens, et avec les prémices de tout ton revenu » (Proverbes 3, verset 9). Les prémices sont les premiers fruits. Et le verset suivant dit ce qui arrive à celui qui le fait : « Alors tes greniers seront remplis d'abondance, et tes cuves regorgeront de moût » (Proverbes 3, verset 10). Et voici la loi spirituelle qui en découle : **lorsque le premier est consacré, les autres sont consacrés.** L'apôtre Paul l'écrit exactement ainsi : « Si les prémices sont saintes, la masse l'est aussi » (Romains 11, verset 16).
+
+C'est une manière de dédier le premier montant à votre divinité. Si votre Dieu, c'est l'Éternel, alors vous dédiez le premier montant à l'Éternel. Comprenez bien ceci : **ce n'est pas parce que quelqu'un garde le premier montant que l'argent va rentrer.** Un billet mis de côté n'a aucun pouvoir en lui-même. C'est parce qu'il y a une divinité, un esprit, que la personne a adopté. Le premier argent gardé est un acte de foi tourné vers Dieu. C'est Dieu qui fait entrer le reste.
+
+Tant que vous n'utilisez pas ce premier montant, cela veut dire que vous l'avez consacré. Et dans le monde spirituel, quand une chose est consacrée, elle ouvre la porte. **Quand vous consacrez le premier montant que vous recevez, cela ouvre la porte à d'autres montants pour faire leur entrée.**
+
+## Une consécration pour la journée
+
+Cette consécration vaut pour la journée. Le premier montant a un objectif : faire entrer les autres. Quand la journée se termine, ce premier montant a déjà accompli sa tâche. Son travail est fait. C'est pourquoi, le soir, vous pouvez l'utiliser.
+
+Je vous donne un exemple. Nous sommes lundi. Ce que vous avez vendu en première position, mettons un article de 10 000 francs, vous le mettez de côté. Vous ne dépensez pas ces 10 000 francs. Vous les gardez. Ils sont consacrés dans le monde spirituel pour faire entrer d'autres montants. Et dans la journée, vous faites peut-être un chiffre de 200 000 ou de 300 000 francs. **La consécration de ces 10 000 francs, c'était pour ouvrir la porte aux 300 000 de la journée.** Le soir venu, les 10 000 francs ont accompli leur tâche. Vous pouvez les utiliser.
+
+Le lendemain, mardi, votre première vente est peut-être de 20 000 francs. Vous les mettez de côté de la même manière. Et à la fin de la journée, vous voyez que vous avez vendu pour 500 000 francs. Cela veut dire que ces premiers 20 000 francs étaient consacrés pour ouvrir la porte aux autres montants. **Chaque jour a son premier argent, et chaque premier argent ouvre sa journée.**
+
+Ce que je vous dis là est vrai. Allez au grand marché. Regardez les grandes dames, celles qui tiennent de grandes boutiques et qui sont spirituelles. C'est ce qu'elles font. Peut-être que vous ne le saviez pas, mais c'est ainsi que cela fonctionne.
+
+Et si vous êtes un homme ou une femme de prière, faites plus encore. Une fois que vous avez mis ce premier montant de côté, priez dessus. Dites : « Seigneur, que ce montant que je viens de recevoir attire d'autres montants, plus grands que lui. » Quand vous avez prié ainsi, ce montant devient, pour la journée, comme un fonds spirituel qui attire les autres. Et quand la journée finit, il a déjà fait son effet. Vous pouvez l'utiliser.
+
+> **Le premier argent n'est pas perdu. Il est mis au travail pour la journée, puis il vous revient.**
+
+## Le premier paiement par carte
+
+Beaucoup de lecteurs de ce livre vivent hors d'Afrique, en Europe ou ailleurs. Là-bas, le premier paiement de la journée n'arrive pas toujours en billets. Il arrive souvent par carte bancaire. Comment appliquer cette loi ?
+
+La réponse est simple. Quand vous recevez un premier paiement par carte, il existe des moyens de transfert. En Europe, on n'a pas qu'un seul compte : on peut avoir plusieurs banques, plusieurs comptes. **Transférez rapidement ce premier paiement sur un autre compte**, pour le mettre à part. De cette manière, il ne se mélange pas au reste. Prenez cette précaution, et la loi s'applique de la même façon.
+
+Ce principe vaut pour toute forme d'argent : billets, transfert par téléphone, virement. Le moyen change. La loi reste la même. **Le premier se met à part.**
+
+Le principe est le même pour celui qui reçoit son argent par transfert sur son téléphone. Le premier transfert reçu dans la journée pour votre activité, ne le dépensez pas aussitôt. Laissez-le de côté, ou envoyez-le sur un autre compte, et utilisez-le le soir. Les moyens modernes ne changent rien à la loi. **L'esprit de l'argent ne regarde pas la forme de l'argent. Il regarde ce que vous en faites.**
+
+Vous savez maintenant comment ouvrir la porte à l'argent. Mais il faut aussi savoir la garder. Car tout l'argent qui entre dans votre main n'y entre pas avec de bonnes intentions.
+
+## L'argent envoûté
+
+Dans le premier tome, au chapitre sur la dîme, je vous ai parlé du dévoreur. Je vous ai dit que certains achètent chez vous avec de l'argent envoûté pour gâter votre commerce. Il est temps maintenant de vous apprendre à vous en défendre.
+
+Qu'est-ce qu'un argent envoûté ? C'est un argent sur lequel quelqu'un a fait une consécration dans l'invisible avant de vous le remettre. Il vous le donne pour vous bloquer, pour vous faire du mal, pour attirer chez lui ce qui est chez vous. Vous recevez un billet qui ressemble à tous les autres. Rien ne le distingue à l'œil. Mais il porte une charge.
+
+Ne vivez pas dans la peur pour autant. **L'argent envoûté n'a de pouvoir que sur celui qui n'est pas préparé.** Celui qui connaît les techniques que je vais vous apprendre peut toucher cet argent, l'utiliser même, et rien ne lui arrive. Le croyant n'a pas à trembler devant un billet. Il a mieux qu'un billet : il a le sang de Jésus-Christ.
+
+Car ce sang n'est pas un sang ordinaire. L'apôtre Pierre écrit que nous avons été rachetés « par le sang précieux de Christ, comme d'un agneau sans défaut et sans tache » (1 Pierre 1, verset 19). La lettre aux Hébreux ajoute que « sans effusion de sang il n'y a pas de pardon » (Hébreux 9, verset 22). Le sang de Jésus a payé ce que rien d'autre ne pouvait payer. **Ce qui a vaincu le péché et la mort ne sera pas vaincu par un billet chargé.**
+
+Souvenez-vous de la nuit de la Pâque en Égypte. Cette nuit-là, l'ange destructeur passait dans tout le pays. Rien de visible ne distinguait une maison d'une autre. Mais Dieu avait dit : « Le sang vous servira de signe sur les maisons où vous serez ; je verrai le sang, et je passerai par-dessus vous, et il n'y aura point de plaie qui vous détruise » (Exode 12, verset 13). Là où il y avait le sang, le mal ne pouvait pas entrer. **Ce qui protégeait la maison n'était pas sa porte. C'était le sang sur la porte.**
+
+C'est par ce même sang que vous allez fermer l'entrée de vos finances à l'argent envoûté. Je vais vous apprendre comment désactiver une somme envoûtée. Il y a deux barrières : la première protège vos mains, la seconde neutralise l'argent lui-même.
+
+## La première barrière : consacrer ses mains
+
+Voici la première chose. Le matin, avant de quitter la maison, quand vous savez que vous allez vendre aujourd'hui, ou que vous allez toucher de l'argent, **vous devez prier sur vos mains.**
+
+Vous invoquez le sang de Jésus-Christ, et précisément le sang qui est sorti de ses mains lorsqu'on l'a crucifié. Ce sang-là a coulé de ses mains percées par les clous. Après sa résurrection, Jésus lui-même a montré ses mains à ses disciples. Thomas avait dit : « Si je ne vois dans ses mains la marque des clous, et si je ne mets mon doigt dans la marque des clous, et si je ne mets ma main dans son côté, je ne croirai point » (Jean 20, verset 25). Et Jésus lui a répondu : « Avance ici ton doigt, et regarde mes mains » (Jean 20, verset 27). **Les mains de Jésus portent la marque du sang versé.** C'est ce sang que vous appelez sur vos propres mains.
+
+Joignez vos deux mains, et dites :
+
+Faites-le simplement, chaque matin, avant de franchir la porte de votre maison. Joignez vos deux mains devant vous. Parlez à voix haute, avec foi, même si vous êtes seul. Puis sortez, sans crainte, vers votre travail.
+
+
+> **« J'invoque le sang de Jésus qui a coulé sur ses mains. Que ce sang jaillisse sur mes mains, afin que tout argent envoûté que je touche soit désenvoûté automatiquement. »**
+
+Vous demandez que ce sang jaillisse dans vos mains, et que tout argent envoûté que quelqu'un viendra vous remettre pour vous bloquer ou pour vous faire du mal soit désactivé et neutralisé par le sang qui couvre maintenant votre main.
+
+Quand vous invoquez ce sang et que vous sortez, votre main est déjà préparée. Si l'on vous remet un argent envoûté, il ne pourra pas affecter votre main. **Quand vous invoquez le sang de Jésus sur votre main, l'argent qui vient là ne pourra pas l'atteindre.** Voilà la première barrière.
+
+Vous connaissez déjà la prière de Moïse que je vous ai donnée dans le premier tome : « Affermis l'ouvrage de nos mains, oui, affermis l'ouvrage de nos mains ! » (Psaume 90, verset 17). Vos mains sont l'outil de votre travail. C'est par elles que l'argent entre. Il est juste qu'elles soient consacrées chaque matin avant de commencer.
+
+## La deuxième barrière : désactiver l'argent reçu
+
+La première barrière protège vos mains. Mais il faut aussi désactiver le pouvoir de l'argent lui-même. C'est la deuxième barrière.
+
+Quand vous recevez l'argent entre vos mains, vous parlez sur cet argent. Vous dites :
+
+> **« Ici et maintenant, j'invoque le sang de Jésus-Christ qui est sorti de sa main, et je prends ce sang pour désactiver toute consécration faite sur cet argent. »**
+
+Remarquez bien les mots : **toute consécration faite sur cet argent.** Vous ne savez pas qui a parlé sur ce billet, ni ce qui a été dit. Vous n'avez pas besoin de le savoir. Vous désactivez tout ce qui a pu y être déposé.
+
+Et pourquoi commencer par « Ici et maintenant » ? Vous avez rencontré cette parole dans le premier tome, quand je vous ai appris à activer l'eau. « Ici et maintenant » est une formule spirituelle. **Elle prédispose déjà l'atmosphère à ce que vous allez dire ensuite.** Elle fixe votre parole dans le lieu où vous êtes et dans le moment présent. C'est pourquoi, dans le monde spirituel, quand on veut se présenter ou parler avec autorité, on commence toujours par « Ici et maintenant ».
+
+Ensuite, c'est fini. Vous pouvez utiliser cet argent sans crainte. Supposons que quelqu'un vous doit de l'argent, et que vous savez que cette personne pratique la sorcellerie ou fréquente le féticheur. Vous savez que l'argent qu'elle va vous rendre est chargé. Vous le recevez, vous prononcez cette parole, et vous l'utilisez. **Il n'y a rien qui va vous arriver.**
+
+Si vous préférez, vous pouvez aussi parler sur l'argent de votre propre bouche, avec vos propres mots, pour annuler ce qui y a été posé. Ce qui compte, c'est que vous parliez sur cet argent avant de l'utiliser, en invoquant le sang de Jésus. **Un argent sur lequel le croyant a parlé n'appartient plus à celui qui l'a envoûté.**
+
+Voici donc les deux barrières, que vous devez retenir :
+- **la première** : consacrer vos mains avant de sortir de la maison, en invoquant le sang qui a coulé des mains de Jésus ;
+- **la seconde** : désactiver l'argent au moment où vous le recevez : « Ici et maintenant, j'invoque le sang de Jésus-Christ qui est sorti de sa main, et je prends ce sang pour désactiver toute consécration faite sur cet argent. »
+
+## La victoire par le sang
+
+Vous vous demandez peut-être comment une parole et le sang de Jésus peuvent l'emporter sur ce qu'un féticheur a préparé dans l'ombre. Écoutez ce que dit la Bible de ceux qui ont vaincu l'accusateur : « Ils l'ont vaincu à cause du sang de l'agneau et à cause de la parole de leur témoignage » (Apocalypse 12, verset 11). Le sang et la parole. Ce sont exactement les deux armes que vous venez de recevoir : **le sang sur vos mains, et la parole sur l'argent.**
+
+L'apôtre Jean écrit encore : « Vous, petits enfants, vous êtes de Dieu, et vous les avez vaincus, parce que celui qui est en vous est plus grand que celui qui est dans le monde » (1 Jean 4, verset 4). Celui qui a envoûté un billet a mis sur lui une puissance. Mais celui qui est en vous est plus grand. Le prophète Ésaïe l'avait annoncé : « Toute arme forgée contre toi sera sans effet » (Ésaïe 54, verset 17). Un billet envoûté est une arme forgée. **Devant le sang de Jésus, elle reste sans effet.**
+
+Jésus lui-même l'a promis à ses disciples : « Voici, je vous ai donné le pouvoir de marcher sur les serpents et les scorpions, et sur toute la puissance de l'ennemi ; et rien ne pourra vous nuire » (Luc 10, verset 19). **Sur toute la puissance de l'ennemi.** Celle qui est cachée dans un billet aussi.
+
+Ne prenez pas ces techniques à la légère, mais ne les transformez pas non plus en peur. Le croyant qui consacre ses mains chaque matin et qui parle sur l'argent qu'il reçoit n'a pas à soupçonner chaque client. Il travaille en paix. Il reçoit, il vend, il échange, et son argent reste le sien.
+
+## La journée du croyant qui connaît ces lois
+
+Rassemblons maintenant tout ce que vous venez d'apprendre, pour voir à quoi ressemble une journée de travail vécue selon ces lois.
+
+Le matin, avant de sortir de la maison, vous joignez vos mains et vous invoquez sur elles le sang qui a coulé des mains de Jésus. Vos mains sont préparées. Vous partez en paix.
+
+Vous arrivez à votre boutique, à votre étal, à votre lieu de travail. Le premier client arrive. Vous recevez le premier argent. Vous parlez sur lui pour désactiver toute consécration qui aurait pu y être faite. Puis vous le mettez à part, sans le mélanger, et vous priez : « Seigneur, que ce montant attire d'autres montants, plus grands que lui. »
+
+Pendant la journée, chaque fois que vous recevez une somme importante, surtout d'une personne dont vous vous méfiez, vous prononcez la parole : « Ici et maintenant… » Vous rangez vos billets comme vous l'avez appris au premier chapitre, du plus petit au plus grand, à l'endroit, dépliés. Et quand des envies de dépenses vous viennent, vous les dominez par la pensée, comme vous l'avez appris au deuxième chapitre.
+
+Le soir, la journée est finie. Le premier argent a accompli sa tâche. Vous le reprenez, et vous l'utilisez pour payer ce qui doit être payé. Et vous remerciez Dieu pour la journée.
+
+**Rien de tout cela ne prend beaucoup de temps.** Quelques paroles le matin, un geste au premier client, une parole sur l'argent reçu. Mais ces gestes, répétés chaque jour, changent la manière dont l'argent entre et reste dans votre vie.
+
+> **Le premier argent ouvre la porte. Le sang de Jésus la garde.**
+
+---
+
+## Prière
+
+Seigneur Dieu, toi qui es l'Alpha et l'Oméga, le premier en toute chose, je te reconnais comme le premier dans ma vie et dans mes finances. Je te consacre le premier argent que je reçois. Que les prémices soient saintes, afin que tout le reste soit saint. Que ce premier montant ouvre la porte à d'autres montants plus grands que lui.
+
+Seigneur Jésus, j'invoque ton sang qui a coulé de tes mains sur la croix. Que ce sang jaillisse sur mes mains. Que tout argent envoûté que je touche soit désenvoûté automatiquement. Que toute consécration faite sur l'argent qui entre dans ma main soit désactivée et neutralisée. Garde mes mains, garde mon commerce, garde mon travail. Affermis l'ouvrage de mes mains. Au nom de Jésus-Christ. Amen.
+
+## Déclaration
+
+Je déclare que Dieu est le premier dans mes finances. Je déclare que mon premier argent est consacré, et qu'il ouvre la porte à tous les autres. Je déclare que mes mains sont couvertes du sang de Jésus. Aucun argent envoûté ne peut m'atteindre. Ici et maintenant, je désactive toute consécration faite contre moi sur l'argent que je reçois. Ce que je gagne reste à moi. Au nom de Jésus-Christ. Amen.
+
+---
+
+## Faites le point
+
+**Pour comprendre**
+
+1. Relisez l'histoire de Jéricho et d'Aï (Josué 6, versets 17 à 19 ; Josué 7, verset 1 ; Josué 8, verset 2). Pourquoi Israël pouvait-il garder le butin d'Aï, et pas celui de Jéricho ?
+2. Expliquez avec vos propres mots Romains 11, verset 16 : « Si les prémices sont saintes, la masse l'est aussi. »
+3. Pourquoi le premier argent ne fait-il pas entrer les autres par lui-même ? Qui fait entrer le reste ?
+4. Pourquoi peut-on utiliser le premier argent le soir ?
+5. Quelles sont les deux barrières contre l'argent envoûté ? Que protège chacune d'elles ?
+6. Pourquoi commence-t-on la parole sur l'argent par « Ici et maintenant » ?
+
+**Pour pratiquer**
+
+1. **Mettez à part votre premier argent.** Pendant trente jours, mettez de côté le premier argent de chaque journée : première vente, premier paiement, premier transfert. Priez dessus. Utilisez-le le soir. Dans votre cahier, notez chaque jour le montant du premier argent et le total de la journée.
+2. **Si vous êtes payé par carte**, ouvrez un second compte si vous n'en avez pas, et transférez-y chaque jour votre premier paiement.
+3. **Consacrez vos mains.** Apprenez par cœur la parole sur les mains. Chaque matin, avant de sortir, joignez vos deux mains et prononcez-la.
+4. **Désactivez l'argent reçu.** Apprenez par cœur la parole « Ici et maintenant ». Prononcez-la sur chaque somme importante que vous recevez, en particulier d'une personne dont vous vous méfiez.
+
+**Le verset à retenir**
+
+« Ils l'ont vaincu à cause du sang de l'agneau et à cause de la parole de leur témoignage » (Apocalypse 12, verset 11).
+
+## Ce qu'il faut retenir
+
+- **Ce qui est consacré en premier ouvre la porte à ce qui vient après** (Josué 6 et 8 ; Romains 11, verset 16).
+- **Le premier argent de la journée ne se mélange pas et ne se dépense pas pendant la journée.** Mettez-le à part, priez dessus.
+- **Dieu est le premier en toute chose.** Le premier montant lui est dédié ; c'est lui, et non le billet, qui fait entrer le reste.
+- **La consécration vaut pour la journée.** Le soir, le premier argent a fait son travail : vous pouvez l'utiliser.
+- **Payé par carte ?** Transférez le premier paiement sur un autre compte.
+- **L'argent envoûté n'a de pouvoir que sur celui qui n'est pas préparé.**
+- **Première barrière** : consacrer ses mains chaque matin par le sang qui a coulé des mains de Jésus.
+- **Deuxième barrière** : « Ici et maintenant, j'invoque le sang de Jésus-Christ qui est sorti de sa main, et je prends ce sang pour désactiver toute consécration faite sur cet argent. »
+- **Le sang et la parole** sont les deux armes du croyant contre l'argent envoûté (Apocalypse 12, verset 11).
+
+## Vers le chapitre 4
+
+Vous savez maintenant ouvrir la porte à l'argent et la garder. Mais une autre question se pose à celui qui avance. Un jour, une saison vous sourit. Vous gagnez plus que d'habitude. Votre niveau monte. Comment faire pour qu'il ne redescende jamais ? Comment sceller ce que vous avez gagné, pour que la saison suivante ne vous ramène pas en arrière ? Et pourquoi certains ne deviennent-ils jamais riches, quel que soit leur travail ? C'est ce que le chapitre suivant va vous révéler : **monter sans redescendre, par la loi de l'autel.**
