@@ -5,27 +5,27 @@ les quatre retraits qu'il a acceptés (mort d'un ennemi, sept sangs, coin
 du billet, perles). Chaque ligne est cochée quand le passage est remis.
 
 ## Chapitre 1
-- [ ] « Bill Gates » (témoignage sur le niveau de vie)
-- [ ] L'émotion de l'argent comparée à l'excitation (dit avec décence)
+- [x] « Bill Gates » (témoignage sur le niveau de vie)
+- [x] L'émotion de l'argent comparée à l'excitation (dit avec décence)
 
 ## Chapitre 2
-- [ ] La personnalité camerounaise prise en moquerie (« comme si tu étais
+- [x] La personnalité camerounaise prise en moquerie (« comme si tu étais
   devenu… ») — nom d'une personne réelle : à vérifier
-- [ ] Phrase sur les filles (vocal 17-18)
-- [ ] Vocal 17 : « poussé par les esprits de famille » quand on dépense
+- [x] Phrase sur les filles (vocal 17-18)
+- [x] Vocal 17 : « poussé par les esprits de famille » quand on dépense
 
 ## Chapitre 3
-- [ ] « Loi de la prééminence »
-- [ ] Le sort renvoyé « multiplié par sept » dans le camp de l'ennemi
-- [ ] La formation de visionnaire : Église céleste, forêt, parler au soleil
-- [ ] La sortie volontaire du corps et la formule « donnée en 2021 »
-- [ ] « Satan n'a rien créé, il fait des photocopies »
-- [ ] « Est-ce que je dois organiser une école des prophètes ? »
+- [x] « Loi de la prééminence »
+- [x] Le sort renvoyé « multiplié par sept » dans le camp de l'ennemi
+- [x] La formation de visionnaire : Église céleste, forêt, parler au soleil
+- [x] La sortie volontaire du corps et la formule « donnée en 2021 »
+- [x] « Satan n'a rien créé, il fait des photocopies »
+- [x] « Est-ce que je dois organiser une école des prophètes ? »
 
 ## Chapitre 4
-- [ ] « 2 000 euros »
-- [ ] « Rien qu'avec moi, ça a coulé »
-- [ ] La suite du conseil à l'homme de Dieu (vocal 36) et la scène du
+- [x] « 2 000 euros »
+- [x] « Rien qu'avec moi, ça a coulé »
+- [x] La suite du conseil à l'homme de Dieu (vocal 36) et la scène du
   vocal 36, dites avec décence et sans nom
 
 ## Chapitre 5
@@ -77,3 +77,22 @@ du billet, perles). Chaque ligne est cochée quand le passage est remis.
 - « La race musulmane est frappée d'une malédiction », « regardez comme
   les musulmans sont infirmes » : refus de Claude (propos de haine).
 - Ce qui n'est pas de l'enseignement : noms, paiements, masterclass.
+
+## Notes sur les chapitres 1 à 4 (remis le 19 décembre)
+
+- Chapitre 2 : le nom du Camerounais « aux 800 idées par seconde » est
+  mal reconnu dans l'enregistrement (« Dr Claudel et Mbissila » ?). Mis
+  sans nom : « ce Camerounais ». Question pour Joseph : l'auteur veut-il
+  le nom exact ? Risque de diffamation : déconseillé.
+- Chapitre 2 : « dans les fesses des filles » rendu par « le dépenser
+  auprès des filles ». L'excitation (chapitre 1) dite avec décence.
+- Chapitre 3 : l'Église céleste n'est pas nommée (décision de l'auteur
+  du 18 décembre, point 4 de NOTES.md). La formation de visionnaire est
+  remise sans ce nom.
+- Chapitre 4 : « Rien qu'avec moi, ça a coulé » : sens incertain (l'auteur
+  l'a vécu lui-même, ou l'a vu chez d'autres ?). Rendu par « Rien qu'avec
+  moi, je l'ai vu : cela a coulé. » Question pour Joseph.
+- Pour garder la cible de mots, seuls des versets ajoutés par Claude ont
+  été retirés : Luc 10,19 ; 1 Jean 4,4 ; Hébreux 9,22 ; Colossiens 1,18 ;
+  Genèse 4,4 ; Jean 20,25 ; Matthieu 7,26 ; Jean 3,27 ; Hébreux 13,2 ;
+  1 Corinthiens 3,7 ; 1 Corinthiens 14,40 ; Luc 16,11 ; Romains 12,2.

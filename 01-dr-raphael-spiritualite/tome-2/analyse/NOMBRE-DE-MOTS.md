@@ -30,10 +30,10 @@ Pour atteindre la cible, on retire d'abord ce que Claude a ajouté
 ## Tome 2
 | Chapitre | Mots |
 |---|---|
-| 1 | 4 327 |
-| 2 | 4 295 |
-| 3 | 4 295 |
-| 4 | 4 278 |
+| 1 | 4 316 |
+| 2 | 4 274 |
+| 3 | 4 276 |
+| 4 | 4 323 |
 | 5 | 4 323 |
 | 6 | 4 304 |
 | 7 | 4 306 |
