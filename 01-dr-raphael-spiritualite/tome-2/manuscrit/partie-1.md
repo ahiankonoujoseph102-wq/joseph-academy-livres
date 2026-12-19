@@ -469,10 +469,7 @@ Voici la première chose. Le matin, avant de quitter la maison, quand vous savez
 
 Vous invoquez le sang de Jésus-Christ, et précisément le sang qui est sorti de ses mains lorsqu'on l'a crucifié. Ce sang-là a coulé de ses mains percées par les clous. Après sa résurrection, Jésus lui-même a montré ses mains à ses disciples. Thomas avait dit : « Si je ne vois dans ses mains la marque des clous, et si je ne mets mon doigt dans la marque des clous, et si je ne mets ma main dans son côté, je ne croirai point » (Jean 20, verset 25). Et Jésus lui a répondu : « Avance ici ton doigt, et regarde mes mains » (Jean 20, verset 27). **Les mains de Jésus portent la marque du sang versé.** C'est ce sang que vous appelez sur vos propres mains.
 
-Joignez vos deux mains, et dites :
-
-Faites-le simplement, chaque matin, avant de franchir la porte de votre maison. Joignez vos deux mains devant vous. Parlez à voix haute, avec foi, même si vous êtes seul. Puis sortez, sans crainte, vers votre travail.
-
+Faites-le simplement, chaque matin, avant de franchir la porte de votre maison. Joignez vos deux mains devant vous. Parlez à voix haute, avec foi, même si vous êtes seul, et dites :
 
 > **« J'invoque le sang de Jésus qui a coulé sur ses mains. Que ce sang jaillisse sur mes mains, afin que tout argent envoûté que je touche soit désenvoûté automatiquement. »**
 
@@ -481,6 +478,8 @@ Vous demandez que ce sang jaillisse dans vos mains, et que tout argent envoûté
 Quand vous invoquez ce sang et que vous sortez, votre main est déjà préparée. Si l'on vous remet un argent envoûté, il ne pourra pas affecter votre main. **Quand vous invoquez le sang de Jésus sur votre main, l'argent qui vient là ne pourra pas l'atteindre.** Voilà la première barrière.
 
 Vous connaissez déjà la prière de Moïse que je vous ai donnée dans le premier tome : « Affermis l'ouvrage de nos mains, oui, affermis l'ouvrage de nos mains ! » (Psaume 90, verset 17). Vos mains sont l'outil de votre travail. C'est par elles que l'argent entre. Il est juste qu'elles soient consacrées chaque matin avant de commencer.
+
+Puis sortez, sans crainte, vers votre travail.
 
 ## La deuxième barrière : désactiver l'argent reçu
 
