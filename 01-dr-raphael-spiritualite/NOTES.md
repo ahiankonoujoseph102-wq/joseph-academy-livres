@@ -973,3 +973,10 @@ vocaux) est placé dans la section « L'argent est un esprit ».
 Chaque chapitre du tome 2 a à peu près le même nombre de mots que ceux
 du tome 1, plus 50 à 100 mots. Tous les chapitres à peu près égaux.
 Cible : 4 270 à 4 330 mots. Détail : tome-2/analyse/NOMBRE-DE-MOTS.md.
+
+### 19 décembre 2026 — Chapitre 1 du tome 2 VALIDÉ par Joseph
+
+Réponse de Joseph : « 1 je valide ».
+- Témoignage du père spirituel : gardé (sans nom ni pays).
+- « Les lieux de l'argent » : non annoncé (jamais enseigné dans les sources).
+- Chapitre 1 validé tel quel (4 327 mots).

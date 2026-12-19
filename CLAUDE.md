@@ -283,7 +283,8 @@ TOME 2 (dossier tome-2/), état au 18 décembre 2026 :
   prière sur le sang. Plan proposé en 10
   chapitres puis 12 (option 4, demandée par Joseph le 18 décembre).
 - Réponses de l'auteur reçues : tome-2/sources/reponses-auteur-01 et 02.
-  Chapitre 1 rédigé (tome-2/manuscrit/partie-1.md), à valider.
+  Chapitre 1 validé le 19 décembre (tome-2/manuscrit/partie-1.md).
+  Cible : 4 270 à 4 330 mots par chapitre (tome-2/analyse/NOMBRE-DE-MOTS.md).
 - Règles héritées du tome 1 :
   tome-2/analyse/REGLES-DU-TOME-1.md. Modèles
   Castanou et Tunasi :

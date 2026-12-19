@@ -5,7 +5,7 @@ et 14). Vocaux 10, 11, 12 : doublons. Chaque point : présent (✓) ou
 retiré avec la raison.
 
 1. Personne ne donne un pouvoir ; « je n'ai qu'un pouvoir spirituel que Dieu donne » ✓
-2. Son père spirituel : zéro pratique, puissant dans la parole ; la maison qui tremble dans un autre pays parce qu'un directeur ne payait pas un fils spirituel ✓ (sans nom ni pays, l'auteur ne le précise pas) — **à confirmer par Joseph**
+2. Son père spirituel : zéro pratique, puissant dans la parole ; la maison qui tremble dans un autre pays parce qu'un directeur ne payait pas un fils spirituel ✓ (sans nom ni pays, l'auteur ne le précise pas) — **gardé, décision de Joseph du 19 décembre**
 3. « Les pratiques, je les ai connues par le Saint-Esprit » ; peu d'enseignement reçu sur les pratiques ✓
 4. Il préfère donner « des choses solides », des enseignements qui rendent forts ; l'enseignement transporte une connaissance ✓
 5. Certaines pratiques ne peuvent pas être données (« ça va te tuer, je sais de quoi je parle ») ; la connaissance permet de se défendre ✓
@@ -17,7 +17,7 @@ retiré avec la raison.
 11. Témoignage : respects qui s'imposent à lui à cause de son niveau de vie ; « je ne suis pas milliardaire » ✓ (« Bill Gates » non repris)
 12. L'argent ne fait pas tout mais il est le moteur de tout ; téléphone, chambre, connexion, canapé ✓
 13. Hébreux 11,3 ; Colossiens 1,16 (il disait « 1,15 » ou « 5,12 » : corrigé) ✓
-14. Son plan : définition, côté mystique, dominer l'argent, dominer la pensée, lieux de l'argent, prospérité, éléments en jeu, décharger une somme envoûtée, monter sans redescendre ✓ (ouverture de la partie) — **sauf « les lieux de l'argent »** : il ne l'enseigne nulle part dans les sources du tome 2. Le citer promettrait au lecteur un chapitre qui n'existe pas. **À demander à Joseph.**
+14. Son plan : définition, côté mystique, dominer l'argent, dominer la pensée, lieux de l'argent, prospérité, éléments en jeu, décharger une somme envoûtée, monter sans redescendre ✓ (ouverture de la partie) — **sauf « les lieux de l'argent »** : il ne l'enseigne nulle part dans les sources du tome 2. Le citer promettrait au lecteur un chapitre qui n'existe pas. **Non annoncé, décision de Joseph du 19 décembre.**
 15. Richesse financière ≠ richesse ≠ réussite ; riche sans réussir ✓ (définitions ajoutées en trop retirées)
 16. L'argent n'est pas démoniaque ; c'est un esprit, une énergie ; « je vais choquer certains » ; mal manié, il disparaît ✓
 17. La puissance d'un esprit dépend de l'énergie captée autour d'une personne ; liée à la richesse financière ; l'énergie dégagée attire l'argent ✓ (« champ magnétique » remplacé par « énergie spirituelle qui vous entoure », décision de SYNTHESE.md)
