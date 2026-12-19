@@ -578,3 +578,181 @@ Je déclare que Dieu est le premier dans mes finances. Je déclare que mon premi
 ## Vers le chapitre 4
 
 Vous savez maintenant ouvrir la porte à l'argent et la garder. Mais une autre question se pose à celui qui avance. Un jour, une saison vous sourit. Vous gagnez plus que d'habitude. Votre niveau monte. Comment faire pour qu'il ne redescende jamais ? Comment sceller ce que vous avez gagné, pour que la saison suivante ne vous ramène pas en arrière ? Et pourquoi certains ne deviennent-ils jamais riches, quel que soit leur travail ? C'est ce que le chapitre suivant va vous révéler : **monter sans redescendre, par la loi de l'autel.**
+
+
+---
+
+# Chapitre 4 — Monter sans redescendre : la loi de l'autel
+
+> « Cet homme devint riche, et il alla s'enrichissant de plus en plus, jusqu'à ce qu'il devint fort riche. »
+> **Genèse 26, verset 13**
+
+## L'autel de Gabaon
+
+Au début de son règne, le roi Salomon est jeune. Il vient de recevoir le trône de son père David, et il porte sur ses épaules un peuple immense. Avant même de commencer à gouverner, il pose un acte. La Bible le raconte ainsi : « Le roi se rendit à Gabaon pour y sacrifier, car c'était le principal des hauts lieux. Salomon offrit mille holocaustes sur l'autel » (1 Rois 3, verset 4).
+
+Mille holocaustes. Ce n'était pas une petite offrande prise sur le reste. C'était un sacrifice considérable, à la mesure du roi qu'il était devenu. Et voici ce qui arrive la nuit même : « À Gabaon, l'Éternel apparut en songe à Salomon pendant la nuit, et Dieu lui dit : Demande ce que tu veux que je te donne » (1 Rois 3, verset 5).
+
+Salomon a demandé la sagesse. Dieu la lui a donnée, et il y a ajouté la richesse et la gloire. Et le règne de Salomon n'est pas resté au niveau de ses débuts. Il est monté, et il a continué de monter. **Un autel avait été bâti à l'entrée de la saison nouvelle, et cet autel a scellé ce qui allait suivre.**
+
+Ce n'est pas un cas isolé. Quand Noé sort de l'arche, sur une terre lavée par le déluge, son premier geste est le même : « Noé bâtit un autel à l'Éternel ; il prit de toutes les bêtes pures et de tous les oiseaux purs, et il offrit des holocaustes sur l'autel » (Genèse 8, verset 20). Et Dieu répond par une parole qui fixe l'ordre du monde pour toujours : « Tant que la terre subsistera, les semailles et la moisson, le froid et la chaleur, l'été et l'hiver, le jour et la nuit ne cesseront point » (Genèse 8, verset 22). **Un autel, et ce qui avait été établi ne cessera plus.**
+
+> **L'autel ne sert pas seulement à recevoir. Il sert à faire durer.**
+
+C'est la dernière loi de la mystique de l'argent, et peut-être la plus précieuse. Car gagner une fois ne suffit pas. Ce qu'il faut, c'est monter, et ne jamais redescendre.
+
+## Une saison qui vous a souri
+
+Je veux vous apprendre comment monter en finance. Supposons que vous gagnez un montant donné. Chaque mois, c'est à peu près la même chose. Puis vient une saison qui vous sourit. Vous gagnez plus que ce que vous avez l'habitude de gagner. Comment pouvez-vous accentuer cela ? Comment pouvez-vous monter ? **Et surtout, comment faire pour ne pas redescendre ?** Quelle action spirituelle pouvez-vous poser pour maintenir cette position et ne jamais retomber en dessous ?
+
+Beaucoup de personnes connaissent ces saisons. Un mois, le commerce marche très bien. Une année, les contrats arrivent. Puis, sans savoir pourquoi, tout revient au niveau d'avant, et parfois plus bas encore. Elles ont goûté à un niveau supérieur, mais elles n'ont pas su le garder. **La saison est passée, et elle n'a rien laissé derrière elle.**
+
+Prenons un exemple. Vous gagnez 10 000 francs. Quelque temps après, vous commencez à gagner 12 000. Comment faire pour ne jamais régresser vers 10 000, ou même vers 9 000 ? Autrement dit, comment maintenir un standard ? Si vous gagnez au moins 20 000 aujourd'hui, et que vous faites ce que je vais vous enseigner, vous verrez que vous ne descendrez plus. Ce sera soit égal, soit supérieur à 20 000. Et le jour où cela dépasse, où cela monte à 22 000, vous faites la même chose. Vous verrez que cela ne descendra plus, mais que cela montera de façon progressive.
+
+**Chaque nouveau niveau devient votre nouveau plancher.** Vous ne repartez plus de zéro à chaque saison. Vous partez du niveau que vous avez scellé. C'est ce que la Bible dit d'Isaac : « Isaac sema dans ce pays, et il recueillit cette année le centuple ; car l'Éternel le bénit. Cet homme devint riche, et il alla s'enrichissant de plus en plus, jusqu'à ce qu'il devint fort riche » (Genèse 26, versets 12 et 13). Il ne monte pas puis redescend. **Il va s'enrichissant de plus en plus.** C'est le chemin que Dieu veut pour vous.
+
+Cela s'appelle **la loi de l'autel.**
+
+## Ce qu'est un autel
+
+La loi de l'autel consiste à bâtir un autel. Mais que fait un autel ? Quel est son rôle ?
+
+Écoutez bien cette définition, car elle est la clé de tout ce chapitre : **un autel est un mécanisme spirituel qui perpétue un mouvement dans l'atmosphère spirituelle.** Je le redis : un autel est un mécanisme qui perpétue un mouvement dans l'atmosphère spirituelle.
+
+C'est pourquoi vous verrez que, dans les villages, il y a des autels. Chaque année, on y fait des cérémonies. Pourquoi ? Pour pérenniser. On bâtit des autels afin de faire durer le pouvoir du village, de perpétuer ce qui a été établi. Ceux qui les bâtissent savent ce qu'ils font : un autel n'est pas fait pour un jour. Il est fait pour que ce qui a été posé continue dans le temps.
+
+La Bible connaît cette fonction de l'autel. Abraham bâtissait un autel partout où Dieu lui parlait : « L'Éternel apparut à Abram, et dit : Je donnerai ce pays à ta postérité. Et Abram bâtit là un autel à l'Éternel, qui lui était apparu » (Genèse 12, verset 7). La promesse venait d'être donnée. L'autel la fixait dans le lieu, pour la suite des générations. Samuel, après une victoire, a dressé une pierre et l'a appelée Ében-Ézer, en disant : « Jusqu'ici l'Éternel nous a secourus » (1 Samuel 7, verset 12). **Ce que Dieu a fait jusqu'ici, l'autel le scelle pour la suite.**
+
+Si vous voulez monter en finance, il va falloir que vous appliquiez la loi de l'autel. Quand une saison vous a fait monter, vous bâtissez un autel pour que ce mouvement se perpétue, pour que le niveau atteint ne soit pas un passage, mais une demeure.
+
+## Comment bâtir l'autel
+
+Voici maintenant comment cela se fait. Admettons que vous gagnez 500 000 francs par mois. Quand vous déduisez tout de votre chiffre d'affaires, il vous reste 500 000 francs. Et voici qu'une saison arrive, peut-être même une seule semaine, où vous avez tellement vendu que vous avez gagné 800 000 francs dans le mois. Que devez-vous faire ?
+
+Puisque vous avez gagné plus que d'habitude, **vous prenez un montant donné, un montant conséquent.** Car vous savez vous-même ce que représentent ces 800 000 francs, et ce que vous pouvez réaliser avec. C'est aussi la loi du sacrifice. **Il faut prendre un montant sacrificiel**, un montant assez conséquent pour qu'il vous coûte. Un autel ne se bâtit pas avec ce qui ne compte pas.
+
+Qu'est-ce qu'un montant sacrificiel ? Il n'y a pas de chiffre fixe. Ce qui est sacrificiel pour l'un ne l'est pas pour l'autre. Pour celui qui gagne 50 000 francs par mois, 10 000 francs peuvent être un vrai sacrifice. Pour celui qui gagne 800 000 francs, 10 000 francs ne sont qu'une petite pièce. **Le sacrifice se mesure à ce qu'il vous coûte, pas à ce qu'il pèse aux yeux des autres.** Jésus a regardé une veuve pauvre mettre deux petites pièces dans le tronc du temple, et il a dit à ses disciples : « Je vous le dis en vérité, cette pauvre veuve a donné plus qu'aucun de ceux qui ont mis dans le tronc ; car tous ont mis de leur superflu, mais elle a mis de son nécessaire, tout ce qu'elle possédait, tout ce qu'elle avait pour vivre » (Marc 12, versets 43 et 44). Dieu ne regarde pas la taille du billet. Il regarde ce que ce billet représente pour celui qui le donne. Demandez-vous donc honnêtement : quel montant, pris sur ce que cette saison m'a donné, me coûte vraiment ? C'est celui-là que vous mettez sur l'autel.
+
+Vous prenez cet argent, vous priez dessus, et vous dites :
+
+> **« Seigneur, je prends cet argent pour bâtir un autel avec toi. Je prends cet argent pour bâtir un autel pour sceller ce que j'ai gagné. Et je te déclare que je ne descendrai pas. Je prends cet argent en guise de sacrifice pour bâtir cet autel. »**
+
+Ensuite, **vous allez remettre cet argent à votre père spirituel**, pour qu'il prie dessus et qu'il scelle ce que vous avez demandé. Vous le remettez à votre père spirituel, ou à un homme de Dieu qui vous connaît et dont vous savez qu'il a l'onction. Vous bâtissez ainsi l'autel dans la vie de votre père spirituel, de votre père dans la foi, ou de l'homme de Dieu que vous connaissez.
+
+Écoutez-moi : il y a des personnes qui n'ont pas de père spirituel. Ce n'est pas une bonne chose. Dans le premier tome, je vous ai parlé de l'importance d'avoir un père spirituel, un homme de Dieu qui vous couvre et qui prie pour vous. **Celui qui veut bâtir un autel doit savoir où le bâtir.**
+
+Et si l'homme de Dieu est très occupé, si vous ne pouvez pas l'approcher ? Si vous êtes dans une église où il y a l'onction, où il y a la puissance, et que l'homme de Dieu n'a pas le temps, vous pouvez également consacrer cet argent vous-même. **Vous parlez sur l'argent, et vous allez le déposer** dans la corbeille, dans la caisse, ou dans la boîte à offrandes. Mais si l'homme de Dieu n'est pas trop occupé et que vous pouvez l'approcher, approchez-le et remettez-le-lui. Vous bâtissez ainsi l'autel avec l'homme de Dieu, ou avec l'église. Et votre niveau va monter.
+
+Quand vous avez bâti cet autel, l'homme de Dieu prie pour vous et il scelle. **Je vous le promets : vous ne descendrez pas.**
+
+Résumons les étapes, pour que vous ne les oubliiez pas :
+- **Reconnaissez la saison.** Vous avez gagné plus que d'habitude. Ne laissez pas ce moment passer sans rien faire.
+- **Prenez un montant sacrificiel** sur ce que cette saison vous a donné.
+- **Priez dessus** : « Seigneur, je prends cet argent pour bâtir un autel avec toi, pour sceller ce que j'ai gagné. Je déclare que je ne descendrai pas. »
+- **Remettez-le** à votre père spirituel ou à un homme de Dieu qui a l'onction, ou, s'il n'est pas accessible, consacrez-le et déposez-le à l'église.
+- **Recommencez** chaque fois qu'une nouvelle saison vous fait monter plus haut.
+
+Et vous qui êtes salarié, ne pensez pas que cette loi n'est pas pour vous. Quand vous bâtissez cet autel après une augmentation, après une prime, après une bonne année, la conséquence sera positive pour vous aussi : **vous allez recevoir davantage de promotions.**
+
+## Ne bâtissez pas sur le sable
+
+Un avertissement maintenant, et il est sérieux. **L'endroit où vous bâtissez compte.** Si vous bâtissez votre autel chez une personne qui n'a pas la grâce, l'autel s'écroule.
+
+Vous ne pouvez pas prétendre construire un grand bâtiment, un immeuble neuf, sur une terre sablonneuse, au bord de la plage, là où le sol ne tient pas. Vous ne pouvez pas. Avant de bâtir, il faut savoir chez qui et où vous bâtissez cet autel.
+
+Jésus a donné la même image : « Quiconque entend ces paroles que je dis et les met en pratique, sera semblable à un homme prudent qui a bâti sa maison sur le roc » (Matthieu 7, verset 24). Et il ajoute : « Mais quiconque entend ces paroles que je dis, et ne les met pas en pratique, sera semblable à un homme insensé qui a bâti sa maison sur le sable. La pluie est tombée, les torrents sont venus, les vents ont soufflé et ont battu cette maison : elle est tombée, et sa ruine a été grande » (Matthieu 7, versets 26 et 27). Les deux maisons étaient peut-être semblables. Ce qui les a séparées, c'est le sol.
+
+Ne remettez donc pas votre sacrifice à n'importe qui. Ne le remettez pas à celui qui vous impressionne par ses paroles mais dont la vie ne porte pas de fruit. **Bâtissez sur un homme de Dieu dont vous connaissez la grâce, la vie et l'onction.** C'est cela, le roc.
+
+Comprenez aussi ce que l'autel n'est pas. **Ce n'est pas un achat.** Vous n'achetez pas la bénédiction de Dieu, et vous ne payez pas l'homme de Dieu pour un miracle. Dieu n'est à vendre à personne. L'autel est un acte de foi et de reconnaissance : vous reconnaissez que la saison vient de Dieu, et vous lui rendez une part de ce qu'il vous a donné pour que le mouvement continue. Le roi David l'avait compris quand il disait devant tout le peuple : « Tout vient de toi, et nous recevons de ta main ce que nous t'offrons » (1 Chroniques 29, verset 14). Ce que vous mettez sur l'autel venait déjà de Dieu. **Vous ne lui donnez rien qu'il ne vous ait d'abord donné. Mais en le lui rendant, vous scellez ce qu'il a commencé.**
+
+Et sur ceux qui bâtiront cet autel, voici ce que je déclare. Je vous donne cette connaissance en ma qualité de prophète : que le Dieu de mon père, le Dieu qui m'a appelé, le Dieu dont je suis le prophète, réponde en votre faveur quand vous bâtirez vos autels, que ce soit chez votre père spirituel ou chez votre père dans la foi. **Que Dieu concrétise cela, au nom de Jésus.**
+
+## La capacité de richesse que vous portez
+
+Il y a une chose que vous devez comprendre maintenant, et elle va nous conduire vers la partie suivante de ce livre. Quand on parle de richesse, voici la vérité : **vous ne deviendrez jamais riche au-delà de la capacité de richesse que vous portez.**
+
+Vous pouvez travailler dur. Vous pouvez avoir trois emplois. Et quelqu'un d'autre, avec un seul emploi, gagne le même montant que vous qui en avez trois. Vous pouvez avoir quatre emplois, cinq, ou même vingt petits travaux : à la fin du mois, c'est toujours le même résultat. Pourquoi ? Parce que la prospérité financière dépend de la capacité de prospérité que vous portez. **La richesse ne dépend pas du nombre de travaux que vous avez. Elle ne dépend pas de l'heure à laquelle vous vous réveillez, ni de l'heure à laquelle vous rentrez.** Elle dépend de cette mesure que vous portez.
+
+Comprenez-moi bien : le travail est nécessaire, et la Bible condamne la paresse. Mais le travail seul ne fait pas tout. Jean-Baptiste l'a dit : « Un homme ne peut recevoir que ce qui lui a été donné du ciel » (Jean 3, verset 27).
+
+Et voici la bonne nouvelle : **cette capacité se modifie.** Il y a une manière de l'élargir. Par quel mécanisme ? **Par le mécanisme des dons, des offrandes, et du bien que l'on fait aux autres.** Si vous voulez élargir votre mesure de prospérité, il va falloir que vous fassiez du bien aux gens : aux veuves, aux orphelins, aux démunis. Ces personnes-là, nous les appelons **des détenteurs de grâce.** Je vous expliquerai dans la partie suivante pourquoi la Bible demande de faire du bien aux veuves et aux orphelins, et ce qui se passe spirituellement quand quelqu'un perd son conjoint ou ses parents. Vous n'en avez peut-être jamais entendu parler.
+
+Il y a des dimensions de grâce, des limites de prospérité, que vous ne pourrez pas dépasser si vous n'élargissez pas votre mesure. Et pour l'élargir, vous devez faire du bien aux veuves et aux orphelins. Le livre des Proverbes l'affirme : « Tel, qui donne libéralement, devient plus riche ; et tel, qui épargne à l'excès, ne fait que s'appauvrir. L'âme bienfaisante sera rassasiée, et celui qui arrose sera lui-même arrosé » (Proverbes 11, versets 24 et 25). Et encore : « Les présents d'un homme lui élargissent la voie, et lui donnent accès auprès des grands » (Proverbes 18, verset 16). **Les présents élargissent la voie.** C'est exactement de cela qu'il s'agit.
+
+N'oubliez pas non plus l'Église. C'est là aussi que vous pouvez élargir votre mesure, et même vous connecter à des onctions. Si vous pouvez acheter des chaises, parlez dessus et allez les offrir. Si vous pouvez acheter un terrain, parlez dessus et faites-le. Si vous pouvez acheter des instruments, parlez dessus et offrez-les. **Cela va élargir votre mesure de prospérité.**
+
+Souvenez-vous d'Abraham. Assis à l'entrée de sa tente, il voit trois hommes passer. « Quand il les vit, il courut au-devant d'eux, depuis l'entrée de sa tente, et se prosterna en terre » (Genèse 18, verset 2). Il leur dit : « Venez ». Il les reçoit, il les sert, il leur fait préparer un repas. Et c'est en les servant que Dieu lui révèle ce qu'il va faire de Sodome et Gomorrhe : « Alors l'Éternel dit : Cacherai-je à Abraham ce que je vais faire ? » (Genèse 18, verset 17). La lettre aux Hébreux le rappelle : « N'oubliez pas l'hospitalité ; car, en l'exerçant, quelques-uns ont logé des anges, sans le savoir » (Hébreux 13, verset 2). **En servant, Abraham est entré dans les secrets de Dieu.**
+
+> **Tu deviendras pauvre si tu es avare.**
+
+Certains disent qu'ils ne sont pas encore assez riches pour faire du bien. Écoutez-moi : vous n'avez pas besoin d'être très riche pour cela. Vous n'avez pas besoin de gagner beaucoup. Décidez-vous. Organisez-vous. **Et faites du bien comme vous le pouvez.** Cela rejoint ce que je vous enseignerai sur le sang : par les bonnes actions, on peut orienter son sang vers la richesse.
+
+## L'excellence et l'esprit d'entreprise
+
+Votre mesure de prospérité dépend aussi de votre domaine. Vous devez savoir dans quel secteur vous allez travailler, dans quel domaine vous, vous pouvez réussir. **Et il faut bien faire votre travail.**
+
+Si vous êtes homme de Dieu, concentrez-vous sur le ministère. Si vous cuisinez, il faut bien cuisiner. Si vous êtes banquier, peu importe votre secteur d'activité : accrochez-vous, et soyez excellent. Vous deviendrez riche en travaillant dans votre domaine et en étant excellent. **Vous pouvez prier en langues, vous pouvez jeûner : si vous n'êtes pas excellent, vous n'avancerez pas.** Le livre des Proverbes le dit : « Si tu vois un homme habile dans son ouvrage, il se tient auprès des rois ; il ne se tient pas auprès des gens obscurs » (Proverbes 22, verset 29). Et devenir riche, c'est aussi un choix que l'on fait.
+
+J'ajoute une chose. Si vous êtes salarié, je vous redis ce que je vous ai dit dans le premier tome, quand je vous ai parlé de la dîme : ne vous contentez pas de votre salaire. J'ai observé les personnes riches d'aujourd'hui : ce sont des personnes qui ont entrepris. **C'est l'esprit d'entreprise qui vous rendra riche, qui vous rendra grand.**
+
+Et si vous voulez entreprendre, dans quelque domaine que ce soit, cherchez le soutien du Saint-Esprit et de Jésus. Car écoutez-moi : **les hommes de Dieu ne peuvent rien créer. C'est Dieu qui exauce.** Il est vrai que nous avons des capacités spirituelles qui nous sont conférées par le ciel, à cause du mandat et de la mission. Il est bon d'avoir quelqu'un qui a une autorité spirituelle pour prier pour vous. Mais au-delà de tout, c'est Dieu qui exauce. Paul l'a écrit : « Ce n'est pas celui qui plante qui est quelque chose, ni celui qui arrose, mais Dieu qui fait croître » (1 Corinthiens 3, verset 7).
+
+## Une parole aux hommes de Dieu, et à ceux qu'ils portent
+
+À vous qui êtes hommes de Dieu, et qui lisez ce livre, je veux dire une chose. Vous avez été formés, vous êtes passés chez vos pères spirituels, et aujourd'hui vous apprenez aussi de moi. Comprenez que **chacun a sa grâce.** Que personne ne vous dise : « Voici le secret de mon ministère, voici le secret de ma réussite. » Certes, nous avons des connaissances. **Mais tout est une question de grâce.** Je connais des hommes qui jeûnent beaucoup, qui prient beaucoup, et leur ministère ne bouge pas. Je ne me moque pas d'eux. Je dis seulement que c'est Dieu qui fait grâce. Vous pouvez beaucoup prier, ou ne pas beaucoup prier : c'est Dieu qui fait grâce.
+
+Que chacun soit donc stable dans son domaine, et qu'il cherche à être excellent. Si Dieu vous confie un grand ministère, faites-le. Si c'est un petit ministère, faites-le, et faites-le bien. Dans la parabole des talents, le maître dit à celui qui a fait fructifier ce qu'il avait reçu : « C'est bien, bon et fidèle serviteur ; tu as été fidèle en peu de chose, je te confierai beaucoup » (Matthieu 25, verset 21). Si vous avez aujourd'hui un petit ministère, concentrez-vous sur les petits. Aimez-les, enseignez-les, priez pour eux. **Et Dieu vous confiera des directeurs, des cadres d'entreprise, des ministres, des présidents.** Que cette grâce vous soit accordée.
+
+Et à vous qui êtes portés par un homme de Dieu, je dis ceci : les hommes de Dieu se sacrifient beaucoup. **Un homme de Dieu qui prie pour vous mérite votre respect. Il mérite votre prière. Il mérite vos offrandes, vos actions, votre soutien.** Vous ne pouvez pas vouloir que quelqu'un soit à genoux, devant sa Bible, en train de parler au Seigneur pour vous, pendant que vous, vous dormez, et ne lui donner en retour qu'un « Que Dieu vous bénisse ». Un « Que Dieu vous bénisse » ne paie pas le loyer. Soyez réalistes. Décidez de lui faire du bien. Car s'il est bien entouré, il sera bien concentré sur sa mission. Il n'y a pas un grand homme de Dieu dans ce monde qui n'ait pas des personnes qui le soutiennent. Sans cela, rien ne peut avancer.
+
+---
+
+## Prière
+
+Seigneur, Dieu de mon père, je te remercie pour chaque saison où tu m'as fait monter. Tout vient de toi, et je reçois de ta main ce que je t'offre. Aujourd'hui, je viens bâtir un autel avec toi. Je prends ce sacrifice pour sceller ce que tu m'as permis de gagner. Je déclare devant toi que je ne descendrai pas.
+
+Conduis-moi vers le roc. Donne-moi un père spirituel, un homme de Dieu qui a ta grâce, ton onction, et une vie qui porte du fruit, afin que je ne bâtisse pas sur le sable. Élargis ma mesure de prospérité. Ouvre mon cœur aux veuves, aux orphelins, aux démunis. Délivre-moi de l'avarice. Rends-moi excellent dans mon domaine, et donne-moi l'esprit d'entreprise. Fais-moi aller en m'enrichissant de plus en plus, pour ta gloire. Au nom de Jésus-Christ. Amen.
+
+## Déclaration
+
+Je déclare que chaque niveau que Dieu me donne devient mon nouveau plancher. Je déclare que je monte, et que je ne redescends pas. Je déclare que mes autels sont bâtis sur le roc. Je déclare que ma mesure de prospérité s'élargit par le bien que je fais. Je ne suis pas avare : je donne, et je deviens plus riche. Je suis excellent dans mon domaine. Je vais en m'enrichissant de plus en plus. Au nom de Jésus-Christ. Amen.
+
+---
+
+## Faites le point
+
+**Pour comprendre**
+
+1. Qu'est-ce qu'un autel, selon la définition donnée dans ce chapitre ? Expliquez-la avec vos propres mots.
+2. Relisez 1 Rois 3, versets 4 et 5, puis Genèse 8, versets 20 à 22. Qu'est-ce que ces deux autels ont produit ?
+3. Pourquoi l'endroit où l'on bâtit l'autel compte-t-il autant ? Que signifie bâtir sur le sable ?
+4. Pourquoi quelqu'un qui a trois emplois peut-il gagner autant qu'un autre qui n'en a qu'un ? Comment la mesure de prospérité peut-elle s'élargir ?
+5. Que mérite un homme de Dieu qui prie pour vous ? Que faites-vous aujourd'hui pour le soutenir ?
+6. Relisez Marc 12, versets 41 à 44. Selon cet exemple, comment savoir si un montant est vraiment sacrificiel pour vous ?
+
+**Pour pratiquer**
+
+1. **Préparez votre autel.** Dans votre cahier, notez votre revenu habituel. La prochaine fois qu'une saison vous fait monter, ne laissez pas passer le moment : prenez un montant qui vous coûte, priez dessus avec la parole de ce chapitre, et remettez-le à votre père spirituel ou à un homme de Dieu qui a la grâce.
+2. **Si vous n'avez pas de père spirituel**, priez pendant sept jours pour que Dieu vous conduise vers un homme de Dieu dont la vie et l'onction sont reconnues. N'agissez pas dans la précipitation.
+3. **Élargissez votre mesure.** Ce mois-ci, faites un bien concret à une veuve, à un orphelin ou à une personne démunie, selon vos moyens. Parlez sur votre don avant de le remettre.
+4. **Choisissez l'excellence.** Écrivez trois choses que vous pouvez mieux faire dans votre travail dès cette semaine. Faites-les.
+
+**Le verset à retenir**
+
+« Cet homme devint riche, et il alla s'enrichissant de plus en plus, jusqu'à ce qu'il devint fort riche » (Genèse 26, verset 13).
+
+## Ce qu'il faut retenir
+
+- **Un autel est un mécanisme spirituel qui perpétue un mouvement dans l'atmosphère spirituelle.**
+- **Quand une saison vous fait monter, bâtissez un autel** avec un montant sacrificiel, pour sceller le nouveau niveau.
+- **Remettez ce sacrifice à votre père spirituel** ou à un homme de Dieu qui a l'onction ; s'il est trop occupé, consacrez-le et déposez-le à l'église.
+- **Chaque nouveau niveau devient votre nouveau plancher.** Vous ne descendez plus ; vous montez de façon progressive.
+- **Ne bâtissez pas sur le sable** : si celui qui reçoit l'autel n'a pas la grâce, l'autel s'écroule (Matthieu 7, versets 24 à 27).
+- **Vous ne deviendrez jamais riche au-delà de la capacité de richesse que vous portez.** Elle s'élargit par les dons, les offrandes et le bien fait aux veuves, aux orphelins et aux démunis.
+- **Tu deviendras pauvre si tu es avare.** Faites du bien comme vous le pouvez.
+- **Soyez excellent dans votre domaine**, ayez l'esprit d'entreprise, et souvenez-vous que c'est Dieu qui exauce.
+
+## Vers la partie 2
+
+Vous avez maintenant traversé toute la mystique de l'argent. Vous savez ce qu'est l'argent, comment le dominer, comment ouvrir sa porte et la garder, et comment monter sans redescendre. Mais une clé revient sans cesse, et nous n'avons fait que l'entrevoir : **le don.** Pourquoi le bien que l'on fait aux veuves et aux orphelins élargit-il la mesure de prospérité ? Pourquoi chaque forme de don a-t-elle son propre effet ? Qui sont ces détenteurs de grâce ? C'est ce que la partie suivante va vous révéler : **le code et le pouvoir des dons.**
