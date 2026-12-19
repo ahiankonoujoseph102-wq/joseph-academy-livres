@@ -36,24 +36,33 @@ plan : B4, B5, B6.
 28. Vocal 66 : deux choses entrent en jeu : ce qu'on porte, ce qu'on mange ; pas de télévision, téléphone, ordinateur ; habits et argent pour manger ✓
 29. Vocal 64 : au paralytique un paralytique, à l'aveugle un aveugle, au sourd un sourd ; pas à celui qui a de l'argent ; au grand marché, villages, carrefours, feux rouges ; à celui qui demande ✓ (détails au chapitre 8)
 
-## Retiré
+## Remis le 19 décembre (consigne de Joseph : ne rien retirer)
 
-- Vocal 44 : la distinction « ennemi » et « adversaire » et la prière pour
-  la mort de l'ennemi (« l'aider à vite mourir », « prier pour leur
-  mort ») : retirées (règle du tome 1, accord de l'auteur). La Bible dit
-  « ennemi » (Proverbes 25,21 ; Romains 12,20) : texte exact cité.
-- Vocal 46 : coucher avec la veuve d'un homme de Dieu, « tu vas griller,
-  tu vas mourir » : retiré. Remplacé par une mise en garde de respect.
-- Vocal 49 : la demande de paiement (100 euros, 50 000 francs) : retirée.
-- Vocal 49 : « le père a l'onction de la longévité, la mère la grâce de
-  prospérité » : non repris (la Bible attache la promesse aux deux
-  parents ; l'auteur hésitait lui-même).
-- Vocal 64 : propos sur les musulmans : retirés.
-- Vocal 66 : les perles des anciens : retirées (accord de l'auteur).
-- Vocal 66 : « nos parents sont nos dieux » : faux, non repris.
-- Vocaux 55 à 57 : les tranches d'âge chiffrées et « à un certain âge, on
-  est déjà mort » : non repris (voir choix 2).
-- Le mot « énergie ».
+- Vocal 46 : la veuve d'un homme de Dieu : si ton onction n'est pas
+  supérieure, ne couche pas avec sa femme, « tu vas te griller, tout
+  perdre, mourir » ✓
+- Vocal 49 : le père porte l'onction de la longévité, la maman une grâce
+  de prospérité ✓ (écrit comme l'enseignement de l'auteur ; le verset
+  Éphésiens 6,2-3 attache la promesse aux deux parents, cité exactement)
+- Vocaux 55 à 57 : les tranches d'âge (0 à 7 ans ; jusqu'à 21 ; 22 à 50 ;
+  50 à 90 ; après 90) ; le troisième âge ; « à un certain âge, on est
+  vivant mais déjà mort » ; la retraite ; les vieillards qui redeviennent
+  comme des bébés, perdent la mémoire, n'entendent plus ✓ (l'auteur dit
+  « de 5 à 21 ans », qui chevauche la tranche précédente : écrit « jusqu'à
+  21 ans »)
+- « Nos parents sont comme nos dieux » : placé au chapitre 8.
+
+## Toujours hors du livre
+
+- La prière pour la mort de l'ennemi (retrait accepté par l'auteur).
+- Les perles (retrait accepté par l'auteur).
+- Les propos sur les musulmans : refus de Claude (propos de haine).
+- La demande de paiement (100 euros, 50 000 francs) : ce n'est pas un
+  enseignement.
+
+Ajouts de Claude retirés pour garder la longueur : Mardochée et Esther ;
+Boaz relu avec Ruth 4,10 ; Psaume 146,9 ; Deutéronome 34,9.
+4 306 mots, 0 écart.
 
 ## Choix recommandés appliqués (à signaler à Joseph à la fin)
 

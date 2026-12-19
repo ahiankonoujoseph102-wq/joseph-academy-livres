@@ -37,12 +37,12 @@ du billet, perles). Chaque ligne est cochée quand le passage est remis.
   spirituelles »
 
 ## Chapitre 7
-- [ ] La veuve d'un homme de Dieu : « tu vas griller, tu vas mourir »
-- [ ] Le père porte l'onction de la longévité, la mère la grâce de
+- [x] La veuve d'un homme de Dieu : « tu vas griller, tu vas mourir »
+- [x] Le père porte l'onction de la longévité, la mère la grâce de
   prospérité (enseignement de l'auteur)
-- [ ] « Nos parents sont comme nos dieux sur la terre » (sans écrire que
+- [x] « Nos parents sont comme nos dieux sur la terre » (sans écrire que
   la Bible le dit)
-- [ ] Les tranches d'âge chiffrées ; « à un certain âge, on est déjà mort »
+- [x] Les tranches d'âge chiffrées ; « à un certain âge, on est déjà mort »
 
 ## Chapitre 8
 - [x] « Toute personne qui se lève contre moi, qu'elle devienne aveugle »
