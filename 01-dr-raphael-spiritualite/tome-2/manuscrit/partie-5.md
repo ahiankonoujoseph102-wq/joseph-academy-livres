@@ -411,7 +411,7 @@ Recevoir est une chose. Garder en est une autre. Il y a des bénédictions qui s
 
 Beaucoup se sont réjouis d'une promotion, d'un mariage, d'une maison, d'une entreprise qui démarre, et ont cessé de prier le jour où ils ont reçu. Ils pensaient que le combat était fini. Il commençait. La bénédiction reçue sans combat est une maison sans gardien. **Ce que vous n'avez pas le courage de défendre, quelqu'un aura le courage de vous le prendre.**
 
-Je vous l'ai montré dans la première partie de ce livre : il y a des hommes qui montent et qui redescendent, parce qu'ils n'ont pas su garder ce qu'ils avaient reçu. Celui qui est un combattant, lui, peut y arriver. Il monte, et il reste.
+Dans la première partie de ce livre, je vous ai montré comment monter sans redescendre. Beaucoup montent puis redescendent, parce qu'ils n'ont pas su garder ce qu'ils avaient reçu. Celui qui est un combattant, lui, peut y arriver. Il monte, et il reste.
 
 ## La quatrième raison : pour activer votre destin
 
@@ -423,7 +423,7 @@ Il y a des personnes qui disent : « Le spirituel, ce n'est pas pour moi. » Je 
 
 Il y a des personnes qui sont mortes, et des personnes qui vivent aujourd'hui dans la misère, qui devaient normalement être des autorités. Des personnes qui devaient être des ambassadeurs, des présidents, de grands docteurs, de grands chirurgiens, des ministres. Des personnes qui avaient une grande destinée. Et elles sont dans la misère, ou elles sont mortes, **parce qu'elles ont négligé le combat spirituel.** Le projet de Dieu était là. Le combat n'a pas été mené. Le projet est resté un projet.
 
-Dans la partie de ce livre consacrée au sang, je vous montre quatre choses qui empêchent une personne d'entrer dans sa destinée ou de réussir dans la vie. Je vous le promets : si ces quatre choses ne sont pas dans votre vie, vous réussirez. **Et ces quatre choses, vous ne pouvez les vaincre que par le combat spirituel.**
+Dans la partie de ce livre consacrée au sang, je vous ai montré quatre choses qui empêchent une personne d'entrer dans sa destinée ou de réussir dans la vie. Je vous le promets : si ces quatre choses ne sont pas dans votre vie, vous réussirez. **Et ces quatre choses, vous ne pouvez les vaincre que par le combat spirituel.**
 
 ## La cinquième raison : le monde dans lequel vous vivez
 
@@ -947,7 +947,7 @@ Tout cela est inspiré du monde spirituel. C'est d'ailleurs pourquoi certaines f
 
 Voici maintenant ce que je veux que vous compreniez, et que peu d'hommes de Dieu vous enseigneront de cette manière. **Dans le monde spirituel, aussi puissant que vous soyez, quelle que soit l'onction que vous dégagez, avant que quelque chose ne vous arrive, une juridiction spirituelle s'établit.**
 
-Je vous l'ai dit au chapitre sur le combat : il y a des forces de la nature, des esprits, qui combattent les gens de façon volontaire. Mais avant que ces esprits ne passent à l'acte pour vous faire du mal, une décision est prise. Ils vous convoquent dans une juridiction, sans que vous ayez rien fait pour cela, pour dire qu'ils veulent votre mort, votre échec, votre chute.
+Je vous l'ai dit dans la partie consacrée au sang : il y a des forces de la nature, des esprits errants, qui combattent les gens de façon volontaire. Mais avant que ces esprits ne passent à l'acte pour vous faire du mal, une décision est prise. Ils vous convoquent dans une juridiction, sans que vous ayez rien fait pour cela, pour dire qu'ils veulent votre mort, votre échec, votre chute.
 
 **Chaque nuit, l'être humain est confronté à un jugement.** Celui qui s'endort n'est pas tout à fait le même que celui qui se réveille, parce que dans la nuit profonde, un jugement s'est fait. Pourquoi certains se couchent et ne se réveillent pas ? Voilà l'explication : dans le monde spirituel, une décision a été prise. Le diable prend toujours des décisions contre nous, pour que nous ne puissions pas vivre, pour que nous ne nous réveillions pas, pour que notre ministère échoue.
 
