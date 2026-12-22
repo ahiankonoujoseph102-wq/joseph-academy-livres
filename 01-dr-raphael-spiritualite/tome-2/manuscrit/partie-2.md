@@ -11,7 +11,7 @@ Cette deuxième partie vous fait entrer dans ce code. Vous découvrirez d'abord 
 
 ---
 
-# Chapitre 5 — Ce que l'on donne, et pourquoi chaque geste compte
+# Chapitre 3 — Ce que l'on donne, et ce que les dons produisent
 
 > « Ne vous y trompez pas : on ne se moque pas de Dieu. Ce qu'un homme aura semé, il le moissonnera aussi. »
 > **Galates 6, verset 7**
@@ -146,59 +146,7 @@ On peut célébrer un homme de Dieu. On peut le féliciter, l'encourager, l'hono
 
 À vous qui êtes hommes de Dieu, je dis : faites très attention quand les gens vous disent « Tu es mon dieu ». **Car Dieu n'aime pas qu'on partage la gloire avec lui.** Il l'a dit lui-même : « Je suis l'Éternel, c'est là mon nom ; et je ne donnerai pas ma gloire à un autre » (Ésaïe 42, verset 8). Si Dieu vous utilise, quelle que soit la dimension, haute ou non, la gloire n'est pas à vous. Les hommes peuvent vous honorer, vous faire des présents : cela, c'est pour vous. **Mais la gloire et la magnificence reviennent à Jésus.**
 
----
-
-## Prière
-
-Seigneur, Dieu de gloire, Dieu de prospérité, merci pour ta grâce et pour ta présence. Je te demande que l'esprit de sagesse, l'esprit de discernement, l'esprit de connaissance et l'esprit de compréhension soient mon partage. Que tout ce que j'apprends n'émane pas des hommes, mais vienne de toi seul.
-
-Garde-moi de chercher les recettes en oubliant ta face. Rends ma vie de prière vraie, et ma foi vivante. Apprends-moi à savoir ce que je fais quand je donne : à sceller par l'offrande, à te remercier, à honorer ceux qui prient pour moi, à tenir mes engagements, à partager mon pain, et à accomplir mes vœux. Que je ne donne la gloire à aucun homme, mais à toi seul. Et que, peu importe la personne qui mettra ces choses en pratique, le résultat soit tangible et palpable. Au nom de Jésus-Christ. Amen.
-
-## Déclaration
-
-Je déclare que ma relation avec Dieu est la base de toute ma vie. Je ne cherche pas seulement ce qui marche : je cherche ce qui vient de Dieu. Je sais ce que je fais quand je donne. Je scelle ce que je reçois. Je remercie Dieu pour ce qu'il a fait. J'accomplis mes vœux sans tarder. J'honore les serviteurs de Dieu, et je rends toute la gloire à Jésus. Ce que je sème, je le moissonnerai. Au nom de Jésus-Christ. Amen.
-
----
-
-## Faites le point
-
-**Pour comprendre**
-
-1. Pourquoi les connaissances de ce livre peuvent-elles ne donner aucun résultat dans la vie de quelqu'un ? Que sont-elles pour celui qui est fort, pour celui qui est moyen, et pour celui qui est au plus bas ?
-2. Relisez Exode 7, versets 10 à 12. Que nous apprend ce passage sur le résultat d'une pratique ?
-3. Quelle est la différence entre une offrande et un remerciement ? Entre un remerciement et une reconnaissance ?
-4. Pourquoi l'offrande vient-elle après le service ? Que veut dire sceller ?
-5. Qu'est-ce qu'un vœu ? Que dit Ecclésiaste 5, versets 3 et 4, à celui qui en a fait un ?
-6. Expliquez avec vos propres mots l'image de l'ambassadeur et du visa. Pourquoi aucun homme de Dieu n'est-il un dieu ?
-
-**Pour pratiquer**
-
-1. **Examinez votre vie de prière.** Pendant sept jours, notez chaque soir combien de temps vous avez réellement passé avec Dieu. Fixez-vous un temps de prière vrai, et tenez-le.
-2. **Faites la liste de vos dons de l'année écoulée.** À côté de chacun, écrivez ce qu'il était vraiment : une offrande, un don, un remerciement, une reconnaissance, un appel de fonds, un repas partagé ou un vœu.
-3. **Repérez vos vœux non accomplis.** Écrivez toute promesse faite à Dieu qu'il a honorée et que vous n'avez pas encore tenue. Fixez une date pour l'accomplir.
-4. **Remerciez.** Pensez à une chose précise que Dieu a faite pour vous ces derniers mois. Préparez un remerciement, présentez-le à Dieu en prière, et allez le déposer.
-
-**Le verset à retenir**
-
-« Ce qu'un homme aura semé, il le moissonnera aussi » (Galates 6, verset 7).
-
-## Ce qu'il faut retenir
-
-- **Dieu regarde d'abord celui qui donne, puis ce qu'il donne** (Genèse 4, versets 4 et 5).
-- **Sans prière, sans foi et sans vie de sanctification, ces connaissances peuvent ne rien donner.** Elles sont un raccourci pour le fort, un complément pour le moyen, un point d'appui pour le faible.
-- **La prière ne dispense pas d'agir**, et la foi sans les œuvres est morte.
-- **Le résultat ne prouve pas que la chose est bonne** : les magiciens d'Égypte aussi ont eu des résultats.
-- **Chaque action posée dans le monde spirituel a son impact.** Il faut savoir ce que l'on fait quand on donne.
-- **La dîme** est le premier dixième du revenu (voir le premier tome). **L'offrande** est donnée après un service, pour le sceller. **Le don** est un bien donné librement. **Le remerciement** est rendu directement à Dieu pour ce qu'il a fait. **La reconnaissance** est offerte à l'homme de Dieu qui a prié pour vous. **L'appel de fonds** se donne selon son engagement. **Le repas partagé** est un don de nourriture ou de boisson. **Le vœu** est une promesse faite à Dieu, à accomplir sans tarder.
-- **Aucun homme de Dieu n'est un dieu.** Il est un ambassadeur qui délivre le visa, pas le président. On peut l'honorer ; la gloire revient à Jésus.
-
-## Vers le chapitre 6
-
 Vous savez maintenant ce que vous donnez. Mais pourquoi donner ? Qu'est-ce que ces actes produisent réellement dans le monde spirituel ? Pourquoi certaines personnes échappent-elles à des malheurs qui avaient été programmés contre elles ? Et pourquoi le chrétien est-il le seul à attendre d'être riche avant de semer ? C'est ce que nous allons découvrir maintenant.
-
----
-
-# Chapitre 6 — Ce que les dons produisent
 
 > « Jette ton pain sur la face des eaux, car avec le temps tu le retrouveras ; donnes-en une part à sept et même à huit, car tu ne sais pas quel malheur peut arriver sur la terre. »
 > **Ecclésiaste 11, versets 1 et 2**
@@ -249,7 +197,7 @@ Le prophète Ésaïe l'avait annoncé bien avant Corneille. Parlant de celui qui
 
 ## Des grâces, des connaissances, et l'impossible
 
-Le deuxième avantage, c'est que **les dons vous permettent de collecter des grâces, de vous connecter à des grâces.** Chaque personne que vous aidez, chaque œuvre que vous soutenez porte quelque chose de Dieu. Quand vous donnez, vous entrez en contact avec cette grâce. Dans le chapitre suivant, je vous expliquerai pourquoi certaines personnes sont particulièrement porteuses de grâce, et ce qui se passe quand vous leur faites du bien.
+Le deuxième avantage, c'est que **les dons vous permettent de collecter des grâces, de vous connecter à des grâces.** Chaque personne que vous aidez, chaque œuvre que vous soutenez porte quelque chose de Dieu. Quand vous donnez, vous entrez en contact avec cette grâce. Plus loin dans ce chapitre, je vous expliquerai pourquoi certaines personnes sont particulièrement porteuses de grâce, et ce qui se passe quand vous leur faites du bien.
 
 Le troisième avantage, c'est que **les dons vous donnent accès à des choses qui étaient auparavant impossibles.** Ils vous permettent d'entrer dans des dimensions que vous n'espériez pas. Des portes qui étaient fermées depuis des années s'ouvrent. Des personnes que vous n'auriez jamais pu approcher vous reçoivent. Des niveaux que vous croyiez réservés aux autres deviennent les vôtres. Le psalmiste le dit du juste qui donne : « Il fait des largesses, il donne aux indigents ; sa justice subsiste à jamais ; sa tête s'élève avec gloire » (Psaume 112, verset 9). **Sa tête s'élève.** Celui qui donne ne reste pas en bas.
 
@@ -277,7 +225,7 @@ Job l'avait compris. Quand il parle de ses jours de prospérité, il dit : « Ca
 
 ## La balance spirituelle
 
-Je vais maintenant vous révéler quelque chose que beaucoup ignorent. Il arrive, dans le monde spirituel, des jugements. Quelqu'un peut vouloir vous faire du mal. Nous verrons cela plus en profondeur dans le prochain tome, consacré aux lois et aux principes du monde spirituel. Mais retenez déjà ceci : dès que quelqu'un veut vous faire du mal, avant que cela soit validé dans le monde spirituel, il y a ce que l'on appelle **la balance spirituelle**, l'équivalence.
+Je vais maintenant vous révéler quelque chose que beaucoup ignorent. Il arrive, dans le monde spirituel, des jugements. Quelqu'un peut vouloir vous faire du mal. Nous verrons cela plus en profondeur dans la dernière partie de ce livre, consacrée aux lois et aux principes du monde spirituel. Mais retenez déjà ceci : dès que quelqu'un veut vous faire du mal, avant que cela soit validé dans le monde spirituel, il y a ce que l'on appelle **la balance spirituelle**, l'équivalence.
 
 **C'est le sixième avantage des dons : ils vous évitent des malheurs.** Sur un côté de la balance, il y a le mal qui a été préparé contre vous. Sur l'autre côté, il y a le bien que vous avez fait, et les âmes des personnes à qui vous avez fait du bien, qui ont parlé en votre faveur. **Quand on voit que vous avez fait du bien, et que les âmes de ceux que vous avez aidés ont beaucoup parlé pour vous, le malheur ne peut pas vous atteindre.**
 
@@ -293,7 +241,7 @@ Comprenez bien une chose. **Le don ne remplace pas le sang de Jésus.** Vous n'�
 
 ## Renverser la tendance
 
-Il y a plus encore. **Faire du bien aux âmes peut aller jusqu'à anéantir la malédiction dans votre vie.** Dans la dernière partie de ce livre, je vous parlerai du sang que vous avez hérité de vos pères, et je vous montrerai que la pauvreté et la richesse peuvent se transmettre par le sang. Retenez déjà ceci : **quand vous posez ces actes, ils peuvent renverser la tendance.**
+Il y a plus encore. **Faire du bien aux âmes peut aller jusqu'à anéantir la malédiction dans votre vie.** Dans la quatrième partie de ce livre, je vous parlerai du sang que vous avez hérité de vos pères, et je vous montrerai que la pauvreté et la richesse peuvent se transmettre par le sang. Retenez déjà ceci : **quand vous posez ces actes, ils peuvent renverser la tendance.**
 
 Il y a des familles où tout échoue, génération après génération. Il y a des vies où, quoi que l'on fasse, les mêmes malheurs reviennent. Le bien que l'on fait est l'une des voies par lesquelles Dieu brise ces chaînes. Le prophète Daniel a donné ce conseil à un roi qui allait être frappé : « Mets un terme à tes péchés en pratiquant la justice, et à tes iniquités en usant de compassion envers les malheureux, et ton bonheur pourra se prolonger » (Daniel 4, verset 27). **La compassion envers les malheureux peut prolonger le bonheur d'un homme.** Si elle peut le prolonger, elle peut aussi changer la direction d'une vie.
 
@@ -313,7 +261,7 @@ Vous n'avez pas besoin d'être riche. Paul parle des Églises de Macédoine, qui
 
 Il y a une loi que je veux que vous reteniez pour toute votre vie. **Quel que soit le travail spirituel que vous faites, à la fin de ce travail, il faut faire un don, il faut faire un sacrifice.** Après un jeûne, faites un don. Après une action prophétique, faites un don. Quand vous avez fini de recevoir un enseignement qui vous a ouvert les yeux, c'est une action prophétique, c'est une connaissance que vous venez d'accueillir : faites un sacrifice.
 
-Pourquoi ? Parce que le travail spirituel ouvre quelque chose, et le don le scelle. Vous l'avez vu dans le chapitre précédent avec l'offrande : elle vient après le service, pour sceller ce qui a été reçu. Il en est de même ici. Le jeûne a ouvert une porte ; le don la maintient ouverte.
+Pourquoi ? Parce que le travail spirituel ouvre quelque chose, et le don le scelle. Vous l'avez vu plus haut avec l'offrande : elle vient après le service, pour sceller ce qui a été reçu. Il en est de même ici. Le jeûne a ouvert une porte ; le don la maintient ouverte.
 
 Le roi David l'a vécu. Une plaie frappait Israël. David voulut bâtir un autel sur l'aire d'Aravna. Aravna lui proposa de tout lui donner gratuitement, mais David refusa : « Je n'offrirai point à l'Éternel, mon Dieu, des holocaustes qui ne me coûtent rien » (2 Samuel 24, verset 24). Il paya, il bâtit l'autel, et il offrit ses sacrifices. « Alors l'Éternel fut apaisé envers le pays, et la plaie se retira d'Israël » (2 Samuel 24, verset 25). David avait prié. Mais **la plaie s'est retirée quand le sacrifice a été posé.**
 
@@ -323,11 +271,17 @@ Le problème n'est pas que quelqu'un vienne vous dire : fais ceci, fais cela. Le
 
 ## Prière
 
+Seigneur, Dieu de gloire, Dieu de prospérité, merci pour ta grâce et pour ta présence. Je te demande que l'esprit de sagesse, l'esprit de discernement, l'esprit de connaissance et l'esprit de compréhension soient mon partage. Que tout ce que j'apprends n'émane pas des hommes, mais vienne de toi seul.
+
+Garde-moi de chercher les recettes en oubliant ta face. Rends ma vie de prière vraie, et ma foi vivante. Apprends-moi à savoir ce que je fais quand je donne : à sceller par l'offrande, à te remercier, à honorer ceux qui prient pour moi, à tenir mes engagements, à partager mon pain, et à accomplir mes vœux. Que je ne donne la gloire à aucun homme, mais à toi seul. Et que, peu importe la personne qui mettra ces choses en pratique, le résultat soit tangible et palpable. Au nom de Jésus-Christ. Amen.
+
 Seigneur, Dieu de toute grâce, je te remercie pour la lumière que tu m'as donnée. Je comprends aujourd'hui que le bien que je fais ne se perd pas, et qu'il monte devant toi comme les aumônes de Corneille. Pardonne-moi pour toutes les fois où j'ai attendu d'être riche pour semer, et pour toutes les fois où j'ai fermé les yeux sur la misère de mon prochain.
 
 Ouvre mes mains. Donne-moi un cœur qui donne avec joie, sans attendre le moment parfait. Que l'Esprit de Dieu agisse plus vite dans ma vie. Connecte-moi à tes grâces. Que les bénédictions de ceux que j'aide parlent en ma faveur au jour du malheur. Que tout mal programmé contre moi soit sans effet. Brise par ta puissance toute malédiction qui a pesé sur ma famille. Et après chaque jeûne, chaque prière, chaque enseignement reçu, rappelle-moi de sceller ce que tu m'as donné. Au nom de Jésus-Christ. Amen.
 
 ## Déclaration
+
+Je déclare que ma relation avec Dieu est la base de toute ma vie. Je ne cherche pas seulement ce qui marche : je cherche ce qui vient de Dieu. Je sais ce que je fais quand je donne. Je scelle ce que je reçois. Je remercie Dieu pour ce qu'il a fait. J'accomplis mes vœux sans tarder. J'honore les serviteurs de Dieu, et je rends toute la gloire à Jésus. Ce que je sème, je le moissonnerai. Au nom de Jésus-Christ. Amen.
 
 Je déclare que je ne suis pas de ceux qui attendent d'être riches pour semer. Je donne selon mes moyens, et même au-delà. Ce que je donne au pauvre, je le prête à l'Éternel, et il me le rendra. Les bénédictions de ceux que j'aide parlent pour moi. Au jour du malheur, l'Éternel me délivre. Toute arme forgée contre moi sera sans effet. Des portes s'ouvrent devant moi, sur le plan spirituel et sur le plan financier. Ma tête s'élève avec gloire. Au nom de Jésus-Christ. Amen.
 
@@ -337,27 +291,46 @@ Je déclare que je ne suis pas de ceux qui attendent d'être riches pour semer. 
 
 **Pour comprendre**
 
-1. Relisez Actes 9, versets 36 à 41. Qui a parlé pour Tabitha quand elle ne pouvait plus parler ? Qu'est-ce que cela vous apprend ?
-2. Citez les six avantages des dons donnés dans ce chapitre. Lequel vous touche le plus aujourd'hui, et pourquoi ?
-3. Relisez Actes 10, versets 1 à 4. Qu'est-ce qui est monté devant Dieu dans la vie de Corneille ?
-4. Expliquez avec vos propres mots ce qu'est la balance spirituelle. Que dit le Psaume 41, versets 2 et 3, à celui qui s'intéresse au pauvre ?
-5. Pourquoi le chrétien est-il souvent le seul à attendre d'être riche avant de semer ? Que dit Ecclésiaste 11, verset 4, de cette attitude ?
-6. Pourquoi faut-il faire un don après chaque travail spirituel ? Que nous apprend l'histoire de David en 2 Samuel 24, versets 18 à 25 ?
-7. Citez trois manières de faire du bien qui ne demandent pas d'argent.
+1. Pourquoi les connaissances de ce livre peuvent-elles ne donner aucun résultat dans la vie de quelqu'un ? Que sont-elles pour celui qui est fort, pour celui qui est moyen, et pour celui qui est au plus bas ?
+2. Relisez Exode 7, versets 10 à 12. Que nous apprend ce passage sur le résultat d'une pratique ?
+3. Quelle est la différence entre une offrande et un remerciement ? Entre un remerciement et une reconnaissance ?
+4. Pourquoi l'offrande vient-elle après le service ? Que veut dire sceller ?
+5. Qu'est-ce qu'un vœu ? Que dit Ecclésiaste 5, versets 3 et 4, à celui qui en a fait un ?
+6. Expliquez avec vos propres mots l'image de l'ambassadeur et du visa. Pourquoi aucun homme de Dieu n'est-il un dieu ?
+7. Relisez Actes 9, versets 36 à 41. Qui a parlé pour Tabitha quand elle ne pouvait plus parler ? Qu'est-ce que cela vous apprend ?
+8. Citez les six avantages des dons donnés dans ce chapitre. Lequel vous touche le plus aujourd'hui, et pourquoi ?
+9. Relisez Actes 10, versets 1 à 4. Qu'est-ce qui est monté devant Dieu dans la vie de Corneille ?
+10. Expliquez avec vos propres mots ce qu'est la balance spirituelle. Que dit le Psaume 41, versets 2 et 3, à celui qui s'intéresse au pauvre ?
+11. Pourquoi le chrétien est-il souvent le seul à attendre d'être riche avant de semer ? Que dit Ecclésiaste 11, verset 4, de cette attitude ?
+12. Pourquoi faut-il faire un don après chaque travail spirituel ? Que nous apprend l'histoire de David en 2 Samuel 24, versets 18 à 25 ?
+13. Citez trois manières de faire du bien qui ne demandent pas d'argent.
 
 **Pour pratiquer**
 
-1. **N'attendez plus.** Cette semaine, avant la fin du mois, faites un bien concret à une personne dans le besoin, avec ce que vous avez aujourd'hui.
-2. **Scellez votre dernier travail spirituel.** Pensez au dernier jeûne, à la dernière prière particulière ou au dernier enseignement qui vous a marqué. Préparez un don, présentez-le à Dieu en disant pourquoi vous le faites, et donnez-le.
-3. **Faites de la bienfaisance une habitude.** Dans votre cahier, écrivez comment vous allez faire du bien chaque semaine, selon vos moyens. Tenez cet engagement pendant trois mois, puis notez ce qui a changé dans votre vie.
-4. **Recevez la bénédiction.** Quand quelqu'un que vous avez aidé vous dit « Que Dieu te bénisse », répondez « Amen », et recevez cette parole avec foi.
+1. **Examinez votre vie de prière.** Pendant sept jours, notez chaque soir combien de temps vous avez réellement passé avec Dieu. Fixez-vous un temps de prière vrai, et tenez-le.
+2. **Faites la liste de vos dons de l'année écoulée.** À côté de chacun, écrivez ce qu'il était vraiment : une offrande, un don, un remerciement, une reconnaissance, un appel de fonds, un repas partagé ou un vœu.
+3. **Repérez vos vœux non accomplis.** Écrivez toute promesse faite à Dieu qu'il a honorée et que vous n'avez pas encore tenue. Fixez une date pour l'accomplir.
+4. **Remerciez.** Pensez à une chose précise que Dieu a faite pour vous ces derniers mois. Préparez un remerciement, présentez-le à Dieu en prière, et allez le déposer.
+5. **N'attendez plus.** Cette semaine, avant la fin du mois, faites un bien concret à une personne dans le besoin, avec ce que vous avez aujourd'hui.
+6. **Scellez votre dernier travail spirituel.** Pensez au dernier jeûne, à la dernière prière particulière ou au dernier enseignement qui vous a marqué. Préparez un don, présentez-le à Dieu en disant pourquoi vous le faites, et donnez-le.
+7. **Faites de la bienfaisance une habitude.** Dans votre cahier, écrivez comment vous allez faire du bien chaque semaine, selon vos moyens. Tenez cet engagement pendant trois mois, puis notez ce qui a changé dans votre vie.
+8. **Recevez la bénédiction.** Quand quelqu'un que vous avez aidé vous dit « Que Dieu te bénisse », répondez « Amen », et recevez cette parole avec foi.
 
-**Le verset à retenir**
+**Les versets à retenir**
+
+« Ce qu'un homme aura semé, il le moissonnera aussi » (Galates 6, verset 7).
 
 « Celui qui a pitié du pauvre prête à l'Éternel, qui lui rendra selon son œuvre » (Proverbes 19, verset 17).
 
 ## Ce qu'il faut retenir
 
+- **Dieu regarde d'abord celui qui donne, puis ce qu'il donne** (Genèse 4, versets 4 et 5).
+- **Sans prière, sans foi et sans vie de sanctification, ces connaissances peuvent ne rien donner.** Elles sont un raccourci pour le fort, un complément pour le moyen, un point d'appui pour le faible.
+- **La prière ne dispense pas d'agir**, et la foi sans les œuvres est morte.
+- **Le résultat ne prouve pas que la chose est bonne** : les magiciens d'Égypte aussi ont eu des résultats.
+- **Chaque action posée dans le monde spirituel a son impact.** Il faut savoir ce que l'on fait quand on donne.
+- **La dîme** est le premier dixième du revenu (voir le premier tome). **L'offrande** est donnée après un service, pour le sceller. **Le don** est un bien donné librement. **Le remerciement** est rendu directement à Dieu pour ce qu'il a fait. **La reconnaissance** est offerte à l'homme de Dieu qui a prié pour vous. **L'appel de fonds** se donne selon son engagement. **Le repas partagé** est un don de nourriture ou de boisson. **Le vœu** est une promesse faite à Dieu, à accomplir sans tarder.
+- **Aucun homme de Dieu n'est un dieu.** Il est un ambassadeur qui délivre le visa, pas le président. On peut l'honorer ; la gloire revient à Jésus.
 - **Le bien que vous avez fait parle pour vous**, comme les tuniques de Tabitha ont parlé pour elle.
 - **Faire du bien, c'est poser de bonnes actions** : aider, prier, intercéder, aimer, donner aux personnes âgées, aux orphelins et aux démunis.
 - **Les dons activent le pouvoir de Dieu à faire davantage.** Ils ont six avantages :
@@ -374,13 +347,13 @@ Je déclare que je ne suis pas de ceux qui attendent d'être riches pour semer. 
 - **Le chrétien ne doit pas attendre d'être riche pour semer.**
 - **Après chaque travail spirituel, faites un don** pour sceller ce que Dieu a ouvert.
 
-## Vers le chapitre 7
+## Vers le chapitre 4
 
 Vous savez maintenant ce que vous donnez et ce que vos dons produisent. Mais à qui faut-il donner ? La Bible ne laisse pas cette question sans réponse. Elle nomme, encore et encore, les mêmes personnes : l'étranger, l'orphelin, la veuve, l'opprimé. Pourquoi elles ? Que se passe-t-il dans le monde spirituel quand une femme perd son mari, ou quand un enfant perd ses parents ? C'est un mystère que peu de personnes connaissent, et je vais vous l'ouvrir maintenant.
 
 ---
 
-# Chapitre 7 — Ceux que Dieu désigne : la veuve, l'orphelin, l'étranger
+# Chapitre 4 — La veuve, l'orphelin, l'étranger et les dons particuliers
 
 > « Le père des orphelins, le défenseur des veuves, c'est Dieu dans sa demeure sainte. »
 > **Psaume 68, verset 6**
@@ -486,7 +459,7 @@ Vous ne pouvez pas planter un oranger et attendre qu'il donne des mangues. Non. 
 
 Même l'âge de la personne compte. Chaque personne, dans un milieu donné, dégage quelque chose, et le niveau de vie qu'elle vit définit la vertu qu'elle possède. Les personnes de 0 à 7 ans ont leur vertu et leur puissance à part : elles vivent une dimension de vie donnée. Ensuite, jusqu'à 21 ans, les jeunes ont leur type de vie à part. De 22 à 50 ans, les adultes ont leur type de vie à part. De 50 à 90 ans, encore un autre. Et ceux qui ont dépassé 90 ans ont aussi leur forme de vie. C'est pour cela qu'on parle du troisième âge.
 
-Savez-vous qu'à un certain âge, on est vivant, mais déjà mort ? Il y a une tranche d'âge où, une fois que vous l'avez atteinte, votre esprit est encore là, mais dans le monde spirituel vous êtes déjà mort. Pourquoi les gens partent-ils à la retraite ? Parce qu'à certains âges, il y a des forces que l'on ne dégage plus. Observez les vieillards que vous avez dans vos maisons. Nous avons tous été bébés, et arrivée à un certain âge, la personne se comporte de nouveau comme un bébé. Elle perd la mémoire. Elle ne comprend plus. Elle n'entend plus bien. Elle peut ne pas être malade, elle peut être en bonne santé, mais arrivée à cette tranche d'âge, elle meurt déjà. C'est pourquoi, dans le chapitre suivant, vous verrez des dons précis pour des personnes précises : une femme qui porte un bébé de moins de trois mois, une femme qui vient d'accoucher, une femme enceinte, vos propres parents.
+Savez-vous qu'à un certain âge, on est vivant, mais déjà mort ? Il y a une tranche d'âge où, une fois que vous l'avez atteinte, votre esprit est encore là, mais dans le monde spirituel vous êtes déjà mort. Pourquoi les gens partent-ils à la retraite ? Parce qu'à certains âges, il y a des forces que l'on ne dégage plus. Observez les vieillards que vous avez dans vos maisons. Nous avons tous été bébés, et arrivée à un certain âge, la personne se comporte de nouveau comme un bébé. Elle perd la mémoire. Elle ne comprend plus. Elle n'entend plus bien. Elle peut ne pas être malade, elle peut être en bonne santé, mais arrivée à cette tranche d'âge, elle meurt déjà. C'est pourquoi, dans la suite de ce chapitre, vous verrez des dons précis pour des personnes précises : une femme qui porte un bébé de moins de trois mois, une femme qui vient d'accoucher, une femme enceinte, vos propres parents.
 
 La loi de Moïse donnait déjà cette promesse à celui qui nourrit ces personnes : « Alors viendront le Lévite, qui n'a ni part ni héritage avec toi, l'étranger, l'orphelin et la veuve, qui seront dans tes portes, et ils mangeront et se rassasieront, afin que l'Éternel, ton Dieu, te bénisse dans tous les travaux que tu entreprendras de tes mains » (Deutéronome 14, verset 29). **Afin que l'Éternel te bénisse dans tous les travaux de tes mains.** Le bien fait à ces personnes revient sur votre travail.
 
@@ -504,64 +477,7 @@ Une dernière règle. **Il ne faut pas donner à quelqu'un qui a de l'argent.** 
 
 Et retenez aussi ce principe, que je développerai dans le chapitre suivant : **le don correspond à celui qui le reçoit.** Le don que vous faites contre la cécité, vous le donnez à un aveugle. Le don contre la paralysie, vous le donnez à un paralytique. Le don pour les sourds, à un sourd. Chaque arbre donne son fruit.
 
----
-
-## Prière
-
-Seigneur, toi qui es le père des orphelins et le défenseur des veuves, je te remercie de m'avoir ouvert les yeux. Pardonne-moi pour toutes les fois où j'ai fermé ma porte à l'étranger, où j'ai ignoré la veuve et oublié l'orphelin. Pardonne-moi pour la rancune que je garde contre ceux avec qui je suis en désaccord.
-
-Donne-moi un cœur comme celui de Boaz. Conduis-moi vers les veuves, les orphelins, les étrangers et les opprimés que tu veux que je bénisse. Que je les honore, non pour acheter ta grâce, mais pour obéir à ta Parole. Et selon ta promesse, fais-moi entrer dans les grâces que tu as déposées sur eux. Oriente mon sang vers la grandeur et la prospérité. Accorde-moi de vivre longtemps, et bénis tous les travaux de mes mains. Au nom de Jésus-Christ. Amen.
-
-## Déclaration
-
-Je déclare que j'honore ceux que Dieu protège. Je défends la veuve, je fais droit à l'orphelin, je reçois l'étranger, je protège l'opprimé. Je fais du bien même à ceux avec qui je suis en désaccord, et je surmonte le mal par le bien. Je ne donne pas au hasard : je sais à qui je donne. Je reçois les grâces que Dieu a déposées sur ceux que je bénis. L'Éternel bénit tous les travaux de mes mains. Au nom de Jésus-Christ. Amen.
-
----
-
-## Faites le point
-
-**Pour comprendre**
-
-1. Relisez le livre de Ruth, chapitre 2, puis chapitre 4, versets 13 à 22. Qu'a fait Boaz, et qu'a-t-il reçu ?
-2. Quelles sont les quatre catégories de personnes que la Bible désigne ? Citez un verset pour chacune.
-3. Pourquoi l'étranger et l'opprimé sont-ils considérés comme pauvres ?
-4. Expliquez avec vos propres mots le mécanisme de la veuve et celui de l'orphelin. Sur quel verset le mécanisme de la veuve repose-t-il ?
-5. Pourquoi ne faut-il jamais dire que l'on « achète » une grâce ? Que dit Actes 8, verset 20 ?
-6. Que signifie l'image de l'oranger et des mangues ?
-7. Pourquoi l'âge de la personne compte-t-il ?
-8. Quelles sont les deux choses que l'on donne quand on fait du bien à ces personnes ? À qui faut-il donner, et à qui ne faut-il pas donner ?
-
-**Pour pratiquer**
-
-1. **Cherchez une veuve.** Dans votre famille, votre Église ou votre quartier, pensez à une veuve. Ce mois-ci, offrez-lui un habit ou de quoi manger, en priant sur votre don avant de le remettre.
-2. **Cherchez un orphelin.** Faites de même pour un orphelin ou pour un orphelinat : de la nourriture ou des vêtements, jamais un appareil.
-3. **Recevez l'étranger.** Pensez à une personne venue d'ailleurs, seule dans votre ville. Accueillez-la, aidez-la, comme le faisaient nos grands-parents.
-4. **Faites la paix par le bien.** Pensez à une personne avec qui vous êtes en désaccord. Priez pour elle cette semaine, et posez envers elle un geste de bien.
-
-**Le verset à retenir**
-
-« Apprenez à faire le bien, recherchez la justice, protégez l'opprimé ; faites droit à l'orphelin, défendez la veuve » (Ésaïe 1, verset 17).
-
-## Ce qu'il faut retenir
-
-- **Ce que vous donnez compte, mais celui à qui vous donnez compte tout autant.**
-- **La Bible désigne quatre catégories** : l'étranger, l'opprimé, la veuve et l'orphelin (Deutéronome 24, verset 17 ; Ésaïe 1, verset 17). Dieu est leur père et leur défenseur.
-- **L'étranger et l'opprimé sont pauvres.** Nos grands-parents recevaient l'étranger ; la Bible nous le demande encore.
-- **Faites du bien aussi à celui avec qui vous êtes en désaccord**, et surmontez le mal par le bien.
-- **La veuve** : le mari et la femme sont une seule chair ; à la mort du mari, ses bénédictions, ses capacités et ses grâces passent sur sa femme. Elle devient porteuse de grâce.
-- **L'orphelin** : les bénédictions de ses parents, la prospérité et la longévité, passent sur lui. Lui faire du bien oriente votre sang vers la grandeur.
-- **On reçoit une grâce, on ne l'achète jamais.**
-- **Chaque personne a sa vertu** : on ne plante pas un oranger pour récolter des mangues.
-- **On donne ce qui se porte et ce qui se mange**, à celui qui est dans le besoin et qui demande.
-
-## Vers le chapitre 8
-
 Vous connaissez maintenant ceux que Dieu désigne, et la vertu que chacun porte. Il est temps d'entrer dans les dons particuliers. Il existe des dons que l'on fait pour être protégé contre la cécité ou la paralysie, des dons pour sortir d'une situation urgente, des dons qui attirent une bénédiction visible, et des dons qui couvrent toute une famille. Je vais vous les donner l'un après l'autre.
-
-
----
-
-# Chapitre 8 — Les dons particuliers
 
 > « Partage ton pain avec celui qui a faim… Si tu vois un homme nu, couvre-le… Alors ta lumière poindra comme l'aurore, et ta guérison germera promptement. »
 > **Ésaïe 58, versets 7 et 8**
@@ -729,6 +645,10 @@ Dans la Bible, c'est habituellement le père qui bénit ses enfants : Jacob, à 
 
 ## Prière
 
+Seigneur, toi qui es le père des orphelins et le défenseur des veuves, je te remercie de m'avoir ouvert les yeux. Pardonne-moi pour toutes les fois où j'ai fermé ma porte à l'étranger, où j'ai ignoré la veuve et oublié l'orphelin. Pardonne-moi pour la rancune que je garde contre ceux avec qui je suis en désaccord.
+
+Donne-moi un cœur comme celui de Boaz. Conduis-moi vers les veuves, les orphelins, les étrangers et les opprimés que tu veux que je bénisse. Que je les honore, non pour acheter ta grâce, mais pour obéir à ta Parole. Et selon ta promesse, fais-moi entrer dans les grâces que tu as déposées sur eux. Oriente mon sang vers la grandeur et la prospérité. Accorde-moi de vivre longtemps, et bénis tous les travaux de mes mains. Au nom de Jésus-Christ. Amen.
+
 Seigneur, toi qui as mis dans le cœur du roi David de chercher un infirme pour lui faire du bien, mets ce même cœur en moi. Ouvre mes yeux sur l'aveugle, le paralytique, le sourd et l'infirme qui tendent la main sur mon chemin.
 
 Je te présente mes dons. Qu'ils soient une barrière contre la cécité, contre la paralysie et contre les accidents, pour moi, mon conjoint, mes enfants, et toute ma descendance jusqu'à la énième génération. Je te confie aussi mon ministère : qu'il voie devant lui et derrière lui.
@@ -736,6 +656,8 @@ Je te présente mes dons. Qu'ils soient une barrière contre la cécité, contre
 Dans les situations urgentes, ouvre-moi une issue. Accorde-moi de bénir les mères et les nouveau-nés, d'honorer et de vêtir mes parents, de prendre soin de la femme qui porte la vie. Que la bénédiction de ma famille repose sur ma maison. Et si la maladie me touche, soutiens-moi sur mon lit de douleur. Au nom de Jésus-Christ. Amen.
 
 ## Déclaration
+
+Je déclare que j'honore ceux que Dieu protège. Je défends la veuve, je fais droit à l'orphelin, je reçois l'étranger, je protège l'opprimé. Je fais du bien même à ceux avec qui je suis en désaccord, et je surmonte le mal par le bien. Je ne donne pas au hasard : je sais à qui je donne. Je reçois les grâces que Dieu a déposées sur ceux que je bénis. L'Éternel bénit tous les travaux de mes mains. Au nom de Jésus-Christ. Amen.
 
 Je déclare que je suis l'œil de l'aveugle et le pied du boiteux. Mes dons sont une barrière autour de ma vie et de ma descendance. J'honore mon père et ma mère, et mes jours se prolongent sur la terre. Je bénis ceux qui portent la vie, et la bénédiction repose sur ma tête. Je sors de toute situation urgente. Au nom de Jésus-Christ. Amen.
 
@@ -745,28 +667,51 @@ Je déclare que je suis l'œil de l'aveugle et le pied du boiteux. Mes dons sont
 
 **Pour comprendre**
 
-1. Relisez 2 Samuel 9. Qui David cherchait-il, et pourquoi ? Qu'était Mephiboscheth ?
-2. Pourquoi ces dons ne remplacent-ils ni la prière, ni les soins ? Que dit le Psaume 41, verset 4 ?
-3. À qui remet-on le don contre la cécité ? Et celui contre la paralysie ?
-4. Pourquoi parle-t-on aussi d'un « ministère aveugle » ?
-5. À qui faut-il remettre le don pour sortir d'une situation urgente ? Quel âge doit avoir le bébé ?
-6. Pourquoi l'esprit d'un nouveau-né peut-il bénir ?
-7. Quelle promesse Dieu a-t-il attachée au commandement d'honorer son père et sa mère ? Citez le verset.
-8. Dans le secret pour le père de famille, qu'est-ce qui agit vraiment : le savon, ou autre chose ?
+1. Relisez le livre de Ruth, chapitre 2, puis chapitre 4, versets 13 à 22. Qu'a fait Boaz, et qu'a-t-il reçu ?
+2. Quelles sont les quatre catégories de personnes que la Bible désigne ? Citez un verset pour chacune.
+3. Pourquoi l'étranger et l'opprimé sont-ils considérés comme pauvres ?
+4. Expliquez avec vos propres mots le mécanisme de la veuve et celui de l'orphelin. Sur quel verset le mécanisme de la veuve repose-t-il ?
+5. Pourquoi ne faut-il jamais dire que l'on « achète » une grâce ? Que dit Actes 8, verset 20 ?
+6. Que signifie l'image de l'oranger et des mangues ?
+7. Pourquoi l'âge de la personne compte-t-il ?
+8. Quelles sont les deux choses que l'on donne quand on fait du bien à ces personnes ? À qui faut-il donner, et à qui ne faut-il pas donner ?
+9. Relisez 2 Samuel 9. Qui David cherchait-il, et pourquoi ? Qu'était Mephiboscheth ?
+10. Pourquoi ces dons ne remplacent-ils ni la prière, ni les soins ? Que dit le Psaume 41, verset 4 ?
+11. À qui remet-on le don contre la cécité ? Et celui contre la paralysie ?
+12. Pourquoi parle-t-on aussi d'un « ministère aveugle » ?
+13. À qui faut-il remettre le don pour sortir d'une situation urgente ? Quel âge doit avoir le bébé ?
+14. Pourquoi l'esprit d'un nouveau-né peut-il bénir ?
+15. Quelle promesse Dieu a-t-il attachée au commandement d'honorer son père et sa mère ? Citez le verset.
+16. Dans le secret pour le père de famille, qu'est-ce qui agit vraiment : le savon, ou autre chose ?
 
 **Pour pratiquer**
 
-1. **Préparez votre mois.** Au prochain salaire, mettez de côté sept pièces de 500 francs CFA, ou la somme que vous pouvez. Suivez la méthode du mois, jour après jour.
-2. **Habillez vos parents.** S'ils sont en vie, achetez un pagne et payez la couture, ou envoyez-leur un habit si vous êtes loin.
-3. **Visitez une maternité.** Quand vous le pourrez, cherchez une femme qui a accouché le jour même, et offrez-lui plus de la moitié de ce dont elle a besoin.
-4. **Prenez soin de la femme enceinte.** Si votre femme attend un enfant, veillez sur elle. Sinon, offrez un habit neuf de prêt-à-porter à une femme enceinte de votre entourage.
+1. **Cherchez une veuve.** Dans votre famille, votre Église ou votre quartier, pensez à une veuve. Ce mois-ci, offrez-lui un habit ou de quoi manger, en priant sur votre don avant de le remettre.
+2. **Cherchez un orphelin.** Faites de même pour un orphelin ou pour un orphelinat : de la nourriture ou des vêtements, jamais un appareil.
+3. **Recevez l'étranger.** Pensez à une personne venue d'ailleurs, seule dans votre ville. Accueillez-la, aidez-la, comme le faisaient nos grands-parents.
+4. **Faites la paix par le bien.** Pensez à une personne avec qui vous êtes en désaccord. Priez pour elle cette semaine, et posez envers elle un geste de bien.
+5. **Préparez votre mois.** Au prochain salaire, mettez de côté sept pièces de 500 francs CFA, ou la somme que vous pouvez. Suivez la méthode du mois, jour après jour.
+6. **Habillez vos parents.** S'ils sont en vie, achetez un pagne et payez la couture, ou envoyez-leur un habit si vous êtes loin.
+7. **Visitez une maternité.** Quand vous le pourrez, cherchez une femme qui a accouché le jour même, et offrez-lui plus de la moitié de ce dont elle a besoin.
+8. **Prenez soin de la femme enceinte.** Si votre femme attend un enfant, veillez sur elle. Sinon, offrez un habit neuf de prêt-à-porter à une femme enceinte de votre entourage.
 
-**Le verset à retenir**
+**Les versets à retenir**
+
+« Apprenez à faire le bien, recherchez la justice, protégez l'opprimé ; faites droit à l'orphelin, défendez la veuve » (Ésaïe 1, verset 17).
 
 « Partage ton pain avec celui qui a faim… Alors ta lumière poindra comme l'aurore, et ta guérison germera promptement » (Ésaïe 58, versets 7 et 8).
 
 ## Ce qu'il faut retenir
 
+- **Ce que vous donnez compte, mais celui à qui vous donnez compte tout autant.**
+- **La Bible désigne quatre catégories** : l'étranger, l'opprimé, la veuve et l'orphelin (Deutéronome 24, verset 17 ; Ésaïe 1, verset 17). Dieu est leur père et leur défenseur.
+- **L'étranger et l'opprimé sont pauvres.** Nos grands-parents recevaient l'étranger ; la Bible nous le demande encore.
+- **Faites du bien aussi à celui avec qui vous êtes en désaccord**, et surmontez le mal par le bien.
+- **La veuve** : le mari et la femme sont une seule chair ; à la mort du mari, ses bénédictions, ses capacités et ses grâces passent sur sa femme. Elle devient porteuse de grâce.
+- **L'orphelin** : les bénédictions de ses parents, la prospérité et la longévité, passent sur lui. Lui faire du bien oriente votre sang vers la grandeur.
+- **On reçoit une grâce, on ne l'achète jamais.**
+- **Chaque personne a sa vertu** : on ne plante pas un oranger pour récolter des mangues.
+- **On donne ce qui se porte et ce qui se mange**, à celui qui est dans le besoin et qui demande.
 - **Ces dons sont des actes de foi.** Ils ne remplacent ni la prière, ni les soins. Dieu soutient même sur le lit de douleur (Psaume 41, verset 4).
 - **Contre la cécité**, on prie sur une petite somme et on la remet à un aveugle ; **contre la paralysie et les accidents**, à un paralytique ; pour les autres infirmités, à un sourd, à un boiteux, à un infirme.
 - **La méthode du mois** : une petite somme mise de côté, un don par jour, une infirmité par jour.
@@ -776,6 +721,6 @@ Je déclare que je suis l'œil de l'aveugle et le pied du boiteux. Mes dons sont
 - **Un habit neuf de prêt-à-porter offert à une femme enceinte** protège ; le mari qui prend soin de sa femme enceinte est protégé dans ses entreprises.
 - **Pour le père de famille en difficulté**, le repas, les mains essuyées, les bénédictions de la famille et les sept savons râpés.
 
-## Vers le chapitre 9
+## Vers la partie 3
 
 Vous connaissez maintenant le code et le pouvoir des dons. Vous savez ce que l'on donne, ce que les dons produisent, à qui on les donne, et quels dons particuliers poser selon ce que vous cherchez. Mais il reste une question plus haute que toutes les autres. Quand la situation dépasse tout ce que vous pouvez donner, comment faire venir Dieu lui-même ? Comment l'appeler, de telle sorte qu'il réponde ? C'est ce que nous allons découvrir dans la partie suivante : invoquer Dieu. Et la première chose à apprendre, c'est la posture.

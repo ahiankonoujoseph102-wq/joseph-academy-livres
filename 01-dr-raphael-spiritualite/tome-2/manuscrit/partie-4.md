@@ -3,15 +3,15 @@
 > « Ce n'est pas par des choses périssables, par de l'argent ou de l'or, que vous avez été rachetés de la vaine manière de vivre que vous aviez héritée de vos pères, mais par le sang précieux de Christ. »
 > **1 Pierre 1, versets 18 et 19**
 
-Tout au long de ce livre, je vous ai annoncé cette dernière partie. Je vous ai dit que la pauvreté et la richesse peuvent se transmettre par le sang. Je vous ai dit que, par les bonnes actions, on peut orienter son sang vers la richesse. Je vous ai promis de vous expliquer comment le sang s'oriente. **Le moment est venu.**
+Depuis le début de ce livre, je vous ai annoncé cette partie. Je vous ai dit que la pauvreté et la richesse peuvent se transmettre par le sang. Je vous ai dit que, par les bonnes actions, on peut orienter son sang vers la richesse. Je vous ai promis de vous expliquer comment le sang s'oriente. **Le moment est venu.**
 
 Vous pouvez connaître tous les secrets de l'argent, faire tous les dons, invoquer Dieu avec la bonne posture et la bonne formule, et pourtant sentir qu'une force vous retient. Ce que les autres font une fois et qui réussit, vous le faites dix fois et cela échoue. On accuse alors le voisin, la belle-famille, un collègue jaloux. **Mais la cause est parfois plus proche : elle coule dans vos veines.**
 
-Dans cette quatrième partie, je vais d'abord vous montrer d'où vient votre sang, et ce qu'il transporte. Puis je vais prier avec vous pour qu'il soit délivré. Car le sang de vos pères vous a donné la vie. Mais le sang de Jésus-Christ peut vous racheter de tout ce que vous avez hérité d'eux.
+Dans cette quatrième partie, je vais d'abord vous montrer d'où vient votre sang, et ce qu'il transporte, puis les quatre choses qui bloquent la vie d'une personne. Ensuite, je vais prier avec vous pour qu'il soit délivré. Car le sang de vos pères vous a donné la vie. Mais le sang de Jésus-Christ peut vous racheter de tout ce que vous avez hérité d'eux.
 
 ---
 
-# Chapitre 11 — L'héritage du sang
+# Chapitre 6 — L'héritage du sang et les quatre choses qui bloquent la vie
 
 > « Car l'âme de la chair est dans le sang. »
 > **Lévitique 17, verset 11**
@@ -138,6 +138,24 @@ Et respectez les prophètes. On dit parfois qu'il faut faire attention aux proph
 
 J'ai remarqué aussi, par ma propre expérience, que les prophètes ont reçu une grâce d'enseignement. Regardez sur les réseaux sociaux : beaucoup de ceux qui enseignent le plus sont des prophètes. Quand vous écoutez un prophète, il vous parle du monde spirituel, du combat, des esprits. Écoutez-les. **Soyez des enfants obéissants.**
 
+## Les quatre choses qui bloquent la vie
+
+Le sang n'est pas la seule source des blocages. Avant de résoudre un problème, avant d'y mettre un terme, il faut connaître sa source et son origine. Vous traversez peut-être le célibat, le chômage, des échecs qui se répètent. **Dans tout domaine de votre vie où il y a un blocage, sur le plan spirituel, professionnel, sentimental ou financier, il y a forcément l'une de ces quatre choses.** Chacune a encore ses propres aspects, mais voici les quatre principales.
+
+**La première, c'est la malédiction familiale.** Nous ne sommes pas tombés du ciel. Nous venons forcément d'une famille, d'une lignée spirituelle. Nous avons une génétique spirituelle. C'est ce que je viens de vous montrer tout au long de ce chapitre. Certains pensent que, parce qu'ils sont chrétiens, la malédiction familiale ne peut plus tomber sur eux. Écoutez-moi bien. Le sang de Jésus-Christ est sur votre vie, spirituellement. **Mais dans vos veines coule le sang de votre père.** Il y a des hommes de Dieu qui ont l'onction, et dont l'onction ne porte pas dans toute sa dimension, parce qu'un blocage vient de la malédiction familiale.
+
+La Bible montre qu'une malédiction prononcée traverse le temps. Quand les murs de Jéricho sont tombés, Josué a juré : « Maudit soit devant l'Éternel l'homme qui se lèvera pour rebâtir cette ville de Jéricho ! Il en jettera les fondements au prix de son premier-né, et il en posera les portes au prix de son plus jeune fils » (Josué 6, verset 26). Des générations plus tard, un homme appelé Hiel de Béthel a rebâti Jéricho : « il en jeta les fondements au prix d'Abiram, son premier-né, et il en posa les portes au prix de Segub, son plus jeune fils, selon la parole que l'Éternel avait dite par Josué, fils de Nun » (1 Rois 16, verset 34). **Un homme de Dieu avait parlé, et sa parole a porté chair, des siècles après.** La malédiction familiale n'est pas une chose avec laquelle on joue.
+
+C'est pourquoi, avant de vous marier, il est important de faire des recherches sur la personne avec qui vous voulez vous unir. **Vous devez connaître sa génétique familiale.** Elle vient d'une mère, d'un père. Elle a le sang de son père. Elle porte une autre famille, une autre lignée spirituelle. Ce travail se fait avant de se mettre en couple, pas après.
+
+**La deuxième, ce sont vos propres actes.** C'est ce que vous-même avez attiré sur vous : la loi de la semence et de la récolte. Ce que vous avez semé par le passé vous rattrape. Vous avez trompé quelqu'un, et il vous a maudit. Vous avez fait des retours d'affection sur un homme qui ne vous appartient pas. Vous savez qu'une femme est mariée, et vous faites tout pour entrer dans son intimité. Vous avez volé l'argent qu'on avait remis à quelqu'un pour se soigner, et sa maladie est tombée sur vous. **Vos propres actes négatifs peuvent bloquer tous les domaines de votre vie.** Je vous montrerai dans la dernière partie de ce livre les lois qui gouvernent ces choses.
+
+**La troisième, c'est ce que quelqu'un fait contre vous.** Quelqu'un prend votre nom, votre photo, et vous amène dans le plan de la sorcellerie, ou chez un charlatan, pour qu'on vous fasse du mal. Quelqu'un vous envoûte, travaille dans l'ombre pour que vous perdiez votre emploi, pour que vous ayez un accident, pour que vous ne vous mariiez pas. Beaucoup de femmes sont belles, sont mères, et restent pourtant seules. Certaines ont eu des relations intimes avec des personnes mal intentionnées : **ce qu'elles ont reçu n'était pas une semence ordinaire, mais une semence chargée négativement.** Il y a aussi des femmes qui n'ont pas d'enfants parce qu'un travail a été fait contre elles. Mais la Parole demeure : « Il n'y aura dans ton pays ni femme qui avorte, ni femme stérile » (Exode 23, verset 26).
+
+**La quatrième, ce sont les forces de la nature.** Là, j'entre purement dans le domaine spirituel. Il y a dans la nature des esprits que l'on appelle des esprits errants. Personne ne les a envoyés. Ils n'ont aucun lien avec un sorcier, ni avec quelqu'un qui vous veut du mal. **Ils sont là pour combattre le bien, pour éteindre les étoiles qui brillent, pour tuer les destinées.** C'est pourquoi certaines personnes disent : « Je ne fais de mal à personne, je n'envie personne, je vis ma vie tranquillement, et pourtant rien ne marche. » Il n'y a peut-être ni sorcier qui les guette, ni esprit de famille, ni personne qui agit dans l'ombre. Ce sont ces forces-là. Je vous en parlerai plus longuement dans la dernière partie de ce livre, quand je vous montrerai pourquoi le combat ne s'arrête jamais.
+
+Alors, existe-t-il un moyen de contrecarrer tout cela ? Oui. **Dans aucun de ces quatre cas, aucun produit de ce monde ne pourra vous délivrer. Il n'y a que le spirituel qui puisse agir : la puissance de la prière.** La seule voie de recours, c'est le Seigneur Jésus-Christ. Vous avez peut-être peur, parce que vous vous dites : « Je suis pécheur, j'ai fait tant de choses que Dieu ne m'écoutera pas. » Non. Il est mort et il est ressuscité pour vous et pour moi. Attachez-vous à la prière, lisez la Bible, aimez Dieu et faites-lui confiance. **Il va vous délivrer.**
+
 ## Délivré par un autre sang
 
 Je termine ce chapitre par la vérité qui rend tout le reste possible. Vous avez hérité du sang de vos pères. Mais vous n'êtes pas condamné à le subir.
@@ -182,6 +200,8 @@ Je déclare que je ne suis pas condamné à répéter ce qu'ont vécu mes pères
 7. Quel est le raccourci quand les bonnes actions sont lentes ?
 8. Pourquoi le résultat d'une pratique ne prouve-t-il pas qu'elle est bonne ?
 9. Que dit 1 Pierre 1, versets 18 et 19, de l'héritage reçu des pères ?
+10. Quelles sont les quatre choses qui bloquent la vie ? Que montrent Josué 6, verset 26, et 1 Rois 16, verset 34 ?
+11. Pourquoi faut-il connaître la famille de la personne que l'on veut épouser ?
 
 **Pour pratiquer**
 
@@ -189,6 +209,8 @@ Je déclare que je ne suis pas condamné à répéter ce qu'ont vécu mes pères
 2. **Posez une bonne action chaque jour** pendant une semaine, et notez-la.
 3. **Priez la prière de Jaebets** chaque matin de cette semaine.
 4. **Si une maladie revient dans votre famille**, faites un examen médical, et priez.
+5. **Cherchez la source.** Pour chaque blocage de votre vie, demandez-vous laquelle des quatre causes est en jeu : la famille, vos propres actes, ce que quelqu'un a fait contre vous, ou les forces de la nature. Notez-le.
+6. **Si vos propres actes sont en cause**, confessez-les à Dieu et réparez ce qui peut l'être.
 
 **Le verset à retenir**
 
@@ -205,14 +227,17 @@ Je déclare que je ne suis pas condamné à répéter ce qu'ont vécu mes pères
 - **Le sang se pollue progressivement**, par les meurtres, les sacrifices, les rituels et les pactes des parents.
 - **Les bonnes actions orientent progressivement le sang vers la richesse** ; le raccourci, c'est la prière.
 - **Attachez-vous à l'homme de Dieu qui est différent**, et respectez les prophètes (2 Rois 1).
+- **Quatre choses bloquent la vie** : la malédiction familiale (Josué 6, verset 26 ; 1 Rois 16, verset 34), vos propres actes, ce que quelqu'un fait contre vous, et les forces de la nature.
+- **Avant de vous marier, connaissez la génétique familiale** de la personne.
+- **Aucun produit ne délivre de ces quatre choses** : seule la prière, par Jésus-Christ.
 - **Le sang de Jésus rachète de l'héritage des pères** (1 Pierre 1, versets 18 et 19).
 
-## Vers le chapitre 12
+## Vers le chapitre 7
 
-Vous savez maintenant d'où vient votre sang, ce qu'il peut transporter, et pourquoi il faut le délivrer. Vous avez fait la liste de ce qui se répète dans votre famille. Il reste le plus important : prier. Car je vous l'ai dit, la meilleure des techniques, c'est la prière. Dans le dernier chapitre de ce livre, je vais prier avec vous, étape par étape, pour que le feu du Saint-Esprit passe dans votre sang, que votre sang soit reconfiguré, et que l'héritage négatif s'arrête avec vous. Le chapitre suivant va vous conduire dans **la prière sur le sang.**
+Vous savez maintenant d'où vient votre sang, ce qu'il peut transporter, et pourquoi il faut le délivrer. Vous avez fait la liste de ce qui se répète dans votre famille. Il reste le plus important : prier. Car je vous l'ai dit, la meilleure des techniques, c'est la prière. Dans le chapitre suivant, je vais prier avec vous, étape par étape, pour que le feu du Saint-Esprit passe dans votre sang, que votre sang soit reconfiguré, et que l'héritage négatif s'arrête avec vous. Il va vous conduire dans **la prière sur le sang.**
 
 
-# Chapitre 12 — La prière sur le sang
+# Chapitre 7 — La prière sur le sang
 
 > « Vous vous êtes approchés… de Jésus qui est le médiateur de la nouvelle alliance, et du sang de l'aspersion qui parle mieux que celui d'Abel. »
 > **Hébreux 12, versets 22 et 24**
@@ -373,15 +398,11 @@ L'apôtre Jacques donne la même consigne à l'Église : « Quelqu'un parmi vous
 
 Et quand vous serez guéri, vous viendrez témoigner. Car le témoignage fait partie de la victoire : « Ils l'ont vaincu à cause du sang de l'agneau et à cause de la parole de leur témoignage » (Apocalypse 12, verset 11). Continuez aussi à suivre les soins que vous recevez, et allez montrer votre guérison au médecin. Dieu guérit par la prière, et il guérit aussi par la main de ceux qui soignent.
 
-## La fin de ce livre, et la suite
-
-Nous voici à la fin de ce deuxième tome. J'ai été honoré de partager ce chemin avec vous. Cela a toujours été un plaisir pour moi d'enseigner, et de faire l'œuvre de Dieu.
+## Un héritage, et la suite du chemin
 
 Tout ce que vous avez appris dans ces pages, tout ce que vous avez noté, vous servira tout au long de votre vie. **C'est le meilleur héritage que vous puissiez léguer à vos descendants.**
 
-Et le Seigneur a encore de bonnes choses à nous donner. Le prochain tome portera un thème : **devenir un grand esprit.** Je vous y parlerai de la manière de devenir un autel par le rituel, du combat spirituel, et des lois et des principes du monde spirituel. C'est là que je vous enseignerai les choses que j'ai annoncées dans ce livre sans les développer : les lois de la balance spirituelle, et ce qui se passe dans le monde spirituel des banques et des prisons. **Nous avons commencé par la connaissance du monde spirituel. Nous terminerons par ses lois et ses principes.**
-
-Vous êtes dans différents pays. Si Dieu le permet, un jour, nous nous verrons. Et même si Dieu ne permet pas que nous nous voyions sur cette terre, je pense que nous nous verrons quand même au paradis. Que Dieu vous bénisse, et qu'il vous garde.
+Mais le chemin ne s'arrête pas ici. Jusqu'à présent, vous avez appris à posséder : l'argent, les dons, l'invocation, la délivrance du sang. Il vous reste à devenir. La dernière partie de ce livre porte un thème : **devenir un grand esprit.** Je vous y parlerai de la manière de devenir un autel par le rituel, du combat spirituel, et des lois et des principes du monde spirituel. C'est là que je vous enseignerai ce que j'ai annoncé plus haut sans le développer : la justice spirituelle et sa balance. **Nous avons commencé par la connaissance du monde spirituel. Nous terminerons par ses lois et ses principes.**
 
 ---
 
@@ -409,7 +430,7 @@ Je déclare que Jésus-Christ est Seigneur, dans les cieux, sur la terre et sous
 6. Que déclare-t-on à la sixième étape sur l'héritage de la famille ?
 7. Selon Romains 4, verset 17, et Marc 11, verset 24, comment appelle-t-on avec foi ce que l'on veut voir ?
 8. Pourquoi est-il dit : « Si vous ne priez pas, vous ne pourrez pas recevoir » ?
-9. Quel sera le thème du prochain tome ?
+9. Quel est le thème de la dernière partie de ce livre ?
 
 **Pour pratiquer**
 
@@ -434,8 +455,8 @@ Je déclare que Jésus-Christ est Seigneur, dans les cieux, sur la terre et sous
 - **L'héritage s'arrête à partir de vous**, jusqu'à la dernière génération.
 - **On appelle avec foi** ce que Dieu donne (Romains 4, verset 17 ; Marc 11, verset 24).
 - **Pour le malade** : la main sur le mal, la prière de foi, et les soins (Luc 9, verset 1 ; Marc 16, verset 18).
-- **Le prochain tome : devenir un grand esprit**, les rituels, le combat spirituel, les lois et les principes du monde spirituel.
+- **La dernière partie : devenir un grand esprit**, par l'autel et le rituel, le combat spirituel, les lois et les principes du monde spirituel.
 
-## Vers la conclusion
+## Vers la partie 5
 
-Vous avez maintenant reçu toutes les clés de ce deuxième tome. Mais une clé reçue doit servir chaque jour. La conclusion de ce livre vous aide à faire de ces enseignements une marche quotidienne, jusqu'à ce que nous nous retrouvions dans le prochain tome.
+Vous avez reçu les clés pour posséder le monde spirituel : l'argent, les dons, l'invocation, le sang délivré. Mais celui qui possède doit aussi devenir capable de garder ce qu'il possède. Il ne suffit plus de savoir quoi faire ; il faut devenir quelqu'un. La dernière partie de ce livre vous conduit là : **devenir un grand esprit.**

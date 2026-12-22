@@ -13,7 +13,7 @@ Cette première partie vous fait entrer dans ce que l'on appelle **la mystique d
 
 ---
 
-# Chapitre 1 — L'argent est un esprit
+# Chapitre 1 — L'argent est un esprit qu'il faut dominer
 
 > « Nul ne peut servir deux maîtres. Car, ou il haïra l'un, et aimera l'autre ; ou il s'attachera à l'un, et méprisera l'autre. Vous ne pouvez servir Dieu et Mamon. »
 > **Matthieu 6, verset 24**
@@ -96,7 +96,7 @@ Observez ce qui se passe quand une personne voit pour la première fois une somm
 
 D'où vient cette réaction ? Le papier ne fait peur à personne. Une valise remplie de feuilles blanches ne fait trembler aucune main. **Ce qui agit sur l'homme à ce moment-là, ce n'est pas le papier. C'est l'esprit de l'argent.** L'argent a un pouvoir sur les émotions. Il réveille la peur, l'orgueil, la convoitise, l'agitation. Celui qui ne maîtrise pas l'énergie de l'argent devient sa victime au moment même où il le reçoit.
 
-Il y a un autre signe, encore plus parlant. **Chaque fois qu'une somme arrive, des décisions surgissent dans la tête.** Avant l'argent, tout était calme. Dès qu'il arrive, les idées se bousculent : acheter ceci, changer cela, aider untel, faire plaisir à un autre. Ce n'est pas un hasard. C'est l'esprit de l'argent qui commence à parler. Nous verrons au chapitre suivant comment reprendre la main dans ce moment précis.
+Il y a un autre signe, encore plus parlant. **Chaque fois qu'une somme arrive, des décisions surgissent dans la tête.** Avant l'argent, tout était calme. Dès qu'il arrive, les idées se bousculent : acheter ceci, changer cela, aider untel, faire plaisir à un autre. Ce n'est pas un hasard. C'est l'esprit de l'argent qui commence à parler. Nous verrons plus loin dans ce chapitre comment reprendre la main dans ce moment précis.
 
 > **Ce n'est pas le papier qui fait trembler la main. C'est l'esprit qui l'accompagne.**
 
@@ -128,7 +128,7 @@ Ne pensez pas que l'ordre soit une petite chose aux yeux de Dieu. L'apôtre Paul
 
 Regardez ce qui se passe dans les banques. Quand vous déposez de l'argent au guichet, l'employé vous demande toujours de bien disposer vos billets, tous dans le même sens. Il ne le fait pas pour que ce soit joli, ni par simple habitude. L'esprit de l'argent sait pourquoi. **Les banques respectent la mystique de l'argent.** Ceux qui gèrent l'argent des autres ont compris que l'argent se traite avec ordre. Tant que vous ne disposez pas votre argent ainsi, vous pouvez le perdre.
 
-Il y a plus. Les banques, comme les prisons, sont bâties avec des esprits. Il y a, dans les banques, des esprits de l'argent. C'est pourquoi celui qui prétend disparaître par des moyens occultes ne peut pas s'en servir pour aller prendre l'argent d'une banque, ni pour s'évader d'une prison. Sinon, les banques seraient vides depuis longtemps. Je vous expliquerai comment cela fonctionne dans le prochain tome, consacré aux lois et aux principes du monde spirituel.
+Il y a plus. Les banques, comme les prisons, sont bâties avec des esprits. Il y a, dans les banques, des esprits de l'argent. C'est pourquoi celui qui prétend disparaître par des moyens occultes ne peut pas s'en servir pour aller prendre l'argent d'une banque, ni pour s'évader d'une prison. Sinon, les banques seraient vides depuis longtemps. Les banques comme les prisons obéissent aux lois du monde spirituel, et nul n'est au-dessus de ces lois, comme vous le verrez dans la dernière partie de ce livre.
 
 Jésus lui-même a enseigné ce respect. Après avoir multiplié les pains, il dit à ses disciples : « Ramassez les morceaux qui restent, afin que rien ne se perde » (Jean 6, verset 12). **Celui qui ne respecte pas le peu ne recevra pas le beaucoup.**
 
@@ -144,59 +144,7 @@ Cette parole, je l'ai donnée en entier dans mon livre *Le Pouvoir des prières 
 
 Retenez dès maintenant le principe. **L'argent que vous recevez en silence reste seul. L'argent sur lequel vous parlez appelle les autres.** Dans le monde spirituel, la parole n'est jamais vide. Elle ordonne, elle consacre, elle attire.
 
----
-
-## Prière
-
-Seigneur Jésus, Dieu de mon père, Dieu de la connaissance, Dieu des esprits des prophètes, je viens devant toi. Je reconnais que l'argent est à toi et que l'or est à toi. C'est toi qui donnes la force d'acquérir les richesses. Pardonne-moi pour chaque fois où j'ai servi l'argent au lieu de te servir, et pour chaque fois où je l'ai méprisé au lieu de le gérer avec sagesse.
-
-Ce n'est ni par ma puissance ni par ma connaissance, mais par ton Esprit. Descends et enseigne-moi. Dispose mon esprit pour que je reçoive ce que tu as à me donner. Ouvre mes yeux sur la mystique de l'argent. Donne-moi la connaissance qui protège et la sagesse qui garde. Que l'esprit de l'argent ne me domine plus jamais. Que je le domine, et qu'à la fin toute la gloire et tout l'honneur te reviennent. Au nom de Jésus-Christ. Amen.
-
-## Déclaration
-
-Je déclare que l'argent n'est pas mon maître. Jésus-Christ est mon seul Maître. Je déclare que je respecte l'argent sans l'adorer. Je déclare que la puissance spirituelle que je porte attire vers moi l'argent que Dieu m'a destiné. Je déclare que mes finances montent du petit vers le grand, et qu'elles ne redescendent plus. L'argent que je gagne, je le garde. L'argent que je reçois appelle son prochain. Au nom de Jésus-Christ. Amen.
-
----
-
-## Faites le point
-
-**Pour comprendre**
-
-1. Relisez l'histoire de l'homme riche (Marc 10, versets 17 à 22). À quel moment voit-on que ce n'est plus lui qui décide, mais son argent ?
-2. Expliquez avec vos propres mots la différence entre aimer l'argent et respecter l'argent. Appuyez-vous sur 1 Timothée 6, verset 10.
-3. Quelle différence faites-vous maintenant entre la richesse financière, la richesse et la réussite ? Laquelle de ces trois avez-vous le plus poursuivie jusqu'ici ?
-4. Pensez à la dernière fois que vous avez reçu une somme importante. Quelles émotions avez-vous ressenties ? Quelles décisions ont surgi dans votre tête ?
-5. Connaissez-vous une personne qui a été riche et qui a tout perdu ? À la lumière de ce chapitre, qu'est-ce qui a pu lui manquer ?
-
-**Pour pratiquer**
-
-1. **Rangez votre portefeuille.** Aujourd'hui même, sortez tous vos billets. Dépliez ceux qui sont froissés. Rangez-les du plus petit au plus grand, le plus grand derrière, tous à l'endroit. Refaites ce geste chaque fois que vous recevez de l'argent, pendant au moins trente jours, jusqu'à ce qu'il devienne une habitude.
-2. **Tenez le cahier de votre argent.** Dans votre cahier, ouvrez une page intitulée « Ce que l'argent me fait ». Pendant sept jours, chaque fois que vous recevez de l'argent, notez la somme, ce que vous avez ressenti, et les idées de dépenses qui sont venues aussitôt. Ne jugez pas encore. Observez. Le chapitre suivant vous apprendra à reprendre la main.
-3. **Priez et déclarez.** Pendant sept jours, chaque matin, faites la prière et la déclaration de ce chapitre à voix haute.
-
-**Le verset à retenir**
-
-« L'argent est à moi, et l'or est à moi, dit l'Éternel des armées » (Aggée 2, verset 8).
-
-## Ce qu'il faut retenir
-
-- **Personne ne peut vous donner un pouvoir.** Ce qui se transmet, c'est la connaissance, et c'est elle qui protège.
-- **L'argent est le moteur de la vie.** Il ne fait pas tout, mais sans lui presque rien ne se fait (Ecclésiaste 10, verset 19).
-- **L'argent n'est pas démoniaque.** Il appartient à Dieu (Aggée 2, verset 8). C'est l'amour de l'argent qui est une racine de tous les maux (1 Timothée 6, verset 10).
-- **L'argent est un esprit.** C'est la puissance spirituelle que vous portez qui l'attire, comme l'aimant attire le fer.
-- **Pour posséder l'argent, il faut dominer l'esprit de l'argent.** Sinon, c'est lui qui vous domine.
-- **Gagner l'argent est un combat ; le garder en est un autre.** L'argent mal utilisé se fait des ailes (Proverbes 23, verset 5).
-- **Respectez l'argent sans l'adorer** : rangez vos billets du plus petit au plus grand, à l'endroit, dépliés.
-- **Parlez sur l'argent que vous recevez**, pour qu'il appelle son prochain.
-
-## Vers le chapitre 2
-
-Vous savez maintenant que l'argent est un esprit, et que celui qui ne le domine pas finit par être dominé par lui. Vous avez vu que, chaque fois qu'une somme arrive, des décisions surgissent dans la tête, et que c'est souvent à ce moment-là que tout se perd. Mais comment reprendre la main ? Où se livre ce combat, et avec quelle arme ? La réponse est plus simple que vous ne le pensez. C'est ce que le chapitre suivant va vous révéler : **dominer l'argent.**
-
-
----
-
-# Chapitre 2 — Dominer l'argent
+Vous savez maintenant que l'argent est un esprit, et que celui qui ne le domine pas finit par être dominé par lui. Vous avez vu que, chaque fois qu'une somme arrive, des décisions surgissent dans la tête, et que c'est souvent à ce moment-là que tout se perd. Mais comment reprendre la main ? Où se livre ce combat, et avec quelle arme ? La réponse est plus simple que vous ne le pensez. C'est ce que nous allons voir maintenant : **dominer l'argent.**
 
 > « Tout m'est permis, mais tout n'est pas utile ; tout m'est permis, mais je ne me laisserai asservir par quoi que ce soit. »
 > **1 Corinthiens 6, verset 12**
@@ -323,11 +271,17 @@ Voici donc ce qu'il faut retenir pour la pratique. Quand l'argent arrive, avant 
 
 ## Prière
 
+Seigneur Jésus, Dieu de mon père, Dieu de la connaissance, Dieu des esprits des prophètes, je viens devant toi. Je reconnais que l'argent est à toi et que l'or est à toi. C'est toi qui donnes la force d'acquérir les richesses. Pardonne-moi pour chaque fois où j'ai servi l'argent au lieu de te servir, et pour chaque fois où je l'ai méprisé au lieu de le gérer avec sagesse.
+
+Ce n'est ni par ma puissance ni par ma connaissance, mais par ton Esprit. Descends et enseigne-moi. Dispose mon esprit pour que je reçoive ce que tu as à me donner. Ouvre mes yeux sur la mystique de l'argent. Donne-moi la connaissance qui protège et la sagesse qui garde. Que l'esprit de l'argent ne me domine plus jamais. Que je le domine, et qu'à la fin toute la gloire et tout l'honneur te reviennent. Au nom de Jésus-Christ. Amen.
+
 Seigneur, Dieu de mon père, merci pour ta grâce, merci pour ta présence. Je te remercie pour chaque somme que tu as permis qu'elle me parvienne. Pardonne-moi pour l'argent que j'ai laissé se disperser, pour les dépenses inutiles que j'ai faites, et pour chaque fois où j'ai laissé l'esprit de l'argent décider à ma place.
 
 Je te demande aujourd'hui la capacité et l'intelligence de dominer l'argent. Donne-moi la force qu'il faut, l'énergie qu'il faut, la résistance qu'il faut pour le dominer. Assiste ma pensée, afin que je puisse le dominer. Quand l'argent arrive, rends-moi attentif à ce pour quoi tu l'as envoyé, et donne-moi de le faire d'abord. Que mon argent ne me fuie plus. Que je le dirige, et que j'avance. Au nom de Jésus-Christ. Amen.
 
 ## Déclaration
+
+Je déclare que l'argent n'est pas mon maître. Jésus-Christ est mon seul Maître. Je déclare que je respecte l'argent sans l'adorer. Je déclare que la puissance spirituelle que je porte attire vers moi l'argent que Dieu m'a destiné. Je déclare que mes finances montent du petit vers le grand, et qu'elles ne redescendent plus. L'argent que je gagne, je le garde. L'argent que je reçois appelle son prochain. Au nom de Jésus-Christ. Amen.
 
 Je déclare qu'à partir d'aujourd'hui, Dieu me donne la capacité, l'intelligence, la force et la résistance pour dominer l'argent. Je déclare que ma pensée est gardée. Je déclare que l'esprit de l'argent ne me domine plus : c'est moi qui le domine. Quand l'argent arrive, je fais d'abord ce pour quoi Dieu l'a envoyé. Je déclare que je suis prêt, et que l'argent ne me fuit plus. Je déclare que j'avance. Au nom de Jésus-Christ. Amen.
 
@@ -337,25 +291,42 @@ Je déclare qu'à partir d'aujourd'hui, Dieu me donne la capacité, l'intelligen
 
 **Pour comprendre**
 
-1. Relisez l'histoire du fils qui avait reçu sa part (Luc 15, versets 11 à 17). Son argent était-il mauvais ? Qu'est-ce qui lui a manqué ?
-2. Expliquez avec vos propres mots l'image du conducteur que le volant finit par conduire. À quel moment de votre vie l'avez-vous vécue avec l'argent ?
-3. Pourquoi un héritage spirituel vaut-il plus que l'argent que l'on donne à son enfant ?
-4. Quelle est la règle pour dominer l'argent ? Par quelle seule voie le domine-t-on ?
-5. Relisez l'histoire d'Ésaü (Genèse 25, versets 29 à 34). Quelle envie d'un instant vous a déjà coûté plus qu'elle ne valait ?
+1. Relisez l'histoire de l'homme riche (Marc 10, versets 17 à 22). À quel moment voit-on que ce n'est plus lui qui décide, mais son argent ?
+2. Expliquez avec vos propres mots la différence entre aimer l'argent et respecter l'argent. Appuyez-vous sur 1 Timothée 6, verset 10.
+3. Quelle différence faites-vous maintenant entre la richesse financière, la richesse et la réussite ? Laquelle de ces trois avez-vous le plus poursuivie jusqu'ici ?
+4. Pensez à la dernière fois que vous avez reçu une somme importante. Quelles émotions avez-vous ressenties ? Quelles décisions ont surgi dans votre tête ?
+5. Connaissez-vous une personne qui a été riche et qui a tout perdu ? À la lumière de ce chapitre, qu'est-ce qui a pu lui manquer ?
+6. Relisez l'histoire du fils qui avait reçu sa part (Luc 15, versets 11 à 17). Son argent était-il mauvais ? Qu'est-ce qui lui a manqué ?
+7. Expliquez avec vos propres mots l'image du conducteur que le volant finit par conduire. À quel moment de votre vie l'avez-vous vécue avec l'argent ?
+8. Pourquoi un héritage spirituel vaut-il plus que l'argent que l'on donne à son enfant ?
+9. Quelle est la règle pour dominer l'argent ? Par quelle seule voie le domine-t-on ?
+10. Relisez l'histoire d'Ésaü (Genèse 25, versets 29 à 34). Quelle envie d'un instant vous a déjà coûté plus qu'elle ne valait ?
 
 **Pour pratiquer**
 
-1. **Écrivez le but avant que l'argent n'arrive.** Dans votre cahier, ouvrez une page intitulée « Pour quoi cet argent viendra ». Notez la prochaine somme que vous attendez (un salaire, une vente, un paiement) et écrivez en face ce pour quoi elle doit servir en premier. Quand elle arrive, faites cela d'abord.
-2. **Passez chaque envie au crible.** Pendant trente jours, chaque fois qu'une idée de dépense non prévue se présente, notez-la dans votre cahier. Posez-vous la question : « Est-ce pour cela que cet argent est venu ? » Si la réponse est non, attendez au moins sept jours avant de décider.
-3. **Relisez votre page « Ce que l'argent me fait ».** Reprenez les notes du chapitre précédent. Repérez les dépenses que vous avez regrettées. Écrivez à côté de chacune ce que vous auriez dû faire d'abord.
-4. **Priez et déclarez.** Cette semaine encore, chaque matin, faites la prière et la déclaration de ce chapitre à voix haute. Et chaque fois que vous recevez de l'argent, redites la déclaration avant toute dépense.
+1. **Rangez votre portefeuille.** Aujourd'hui même, sortez tous vos billets. Dépliez ceux qui sont froissés. Rangez-les du plus petit au plus grand, le plus grand derrière, tous à l'endroit. Refaites ce geste chaque fois que vous recevez de l'argent, pendant au moins trente jours, jusqu'à ce qu'il devienne une habitude.
+2. **Tenez le cahier de votre argent.** Dans votre cahier, ouvrez une page intitulée « Ce que l'argent me fait ». Pendant sept jours, chaque fois que vous recevez de l'argent, notez la somme, ce que vous avez ressenti, et les idées de dépenses qui sont venues aussitôt. Ne jugez pas encore. Observez. La suite de ce chapitre vous apprend à reprendre la main.
+3. **Écrivez le but avant que l'argent n'arrive.** Dans votre cahier, ouvrez une page intitulée « Pour quoi cet argent viendra ». Notez la prochaine somme que vous attendez (un salaire, une vente, un paiement) et écrivez en face ce pour quoi elle doit servir en premier. Quand elle arrive, faites cela d'abord.
+4. **Passez chaque envie au crible.** Pendant trente jours, chaque fois qu'une idée de dépense non prévue se présente, notez-la dans votre cahier. Posez-vous la question : « Est-ce pour cela que cet argent est venu ? » Si la réponse est non, attendez au moins sept jours avant de décider.
+5. **Relisez votre page « Ce que l'argent me fait ».** Reprenez les notes de l'exercice 2. Repérez les dépenses que vous avez regrettées. Écrivez à côté de chacune ce que vous auriez dû faire d'abord.
+6. **Priez et déclarez.** Cette semaine encore, chaque matin, faites la prière et la déclaration de ce chapitre à voix haute. Et chaque fois que vous recevez de l'argent, redites la déclaration avant toute dépense.
 
-**Le verset à retenir**
+**Les versets à retenir**
+
+« L'argent est à moi, et l'or est à moi, dit l'Éternel des armées » (Aggée 2, verset 8).
 
 « Nous amenons toute pensée captive à l'obéissance de Christ » (2 Corinthiens 10, verset 5).
 
 ## Ce qu'il faut retenir
 
+- **Personne ne peut vous donner un pouvoir.** Ce qui se transmet, c'est la connaissance, et c'est elle qui protège.
+- **L'argent est le moteur de la vie.** Il ne fait pas tout, mais sans lui presque rien ne se fait (Ecclésiaste 10, verset 19).
+- **L'argent n'est pas démoniaque.** Il appartient à Dieu (Aggée 2, verset 8). C'est l'amour de l'argent qui est une racine de tous les maux (1 Timothée 6, verset 10).
+- **L'argent est un esprit.** C'est la puissance spirituelle que vous portez qui l'attire, comme l'aimant attire le fer.
+- **Pour posséder l'argent, il faut dominer l'esprit de l'argent.** Sinon, c'est lui qui vous domine.
+- **Gagner l'argent est un combat ; le garder en est un autre.** L'argent mal utilisé se fait des ailes (Proverbes 23, verset 5).
+- **Respectez l'argent sans l'adorer** : rangez vos billets du plus petit au plus grand, à l'endroit, dépliés.
+- **Parlez sur l'argent que vous recevez**, pour qu'il appelle son prochain.
 - **Recevoir l'argent ne suffit pas.** Il faut le dominer, sinon on le perd, même quand il est une bénédiction (Luc 15, versets 12 à 14).
 - **Celui qui ne domine pas l'argent peut être riche aujourd'hui et pauvre demain.** Ceux qui prospèrent sans le savoir vivent par grâce.
 - **Un héritage spirituel vaut plus que l'argent.** L'argent donné finit ; la connaissance transmise demeure.
@@ -365,14 +336,13 @@ Je déclare qu'à partir d'aujourd'hui, Dieu me donne la capacité, l'intelligen
 - **Si vous ne dominez pas l'argent, il vous domine.** Il voit que vous n'êtes pas prêt, et il vous fuit.
 - **On domine l'argent par une seule voie : la pensée** (2 Corinthiens 10, verset 5).
 
-## Vers le chapitre 3
+## Vers le chapitre 2
 
 Vous savez maintenant que l'argent se domine par la pensée, et qu'il faut faire d'abord ce pour quoi Dieu l'a envoyé. Mais il existe un autre danger, plus caché encore. Il arrive qu'un argent entre dans votre main déjà chargé, déjà travaillé par d'autres dans l'invisible. Vous le recevez sans le savoir, et il emporte avec lui ce que vous aviez. Comment le reconnaître ? Comment s'en protéger ? Et pourquoi le tout premier argent de la journée mérite-t-il une attention particulière ? C'est ce que le chapitre suivant va vous révéler : **le premier argent et l'argent envoûté.**
 
-
 ---
 
-# Chapitre 3 — Le premier argent et l'argent envoûté
+# Chapitre 2 — Le premier argent, l'argent envoûté et la loi de l'autel
 
 > « Or, si les prémices sont saintes, la masse l'est aussi ; et si la racine est sainte, les branches le sont aussi. »
 > **Romains 11, verset 16**
@@ -522,62 +492,7 @@ Rassemblons maintenant tout ce que vous venez d'apprendre, pour voir à quoi res
 
 > **Le premier argent ouvre la porte. Le sang de Jésus la garde.**
 
----
-
-## Prière
-
-Seigneur Dieu, toi qui es l'Alpha et l'Oméga, le premier en toute chose, je te reconnais comme le premier dans ma vie et dans mes finances. Je te consacre le premier argent que je reçois. Que les prémices soient saintes, afin que tout le reste soit saint. Que ce premier montant ouvre la porte à d'autres montants plus grands que lui.
-
-Seigneur Jésus, j'invoque ton sang qui a coulé de tes mains sur la croix. Que ce sang jaillisse sur mes mains. Que tout argent envoûté que je touche soit désenvoûté automatiquement. Que toute consécration faite sur l'argent qui entre dans ma main soit désactivée et neutralisée. Garde mes mains, garde mon commerce, garde mon travail. Affermis l'ouvrage de mes mains. Au nom de Jésus-Christ. Amen.
-
-## Déclaration
-
-Je déclare que Dieu est le premier dans mes finances. Je déclare que mon premier argent est consacré, et qu'il ouvre la porte à tous les autres. Je déclare que mes mains sont couvertes du sang de Jésus. Aucun argent envoûté ne peut m'atteindre. Ici et maintenant, je désactive toute consécration faite contre moi sur l'argent que je reçois. Ce que je gagne reste à moi. Au nom de Jésus-Christ. Amen.
-
----
-
-## Faites le point
-
-**Pour comprendre**
-
-1. Relisez l'histoire de Jéricho et d'Aï (Josué 6, versets 17 à 19 ; Josué 7, verset 1 ; Josué 8, verset 2). Pourquoi Israël pouvait-il garder le butin d'Aï, et pas celui de Jéricho ?
-2. Expliquez avec vos propres mots Romains 11, verset 16 : « Si les prémices sont saintes, la masse l'est aussi. »
-3. Pourquoi le premier argent ne fait-il pas entrer les autres par lui-même ? Qui fait entrer le reste ?
-4. Pourquoi peut-on utiliser le premier argent le soir ?
-5. Quelles sont les deux barrières contre l'argent envoûté ? Que protège chacune d'elles ?
-6. Pourquoi commence-t-on la parole sur l'argent par « Ici et maintenant » ?
-
-**Pour pratiquer**
-
-1. **Mettez à part votre premier argent.** Pendant trente jours, mettez de côté le premier argent de chaque journée : première vente, premier paiement, premier transfert. Priez dessus. Utilisez-le le soir. Dans votre cahier, notez chaque jour le montant du premier argent et le total de la journée.
-2. **Si vous êtes payé par carte**, ouvrez un second compte si vous n'en avez pas, et transférez-y chaque jour votre premier paiement.
-3. **Consacrez vos mains.** Apprenez par cœur la parole sur les mains. Chaque matin, avant de sortir, joignez vos deux mains et prononcez-la.
-4. **Désactivez l'argent reçu.** Apprenez par cœur la parole « Ici et maintenant ». Prononcez-la sur chaque somme importante que vous recevez, en particulier d'une personne dont vous vous méfiez.
-
-**Le verset à retenir**
-
-« Ils l'ont vaincu à cause du sang de l'agneau et à cause de la parole de leur témoignage » (Apocalypse 12, verset 11).
-
-## Ce qu'il faut retenir
-
-- **Ce qui est consacré en premier ouvre la porte à ce qui vient après** (Josué 6 et 8 ; Romains 11, verset 16).
-- **Le premier argent de la journée ne se mélange pas et ne se dépense pas pendant la journée.** Mettez-le à part, priez dessus.
-- **Dieu est le premier en toute chose.** Le premier montant lui est dédié ; c'est lui, et non le billet, qui fait entrer le reste.
-- **La consécration vaut pour la journée.** Le soir, le premier argent a fait son travail : vous pouvez l'utiliser.
-- **Payé par carte ?** Transférez le premier paiement sur un autre compte.
-- **L'argent envoûté n'a de pouvoir que sur celui qui n'est pas préparé.**
-- **Première barrière** : consacrer ses mains chaque matin par le sang qui a coulé des mains de Jésus.
-- **Deuxième barrière** : « Ici et maintenant, j'invoque le sang de Jésus-Christ qui est sorti de sa main, et je prends ce sang pour désactiver toute consécration faite sur cet argent. »
-- **Le sang et la parole** sont les deux armes du croyant contre l'argent envoûté (Apocalypse 12, verset 11).
-
-## Vers le chapitre 4
-
-Vous savez maintenant ouvrir la porte à l'argent et la garder. Mais une autre question se pose à celui qui avance. Un jour, une saison vous sourit. Vous gagnez plus que d'habitude. Votre niveau monte. Comment faire pour qu'il ne redescende jamais ? Comment sceller ce que vous avez gagné, pour que la saison suivante ne vous ramène pas en arrière ? Et pourquoi certains ne deviennent-ils jamais riches, quel que soit leur travail ? C'est ce que le chapitre suivant va vous révéler : **monter sans redescendre, par la loi de l'autel.**
-
-
----
-
-# Chapitre 4 — Monter sans redescendre : la loi de l'autel
+Vous savez maintenant ouvrir la porte à l'argent et la garder. Mais une autre question se pose à celui qui avance. Un jour, une saison vous sourit. Vous gagnez plus que d'habitude. Votre niveau monte. Comment faire pour qu'il ne redescende jamais ? Comment sceller ce que vous avez gagné, pour que la saison suivante ne vous ramène pas en arrière ? Et pourquoi certains ne deviennent-ils jamais riches, quel que soit leur travail ? C'est ce que nous allons voir maintenant : **monter sans redescendre, par la loi de l'autel.**
 
 > « Cet homme devint riche, et il alla s'enrichissant de plus en plus, jusqu'à ce qu'il devint fort riche. »
 > **Genèse 26, verset 13**
@@ -703,15 +618,31 @@ Et à vous qui êtes portés par un homme de Dieu, je dis ceci : les hommes de D
 
 Car s'il est bien dans sa peau, il sera bien concentré sur sa mission. Si personne ne le soutient, l'homme de Dieu lui-même devra chercher de l'argent, chercher un emploi, travailler pour mieux s'occuper de lui-même. Pensez-vous qu'il aura alors le temps de s'occuper de ses fidèles ? Non. Bien sûr, un homme de Dieu peut avoir des activités à côté, que d'autres gèrent pour lui ; c'est même la meilleure des choses. Mais regardez : il n'y a pas un grand homme de Dieu dans ce monde qui n'ait pas des personnes qui le soutiennent. Les pères spirituels qui ont plus de 5 000 membres, et des extensions innombrables dans le monde, pensez-vous que personne ne les soutient ? **Sans soutien, rien ne peut avancer.** Que Dieu nous bénisse.
 
+## L'argent de l'Église est un argent chargé
+
+Ce que je vous ai enseigné sur l'argent envoûté vaut aussi pour l'argent de l'Église. Et je le dis d'abord à ceux qui touchent à cet argent sans en avoir le droit. **Ne volez jamais l'argent de l'Église.** C'est très mal. Ne le faites plus. Les conséquences sont terribles.
+
+Voici ce que vous ne comprenez pas. Parmi ceux qui viennent cotiser, certains ont parlé sur leur argent avant de venir. Ils ont déposé sur cet argent leur maladie, leur problème, leur malheur, pour que Dieu ait pitié d'eux et les guérisse. Et vous, vous venez prendre cet argent. **Sans qu'un travail préalable ait été fait sur lui, vous ramassez les scories de la personne. Vous ramassez sa malédiction, ou sa maladie.** C'est la même chose pour l'argent qu'on a remis à quelqu'un pour qu'il aille se faire soigner à l'hôpital : celui qui le vole voit la maladie de l'autre tomber sur lui.
+
+Et je le dis maintenant aux hommes de Dieu. Beaucoup d'entre vous ont des ministères qui ne prospèrent pas. Votre femme est toujours malade. Votre enfant est toujours malade. Pourquoi ? **Les dîmes, les offrandes, l'argent que les gens vous donnent en tant que père spirituel, l'argent qu'ils viennent cotiser : le travail qui doit être fait sur cet argent, vous ne le faites pas.** Les gens cotisent, vous prenez l'argent, et vous commencez à dépenser. Vous pouvez faire dix ans de ministère sans en voir le fruit, parce que l'argent que les gens ont cotisé est chargé. **Avec le Saint-Esprit, déchargez d'abord spirituellement les montants cotisés, avant que la moindre dépense ne soit faite.** Les paroles que je vous ai données pour désactiver l'argent reçu servent aussi à cela.
+
+Et vous, homme de Dieu, donnez aussi la dîme. Si un fidèle vous donne 100 000 francs, vous devez donner la dîme de 10 000 francs. C'est important. **Ce sont les codes du ministère.** Vous pouvez être un homme de Dieu, avoir l'onction, et pourtant vous débattre sans avancer. Pourquoi ? Parce qu'il y a des codes que vous ne maîtrisez pas.
+
 ---
 
 ## Prière
+
+Seigneur Dieu, toi qui es l'Alpha et l'Oméga, le premier en toute chose, je te reconnais comme le premier dans ma vie et dans mes finances. Je te consacre le premier argent que je reçois. Que les prémices soient saintes, afin que tout le reste soit saint. Que ce premier montant ouvre la porte à d'autres montants plus grands que lui.
+
+Seigneur Jésus, j'invoque ton sang qui a coulé de tes mains sur la croix. Que ce sang jaillisse sur mes mains. Que tout argent envoûté que je touche soit désenvoûté automatiquement. Que toute consécration faite sur l'argent qui entre dans ma main soit désactivée et neutralisée. Garde mes mains, garde mon commerce, garde mon travail. Affermis l'ouvrage de mes mains. Au nom de Jésus-Christ. Amen.
 
 Seigneur, Dieu de mon père, je te remercie pour chaque saison où tu m'as fait monter. Tout vient de toi, et je reçois de ta main ce que je t'offre. Aujourd'hui, je viens bâtir un autel avec toi. Je prends ce sacrifice pour sceller ce que tu m'as permis de gagner. Je déclare devant toi que je ne descendrai pas.
 
 Conduis-moi vers le roc. Donne-moi un père spirituel, un homme de Dieu qui a ta grâce, ton onction, et une vie qui porte du fruit, afin que je ne bâtisse pas sur le sable. Élargis ma mesure de prospérité. Ouvre mon cœur aux veuves, aux orphelins, aux démunis. Délivre-moi de l'avarice. Rends-moi excellent dans mon domaine, et donne-moi l'esprit d'entreprise. Fais-moi aller en m'enrichissant de plus en plus, pour ta gloire. Au nom de Jésus-Christ. Amen.
 
 ## Déclaration
+
+Je déclare que Dieu est le premier dans mes finances. Je déclare que mon premier argent est consacré, et qu'il ouvre la porte à tous les autres. Je déclare que mes mains sont couvertes du sang de Jésus. Aucun argent envoûté ne peut m'atteindre. Ici et maintenant, je désactive toute consécration faite contre moi sur l'argent que je reçois. Ce que je gagne reste à moi. Au nom de Jésus-Christ. Amen.
 
 Je déclare que chaque niveau que Dieu me donne devient mon nouveau plancher. Je déclare que je monte, et que je ne redescends pas. Je déclare que mes autels sont bâtis sur le roc. Je déclare que ma mesure de prospérité s'élargit par le bien que je fais. Je ne suis pas avare : je donne, et je deviens plus riche. Je suis excellent dans mon domaine. Je vais en m'enrichissant de plus en plus. Au nom de Jésus-Christ. Amen.
 
@@ -721,26 +652,49 @@ Je déclare que chaque niveau que Dieu me donne devient mon nouveau plancher. Je
 
 **Pour comprendre**
 
-1. Qu'est-ce qu'un autel, selon la définition donnée dans ce chapitre ? Expliquez-la avec vos propres mots.
-2. Relisez 1 Rois 3, versets 4 et 5, puis Genèse 8, versets 20 à 22. Qu'est-ce que ces deux autels ont produit ?
-3. Pourquoi l'endroit où l'on bâtit l'autel compte-t-il autant ? Que signifie bâtir sur le sable ?
-4. Pourquoi quelqu'un qui a trois emplois peut-il gagner autant qu'un autre qui n'en a qu'un ? Comment la mesure de prospérité peut-elle s'élargir ?
-5. Que mérite un homme de Dieu qui prie pour vous ? Que faites-vous aujourd'hui pour le soutenir ?
-6. Relisez Marc 12, versets 41 à 44. Selon cet exemple, comment savoir si un montant est vraiment sacrificiel pour vous ?
+1. Relisez l'histoire de Jéricho et d'Aï (Josué 6, versets 17 à 19 ; Josué 7, verset 1 ; Josué 8, verset 2). Pourquoi Israël pouvait-il garder le butin d'Aï, et pas celui de Jéricho ?
+2. Expliquez avec vos propres mots Romains 11, verset 16 : « Si les prémices sont saintes, la masse l'est aussi. »
+3. Pourquoi le premier argent ne fait-il pas entrer les autres par lui-même ? Qui fait entrer le reste ?
+4. Pourquoi peut-on utiliser le premier argent le soir ?
+5. Quelles sont les deux barrières contre l'argent envoûté ? Que protège chacune d'elles ?
+6. Pourquoi commence-t-on la parole sur l'argent par « Ici et maintenant » ?
+7. Qu'est-ce qu'un autel, selon la définition donnée dans ce chapitre ? Expliquez-la avec vos propres mots.
+8. Relisez 1 Rois 3, versets 4 et 5, puis Genèse 8, versets 20 à 22. Qu'est-ce que ces deux autels ont produit ?
+9. Pourquoi l'endroit où l'on bâtit l'autel compte-t-il autant ? Que signifie bâtir sur le sable ?
+10. Pourquoi quelqu'un qui a trois emplois peut-il gagner autant qu'un autre qui n'en a qu'un ? Comment la mesure de prospérité peut-elle s'élargir ?
+11. Que mérite un homme de Dieu qui prie pour vous ? Que faites-vous aujourd'hui pour le soutenir ?
+12. Relisez Marc 12, versets 41 à 44. Selon cet exemple, comment savoir si un montant est vraiment sacrificiel pour vous ?
+13. Pourquoi l'argent cotisé à l'Église doit-il être déchargé avant d'être dépensé ? Qu'arrive-t-il à celui qui le vole ?
 
 **Pour pratiquer**
 
-1. **Préparez votre autel.** Dans votre cahier, notez votre revenu habituel. La prochaine fois qu'une saison vous fait monter, ne laissez pas passer le moment : prenez un montant qui vous coûte, priez dessus avec la parole de ce chapitre, et remettez-le à votre père spirituel ou à un homme de Dieu qui a la grâce.
-2. **Si vous n'avez pas de père spirituel**, priez pendant sept jours pour que Dieu vous conduise vers un homme de Dieu dont la vie et l'onction sont reconnues. N'agissez pas dans la précipitation.
-3. **Élargissez votre mesure.** Ce mois-ci, faites un bien concret à une veuve, à un orphelin ou à une personne démunie, selon vos moyens. Parlez sur votre don avant de le remettre.
-4. **Choisissez l'excellence.** Écrivez trois choses que vous pouvez mieux faire dans votre travail dès cette semaine. Faites-les.
+1. **Mettez à part votre premier argent.** Pendant trente jours, mettez de côté le premier argent de chaque journée : première vente, premier paiement, premier transfert. Priez dessus. Utilisez-le le soir. Dans votre cahier, notez chaque jour le montant du premier argent et le total de la journée.
+2. **Si vous êtes payé par carte**, ouvrez un second compte si vous n'en avez pas, et transférez-y chaque jour votre premier paiement.
+3. **Consacrez vos mains.** Apprenez par cœur la parole sur les mains. Chaque matin, avant de sortir, joignez vos deux mains et prononcez-la.
+4. **Désactivez l'argent reçu.** Apprenez par cœur la parole « Ici et maintenant ». Prononcez-la sur chaque somme importante que vous recevez, en particulier d'une personne dont vous vous méfiez.
+5. **Préparez votre autel.** Dans votre cahier, notez votre revenu habituel. La prochaine fois qu'une saison vous fait monter, ne laissez pas passer le moment : prenez un montant qui vous coûte, priez dessus avec la parole de ce chapitre, et remettez-le à votre père spirituel ou à un homme de Dieu qui a la grâce.
+6. **Si vous n'avez pas de père spirituel**, priez pendant sept jours pour que Dieu vous conduise vers un homme de Dieu dont la vie et l'onction sont reconnues. N'agissez pas dans la précipitation.
+7. **Élargissez votre mesure.** Ce mois-ci, faites un bien concret à une veuve, à un orphelin ou à une personne démunie, selon vos moyens. Parlez sur votre don avant de le remettre.
+8. **Choisissez l'excellence.** Écrivez trois choses que vous pouvez mieux faire dans votre travail dès cette semaine. Faites-les.
+9. **Si vous êtes homme de Dieu**, déchargez par la prière chaque somme cotisée avant toute dépense, et donnez vous-même la dîme de ce que vous recevez.
 
-**Le verset à retenir**
+**Les versets à retenir**
+
+« Ils l'ont vaincu à cause du sang de l'agneau et à cause de la parole de leur témoignage » (Apocalypse 12, verset 11).
 
 « Cet homme devint riche, et il alla s'enrichissant de plus en plus, jusqu'à ce qu'il devint fort riche » (Genèse 26, verset 13).
 
 ## Ce qu'il faut retenir
 
+- **Ce qui est consacré en premier ouvre la porte à ce qui vient après** (Josué 6 et 8 ; Romains 11, verset 16).
+- **Le premier argent de la journée ne se mélange pas et ne se dépense pas pendant la journée.** Mettez-le à part, priez dessus.
+- **Dieu est le premier en toute chose.** Le premier montant lui est dédié ; c'est lui, et non le billet, qui fait entrer le reste.
+- **La consécration vaut pour la journée.** Le soir, le premier argent a fait son travail : vous pouvez l'utiliser.
+- **Payé par carte ?** Transférez le premier paiement sur un autre compte.
+- **L'argent envoûté n'a de pouvoir que sur celui qui n'est pas préparé.**
+- **Première barrière** : consacrer ses mains chaque matin par le sang qui a coulé des mains de Jésus.
+- **Deuxième barrière** : « Ici et maintenant, j'invoque le sang de Jésus-Christ qui est sorti de sa main, et je prends ce sang pour désactiver toute consécration faite sur cet argent. »
+- **Le sang et la parole** sont les deux armes du croyant contre l'argent envoûté (Apocalypse 12, verset 11).
 - **Un autel est un mécanisme spirituel qui perpétue un mouvement dans l'atmosphère spirituelle.**
 - **Quand une saison vous fait monter, bâtissez un autel** avec un montant sacrificiel, pour sceller le nouveau niveau.
 - **Remettez ce sacrifice à votre père spirituel** ou à un homme de Dieu qui a l'onction ; s'il est trop occupé, consacrez-le et déposez-le à l'église.
@@ -749,6 +703,7 @@ Je déclare que chaque niveau que Dieu me donne devient mon nouveau plancher. Je
 - **Vous ne deviendrez jamais riche au-delà de la capacité de richesse que vous portez.** Elle s'élargit par les dons, les offrandes et le bien fait aux veuves, aux orphelins et aux démunis.
 - **Tu deviendras pauvre si tu es avare.** Faites du bien comme vous le pouvez.
 - **Soyez excellent dans votre domaine**, ayez l'esprit d'entreprise, et souvenez-vous que c'est Dieu qui exauce.
+- **L'argent de l'Église est chargé** : ne le volez jamais ; homme de Dieu, déchargez-le avant toute dépense et donnez vous-même la dîme. Ce sont les codes du ministère.
 
 ## Vers la partie 2
 

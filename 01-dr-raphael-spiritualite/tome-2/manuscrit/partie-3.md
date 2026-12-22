@@ -7,11 +7,11 @@ Dans les deux premières parties, vous avez appris à gérer l'argent selon les 
 
 La Bible a un mot pour ce moment : elle l'appelle « le jour de la détresse ». Et elle a un mot pour ce que le croyant doit faire ce jour-là : **invoquer.** Ce mot revient sans cesse dans les psaumes. **Et la Bible ne le confond pas avec la prière de chaque jour** : elle le réserve au cri de celui qui n'a plus d'autre issue que Dieu.
 
-Cette troisième partie vous donne ce que la Bible montre et que l'on lit souvent sans le voir. Vous découvrirez d'abord **la posture**, c'est-à-dire la manière de se tenir devant Dieu pour l'invoquer. Vous recevrez ensuite **la formule**, les paroles exactes que des hommes de la Bible ont prononcées, et qui ont fait intervenir Dieu sur le champ. **Ces deux chapitres ne vous apportent pas une religion nouvelle. Ils vous apprennent à faire ce que les hommes de Dieu de la Bible ont fait avant vous.**
+Cette troisième partie vous donne ce que la Bible montre et que l'on lit souvent sans le voir. Vous découvrirez d'abord **la posture**, c'est-à-dire la manière de se tenir devant Dieu pour l'invoquer. Vous recevrez ensuite **la formule**, les paroles exactes que des hommes de la Bible ont prononcées, et qui ont fait intervenir Dieu sur le champ. **Ce chapitre ne vous apporte pas une religion nouvelle. Il vous apprend à faire ce que les hommes de Dieu de la Bible ont fait avant vous.**
 
 ---
 
-# Chapitre 9 — La posture : se tenir devant Dieu pour l'invoquer
+# Chapitre 5 — La posture et la formule : invoquer Dieu
 
 > « Invoque-moi, et je te répondrai ; je t'annoncerai de grandes choses, des choses cachées, que tu ne connais pas. »
 > **Jérémie 33, verset 3**
@@ -144,11 +144,11 @@ La promesse est écrite : « Humiliez-vous donc sous la puissante main de Dieu, 
 
 ## Le prophète couché sur l'enfant
 
-Il y a un autre homme de Dieu qui s'est couché pour invoquer Dieu, et son histoire va nous conduire au chapitre suivant. Il s'agit du prophète Élie, chez une veuve dont le fils venait de mourir.
+Il y a un autre homme de Dieu qui s'est couché pour invoquer Dieu, et son histoire va nous conduire à la suite de ce chapitre. Il s'agit du prophète Élie, chez une veuve dont le fils venait de mourir.
 
 La Bible dit qu'Élie prit l'enfant, le monta dans la chambre haute où il logeait, et le coucha sur son lit. Puis elle ajoute : « Et il s'étendit trois fois sur l'enfant, invoqua l'Éternel » (1 Rois 17, verset 21). **Il s'étendit.** C'est-à-dire qu'il s'est couché de tout son long, le ventre sur l'enfant, le front sur l'enfant. Il a pris la posture universelle. Là, ce n'était pas sur la terre, c'était sur l'enfant, parce que c'est sur lui que Dieu devait agir. Mais le principe est le même : **le prophète s'est couché, puis il a invoqué.**
 
-Vous voyez que ce que je vous dis là, ce n'est pas moi qui l'invente. C'est ce que le prophète Élie a fait. Et vous découvrirez, au chapitre suivant, la parole exacte qu'il a prononcée dans cette position, et ce qui s'est passé ensuite.
+Vous voyez que ce que je vous dis là, ce n'est pas moi qui l'invente. C'est ce que le prophète Élie a fait. Et vous découvrirez, dans la suite de ce chapitre, la parole exacte qu'il a prononcée dans cette position, et ce qui s'est passé ensuite.
 
 ## Prendre la posture, étape par étape
 
@@ -168,66 +168,7 @@ Je dois vous dire une dernière chose avant de terminer. La posture est indispen
 
 Retenez aussi ceci : l'invocation n'est pas une technique qui fonctionne toute seule, sans Dieu. Quand Ézéchias s'est tourné contre le mur, ce n'est pas le mur qui l'a guéri. C'est l'Éternel qui a dit : « J'ai entendu ta prière, j'ai vu tes larmes » (2 Rois 20, verset 5). **La posture vous place devant Dieu. C'est Dieu qui répond.**
 
----
-
-## Prière
-
-Père, je ne connais rien, je ne suis personne. Je ne suis que poussière, à qui tu as fait grâce. Je me remets entièrement entre tes mains.
-
-Toi qui as entendu Ézéchias tourné contre le mur, toi qui as répondu à Élie étendu sur l'enfant, enseigne-moi à me tenir devant toi. Apprends-moi la différence entre la prière de chaque jour et l'invocation du jour de la détresse. Que je ne me prosterne jamais devant aucun autre que toi. Et le jour où tout basculera, que je sache me coucher devant ta face et t'invoquer, et que ta gloire, qui vient de l'orient, se lève sur ma situation. Que ce que j'apprends soit accompagné de ton Esprit et de ta puissance. Au nom de Jésus-Christ. Amen.
-
-## Déclaration
-
-Je déclare que je ne me présente pas devant Dieu n'importe comment. Je prie sans cesse, et j'invoque l'Éternel au jour de la détresse. Je me prosterne devant lui seul, et la terre est sous mon autorité. Quand je tourne mon visage vers lui, il tourne son visage vers moi. L'Éternel entend ma prière, il voit mes larmes, et il me délivre. Au nom de Jésus-Christ. Amen.
-
----
-
-## Faites le point
-
-**Pour comprendre**
-
-1. Relisez 2 Rois 20, versets 1 à 6. Qu'a fait Ézéchias quand il a appris qu'il allait mourir ? Combien de temps a-t-il fallu pour que Dieu réponde ?
-2. Quelles sont les deux choses qui entrent en jeu dans toute invocation ?
-3. Quelle est la différence entre la prière et l'invocation ? Citez 1 Thessaloniciens 5, verset 17, et Psaume 50, verset 15.
-4. Dans quelles situations faut-il invoquer Dieu ? Citez-en trois.
-5. Quels sont les trois éléments de la posture universelle ?
-6. Pourquoi se tourner vers l'est n'est-il pas une adoration du soleil ? Relisez Ézéchiel 43, verset 2, et Ézéchiel 8, verset 16.
-7. Citez trois hommes de la Bible qui se sont prosternés le visage contre terre.
-8. Pourquoi la posture seule ne suffit-elle pas ?
-9. Qui est monté dans un arbre quand Jésus passait à Jéricho ? Devant qui Jésus s'est-il arrêté ? Relisez Luc 19, versets 1 à 10.
-
-**Pour pratiquer**
-
-1. **Repérez vos jours de détresse.** Notez dans un carnet les situations de votre vie qui demandent une intervention surnaturelle immédiate. Ce sont elles qui appellent l'invocation.
-2. **Gardez la prière de chaque jour.** Continuez de prier sans cesse, à genoux, avec vos propres mots. L'invocation ne remplace pas la prière.
-3. **Repérez l'est.** Dans votre chambre, cherchez de quel côté le soleil se lève, et préparez un endroit où vous pourrez vous coucher au calme le jour où vous en aurez besoin.
-4. **Méditez sur Ézéchias.** Si une situation vous enferme, tournez votre visage contre le mur, et présentez-la à l'Éternel.
-
-**Le verset à retenir**
-
-« Invoque-moi, et je te répondrai ; je t'annoncerai de grandes choses, des choses cachées, que tu ne connais pas » (Jérémie 33, verset 3).
-
-## Ce qu'il faut retenir
-
-- **Ézéchias a tourné son visage contre le mur**, et Dieu a changé la sentence avant même que le prophète ait quitté le palais (2 Rois 20, versets 1 à 6).
-- **Toute invocation fait appel à deux choses** : la posture et la formule.
-- **Dieu est esprit** (Jean 4, verset 24) ; on ne se présente pas devant lui n'importe comment.
-- **La prière a une posture mais pas de formule ; l'invocation a une posture et une formule.**
-- **On prie sans cesse ; on invoque au jour de la détresse**, quand il faut une intervention surnaturelle immédiate.
-- **Pour sortir d'une situation**, on tourne son visage contre le mur, comme Ézéchias.
-- **La posture universelle** : face à l'est, vers l'Éternel et jamais vers le soleil ; couché, le ventre et le front contre la terre ; en frappant la terre ; en prononçant la formule.
-- **Chaque tradition a sa posture pour appeler les esprits** ; pour invoquer Dieu aussi, il y a une manière.
-- **La prière dans l'arbre**, du lever au coucher du soleil ; Jésus s'est arrêté devant l'arbre de Zachée (Luc 19, versets 4 et 5).
-- **Se coucher, c'est s'humilier** : l'homme tombe sur sa face, et Dieu parle ; celui qui s'abaisse est élevé (1 Pierre 5, verset 6).
-- **Josué, Moïse, Josaphat, Élie et Jésus lui-même** se sont prosternés le visage contre terre.
-- **La posture sans la formule ne suffit pas, ni la formule sans la posture.** Et c'est Dieu qui répond.
-
-## Vers le chapitre 10
-
-Vous savez maintenant comment vous tenir devant Dieu pour l'invoquer. Mais une posture sans parole reste muette. Que faut-il dire, une fois couché devant l'Éternel ? Quelles paroles le prophète Élie a-t-il prononcées, étendu sur l'enfant mort ? Quel cri un aveugle a-t-il poussé au bord du chemin pour que Jésus s'arrête ? Dans le chapitre suivant, je vais vous donner les deux formules pour invoquer Dieu, et vous montrer, dans la Bible, celui qui répond.
-
-
-# Chapitre 10 — La formule : les paroles qui font descendre la réponse
+Vous savez maintenant comment vous tenir devant Dieu pour l'invoquer. Mais une posture sans parole reste muette. Que faut-il dire, une fois couché devant l'Éternel ? Quelles paroles le prophète Élie a-t-il prononcées, étendu sur l'enfant mort ? Quel cri un aveugle a-t-il poussé au bord du chemin pour que Jésus s'arrête ? Dans la suite de ce chapitre, je vais vous donner les deux formules pour invoquer Dieu, et vous montrer, dans la Bible, celui qui répond.
 
 > « L'Éternel est près de tous ceux qui l'invoquent, de tous ceux qui l'invoquent avec sincérité. »
 > **Psaume 145, verset 18**
@@ -258,7 +199,7 @@ Il le fait deux fois. Au verset 20, quand il présente à Dieu la situation de l
 
 Certaines traductions de la Bible disent « Seigneur, mon Dieu », et parlent du « souffle » de l'enfant au lieu de son « âme ». La traduction que nous suivons dans ce livre dit « Éternel, mon Dieu ». C'est le même Dieu, et c'est le même nom. Gardez la formule telle que la Bible vous la donne.
 
-Je reprends, pour que ce soit clair. **D'abord, il faut connaître la posture** : se coucher par terre, comme je vous l'ai enseigné au chapitre précédent. Ensuite, une fois couché, **la formule** : « Éternel, mon Dieu. » Puis vient ce que vous demandez.
+Je reprends, pour que ce soit clair. **D'abord, il faut connaître la posture** : se coucher par terre, comme je vous l'ai enseigné plus haut. Ensuite, une fois couché, **la formule** : « Éternel, mon Dieu. » Puis vient ce que vous demandez.
 
 Ce n'est donc pas une idée personnelle. C'est biblique. C'est ce que le prophète Élie a fait le jour où l'enfant était mort.
 
@@ -401,11 +342,17 @@ Voici comment faire, le jour où vous avez besoin d'une intervention surnaturell
 
 ## Prière
 
+Père, je ne connais rien, je ne suis personne. Je ne suis que poussière, à qui tu as fait grâce. Je me remets entièrement entre tes mains.
+
+Toi qui as entendu Ézéchias tourné contre le mur, toi qui as répondu à Élie étendu sur l'enfant, enseigne-moi à me tenir devant toi. Apprends-moi la différence entre la prière de chaque jour et l'invocation du jour de la détresse. Que je ne me prosterne jamais devant aucun autre que toi. Et le jour où tout basculera, que je sache me coucher devant ta face et t'invoquer, et que ta gloire, qui vient de l'orient, se lève sur ma situation. Que ce que j'apprends soit accompagné de ton Esprit et de ta puissance. Au nom de Jésus-Christ. Amen.
+
 Éternel, mon Dieu, je viens devant toi au jour de ma détresse. Tu as écouté la voix d'Élie couché sur l'enfant, et tu as rendu la vie à celui qui était mort. Tu t'es arrêté devant l'aveugle qui criait au bord du chemin. Arrête-toi aussi devant moi.
 
 Jésus, Fils de David, aie pitié de moi. Interviens dans mon affaire, maintenant. Ouvre mes yeux pour que je contemple les merveilles de ta parole. Donne-moi la lumière pour comprendre les clés que tu as cachées dans l'Écriture, et la foi pour les utiliser. Que personne ne me fasse taire quand je crie vers toi. Et quand tu m'auras répondu, que ceux qui doutaient reconnaissent que ta parole dans ma bouche est vérité. Au nom de Jésus-Christ. Amen.
 
 ## Déclaration
+
+Je déclare que je ne me présente pas devant Dieu n'importe comment. Je prie sans cesse, et j'invoque l'Éternel au jour de la détresse. Je me prosterne devant lui seul, et la terre est sous mon autorité. Quand je tourne mon visage vers lui, il tourne son visage vers moi. L'Éternel entend ma prière, il voit mes larmes, et il me délivre. Au nom de Jésus-Christ. Amen.
 
 Je déclare que je connais la posture et la formule pour invoquer mon Dieu. Je prie sans cesse, et au jour de la détresse, j'invoque le nom de l'Éternel. Quand je dis « Éternel, mon Dieu », ce que je dis ensuite prend feu. Quand je crie « Jésus, Fils de David », Jésus s'arrête. Je ne sers aucun autre esprit. J'appelle le Dieu vivant, et il me répond. Au nom de Jésus-Christ. Amen.
 
@@ -415,29 +362,56 @@ Je déclare que je connais la posture et la formule pour invoquer mon Dieu. Je p
 
 **Pour comprendre**
 
-1. Relisez 1 Rois 17, versets 17 à 24. Quelles paroles Élie a-t-il prononcées avant sa requête ? Combien de fois ?
-2. Quelle est la différence entre dire « Éternel, mon Dieu » debout et le dire couché ?
-3. Expliquez avec vos propres mots la différence entre l'invocation et l'incantation.
-4. Pourquoi la formule de l'invocation de Dieu n'est-elle pas une formule magique ?
-5. Pourquoi la mort de l'enfant était-elle, pour Élie, un jour de détresse ?
-6. Qu'a reconnu la veuve quand son fils est revenu à la vie ? Relisez 1 Rois 17, verset 24.
-7. Relisez Luc 18, versets 35 à 43. Comment la foule a-t-elle appelé Jésus ? Comment l'aveugle l'a-t-il appelé ?
-8. Pourquoi le nom « Fils de David » est-il important ? Relisez 2 Samuel 7, versets 12 et 13, et Matthieu 22, verset 42.
-9. Qui répond à l'invocation ? Relisez 1 Rois 17, verset 22, et Luc 18, verset 42.
+1. Relisez 2 Rois 20, versets 1 à 6. Qu'a fait Ézéchias quand il a appris qu'il allait mourir ? Combien de temps a-t-il fallu pour que Dieu réponde ?
+2. Quelles sont les deux choses qui entrent en jeu dans toute invocation ?
+3. Quelle est la différence entre la prière et l'invocation ? Citez 1 Thessaloniciens 5, verset 17, et Psaume 50, verset 15.
+4. Dans quelles situations faut-il invoquer Dieu ? Citez-en trois.
+5. Quels sont les trois éléments de la posture universelle ?
+6. Pourquoi se tourner vers l'est n'est-il pas une adoration du soleil ? Relisez Ézéchiel 43, verset 2, et Ézéchiel 8, verset 16.
+7. Citez trois hommes de la Bible qui se sont prosternés le visage contre terre.
+8. Pourquoi la posture seule ne suffit-elle pas ?
+9. Qui est monté dans un arbre quand Jésus passait à Jéricho ? Devant qui Jésus s'est-il arrêté ? Relisez Luc 19, versets 1 à 10.
+10. Relisez 1 Rois 17, versets 17 à 24. Quelles paroles Élie a-t-il prononcées avant sa requête ? Combien de fois ?
+11. Quelle est la différence entre dire « Éternel, mon Dieu » debout et le dire couché ?
+12. Expliquez avec vos propres mots la différence entre l'invocation et l'incantation.
+13. Pourquoi la formule de l'invocation de Dieu n'est-elle pas une formule magique ?
+14. Pourquoi la mort de l'enfant était-elle, pour Élie, un jour de détresse ?
+15. Qu'a reconnu la veuve quand son fils est revenu à la vie ? Relisez 1 Rois 17, verset 24.
+16. Relisez Luc 18, versets 35 à 43. Comment la foule a-t-elle appelé Jésus ? Comment l'aveugle l'a-t-il appelé ?
+17. Pourquoi le nom « Fils de David » est-il important ? Relisez 2 Samuel 7, versets 12 et 13, et Matthieu 22, verset 42.
+18. Qui répond à l'invocation ? Relisez 1 Rois 17, verset 22, et Luc 18, verset 42.
 
 **Pour pratiquer**
 
-1. **Apprenez par cœur les deux formules** : « Éternel, mon Dieu » et « Jésus, Fils de David, interviens dans mon affaire, maintenant. »
-2. **Écrivez vos requêtes.** Pour chaque situation de détresse que vous avez notée au chapitre précédent, écrivez en une phrase claire ce que vous demandez à Dieu, comme l'aveugle : « Que je recouvre la vue. »
-3. **Relisez les deux récits** de 1 Rois 17 et de Luc 18 en demandant à Dieu la lumière, et notez ce que vous n'aviez jamais remarqué.
-4. **Le jour venu, invoquez.** Prenez la posture, prononcez la formule, présentez votre requête, et remerciez Dieu.
+1. **Repérez vos jours de détresse.** Notez dans un carnet les situations de votre vie qui demandent une intervention surnaturelle immédiate. Ce sont elles qui appellent l'invocation.
+2. **Gardez la prière de chaque jour.** Continuez de prier sans cesse, à genoux, avec vos propres mots. L'invocation ne remplace pas la prière.
+3. **Repérez l'est.** Dans votre chambre, cherchez de quel côté le soleil se lève, et préparez un endroit où vous pourrez vous coucher au calme le jour où vous en aurez besoin.
+4. **Méditez sur Ézéchias.** Si une situation vous enferme, tournez votre visage contre le mur, et présentez-la à l'Éternel.
+5. **Apprenez par cœur les deux formules** : « Éternel, mon Dieu » et « Jésus, Fils de David, interviens dans mon affaire, maintenant. »
+6. **Écrivez vos requêtes.** Pour chaque situation de détresse que vous avez notée à l'exercice 1, écrivez en une phrase claire ce que vous demandez à Dieu, comme l'aveugle : « Que je recouvre la vue. »
+7. **Relisez les deux récits** de 1 Rois 17 et de Luc 18 en demandant à Dieu la lumière, et notez ce que vous n'aviez jamais remarqué.
+8. **Le jour venu, invoquez.** Prenez la posture, prononcez la formule, présentez votre requête, et remerciez Dieu.
 
-**Le verset à retenir**
+**Les versets à retenir**
+
+« Invoque-moi, et je te répondrai ; je t'annoncerai de grandes choses, des choses cachées, que tu ne connais pas » (Jérémie 33, verset 3).
 
 « L'Éternel est près de tous ceux qui l'invoquent, de tous ceux qui l'invoquent avec sincérité » (Psaume 145, verset 18).
 
 ## Ce qu'il faut retenir
 
+- **Ézéchias a tourné son visage contre le mur**, et Dieu a changé la sentence avant même que le prophète ait quitté le palais (2 Rois 20, versets 1 à 6).
+- **Toute invocation fait appel à deux choses** : la posture et la formule.
+- **Dieu est esprit** (Jean 4, verset 24) ; on ne se présente pas devant lui n'importe comment.
+- **La prière a une posture mais pas de formule ; l'invocation a une posture et une formule.**
+- **On prie sans cesse ; on invoque au jour de la détresse**, quand il faut une intervention surnaturelle immédiate.
+- **Pour sortir d'une situation**, on tourne son visage contre le mur, comme Ézéchias.
+- **La posture universelle** : face à l'est, vers l'Éternel et jamais vers le soleil ; couché, le ventre et le front contre la terre ; en frappant la terre ; en prononçant la formule.
+- **Chaque tradition a sa posture pour appeler les esprits** ; pour invoquer Dieu aussi, il y a une manière.
+- **La prière dans l'arbre**, du lever au coucher du soleil ; Jésus s'est arrêté devant l'arbre de Zachée (Luc 19, versets 4 et 5).
+- **Se coucher, c'est s'humilier** : l'homme tombe sur sa face, et Dieu parle ; celui qui s'abaisse est élevé (1 Pierre 5, verset 6).
+- **Josué, Moïse, Josaphat, Élie et Jésus lui-même** se sont prosternés le visage contre terre.
+- **La posture sans la formule ne suffit pas, ni la formule sans la posture.** Et c'est Dieu qui répond.
 - **Couché sur l'enfant, Élie a dit « Éternel, mon Dieu »**, puis sa requête, et l'Éternel a écouté sa voix (1 Rois 17, versets 20 à 22).
 - **La première formule pour invoquer Dieu : « Éternel, mon Dieu. »**
 - **Debout, c'est une prière ; couché, c'est une invocation.** Quand vous dites la formule couché, tout ce que vous dites ensuite prend feu.
@@ -449,6 +423,6 @@ Je déclare que je connais la posture et la formule pour invoquer mon Dieu. Je p
 - **Il existe beaucoup de postures particulières** ; la posture universelle les regroupe toutes.
 - **Celui qui répond, c'est Dieu**, à ceux qui l'invoquent avec sincérité et avec foi (Psaume 145, verset 18 ; Luc 18, verset 42).
 
-## Vers le chapitre 11
+## Vers la partie 4
 
-Vous savez maintenant vous tenir devant Dieu et l'invoquer au jour de la détresse. Mais il y a des combats qui ne viennent pas de l'extérieur. Ils sont dans la personne elle-même, dans ce qu'elle a reçu de ses pères. Certaines familles sont toutes riches, d'autres traînent la même misère de génération en génération. Certaines maladies se répètent, certains échecs reviennent à chaque génération. Pourquoi ? Parce que quelque chose se transmet : le sang. Dans la partie suivante, je vais vous parler du sang, de l'héritage qu'il transporte, et de la manière de le délivrer. Le chapitre suivant va vous révéler **l'héritage du sang.**
+Vous savez maintenant vous tenir devant Dieu et l'invoquer au jour de la détresse. Mais il y a des combats qui ne viennent pas de l'extérieur. Ils sont dans la personne elle-même, dans ce qu'elle a reçu de ses pères. Certaines familles sont toutes riches, d'autres traînent la même misère de génération en génération. Certaines maladies se répètent, certains échecs reviennent à chaque génération. Pourquoi ? Parce que quelque chose se transmet : le sang. Dans la partie suivante, je vais vous parler du sang, de l'héritage qu'il transporte, et de la manière de le délivrer.
