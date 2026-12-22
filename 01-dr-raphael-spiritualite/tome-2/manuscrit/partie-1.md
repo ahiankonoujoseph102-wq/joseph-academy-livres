@@ -305,11 +305,11 @@ Je déclare qu'à partir d'aujourd'hui, Dieu me donne la capacité, l'intelligen
 **Pour pratiquer**
 
 1. **Rangez votre portefeuille.** Aujourd'hui même, sortez tous vos billets. Dépliez ceux qui sont froissés. Rangez-les du plus petit au plus grand, le plus grand derrière, tous à l'endroit. Refaites ce geste chaque fois que vous recevez de l'argent, pendant au moins trente jours, jusqu'à ce qu'il devienne une habitude.
-2. **Tenez le cahier de votre argent.** Dans votre cahier, ouvrez une page intitulée « Ce que l'argent me fait ». Pendant sept jours, chaque fois que vous recevez de l'argent, notez la somme, ce que vous avez ressenti, et les idées de dépenses qui sont venues aussitôt. Ne jugez pas encore. Observez. La suite de ce chapitre vous apprend à reprendre la main.
+2. **Tenez le cahier de votre argent.** Dans votre cahier, ouvrez une page intitulée « Ce que l'argent me fait ». Pendant sept jours, chaque fois que vous recevez de l'argent, notez la somme, ce que vous avez ressenti, et les idées de dépenses qui sont venues aussitôt. Ne jugez pas encore. Observez. Les exercices suivants vous apprennent à reprendre la main.
 3. **Écrivez le but avant que l'argent n'arrive.** Dans votre cahier, ouvrez une page intitulée « Pour quoi cet argent viendra ». Notez la prochaine somme que vous attendez (un salaire, une vente, un paiement) et écrivez en face ce pour quoi elle doit servir en premier. Quand elle arrive, faites cela d'abord.
 4. **Passez chaque envie au crible.** Pendant trente jours, chaque fois qu'une idée de dépense non prévue se présente, notez-la dans votre cahier. Posez-vous la question : « Est-ce pour cela que cet argent est venu ? » Si la réponse est non, attendez au moins sept jours avant de décider.
 5. **Relisez votre page « Ce que l'argent me fait ».** Reprenez les notes de l'exercice 2. Repérez les dépenses que vous avez regrettées. Écrivez à côté de chacune ce que vous auriez dû faire d'abord.
-6. **Priez et déclarez.** Cette semaine encore, chaque matin, faites la prière et la déclaration de ce chapitre à voix haute. Et chaque fois que vous recevez de l'argent, redites la déclaration avant toute dépense.
+6. **Priez et déclarez.** Cette semaine, chaque matin, faites la prière et la déclaration de ce chapitre à voix haute. Et chaque fois que vous recevez de l'argent, redites la déclaration avant toute dépense.
 
 **Les versets à retenir**
 

@@ -1115,3 +1115,24 @@ Il faut mettre absolument tout ce qu'il a dit. C'est lui l'auteur. » Et :
   fin de la série en deux tomes.
 - Livre entier : tome-2/manuscrit/TOME-2-COMPLET.md (environ 88 700 mots).
 - Questions nouvelles : tome-2/analyse/QUESTIONS-FINALES.md, 28 à 39.
+
+### 22 décembre 2026 — vérification complète du tome 2, de A à Z
+
+Demande de Joseph : tout relire, partie par partie, puis une seconde
+vérification avant l'envoi.
+- Renvois internes corrigés après la fusion des chapitres (« chapitre
+  précédent / suivant » qui pointaient vers une partie du même chapitre).
+- « Premier livre » remplacé par « premier tome » (chapitre 5).
+- Chapitre 6 : le renvoi sur les forces de la nature pointe vers la
+  justice spirituelle (chapitre 12), où le sujet est repris.
+- Chapitre 9 : renvois à la partie 1 (monter sans redescendre) et à la
+  partie 4 (les quatre choses) rendus exacts.
+- Annexes : numéros de chapitres remis à la nouvelle numérotation
+  (annexe 1 : chapitres 1 et 2 ; annexe 4 : chapitre 5) ; définition de
+  la loi de cause à effet alignée sur le chapitre 11.
+- Vérifié dans les sources : le prénom Laetitia (l'auteur dit
+  « Laetisa »), les 81 lois, les trois ans de droit, les 300 euros et
+  les 7 kilos.
+- Seconde vérification : 513 références bibliques, 0 écart ; 12
+  chapitres complets (prière, déclaration, faites le point, résumé) ;
+  aucun mot interdit.
