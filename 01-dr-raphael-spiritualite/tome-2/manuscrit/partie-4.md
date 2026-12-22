@@ -236,6 +236,7 @@ Je déclare que je ne suis pas condamné à répéter ce qu'ont vécu mes pères
 
 Vous savez maintenant d'où vient votre sang, ce qu'il peut transporter, et pourquoi il faut le délivrer. Vous avez fait la liste de ce qui se répète dans votre famille. Il reste le plus important : prier. Car je vous l'ai dit, la meilleure des techniques, c'est la prière. Dans le chapitre suivant, je vais prier avec vous, étape par étape, pour que le feu du Saint-Esprit passe dans votre sang, que votre sang soit reconfiguré, et que l'héritage négatif s'arrête avec vous. Il va vous conduire dans **la prière sur le sang.**
 
+---
 
 # Chapitre 7 — La prière sur le sang
 
@@ -408,7 +409,7 @@ Mais le chemin ne s'arrête pas ici. Jusqu'à présent, vous avez appris à poss
 
 ## Prière
 
-Seigneur Jésus, toi qui es le même hier, aujourd'hui et éternellement, je te remercie pour tout ce que tu m'as enseigné dans ce livre, et pour la délivrance de mon sang.
+Seigneur Jésus, toi qui es le même hier, aujourd'hui et éternellement, je te remercie pour tout ce que tu m'as enseigné dans ces pages, et pour la délivrance de mon sang.
 
 Comme tu as purifié les lèvres d'Ésaïe par la pierre ardente de l'autel, touche mon sang par ton feu. Je n'ai pas le pouvoir de le changer, mais toi, tu le peux. Garde ce que tu as fait aujourd'hui. Que rien de ce qui est sorti de mon sang n'y revienne. Que ce que j'ai appelé à l'existence s'accomplisse, pour moi, pour mes enfants, et pour toute ma descendance. Et donne-moi de marcher dans la lumière, afin que ton sang continue de me purifier chaque jour. Au nom de Jésus-Christ. Amen.
 
