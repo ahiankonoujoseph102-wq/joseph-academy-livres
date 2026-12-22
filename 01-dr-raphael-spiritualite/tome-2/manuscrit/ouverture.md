@@ -155,7 +155,7 @@ Quand une pratique n'est pas écrite dans la Bible, je vous le dis clairement. J
 
 ## Les annexes
 
-À la fin du livre, vous trouverez des **tableaux** qui rassemblent les formes de dons, les dons particuliers, les étapes de l'invocation, celles de la prière sur le sang, et l'essentiel de la cinquième partie : le rituel, la prière de combat, les quatre lois et la juridiction spirituelle. Ils vous permettent de retrouver en un instant la pratique dont vous avez besoin. Mais avant de pratiquer, relisez toujours le chapitre concerné.
+À la fin du livre, vous trouverez des **tableaux** qui rassemblent les gestes quotidiens avec l'argent, les formes de dons, les dons particuliers, les étapes de l'invocation, celles de la prière sur le sang, et l'essentiel de la cinquième partie : le rituel, la prière de combat, les quatre lois et la juridiction spirituelle. Ils vous permettent de retrouver en un instant la pratique dont vous avez besoin. Mais avant de pratiquer, relisez toujours le chapitre concerné.
 
 ## Si vous lisez en groupe
 

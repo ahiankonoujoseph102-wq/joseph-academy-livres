@@ -100,12 +100,12 @@ Ces tableaux rassemblent ce qui est enseigné dans le livre. Ils servent à retr
 |---|---|---|
 | **Respecter l'argent** | Ranger les billets du plus petit au plus grand, à l'endroit, dépliés | 1 |
 | **Parler sur l'argent reçu** | Parler sur l'argent pour qu'il appelle son prochain | 1 |
-| **Dominer l'argent** | Faire d'abord ce pour quoi Dieu a permis que cet argent vous parvienne ; dominer ses pensées quand il arrive | 2 |
-| **Le premier argent de la journée** | Le mettre à part, ne pas le mélanger, ne pas le dépenser pendant la journée, prier dessus. Le soir, il peut être utilisé | 3 |
-| **Payé par carte** | Transférer le premier paiement sur un autre compte | 3 |
-| **Consacrer ses mains** | Chaque matin, avant de sortir, les deux mains jointes, par le sang qui a coulé des mains de Jésus | 3 |
-| **Désactiver l'argent reçu** | « Ici et maintenant, j'invoque le sang de Jésus-Christ qui est sorti de sa main, et je prends ce sang pour désactiver toute consécration faite sur cet argent. » | 3 |
-| **Bâtir un autel** | Quand une saison vous fait monter, sceller le nouveau niveau par un montant sacrificiel remis à un homme de Dieu qui a l'onction | 4 |
+| **Dominer l'argent** | Faire d'abord ce pour quoi Dieu a permis que cet argent vous parvienne ; dominer ses pensées quand il arrive | 1 |
+| **Le premier argent de la journée** | Le mettre à part, ne pas le mélanger, ne pas le dépenser pendant la journée, prier dessus. Le soir, il peut être utilisé | 2 |
+| **Payé par carte** | Transférer le premier paiement sur un autre compte | 2 |
+| **Consacrer ses mains** | Chaque matin, avant de sortir, les deux mains jointes, par le sang qui a coulé des mains de Jésus | 2 |
+| **Désactiver l'argent reçu** | « Ici et maintenant, j'invoque le sang de Jésus-Christ qui est sorti de sa main, et je prends ce sang pour désactiver toute consécration faite sur cet argent. » | 2 |
+| **Bâtir un autel** | Quand une saison vous fait monter, sceller le nouveau niveau par un montant sacrificiel remis à un homme de Dieu qui a l'onction | 2 |
 
 ## Annexe 2 — Les formes de dons
 
@@ -143,7 +143,7 @@ Ces tableaux rassemblent ce qui est enseigné dans le livre. Ils servent à retr
 
 ## Annexe 4 — Invoquer Dieu
 
-*Voir les chapitres 9 et 10. L'invocation est pour le jour de la détresse.*
+*Voir le chapitre 5. L'invocation est pour le jour de la détresse.*
 
 | Étape | Ce qu'il faut faire |
 |---|---|
@@ -202,7 +202,7 @@ Ces tableaux rassemblent ce qui est enseigné dans le livre. Ils servent à retr
 
 | Loi | Ce qu'elle dit |
 |---|---|
-| La cause et l'effet | Toute action produit son effet |
+| La cause et l'effet | Une pratique spirituelle faite sur un autre produit son effet, puis se retourne contre son auteur |
 | La semence et la récolte | Ce que l'on sème, on le récolte (Galates 6, verset 7) |
 | La loi cosmique | Une action posée appuie la prière |
 | La loi d'exception | Dieu fait une distinction pour les siens (Exode 8, verset 18) |
