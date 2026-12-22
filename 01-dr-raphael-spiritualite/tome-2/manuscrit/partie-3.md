@@ -38,7 +38,7 @@ Mais vous êtes-vous déjà posé cette question : **comment dois-je invoquer Di
 
 Ce que je vais vous donner n'est pas une chose que vous ignorez. Vous la connaissez très bien. Vous l'avez lue dans votre Bible. Mais vous ne saviez pas que c'était **une formule pour invoquer Dieu**. Et je vais vous le montrer dans l'Écriture, pas à partir de mes idées. Ce que je dis là n'est pas contraire à la Bible : c'est la Bible elle-même, lue avec la lumière.
 
-Quand on parle d'invocation, **deux choses entrent en jeu.** La première, c'est la disposition que l'on prend pour invoquer : la position, ou mieux, **la posture.** La seconde, c'est **la formule.** Ce chapitre est consacré à la première. Le chapitre suivant vous donnera la seconde.
+Quand on parle d'invocation, **deux choses entrent en jeu.** La première, c'est la disposition que l'on prend pour invoquer : la position, ou mieux, **la posture.** La seconde, c'est **la formule.** Je vais vous donner d'abord la première, puis la seconde.
 
 ## Lire l'Écriture avec la lumière
 
@@ -112,7 +112,7 @@ Mais la posture que je vous donne pour toutes les invocations est une autre. Je 
 
 Elle a trois éléments.
 
-**Le premier : faire face au soleil levant.** Il faut que votre tête soit tournée vers l'est, là où le soleil se lève. C'est la première base. Ceux qui ont lu le premier livre de cette collection connaissent déjà cette orientation : c'est de l'orient que le prophète Ézéchiel a vu venir la présence de Dieu. « Et voici, la gloire du Dieu d'Israël s'avançait de l'orient » (Ézéchiel 43, verset 2). Mais comprenez-moi bien. **Vous ne vous tournez pas vers le soleil pour l'adorer. Vous vous tournez vers le côté d'où vient la gloire de l'Éternel.** Le même prophète Ézéchiel a vu des hommes qui, dans le temple, se prosternaient « à l'orient devant le soleil » (Ézéchiel 8, verset 16), et Dieu l'a appelé une abomination. Eux adoraient le soleil. Vous, vous adorez l'Éternel, qui a fait le soleil.
+**Le premier : faire face au soleil levant.** Il faut que votre tête soit tournée vers l'est, là où le soleil se lève. C'est la première base. Ceux qui ont lu le premier tome connaissent déjà cette orientation : c'est de l'orient que le prophète Ézéchiel a vu venir la présence de Dieu. « Et voici, la gloire du Dieu d'Israël s'avançait de l'orient » (Ézéchiel 43, verset 2). Mais comprenez-moi bien. **Vous ne vous tournez pas vers le soleil pour l'adorer. Vous vous tournez vers le côté d'où vient la gloire de l'Éternel.** Le même prophète Ézéchiel a vu des hommes qui, dans le temple, se prosternaient « à l'orient devant le soleil » (Ézéchiel 8, verset 16), et Dieu l'a appelé une abomination. Eux adoraient le soleil. Vous, vous adorez l'Éternel, qui a fait le soleil.
 
 **Le deuxième : vous coucher par terre, le ventre contre la terre, le front contre la terre.** Pas assis. Pas à genoux. Couché, de tout votre long, le visage contre le sol.
 
@@ -128,9 +128,9 @@ Quand Israël a été battu à Aï, Josué « se prosterna jusqu'au soir le visa
 
 Et le plus grand de tous, Jésus lui-même, dans la nuit de Gethsémané, à l'heure la plus sombre de sa vie sur la terre : « il se jeta sur sa face, et pria » (Matthieu 26, verset 39). **Le Fils de Dieu, au jour de sa détresse, s'est jeté le visage contre terre.**
 
-Quant au geste de frapper la terre, il n'est pas étranger à la Bible non plus. Le prophète Élisée a dit au roi d'Israël : « Frappe contre terre. Et il frappa trois fois, et s'arrêta. » Et l'homme de Dieu s'est fâché : « Il fallait frapper cinq ou six fois ; alors tu aurais battu les Syriens jusqu'à leur extermination » (2 Rois 13, versets 18 et 19). **La victoire du roi a été mesurée au nombre de coups qu'il a donnés contre la terre.** Ceux qui ont lu le premier livre savent aussi que le croyant peut parler à la terre et lui commander, au nom de l'Éternel.
+Quant au geste de frapper la terre, il n'est pas étranger à la Bible non plus. Le prophète Élisée a dit au roi d'Israël : « Frappe contre terre. Et il frappa trois fois, et s'arrêta. » Et l'homme de Dieu s'est fâché : « Il fallait frapper cinq ou six fois ; alors tu aurais battu les Syriens jusqu'à leur extermination » (2 Rois 13, versets 18 et 19). **La victoire du roi a été mesurée au nombre de coups qu'il a donnés contre la terre.** Ceux qui ont lu le premier tome savent aussi que le croyant peut parler à la terre et lui commander, au nom de l'Éternel.
 
-Une précision est nécessaire, pour que vous ne confondiez pas les choses. Dans le premier livre, je vous ai mis en garde contre ceux qui, en arrivant dans un pays, posent le front contre le sol : ils s'inclinent devant les esprits du lieu. **Ici, c'est tout autre chose.** Vous ne vous prosternez pas devant la terre. Vous vous prosternez devant l'Éternel, et vous frappez la terre comme celui qui a autorité sur elle.
+Une précision est nécessaire, pour que vous ne confondiez pas les choses. Dans le premier tome, je vous ai mis en garde contre ceux qui, en arrivant dans un pays, posent le front contre le sol : ils s'inclinent devant les esprits du lieu. **Ici, c'est tout autre chose.** Vous ne vous prosternez pas devant la terre. Vous vous prosternez devant l'Éternel, et vous frappez la terre comme celui qui a autorité sur elle.
 
 ## Pourquoi se coucher : la posture de l'humilité
 
@@ -158,7 +158,7 @@ Voici comment prendre la posture universelle, le jour où vous devez invoquer Di
 3. **Tournez-vous vers l'est**, vers le côté où le soleil se lève, en sachant que c'est vers l'Éternel que vous vous tournez.
 4. **Couchez-vous par terre**, le ventre contre la terre, le front contre la terre.
 5. **Frappez la terre de la main.**
-6. **Prononcez la formule d'invocation**, puis présentez votre requête. Cette formule, vous la recevrez au chapitre suivant.
+6. **Prononcez la formule d'invocation**, puis présentez votre requête. Cette formule, vous la recevrez plus loin dans ce chapitre.
 
 Et si vous voulez sortir d'une situation qui vous enferme, rappelez-vous la posture d'Ézéchias : **tournez votre visage contre le mur**, et parlez à l'Éternel.
 
@@ -189,7 +189,7 @@ Et voici la réponse : « L'Éternel écouta la voix d'Élie, et l'âme de l'enf
 
 > **Couché sur l'enfant, Élie a dit deux mots avant sa requête. Et l'Éternel a écouté sa voix.**
 
-Au chapitre précédent, je vous ai montré la posture d'Élie : il s'est étendu de tout son long sur l'enfant. Dans ce chapitre, je vais vous donner ce qu'il a dit. Car **l'invocation fait appel à deux choses : la posture et la formule.** Vous connaissez la posture. Voici maintenant les formules.
+Je vous ai montré plus haut la posture d'Élie : il s'est étendu de tout son long sur l'enfant. Je vais maintenant vous donner ce qu'il a dit. Car **l'invocation fait appel à deux choses : la posture et la formule.** Vous connaissez la posture. Voici maintenant les formules.
 
 ## La première formule : « Éternel, mon Dieu »
 
@@ -245,7 +245,7 @@ La Bible ne cache rien à celui qui la lit avec lumière. Mais tout ce qui est �
 
 ## Le jour de détresse d'Élie
 
-Je vous ai montré au chapitre précédent que l'invocation est réservée au jour de la détresse. **Elle se fait uniquement lorsque vous voulez voir un résultat tangible, lorsque vous avez besoin d'une intervention surnaturelle.** Le psaume vous a donné la parole. 1 Rois 17 vous en donne la pratique.
+Je vous ai montré plus haut que l'invocation est réservée au jour de la détresse. **Elle se fait uniquement lorsque vous voulez voir un résultat tangible, lorsque vous avez besoin d'une intervention surnaturelle.** Le psaume vous a donné la parole. 1 Rois 17 vous en donne la pratique.
 
 Regardez la situation d'Élie. La femme l'accuse d'avoir fait mourir son enfant. Elle se lamente. Il faut que l'intervention surnaturelle se fasse. Il faut un résultat immédiat. Ce n'est pas le moment d'une longue prière qui attend la réponse pendant des mois. **Elle avait besoin d'une intervention surnaturelle, tout de suite, rapidement, parce que la situation était compliquée.**
 
@@ -321,7 +321,7 @@ La posture et la formule sont la manière de se présenter devant Dieu. Elles so
 
 ## Il existe beaucoup d'autres postures
 
-Je vous l'ai dit au chapitre précédent : on me demande souvent quelle posture prendre pour le mariage, pour le combat, pour tel ou tel souci. Il existe beaucoup de postures particulières, et ce livre ne peut pas les contenir toutes.
+Je vous l'ai dit plus haut : on me demande souvent quelle posture prendre pour le mariage, pour le combat, pour tel ou tel souci. Il existe beaucoup de postures particulières, et ce livre ne peut pas les contenir toutes.
 
 **Je vous ai donné la posture universelle.** Elle regroupe toutes les postures possibles. Avec elle, et avec les deux formules que vous venez de recevoir, vous avez de quoi invoquer Dieu dans toutes les situations de détresse.
 
