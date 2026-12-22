@@ -265,3 +265,247 @@ Je ne suis plus un esprit de hasard. Je bâtis un autel par le rituel de la pri�
 ## Vers le chapitre 9
 
 Un autel qui se dresse attire l'attention. Celui qui commence à bâtir rencontre une opposition, et cette opposition ne vient pas par hasard. Elle était là avant vous, elle était là avant même votre naissance. Dans le chapitre suivant, je vais vous montrer pourquoi la vie sur cette terre est un combat qui ne s'arrête jamais, et pourquoi celui qui veut devenir un grand esprit doit apprendre à le mener.
+
+---
+
+# Chapitre 9 — Pourquoi le combat ne s'arrête jamais
+
+> « Malheur à la terre et à la mer ! Car le diable est descendu vers vous, animé d'une grande colère, sachant qu'il a peu de temps. »
+> **Apocalypse 12, verset 12**
+
+## L'étoile que l'on voulait éteindre
+
+Jésus vient de naître à Bethléhem, en Judée. Personne, dans la ville, ne sait encore qui est cet enfant couché dans une mangeoire. Mais loin de là, en Orient, des mages ont levé les yeux vers le ciel. Ils arrivent à Jérusalem et posent une question qui fait trembler un palais : « Où est le roi des Juifs qui vient de naître ? Car **nous avons vu son étoile** en Orient, et nous sommes venus pour l'adorer » (Matthieu 2, verset 2).
+
+L'enfant n'a pas encore dit un mot. Il n'a encore fait aucun miracle. Et pourtant, son étoile est déjà visible dans le ciel. Et ce que les mages ont vu pour l'adorer, un autre l'a appris pour le détruire : « Le roi Hérode, ayant appris cela, fut troublé, et tout Jérusalem avec lui » (Matthieu 2, verset 3).
+
+Hérode interroge, calcule, attend. Quand il comprend que les mages ne reviendront pas lui dire où se trouve l'enfant, il entre dans une grande colère. Il envoie tuer tous les enfants de deux ans et au-dessous, à Bethléhem et dans tout son territoire (Matthieu 2, verset 16). Mais avant que les soldats n'arrivent, un ange est apparu en songe à Joseph : « Lève-toi, prends le petit enfant et sa mère, fuis en Égypte, et restes-y jusqu'à ce que je te parle ; car Hérode cherchera le petit enfant pour le faire périr » (Matthieu 2, verset 13). Et Joseph se lève, de nuit, et part (Matthieu 2, verset 14).
+
+Regardez bien cette histoire. **Le Fils de Dieu lui-même, dès ses premiers jours, est dans un combat.** Son étoile brille, et parce qu'elle brille, elle est combattue. Il faut un ange, un songe, une fuite de nuit, un pays étranger, pour que l'enfant survive. Personne ne demande à Hérode la permission de vivre. Il faut combattre pour vivre.
+
+Et ce combat ne s'arrête pas à Bethléhem. Trente ans plus tard, après avoir jeûné quarante jours et quarante nuits dans le désert, Jésus est tenté trois fois par le diable (Matthieu 4, versets 1 à 10). Et quand le diable s'éloigne, l'évangile de Luc précise qu'il s'éloigne « jusqu'à un moment favorable » (Luc 4, verset 13). Il ne part pas. Il attend.
+
+Alors je vous pose la question que je pose à chacun de ceux que j'enseigne : **si le Fils de Dieu a dû combattre depuis sa naissance, qui êtes-vous pour vivre de façon ordinaire ? Qui êtes-vous pour ne pas mener le combat spirituel ?**
+
+Dans le chapitre précédent, je vous ai montré comment devenir un autel. Ce chapitre vous montre pourquoi vous en avez besoin. Car un autel ne se bâtit pas dans un monde en paix. Il se bâtit dans un monde en guerre.
+
+## Le premier combat, avant votre naissance
+
+Il y a des chrétiens qui disent : « Le sang de Jésus a tout accompli. Jésus a dit que tout est accompli. Je n'ai pas besoin de faire de combat spirituel. » Ces chrétiens se font du mal à eux-mêmes. Je veux que vous compreniez l'origine du combat spirituel dans la vie d'un être humain, et je vais vous la montrer par la vie pratique.
+
+**Avant même que vous ne veniez au monde, vous étiez déjà dans un combat.**
+
+Lorsque votre père et votre mère se sont connus, avant que vous ne deveniez une personne dans les entrailles de votre mère, votre père a libéré une semence. Dans cette semence, vous n'étiez pas seul. Vous étiez des millions. Les infirmières, les sages-femmes, les médecins qui lisent ce livre le savent mieux que moi : au moment où la semence est libérée, chacun se met à courir pour aller féconder l'ovule. C'est une course, une bousculade, un champ de bataille. Des millions de soldats courent vers une seule porte.
+
+Dans ce combat, **vous avez été victorieux.** Vous avez mené le bon combat, et vous avez fécondé l'ovule. Les autres n'ont pas pu y parvenir, et ils sont morts. Dans une bataille où vous étiez des millions, vous seul êtes sorti indemne. Vous seul avez réussi.
+
+Voyez-vous ? **Avant même d'avoir un corps, quand vous n'étiez encore qu'un liquide, vous aviez déjà commencé le combat. Et ce combat n'est pas fini.**
+
+La Bible connaît ce combat d'avant la naissance. Rébecca était enceinte de jumeaux, et « les enfants se heurtaient dans son sein ». Inquiète, elle alla consulter l'Éternel, qui lui répondit : « Deux nations sont dans ton ventre, et deux peuples se sépareront au sortir de tes entrailles ; un de ces peuples sera plus fort que l'autre » (Genèse 25, versets 22 et 23). Jacob et Ésaü n'étaient pas encore nés, et déjà ils luttaient.
+
+Voici la deuxième preuve. Après les neuf mois, ou les dix mois, peu importe le moment où l'on vous a mis au monde, il y a eu le jour de votre naissance. Et regardez ce que fait tout enfant qui vient au monde de façon normale. **La première chose qu'il fait, c'est crier. C'est pleurer.**
+
+Pourquoi ? Parce que son esprit vient de découvrir qu'il a atterri. Pendant qu'il était dans le sein de sa mère, il était comme en vol. Et voici qu'il atterrit sur un territoire de combat. Alors il crie. Sur un champ de bataille, est-ce qu'on rit ? Non. **Sur un champ de bataille, on crie.** C'est la raison pour laquelle chaque enfant, dès sa naissance, pleure.
+
+Et souvenez-vous : si le médecin, la sage-femme ou l'accoucheuse voit qu'un enfant n'a pas pleuré, elle fait tout pour qu'il pleure. Parce qu'il faut que l'enfant reconnaisse, dès ses premiers instants, qu'il n'est pas venu dans un monde où l'on rit. **Il n'est pas venu dans un monde de confort. Il est venu dans un monde où les plus forts commandent les plus faibles.** Un monde où, si vous n'êtes pas un chasseur, vous serez la proie d'un autre chasseur.
+
+La Bible ne dit pas autre chose. Job, dans sa souffrance, l'a résumé en une phrase : « Le sort de l'homme sur la terre est celui d'un soldat » (Job 7, verset 1). Un soldat. Pas un touriste, pas un invité, pas un spectateur. Un soldat.
+
+Alors cessez d'être ordinaire. Cessez de vivre les choses de façon ordinaire. **Vous ne deviendrez pas un esprit si vous ne vivez pas la vie des esprits.** Dans le chapitre précédent, je vous ai parlé de la discipline et du calme. Voici maintenant le fondement du combat. Celui qui comprend qu'il est né dans un combat ne demande plus s'il doit combattre. Il demande seulement comment.
+
+Mais d'où vient ce combat ? Pourquoi la terre est-elle un champ de bataille ? La Bible donne la réponse.
+
+## Malheur à la terre et à la mer
+
+Ouvrez le livre de l'Apocalypse, au chapitre 12, verset 12. Jean y voit, dans le ciel, une guerre entre Michel et ses anges d'un côté, et le dragon et ses anges de l'autre. Le dragon est vaincu et précipité sur la terre. Alors une voix forte s'élève dans le ciel, et elle prononce deux paroles.
+
+La première est une parole de joie : « C'est pourquoi réjouissez-vous, cieux, et vous qui habitez dans les cieux. » C'est une joie prononcée pour ceux qui sont au ciel : les anges, les archanges, les esprits qui servent Dieu. Ils se réjouissent parce que le diable les a quittés.
+
+La seconde est une parole de malheur, et elle est pour nous : « **Malheur à la terre et à la mer ! Car le diable est descendu vers vous, animé d'une grande colère, sachant qu'il a peu de temps** » (Apocalypse 12, verset 12).
+
+Comprenez bien ce que cela veut dire. Cette parole a été relâchée bien avant votre naissance. Bien avant que vous ne veniez au monde, il a été dit que le diable est descendu vers la terre, animé d'une grande colère, sachant qu'il a peu de temps. **Celui qui a peu de temps ne perd pas de temps.** Il ne se repose pas. Il ne prend pas de congé. Il travaille jour et nuit, parce que son temps est compté.
+
+Quand on vous dit « malheur », cela indique quelque chose qui peut vous engloutir. Ce n'est pas une petite gêne. C'est un danger. Et c'est cette descente du diable qui est **l'élément déclencheur du combat spirituel.** Tant que celui-là est descendu sur la terre, il est impératif pour vous de mener le combat. Si vous ne le menez pas, il y a des choses, des dimensions, que vous ne pourrez jamais atteindre. **Car chaque dimension est conditionnée par un combat spirituel.**
+
+Jésus lui-même l'a dit sans détour : « Ne croyez pas que je sois venu apporter la paix sur la terre ; je ne suis pas venu apporter la paix, mais l'épée. Car je suis venu mettre la division entre l'homme et son père, entre la fille et sa mère, entre la belle-fille et sa belle-mère » (Matthieu 10, versets 34 et 35). Comment comprenez-vous cela ? **Jésus lui-même reconnaît que le combat est au cœur de son ministère.** Il n'est pas venu signer une paix avec les ténèbres. Il est venu « afin de détruire les œuvres du diable » (1 Jean 3, verset 8).
+
+Et l'apôtre Paul nous dit contre qui ce combat se mène : « Car nous n'avons pas à lutter contre la chair et le sang, mais contre les dominations, contre les autorités, contre les princes de ce monde de ténèbres, contre les esprits méchants dans les lieux célestes » (Éphésiens 6, verset 12). Le combat n'est pas contre votre voisin, ni contre votre belle-famille. Il est contre ce qui agit derrière eux.
+
+Puisque le combat est permanent, il ne suffit pas de combattre de temps en temps. Il faut que votre vie entière soit réglée sur le combat. C'est ce que j'appelle activer le mode combat.
+
+## Activer le mode combat
+
+Je vous ai dit que notre vie spirituelle se compare à un téléphone. Poursuivons l'image.
+
+Nous avons deux corps : le corps matériel et le corps immatériel. C'est comme un téléphone à double puce, avec deux cartes SIM. Pour que les applications qui ont besoin d'internet fonctionnent, il faut activer ce qu'on appelle les données mobiles. Ce sont elles qui vous permettent de vous connecter à internet, et internet, dans cette image, c'est la sphère spirituelle : c'est là que l'on obtient des informations et que l'on en envoie. Chacune des deux cartes peut avoir des données. Mais c'est vous qui choisissez la carte que vous voulez utiliser, et vous activez ses données mobiles.
+
+**Dans votre vie actuelle, je veux que vous activiez la carte SIM du combat spirituel. Je veux que vous activiez les données mobiles du combat spirituel.** Pas une fois par mois. Pas le jour du problème. En permanence.
+
+Il faut que vous combattiez le matin. Il faut que vous combattiez à midi. Il faut que vous combattiez le soir. Il faut que vous combattiez la nuit. **Voilà les quatre dimensions de la journée, et chacune a son combat.** Si vous vous levez le matin, vous ne pouvez pas faire une prière qui n'ait pas de combat dedans. Je vous en donnerai la manière au chapitre suivant. Mais retenez déjà ceci : celui qui prie le matin sans combattre sort de chez lui sans armure.
+
+Comprenez aussi pourquoi je vous ai d'abord enseigné à devenir un autel. **Lorsque vous devenez un autel, c'est cela qui vous permet de faire face au combat spirituel.** Si vous n'avez pas la dimension de l'autel, il y a des combats que vous ne pourrez pas remporter. Parce que c'est autel contre autel. Ceux qui vous combattent ont déjà leur autel : un autel de fétiche, un couvent. Il faut que vous aussi vous soyez un autel, pour que les autels s'affrontent entre eux, pour que les autels se parlent, pour que les autels se confrontent. Celui qui entre dans le combat sans autel entre dans la guerre sans forteresse.
+
+Il y a une expression que vous utilisez sans y penser, et qui dit tout. On ne dit pas : « J'ai eu de l'argent. » On dit : **« J'ai gagné de l'argent. »** Pourquoi gagné ? Parce qu'avant que l'argent ne vienne à vous, il y a eu un combat, il y a eu une bataille. C'est au cours de cette bataille que vous avez eu le privilège de triompher. **Il n'y a rien que vous puissiez obtenir dans ce monde si ce n'est au moyen du combat.** Le combat est au quotidien, et en toute chose.
+
+## La vigilance, fondement du combat
+
+Avant même de vous donner les raisons du combat, je dois vous dire par où il commence. **La vie spirituelle d'une personne se définit d'abord par la discipline. Mais le combat spirituel, lui, commence par la vigilance, par l'éveil sur votre propre vie.** Vous devez être éveillé sur votre vie. C'est la base du combat spirituel.
+
+Être vigilant, c'est d'abord ne plus voir les choses de façon ordinaire. Il y a des gens qui se moquent : « Vous, vous voyez le diable partout ! » Oui. Nous voyons le diable partout. Et j'ai de bonnes raisons pour vous dire qu'il faut le voir partout. Puisque le diable est descendu, puisqu'on nous a dit « malheur », et que ce malheur est quelque chose qui peut nous engloutir, comment pourrions-nous refuser de le voir ? L'apôtre Paul ne dit pas autre chose : il faut agir « afin de ne pas laisser à Satan l'avantage sur nous, **car nous n'ignorons pas ses desseins** » (2 Corinthiens 2, verset 11). Celui qui ignore les desseins de l'ennemi lui laisse l'avantage.
+
+Moi, en tout cas, je n'ai pas le cœur à voir les choses de façon simple. Même si vous me touchez en passant, j'entre en esprit et je me demande : m'a-t-il touché avec quelque chose ? Et si c'est le cas, je vous le renvoie sur-le-champ. Ce n'est pas de la peur. C'est de l'éveil.
+
+L'apôtre Pierre a écrit la loi de la vigilance en deux mots : « **Soyez sobres, veillez.** Votre adversaire, le diable, rôde comme un lion rugissant, cherchant qui il dévorera » (1 Pierre 5, verset 8). Le lion ne dévore pas celui qui veille. Il cherche celui qui dort. Et Jésus, la nuit où il allait être livré, a dit à ses disciples endormis : « Veillez et priez, afin que vous ne tombiez pas dans la tentation ; l'esprit est bien disposé, mais la chair est faible » (Matthieu 26, verset 41).
+
+Rappelez-vous le roi Saül. Il poursuivait David avec trois mille hommes. Une nuit, David descend dans son camp avec un seul compagnon. « Et voici, Saül était couché et dormait au milieu du camp, et sa lance était fixée en terre à son chevet » (1 Samuel 26, verset 7). Le roi avait une armée et une lance. Mais il dormait, et toute son armée dormait. David aurait pu le frapper. **Une armée qui dort ne protège personne. Une arme fichée en terre ne défend personne.** Ce n'est pas la force qui manquait à Saül. C'était l'éveil.
+
+Regardez au contraire Néhémie. Quand il rebâtit les murailles de Jérusalem, les ennemis se moquent, menacent et complotent. Que fait-il ? « Nous priâmes notre Dieu, et nous établîmes une garde jour et nuit pour nous défendre contre leurs attaques » (Néhémie 4, verset 9). Et ceux qui bâtissaient la muraille « travaillaient d'une main et tenaient une arme de l'autre » (Néhémie 4, verset 17). **Voilà l'image du grand esprit : d'une main, il bâtit son autel ; de l'autre, il tient son arme.** Il ne bâtit pas sans veiller. Il ne veille pas sans bâtir.
+
+## Les armes du combat
+
+Beaucoup croient que le combat spirituel consiste seulement à crier : « Feu ! Feu ! Feu ! » Le feu est bon. Mais ce n'est pas forcément vous seul qui relâchez le feu. **Le diable aussi relâche son feu.** Si vous n'avez que le cri, vous serez pris au dépourvu le jour où l'ennemi viendra par un autre chemin.
+
+C'est pourquoi la Bible dit : « Revêtez-vous de toutes les armes de Dieu, afin de pouvoir tenir ferme contre les ruses du diable » (Éphésiens 6, verset 11). Toutes les armes, pas une seule. **Une arme de Dieu peut être la prière. Une arme de Dieu peut être la concentration. Une arme de Dieu peut être la vigilance. Une arme de Dieu peut être la sagesse.** Dans un combat, vous pouvez avancer la sagesse, le discernement, la discipline, la vigilance.
+
+Prenez la sagesse. Il y a des personnes qui vous poseront des questions, et c'est votre réponse qui leur donnera le moyen de vous porter le coup fatal. Si vous avez la sagesse, vous pouvez répondre de telle manière que le piège se retourne contre ceux qui l'ont tendu. Un jour, les pharisiens allèrent « se consulter sur les moyens de surprendre Jésus par ses propres paroles » (Matthieu 22, verset 15). Ils vinrent lui demander : « Est-il permis, ou non, de payer le tribut à César ? » (Matthieu 22, verset 17). Que Jésus réponde oui ou non, il était pris. Il demanda une pièce, fit lire l'effigie, et répondit : « Rendez donc à César ce qui est à César, et à Dieu ce qui est à Dieu. » Et la Bible conclut : « Étonnés de ce qu'ils entendaient, ils le quittèrent, et s'en allèrent » (Matthieu 22, versets 21 et 22). Aucun cri. Aucun feu. Une réponse, et l'ennemi est parti.
+
+Regardez aussi comment Jésus a combattu le diable dans le désert. Quand Satan lui dit : « Si tu es Fils de Dieu, ordonne que ces pierres deviennent des pains », Jésus ne dit pas : « Feu, disparais ! » Il répond : « **Il est écrit** : L'homme ne vivra pas de pain seulement, mais de toute parole qui sort de la bouche de Dieu » (Matthieu 4, versets 3 et 4). À la deuxième tentation, il répond encore : « Il est aussi écrit » (Matthieu 4, verset 7). À la troisième : « Retire-toi, Satan ! Car il est écrit » (Matthieu 4, verset 10). Satan avait parlé, Jésus a répondu par l'Écriture. **Le Fils de Dieu a mené son plus grand combat avec trois versets.** Je vous montrerai au chapitre suivant comment prier ainsi.
+
+Jésus l'a résumé pour ses disciples : « Voici, je vous envoie comme des brebis au milieu des loups. Soyez donc prudents comme les serpents, et simples comme les colombes » (Matthieu 10, verset 16). La colombe sans la prudence se fait dévorer. Le serpent sans la simplicité devient méchant. **Le combattant de Dieu a les deux.** Et Paul rappelle d'où ces armes tirent leur force : « Car les armes avec lesquelles nous combattons ne sont pas charnelles ; mais elles sont puissantes, par la vertu de Dieu, pour renverser des forteresses » (2 Corinthiens 10, verset 4).
+
+Tout est contrôlé par le monde spirituel. C'est pour cela que la vigilance est la base. Je vous montrerai au chapitre suivant jusqu'où va ce contrôle, jusque dans les objets que vous achetez chaque jour. Mais d'abord, voici pourquoi vous ne pouvez pas vous permettre de baisser la garde.
+
+Maintenant que vous savez d'où vient le combat, qu'il ne s'arrête jamais et par où il commence, je vais vous donner les raisons pour lesquelles vous devez être quelqu'un de combat. Je ne suis pas venu vous donner une recette. **La plus grande des recettes, le plus grand des secrets, c'est de vous montrer comment les choses marchent.** Quand vous saurez pourquoi, vous n'aurez plus besoin qu'on vous pousse.
+
+## La première raison : pour que votre étoile brille
+
+**Vous devez mener le combat spirituel, premièrement, pour que votre étoile puisse briller.**
+
+Revenez à l'histoire de Bethléhem. Quand Jésus est né, son étoile est apparue dans le ciel. Les mages l'ont vue et l'ont suivie. Mais Hérode aussi en a eu connaissance, et il s'est mis à le persécuter, jusqu'à faire tuer tous les enfants de deux ans et au-dessous. Il a fallu dire à Joseph : prends l'enfant et sa mère, et fuis en Égypte. Pourquoi ? **Parce que l'étoile était combattue.**
+
+Chaque être humain qui vient au monde a une étoile. Il y a une lumière que Dieu a mise sur sa vie, une gloire qu'il doit manifester. Le prophète Daniel dit que « ceux qui auront été intelligents brilleront comme la splendeur du ciel, et ceux qui auront enseigné la justice à la multitude brilleront comme les étoiles, à toujours et à perpétuité » (Daniel 12, verset 3). Mais une étoile qui brille attire deux sortes de regards : ceux qui viennent l'adorer, et ceux qui viennent l'éteindre.
+
+**Beaucoup de personnes ont eu leur étoile éteinte parce qu'ils ont négligé le combat spirituel.** La Bible l'a dit : le diable est descendu vers vous, malheur à la terre et à la mer. Si vous êtes chrétien, ne négligez jamais le combat spirituel. Sinon, je vous dis la vérité, vous ne deviendrez rien dans ce monde.
+
+## La deuxième raison : pour recevoir ce que Dieu a prévu
+
+Dieu vous a peut-être béni. Il vous a peut-être mis au monde avec une grande dimension de bénédiction. **Mais si vous n'engagez pas le combat spirituel, vous ne pourrez pas atteindre cette bénédiction.**
+
+Écoutez bien. Il y a des choses que vous attendez de Dieu, et que Dieu ne peut pas encore vous donner, **parce que vous n'êtes pas encore spirituellement solide pour les porter.** Vous voulez faire une activité, vous voulez vous marier, vous voulez voyager. Dieu sait ce qui vous attend derrière chacune de ces portes.
+
+Vous voulez voyager. Mais Dieu sait que si vous montez aujourd'hui dans un avion et que vous arrivez dans un pays étranger, on vous expulsera, parce qu'il y a dans votre vie des esprits de famille que vous n'arrivez pas encore à dominer. Alors le visa ne vient pas. Ce n'est pas que Dieu vous refuse le voyage. C'est qu'il vous protège d'un voyage que vous ne pouvez pas encore porter.
+
+Vous demandez peut-être à Dieu une voiture. Mais Dieu sait que vous n'êtes pas encore prêt à mener les combats spirituels qui sont à la hauteur de cette bénédiction, les combats qui viennent avec ce véhicule. Il sait que, dans ce véhicule, vous ferez un accident, et que vous mourrez. Alors la voiture ne vient pas. **Chaque bénédiction a un combat à sa mesure. Celui qui ne peut pas porter le combat ne reçoit pas la bénédiction, parce qu'elle le tuerait.**
+
+Mais voici la bonne nouvelle. **Le combat spirituel vous permet de raccourcir le temps.** Des choses qui devaient venir dans dix ans peuvent venir maintenant. Car à mesure que vous devenez un feu dévorant, à mesure que Dieu commence à opérer avec vous, à mesure que vous devenez quelqu'un de combat, que vous ne voyez plus les choses de façon ordinaire, que vous amenez tout dans le combat spirituel, vous atteignez la maturité qui permet de contrôler ce que Dieu veut vous donner. Ce qui attendait votre maturité n'a plus besoin d'attendre.
+
+Jésus a dit : « Le royaume des cieux est forcé, et ce sont les violents qui s'en emparent » (Matthieu 11, verset 12). Le royaume ne tombe pas dans la main de celui qui attend. Il est saisi par celui qui combat.
+
+## La troisième raison : pour garder ce que vous avez reçu
+
+**Vous devez mener le combat spirituel pour maintenir votre bénédiction.**
+
+Recevoir est une chose. Garder en est une autre. Il y a des bénédictions qui sont prévues pour vous, et que vous recevrez. Mais pour maintenir certaines dimensions de bénédiction, il faut combattre. **Car chaque niveau de la vie amène son combat, son opposition.** Celui qui monte d'un niveau monte aussi d'un niveau d'adversaires.
+
+Beaucoup se sont réjouis d'une promotion, d'un mariage, d'une maison, d'une entreprise qui démarre, et ont cessé de prier le jour où ils ont reçu. Ils pensaient que le combat était fini. Il commençait. La bénédiction reçue sans combat est une maison sans gardien. **Ce que vous n'avez pas le courage de défendre, quelqu'un aura le courage de vous le prendre.**
+
+Je vous l'ai montré dans la première partie de ce livre : il y a des hommes qui montent et qui redescendent, parce qu'ils n'ont pas su garder ce qu'ils avaient reçu. Celui qui est un combattant, lui, peut y arriver. Il monte, et il reste.
+
+## La quatrième raison : pour activer votre destin
+
+**Vous devez mener le combat spirituel pour activer votre destin.**
+
+Dieu a un plan pour votre vie. Il l'a dit lui-même : « Car je connais les projets que j'ai formés sur vous, dit l'Éternel, projets de paix et non de malheur, afin de vous donner un avenir et de l'espérance » (Jérémie 29, verset 11). Si cela ne dépendait que de Dieu, chacun entrerait dans sa destinée. Mais rappelez-vous l'autre parole : « Malheur à la terre et à la mer. » **C'est le mot malheur qui met en lumière la bénédiction de Dieu. Entre le projet de Dieu et sa réalisation, il y a celui qui est descendu avec une grande colère.**
+
+Il y a des personnes qui disent : « Le spirituel, ce n'est pas pour moi. » Je vous le dis : les gens vont vous manger. Si vous ne combattez pas, si vous ne menez pas le combat spirituel, **vous ne pourrez pas entrer dans votre destinée.**
+
+Il y a des personnes qui sont mortes, et des personnes qui vivent aujourd'hui dans la misère, qui devaient normalement être des autorités. Des personnes qui devaient être des ambassadeurs, des présidents, de grands docteurs, de grands chirurgiens, des ministres. Des personnes qui avaient une grande destinée. Et elles sont dans la misère, ou elles sont mortes, **parce qu'elles ont négligé le combat spirituel.** Le projet de Dieu était là. Le combat n'a pas été mené. Le projet est resté un projet.
+
+Dans la partie de ce livre consacrée au sang, je vous montre quatre choses qui empêchent une personne d'entrer dans sa destinée ou de réussir dans la vie. Je vous le promets : si ces quatre choses ne sont pas dans votre vie, vous réussirez. **Et ces quatre choses, vous ne pouvez les vaincre que par le combat spirituel.**
+
+## La cinquième raison : le monde dans lequel vous vivez
+
+**Vous devez mener le combat spirituel à cause du monde dans lequel vous vivez.**
+
+Nous vivons dans un monde où il y a des choses visibles et des choses invisibles. Nous vivons dans un monde d'obscurité. Un monde où des personnes sont prêtes à manger leur prochain parce qu'elles ont faim. Un monde où les gens n'ont pas pitié des gens. Un monde comparable à la jungle, où seuls les plus forts tiennent debout. Dans la même forêt où certains animaux se font manger, il y a d'autres animaux qui vivent jusqu'à mourir de leur belle mort. Ce ne sont pas les mêmes. Ceux qui durent sont ceux qui savent combattre.
+
+Et il y a plus proche encore. **Retenez ceci : ce n'est pas toutes les personnes que vous aimez qui vous aiment de la même façon.** Il y a des personnes que vous aimez et qui ne vous aiment pas. Et aussi longtemps qu'une personne ne vous aime pas, cela donne naissance à la haine, à la jalousie, à l'aigreur, aux pensées négatives. Tous ceux que vous pensez aider ne sont pas des personnes qui veulent vous aider. Il y en a qui sourient en face et qui travaillent contre vous dans le dos.
+
+Si vous ne faites pas le combat spirituel, si vous n'appliquez pas la première base du combat, qui est la vigilance, ils vont vous tuer. **Il faut que vous ayez une mentalité de combattant, de combattante, pour vivre dans ce monde.**
+
+Voilà les cinq raisons : pour que votre étoile brille, pour recevoir ce que Dieu a prévu, pour garder ce que vous avez reçu, pour activer votre destin, et à cause du monde dans lequel vous vivez. Celui qui les a comprises ne peut plus vivre comme avant.
+
+## Le chrétien qui ne prend pas le combat au sérieux
+
+Il y a une chose qui m'attriste chez beaucoup de chrétiens. **Le chrétien est souvent le seul qui n'est pas discipliné. Le chrétien est souvent le seul qui n'a pas compris le sacrifice.**
+
+Pensez-vous que lorsque des satanistes ont une réunion pour apprendre comment anéantir quelqu'un, comment détruire l'étoile des gens, l'un d'eux va s'absenter ? Non. Ils sont là, à l'heure, tous. Mais le chrétien est naïf. On lui fixe un rendez-vous de prière, il trouve une excuse. Un homme de Dieu lui dit de venir à un temps d'enseignement, il ne vient pas. Il ne sait pas que derrière chaque parole se cache un esprit. Il ne sait pas ce que Dieu voulait libérer dans sa vie à ce moment-là, ce qu'il voulait lui transmettre de façon directe. Et il s'étonne ensuite que les esprits le malmènent. **C'est parce qu'il n'est pas concentré, et que sa propre vie ne lui fait pas pitié.** C'est pour cela que tant de chrétiens restent si bas spirituellement.
+
+On dit qu'un vieux maître vaut mieux que mille livres. Ce qui peut arriver de plus grand à un homme dans cette vie, c'est de rencontrer quelqu'un qui lui parle des choses de Dieu au moment où son âme, son esprit et son corps en ont besoin. Quand je vous parle avec force, ce n'est pas votre argent qui m'intéresse. **C'est que vous receviez quelque chose.** Celui qui enseigne libère quelque chose pendant qu'il enseigne. Celui qui est présent le reçoit directement. Celui qui ne vient pas, ou qui écoute distrait, laisse passer ce qui lui était destiné.
+
+Pensez à ce qu'un homme est prêt à faire pour ses affaires. Il se lève tôt, il traverse la ville, il attend des heures dans un bureau, il supporte la chaleur et les embouteillages. Pour un contrat, il ne manque pas un rendez-vous. Mais pour Dieu, la moindre pluie devient une excuse. **Le monde des ténèbres, lui, ne connaît pas d'excuse.** Il est fidèle à ses autels avec une rigueur terrible. Si les enfants de ce siècle sont plus fidèles à leurs ténèbres que les enfants de lumière à leur lumière, ne vous étonnez pas qu'ils aient de l'avance.
+
+J'ai entendu un pasteur dire que l'Africain aime souffrir. Je ne veux pas que ce soit vrai de vous. Moi, quand il s'agit des choses de l'esprit, je laisse tout. On peut avoir un grand rendez-vous : j'annule. Il arrive que des autorités de ce pays m'appellent, ou que je sois chez eux, et qu'ils me disent : « J'arrive dans quelques minutes. » Si je sais que j'ai un rendez-vous spirituel, je dis à la secrétaire : « Je m'en vais. S'il vient, nous fixerons un autre rendez-vous. » Et je pars. Parce que je comprends comment cela fonctionne.
+
+**Combattre pour être à l'heure, faire tout pour être présent quand Dieu parle, c'est déjà le combat spirituel.** Celui qui ne peut pas vaincre sa propre paresse ne vaincra pas les esprits qui sont descendus avec une grande colère. Si vous ne pouvez pas relever la tête quand on vous donne un rendez-vous avec Dieu, vous ne la relèverez pas devant l'ennemi.
+
+L'apôtre Paul écrit à Timothée : « Combats le bon combat de la foi, saisis la vie éternelle » (1 Timothée 6, verset 12). Et à la fin de sa vie, il peut dire : « J'ai combattu le bon combat, j'ai achevé la course, j'ai gardé la foi » (2 Timothée 4, verset 7). Il n'a pas dit : j'ai évité le combat. Il a dit : je l'ai mené jusqu'au bout.
+
+> **Vous n'avez pas choisi d'entrer dans le combat. Vous y êtes né. La seule question est de savoir si vous allez le mener ou le subir.**
+
+Et ne vous découragez pas. Celui qui combat avec Dieu ne combat pas pour la défaite. Jésus a dit : « Vous aurez des tribulations dans le monde ; mais prenez courage, j'ai vaincu le monde » (Jean 16, verset 33). Et Paul ajoute : « Dans toutes ces choses nous sommes plus que vainqueurs par celui qui nous a aimés » (Romains 8, verset 37). Le combat est certain. La victoire aussi, pour celui qui le mène.
+
+Prions ensemble.
+
+Seigneur Jésus, je reconnais aujourd'hui que je suis né dans un combat. Avant ma naissance, tu m'as donné la victoire. Pardonne-moi d'avoir vécu de façon ordinaire, d'avoir négligé le combat, d'avoir laissé mon étoile sans défense. Aujourd'hui, j'active le mode combat dans ma vie. Exerce mes mains au combat et mes doigts à la bataille. Que mon étoile brille, que ce que tu as prévu pour moi vienne, que ce que j'ai reçu soit gardé, et que mon destin s'accomplisse. Fais de moi un combattant qui ne recule pas. Au nom de Jésus-Christ. Amen.
+
+Déclarez maintenant à voix haute :
+
+Je suis né victorieux, et je vivrai victorieux. J'active le combat spirituel le matin, à midi, le soir et la nuit. Mon étoile ne sera pas éteinte. Ma bénédiction ne me sera pas arrachée. Mon destin s'accomplira. Je ne suis plus un chrétien ordinaire. Je suis un soldat de Jésus-Christ, et je suis plus que vainqueur par celui qui m'a aimé. Amen.
+
+---
+
+## Faites le point
+
+**Pour comprendre**
+
+1. Relisez Matthieu 2, versets 1 à 16. Pourquoi l'étoile de Jésus a-t-elle été combattue dès sa naissance ?
+2. Quel est le premier combat que vous avez mené, avant même d'avoir un corps ?
+3. Pourquoi l'enfant crie-t-il en venant au monde ?
+4. Relisez Apocalypse 12, verset 12. Pour qui est la joie ? Pour qui est le malheur ? Pourquoi le diable est-il animé d'une grande colère ?
+5. Que veut dire « activer le mode combat » ? Quelles sont les quatre dimensions de la journée ?
+6. Pourquoi faut-il être un autel pour mener le combat ?
+7. Citez les cinq raisons de mener le combat spirituel.
+8. Pourquoi Dieu retient-il parfois une bénédiction que vous lui demandez ?
+9. Par quoi commence le combat spirituel ? Que nous apprennent Saül endormi et Néhémie sur la muraille ?
+10. Quelles armes de Dieu Jésus a-t-il utilisées devant les pharisiens et devant Satan ?
+
+**Pour pratiquer**
+
+1. **Relisez votre vie** : notez dans votre cahier une bénédiction que vous avez reçue puis perdue. Avez-vous combattu pour la garder ?
+2. **Activez le mode combat** : pendant sept jours, ajoutez une prière de combat à chacune de vos heures fixes, le matin, à midi, le soir et la nuit.
+3. **Tenez vos rendez-vous avec Dieu** : cette semaine, ne manquez aucun temps de prière ou d'enseignement que vous avez prévu, quoi qu'il arrive.
+4. **Priez pour votre étoile** : chaque matin, déclarez que votre étoile ne sera pas éteinte.
+
+**Le verset à retenir**
+
+« Combats le bon combat de la foi, saisis la vie éternelle » (1 Timothée 6, verset 12).
+
+## Ce qu'il faut retenir
+
+- **Jésus lui-même a été combattu dès sa naissance** : son étoile brillait, Hérode a voulu l'éteindre (Matthieu 2).
+- **Vous étiez dans un combat avant votre naissance**, et vous l'avez gagné. **L'enfant crie en arrivant** : il atterrit sur un champ de bataille.
+- **« Malheur à la terre et à la mer ! Car le diable est descendu vers vous »** (Apocalypse 12, verset 12) : c'est le déclencheur du combat.
+- **Chaque dimension est conditionnée par un combat.**
+- **Activez le mode combat** : le matin, à midi, le soir et la nuit.
+- **Le combat commence par la vigilance** : « Soyez sobres, veillez » (1 Pierre 5, verset 8).
+- **Toutes les armes de Dieu** : la prière, la concentration, la vigilance, la sagesse. Jésus a vaincu par « Il est écrit ».
+- **Autel contre autel** : sans la dimension de l'autel, certains combats ne se gagnent pas.
+- **On ne dit pas « j'ai eu de l'argent », mais « j'ai gagné de l'argent ».**
+- **Les cinq raisons** : que votre étoile brille ; recevoir ce que Dieu a prévu ; garder ce que vous avez reçu ; activer votre destin ; le monde dans lequel vous vivez.
+- **Le combat vous permet de raccourcir le temps.**
+- **Combattre pour être présent quand Dieu parle, c'est déjà le combat.**
+
+## Vers le chapitre 10
+
+Vous savez maintenant pourquoi vous devez combattre. Il reste à savoir comment. Vous savez qu'il commence par la vigilance. Je vais maintenant vous montrer jusqu'où doit aller cette vigilance : jusque dans les choses les plus simples de la vie, jusque dans ce que vous achetez au marché. Et il se mène avec une arme que beaucoup laissent fermée sur leur table : la Parole de Dieu. Le chapitre suivant vous donne la manière.
