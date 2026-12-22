@@ -302,8 +302,13 @@ TOME 2 (dossier tome-2/), état au 18 décembre 2026 :
   de ce genre est retiré du tome 2.
 - En attente : validation du plan, réponses de
   l'auteur aux questions de SYNTHESE.md
-  section 5. Tome 3 = session 3 « devenir un
-  grand esprit ».
+  section 5.
+- 22 DÉCEMBRE 2026 : PAS de tome 3 (décision de
+  l'auteur). La session 3 « devenir un grand
+  esprit » est ajoutée au tome 2, réécrit en
+  entier. Transcriptions tome-2/sources/
+  transcription-11 à 17 ; analyse
+  tome-2/analyse/AJOUTS-22-DECEMBRE.md.
 
 ### 02 — Fatoumata Binta Bah, cosmétiques (EN ATTENTE)
 
