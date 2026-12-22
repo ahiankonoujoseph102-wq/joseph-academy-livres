@@ -4,7 +4,7 @@
 
 *À toute la communauté chrétienne, à travers le monde.*
 
-*À chaque enfant de Dieu qui travaille sans voir l'argent rester entre ses mains, qui donne sans savoir ce qu'il fait, qui prie dans la détresse sans savoir comment invoquer, et qui porte dans son sang ce qu'il n'a pas choisi.*
+*À chaque enfant de Dieu qui travaille sans voir l'argent rester entre ses mains, qui donne sans savoir ce qu'il fait, qui prie dans la détresse sans savoir comment invoquer, qui porte dans son sang ce qu'il n'a pas choisi, et qui combat sans connaître les lois du monde invisible.*
 
 *À ceux qui ont reçu le premier tome, et qui ont soif d'aller plus loin.*
 
@@ -26,7 +26,7 @@ Je remercie enfin tous ceux qui suivent mes enseignements. Leurs questions, leur
 
 # Avant-propos
 
-Il y a des sujets dont on parle beaucoup dans nos églises, et que l'on enseigne très peu. L'argent en fait partie. On en parle pour les quêtes, pour les projets, pour les offrandes. Mais combien de croyants ont appris ce qu'est l'argent, d'où vient sa force, et pourquoi il reste chez les uns et fuit les autres ? Il en est de même pour le don, pour le cri que l'on adresse à Dieu dans l'épreuve, et pour ce que chacun porte dans son sang depuis sa naissance. **On vit avec ces réalités tous les jours, et on les ignore presque toutes.**
+Il y a des sujets dont on parle beaucoup dans nos églises, et que l'on enseigne très peu. L'argent en fait partie. On en parle pour les quêtes, pour les projets, pour les offrandes. Mais combien de croyants ont appris ce qu'est l'argent, d'où vient sa force, et pourquoi il reste chez les uns et fuit les autres ? Il en est de même pour le don, pour le cri que l'on adresse à Dieu dans l'épreuve, pour ce que chacun porte dans son sang depuis sa naissance, et pour les lois qui gouvernent le monde invisible. **On vit avec ces réalités tous les jours, et on les ignore presque toutes.**
 
 C'est pour combler ce vide que j'ai écrit ce livre.
 
@@ -121,7 +121,7 @@ Chaque chapitre s'ouvre par **un verset** et par **une histoire de la Bible** qu
 
 Puis viennent **une prière** et **une déclaration**. Ne les lisez pas en silence. **Priez la prière à voix haute, et prononcez la déclaration avec foi.** La parole prononcée a une puissance : « La mort et la vie sont au pouvoir de la langue » (Proverbes 18, verset 21).
 
-**« Faites le point »** contient trois rubriques. Les questions **« Pour comprendre »** vous font relire les passages de la Bible et vérifier que vous avez saisi l'enseignement. Les exercices **« Pour pratiquer »** vous mettent en marche. Et **« Le verset à retenir »** vous donne un verset à garder dans votre cœur.
+**« Faites le point »** contient trois rubriques. Les questions **« Pour comprendre »** vous font relire les passages de la Bible et vérifier que vous avez saisi l'enseignement. Les exercices **« Pour pratiquer »** vous mettent en marche. Et **« Le verset à retenir »** vous donne un verset à garder dans votre cœur ; quand un chapitre en donne deux, la rubrique s'appelle **« Les versets à retenir »**.
 
 **« Ce qu'il faut retenir »** résume le chapitre en quelques lignes. Relisez ce résumé avant de passer au chapitre suivant, et chaque fois que vous voulez retrouver rapidement une pratique.
 
@@ -155,7 +155,7 @@ Quand une pratique n'est pas écrite dans la Bible, je vous le dis clairement. J
 
 ## Les annexes
 
-À la fin du livre, vous trouverez des **tableaux** qui rassemblent les formes de dons, les dons particuliers, les étapes de l'invocation et celles de la prière sur le sang. Ils vous permettent de retrouver en un instant la pratique dont vous avez besoin. Mais avant de pratiquer, relisez toujours le chapitre concerné.
+À la fin du livre, vous trouverez des **tableaux** qui rassemblent les formes de dons, les dons particuliers, les étapes de l'invocation, celles de la prière sur le sang, et l'essentiel de la cinquième partie : le rituel, la prière de combat, les quatre lois et la juridiction spirituelle. Ils vous permettent de retrouver en un instant la pratique dont vous avez besoin. Mais avant de pratiquer, relisez toujours le chapitre concerné.
 
 ## Si vous lisez en groupe
 

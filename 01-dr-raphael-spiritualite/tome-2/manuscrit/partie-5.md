@@ -214,11 +214,13 @@ Et rappelez-vous Daniel. La fosse aux lions était le lieu où l'ennemi pensait 
 
 Voilà la première étape pour devenir un grand esprit : la discipline, le calme, la discrétion, et le rituel de la prière à heures fixes, avec vos psaumes, tenu dans la durée. Toutes les connaissances que vous avez reçues dans ce livre prendront une autre puissance le jour où celui qui les pratique sera devenu un autel.
 
-Prions ensemble.
+---
+
+## Prière
 
 Seigneur Jésus, merci pour ta grâce. Je reconnais que j'ai souvent prié au hasard, quand j'en avais envie, quand j'avais un problème. Aujourd'hui, je décide de faire de la prière mon rituel. Donne-moi la discipline de tenir mes heures, qu'il pleuve ou qu'il neige. Donne-moi le calme pour entendre ta voix, et la discrétion pour garder ce que tu me confies. Que ton feu brûle continuellement sur l'autel de ma vie, et qu'il ne s'éteigne point. Fais de moi un autel, un sacrifice vivant, saint et agréable à tes yeux. Au nom de Jésus-Christ. Amen.
 
-Déclarez maintenant à voix haute :
+## Déclaration
 
 Je ne suis plus un esprit de hasard. Je bâtis un autel par le rituel de la prière. Ce que la prière fait, je le deviens. Les fétiches ne répondent pas là où j'entre. Celui qui se dresse contre moi rencontre l'autel que Dieu a bâti en moi. Je suis un esprit majeur. Je deviens un grand esprit. Au nom de Jésus-Christ. Amen.
 
@@ -455,11 +457,13 @@ L'apôtre Paul écrit à Timothée : « Combats le bon combat de la foi, saisis 
 
 Et ne vous découragez pas. Celui qui combat avec Dieu ne combat pas pour la défaite. Jésus a dit : « Vous aurez des tribulations dans le monde ; mais prenez courage, j'ai vaincu le monde » (Jean 16, verset 33). Et Paul ajoute : « Dans toutes ces choses nous sommes plus que vainqueurs par celui qui nous a aimés » (Romains 8, verset 37). Le combat est certain. La victoire aussi, pour celui qui le mène.
 
-Prions ensemble.
+---
+
+## Prière
 
 Seigneur Jésus, je reconnais aujourd'hui que je suis né dans un combat. Avant ma naissance, tu m'as donné la victoire. Pardonne-moi d'avoir vécu de façon ordinaire, d'avoir négligé le combat, d'avoir laissé mon étoile sans défense. Aujourd'hui, j'active le mode combat dans ma vie. Exerce mes mains au combat et mes doigts à la bataille. Que mon étoile brille, que ce que tu as prévu pour moi vienne, que ce que j'ai reçu soit gardé, et que mon destin s'accomplisse. Fais de moi un combattant qui ne recule pas. Au nom de Jésus-Christ. Amen.
 
-Déclarez maintenant à voix haute :
+## Déclaration
 
 Je suis né victorieux, et je vivrai victorieux. J'active le combat spirituel le matin, à midi, le soir et la nuit. Mon étoile ne sera pas éteinte. Ma bénédiction ne me sera pas arrachée. Mon destin s'accomplira. Je ne suis plus un chrétien ordinaire. Je suis un soldat de Jésus-Christ, et je suis plus que vainqueur par celui qui m'a aimé. Amen.
 
@@ -678,11 +682,13 @@ Voilà la puissance de la parole. Il faut avoir du respect pour les personnes qu
 
 > **Le sorcier a besoin d'une plante. L'homme de la Parole a besoin d'un verset.**
 
-Prions ensemble.
+---
+
+## Prière
 
 Seigneur Jésus, ouvre mes yeux sur ce qui entre dans ma maison. Pardonne-moi d'avoir vu les choses de façon ordinaire. Par ton sang, je sanctifie tout ce que j'ai acheté et que j'utilise, et je désactive toute consécration qui a été faite sur ces choses. Apprends-moi à prier contre ce qui s'oppose à ce que tu as prévu pour moi. Mets dans ma bouche les verbes de ta Parole. Donne-moi la faim de ta Bible, chaque jour. Exerce mes mains au combat. Fais de moi un autel de combat, un homme complet, puissant en parole. Au nom de Jésus-Christ. Amen.
 
-Déclarez maintenant à voix haute :
+## Déclaration
 
 Tout ce qui entre dans ma maison est sanctifié par la parole de Dieu et par la prière. Toute consécration faite sur ce que j'utilise est anéantie par le sang de Jésus. Tout ce que l'ennemi a programmé contre ma vie cette nuit est brisé et désactivé. Tout esprit qui s'oppose à mon avancement est combattu. Tout arbre que mon Père céleste n'a pas planté dans ma vie est déraciné. Ils me feront la guerre, mais ils ne me vaincront pas. Au nom de Jésus-Christ. Amen.
 
@@ -848,11 +854,13 @@ Je prie pour vous maintenant : **je déclare que la loi d'exception vous localis
 
 Voilà une brève étude des quatre lois principales du monde spirituel. La loi de cause à effet, qui vous interdit toute pratique négative sur l'âme d'un autre. La loi de la semence et de la récolte, qui vous fait récolter, vous et vos enfants, ce que votre vie a semé. La loi cosmique, qui ajoute à votre prière l'action qui fait venir l'exaucement. Et la loi d'exception, qui vous garde au milieu de ce qui frappe les autres. Aussi spirituel que vous soyez, si vous ne comprenez pas ces lois, vous serez déstabilisé.
 
-Prions ensemble.
+---
+
+## Prière
 
 Seigneur, je reconnais que nul n'est au-dessus de tes lois, et moi non plus. Pardonne-moi pour toute pratique, toute parole, tout acte par lesquels j'ai voulu forcer la volonté ou le destin d'une autre personne. Par le sang de Jésus, je ferme toute porte que j'ai ouverte sur moi et sur ma descendance. Apprends-moi à semer le bien, avec ce que j'ai, dans la vie de ceux que tu mets sur mon chemin. Ajoute à mes prières les actions qui ouvrent le ciel. Et que ta loi d'exception me localise, moi, ma maison et ma descendance, comme elle a localisé ton peuple à Gosen. Au nom de Jésus-Christ. Amen.
 
-Déclarez maintenant à voix haute :
+## Déclaration
 
 Je ne ferai jamais de pratique négative sur l'âme ou l'esprit d'une personne. Je sème le bien, et je récolterai le bien, moi et mes enfants après moi. Je ne me lasse pas de faire le bien. Ma prière est accompagnée d'actions, et le ciel répond. La loi d'exception me localise : que mille tombent à mon côté, et dix mille à ma droite, je ne serai pas atteint. Au nom de Jésus-Christ. Amen.
 
@@ -1025,11 +1033,13 @@ Rappelez-vous le chemin. Vous êtes devenu un autel, par le rituel de la prière
 
 Je déclare sur vous que vous soyez prospère à tous égards. Je déclare que vous devenez un grand esprit.
 
-Prions ensemble.
+---
+
+## Prière
 
 Seigneur, juste juge, je me présente devant toi. Je reconnais les actes par lesquels j'ai donné une cause à l'accusateur : (nommez-les devant Dieu). Je les confesse, j'y renonce, et je m'engage à réparer ce qui peut l'être. Je me place sous le sang de Jésus-Christ, mon avocat auprès de toi. Efface l'acte qui me condamnait, comme tu l'as cloué à la croix. Que les larmes que j'ai pu faire couler soient séchées par ta main, et que ceux que j'ai blessés soient consolés. Apprends-moi à poser chaque jour les actes qui pèseront en ma faveur. Donne-moi un père selon ton cœur, et un cœur pour l'honorer. Au nom de Jésus-Christ. Amen.
 
-Déclarez maintenant à voix haute :
+## Déclaration
 
 Toute arme forgée contre moi sera sans effet. Toute langue qui s'élève en justice contre moi, je la condamne. Toute décision prise cette nuit contre ma vie dans une juridiction des ténèbres est cassée par le sang de Jésus. La malédiction sans cause n'a point d'effet sur moi. Mon avocat est Jésus-Christ le juste, et c'est Dieu qui me justifie. Je suis un autel. Je suis un combattant. Je marche selon les lois de Dieu. Je suis un grand esprit. Au nom de Jésus-Christ. Amen.
 
