@@ -161,11 +161,11 @@ Puis vient cette parole : « Étant rentré en lui-même, il se dit : Combien de
 
 > **Recevoir l'argent ne suffit pas. Celui qui ne le domine pas finit par le perdre, même quand cet argent est une bénédiction.**
 
-Cette histoire se répète tous les jours, dans nos familles et dans nos quartiers. Elle n'a pas toujours la même fin, car tous ne reviennent pas vers le Père. Mais elle a presque toujours le même commencement : **une somme arrive, et celui qui la reçoit ne sait pas la dominer.** C'est de cela que nous allons parler dans ce chapitre.
+Cette histoire se répète tous les jours, dans nos familles et dans nos quartiers. Elle n'a pas toujours la même fin, car tous ne reviennent pas vers le Père. Mais elle a presque toujours le même commencement : **une somme arrive, et celui qui la reçoit ne sait pas la dominer.** C'est de cela que nous allons parler maintenant.
 
 ## Garder l'argent pour avancer
 
-Dans le chapitre précédent, vous avez appris que l'argent est un esprit. Une question se pose alors : **comment faut-il garder l'argent pour avancer ? Comment faut-il le gérer pour qu'il produise quelque chose dans votre vie ?** Car l'esprit de l'argent vous rend visite. Il vient, à un moment ou à un autre, dans la vie de chacun. Mais quand il vient, il y a une manière de le recevoir pour que sa visite soit productive. Et il y a une manière de le recevoir qui le fait repartir aussitôt, sans rien laisser derrière lui.
+Vous venez d'apprendre que l'argent est un esprit. Une question se pose alors : **comment faut-il garder l'argent pour avancer ? Comment faut-il le gérer pour qu'il produise quelque chose dans votre vie ?** Car l'esprit de l'argent vous rend visite. Il vient, à un moment ou à un autre, dans la vie de chacun. Mais quand il vient, il y a une manière de le recevoir pour que sa visite soit productive. Et il y a une manière de le recevoir qui le fait repartir aussitôt, sans rien laisser derrière lui.
 
 La première manière, la plus importante, tient en deux mots : **dominer l'argent.** Je vais vous expliquer comment.
 
@@ -253,7 +253,7 @@ Le livre des Proverbes décrit cet homme : « Comme une ville forcée et sans mu
 
 Maintenant, par quelle voie domine-t-on l'argent ? Comment fait-on concrètement ? **On domine l'argent par une seule voie. Et cette voie, c'est la pensée.** Vous allez dominer l'argent par la pensée.
 
-Quand l'argent vient et que son esprit vous pousse, c'est à vous de dominer cet argent par la pensée. Quand quelque chose vous vient en tête, c'est là que se livre le combat. Car je vous l'ai dit : quand vous avez de l'argent, des dépenses vous viennent en tête. Et soudain, c'est comme si vous étiez devenu Einstein. Vous avez tellement d'idées, comme ce Camerounais qui dit avoir huit cents idées par seconde. Vous qui n'aviez pas d'idée la veille, vous en avez maintenant pour tout et pour tous. **Ces idées ne viennent pas toutes de vous. Beaucoup viennent de l'esprit de l'argent.**
+Quand l'argent vient et que son esprit vous pousse, c'est à vous de dominer cet argent par la pensée. Quand quelque chose vous vient en tête, c'est là que se livre le combat. Car je vous l'ai dit : quand vous avez de l'argent, des dépenses vous viennent en tête. Et soudain, c'est comme si vous étiez devenu Einstein. Vous avez tellement d'idées, comme celui qui se vantait d'avoir huit cents idées par seconde. Vous qui n'aviez pas d'idée la veille, vous en avez maintenant pour tout et pour tous. **Ces idées ne viennent pas toutes de vous. Beaucoup viennent de l'esprit de l'argent.**
 
 Ce que je vous dis là est spirituel. Le combat ne se livre pas d'abord dans le portefeuille. Il se livre dans la pensée. Celui qui gagne dans sa pensée gagne dans ses finances. Celui qui perd dans sa pensée a déjà perdu son argent, même s'il ne l'a pas encore dépensé.
 
@@ -361,7 +361,7 @@ Remarquez aussi l'avertissement de Josué, avant même la chute de Jéricho : «
 
 > **Ce qui est consacré en premier ouvre la porte à tout ce qui vient après.**
 
-Voilà le secret que nous allons découvrir dans ce chapitre. Il concerne le tout premier argent que vous recevez, et il concerne aussi l'argent que d'autres ont préparé contre vous. Car l'argent a une entrée, et cette entrée se garde.
+Voilà le secret que nous allons découvrir dans ce chapitre. Il concerne le tout premier argent que vous recevez, il concerne l'argent que d'autres ont préparé contre vous, et il concerne l'autel qui empêche de redescendre. Car l'argent a une entrée, et cette entrée se garde.
 
 ## La loi du premier poisson
 
@@ -485,7 +485,7 @@ Rassemblons maintenant tout ce que vous venez d'apprendre, pour voir à quoi res
 
 1. **Le matin**, avant de sortir de la maison, vous joignez vos mains et vous invoquez sur elles le sang qui a coulé des mains de Jésus. Vos mains sont préparées. Vous partez en paix.
 2. **Au premier client.** Vous arrivez à votre boutique, à votre étal, à votre lieu de travail. Le premier client arrive. Vous recevez le premier argent. Vous parlez sur lui pour désactiver toute consécration qui aurait pu y être faite. Puis vous le mettez à part, sans le mélanger, et vous priez : « Seigneur, que ce montant attire d'autres montants, plus grands que lui. »
-3. **Pendant la journée**, chaque fois que vous recevez une somme importante, surtout d'une personne dont vous vous méfiez, vous prononcez la parole : « Ici et maintenant… » Vous rangez vos billets comme vous l'avez appris au premier chapitre, du plus petit au plus grand, à l'endroit, dépliés. Et quand des envies de dépenses vous viennent, vous les dominez par la pensée, comme vous l'avez appris au deuxième chapitre.
+3. **Pendant la journée**, chaque fois que vous recevez une somme importante, surtout d'une personne dont vous vous méfiez, vous prononcez la parole : « Ici et maintenant… » Vous rangez vos billets comme vous l'avez appris au chapitre 1, du plus petit au plus grand, à l'endroit, dépliés. Et quand des envies de dépenses vous viennent, vous les dominez par la pensée, comme vous l'avez appris dans ce même chapitre.
 4. **Le soir**, la journée est finie. Le premier argent a accompli sa tâche. Vous le reprenez, et vous l'utilisez pour payer ce qui doit être payé. Et vous remerciez Dieu pour la journée.
 
 **Rien de tout cela ne prend beaucoup de temps.** Quelques paroles le matin, un geste au premier client, une parole sur l'argent reçu. Mais ces gestes, répétés chaque jour, changent la manière dont l'argent entre et reste dans votre vie.
@@ -527,7 +527,7 @@ Cela s'appelle **la loi de l'autel.**
 
 La loi de l'autel consiste à bâtir un autel. Mais que fait un autel ? Quel est son rôle ?
 
-Écoutez bien cette définition, car elle est la clé de tout ce chapitre : **un autel est un mécanisme spirituel qui perpétue un mouvement dans l'atmosphère spirituelle.** Je le redis : un autel est un mécanisme qui perpétue un mouvement dans l'atmosphère spirituelle.
+Écoutez bien cette définition, car elle est la clé de tout ce qui suit : **un autel est un mécanisme spirituel qui perpétue un mouvement dans l'atmosphère spirituelle.** Je le redis : un autel est un mécanisme qui perpétue un mouvement dans l'atmosphère spirituelle.
 
 C'est pourquoi vous verrez que, dans les villages, il y a des autels. Chaque année, on y fait des cérémonies. Pourquoi ? Pour pérenniser. On bâtit des autels afin de faire durer le pouvoir du village, de perpétuer ce qui a été établi. Ceux qui les bâtissent savent ce qu'ils font : un autel n'est pas fait pour un jour. Il est fait pour que ce qui a été posé continue dans le temps.
 
