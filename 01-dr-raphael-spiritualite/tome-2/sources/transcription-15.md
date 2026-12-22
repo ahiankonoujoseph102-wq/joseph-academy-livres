@@ -463,3 +463,17 @@ Transcription brute (faster-whisper medium). Contient des erreurs de reconnaissa
 [19:27] faire un commerce, tu prends
 [19:29] l'argent. Tu ne dois pas demander tant que tu vends.
 [19:33] Ça va arriver. Mais tu vas maintenant
+[19:35] prier et demander à ce que ce
+[19:37] argent que tu veux prendre là, que tu veux
+[19:39] utiliser là, tout esprit qui va
+[19:41] faire. Ça veut dire que tu
+[19:43] prends le sang de Jésus pour
+[19:45] signer ou bien pour mettre
+[19:47] sur cet argent-là.
+[19:49] Que tout esprit qui va essayer de faire
+[19:51] que la marchandise
+[19:53] ne puisse pas arriver.
+[19:55] Ou que la marchandise ne soit pas l'esprit de mes
+[19:57] ventes. L'esprit de
+[19:59] mes ventes. L'esprit
+[20:01] de perte de marchandise.
