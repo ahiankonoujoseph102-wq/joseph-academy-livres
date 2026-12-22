@@ -1085,3 +1085,18 @@ Il faut mettre absolument tout ce qu'il a dit. C'est lui l'auteur. » Et :
   former un ensemble cohérent.
 - Conséquences : retirer du tome 2 toutes les annonces d'un « prochain
   tome » ; nouveau plan à proposer à Joseph avant la réécriture.
+
+## 22 décembre 2026 — tome 2 : plan en 12 chapitres validé (choix 1)
+
+- Joseph : 19 chapitres, c'est trop ; au plus 12. Validé : plan en
+  12 chapitres (tome-2/analyse/PLAN-TOME-2-REECRIT.md, dernière section),
+  anciens chapitres fusionnés deux à deux, session 3 en partie 5
+  « Devenir un grand esprit » (chapitres 8 à 12).
+- Chapitres plus longs (environ 7 000 mots) ; rien de l'auteur n'est
+  retiré, seules les redites disparaissent.
+- Les 4 décisions sont validées : prières de mort (Psaume 55,16 ;
+  Ésaïe 49,26) retirées ; marque de savon et « tous francs-maçons »
+  retirés ; code-barres à 13 chiffres retiré ; sous-titre « Posséder le
+  monde spirituel et devenir un grand esprit ».
+- Ordre de travail : partie 5 d'abord (contenu nouveau), puis fusion
+  des chapitres 1 à 7.

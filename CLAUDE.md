@@ -309,6 +309,10 @@ TOME 2 (dossier tome-2/), état au 18 décembre 2026 :
   entier. Transcriptions tome-2/sources/
   transcription-11 à 17 ; analyse
   tome-2/analyse/AJOUTS-22-DECEMBRE.md.
+- Plan validé le 22 décembre : 12 chapitres (anciens
+  fusionnés deux à deux + partie 5 « Devenir un grand
+  esprit », chapitres 8 à 12), environ 7 000 mots par
+  chapitre. Voir tome-2/analyse/PLAN-TOME-2-REECRIT.md.
 
 ### 02 — Fatoumata Binta Bah, cosmétiques (EN ATTENTE)
 
