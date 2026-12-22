@@ -1072,3 +1072,16 @@ Il faut mettre absolument tout ce qu'il a dit. C'est lui l'auteur. » Et :
   entre les chapitres 9 et 10 : corrigé.
 - Contrôles : 338 références, 0 écart ; renvois au tome 1 tous exacts ;
   12 chapitres entre 4 270 et 4 330 mots.
+
+## 22 décembre 2026 — tome 2 : la session 3 entre dans le tome 2
+
+- Nouveaux contenus reçus : 7 vidéos (tome-2/sources/transcription-11
+  à 17, analyse : tome-2/analyse/AJOUTS-22-DECEMBRE.md). Six forment la
+  session 3 « devenir un grand esprit » ; une (14) est une vidéo YouTube
+  sur les 4 choses qui bloquent la vie.
+- Claude avait recommandé d'en faire un tome 3. **Décision de l'auteur,
+  transmise par Joseph : pas de tome 3. La série s'arrête au tome 2.**
+  La session 3 est ajoutée au tome 2, et tout le tome 2 est réécrit pour
+  former un ensemble cohérent.
+- Conséquences : retirer du tome 2 toutes les annonces d'un « prochain
+  tome » ; nouveau plan à proposer à Joseph avant la réécriture.
