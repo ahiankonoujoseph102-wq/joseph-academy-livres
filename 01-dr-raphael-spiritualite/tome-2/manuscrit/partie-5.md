@@ -509,3 +509,224 @@ Je suis né victorieux, et je vivrai victorieux. J'active le combat spirituel le
 ## Vers le chapitre 10
 
 Vous savez maintenant pourquoi vous devez combattre. Il reste à savoir comment. Vous savez qu'il commence par la vigilance. Je vais maintenant vous montrer jusqu'où doit aller cette vigilance : jusque dans les choses les plus simples de la vie, jusque dans ce que vous achetez au marché. Et il se mène avec une arme que beaucoup laissent fermée sur leur table : la Parole de Dieu. Le chapitre suivant vous donne la manière.
+
+---
+
+# Chapitre 10 — Comment mener le combat : vigilance et prière
+
+> « Car tout ce que Dieu a créé est bon, et rien ne doit être rejeté, pourvu qu'on le prenne avec actions de grâces, parce que tout est sanctifié par la parole de Dieu et par la prière. »
+> **1 Timothée 4, versets 4 et 5**
+
+## La mort est dans le pot
+
+Il y a une famine dans le pays. Le prophète Élisée est revenu à Guilgal, et les fils des prophètes sont assis devant lui, affamés. Il dit à son serviteur : « Mets le grand pot, et fais cuire un potage pour les fils des prophètes » (2 Rois 4, verset 38).
+
+L'un d'eux sort dans les champs pour cueillir des herbes. Il trouve une vigne sauvage, et il y cueille des coloquintes sauvages, plein son vêtement. Il rentre, il les coupe en morceaux, et il les jette dans le pot où cuit le potage. La Bible ajoute une précision qui dit tout : il le fit « car on ne les connaissait pas » (2 Rois 4, verset 39).
+
+Personne n'a voulu empoisonner personne. L'homme n'était pas méchant. Il était ignorant. Il a pris ce qui lui paraissait bon, ce qu'il avait trouvé sur son chemin, et il l'a mis dans le pot de tous. On sert à manger. Et dès que les hommes goûtent le potage, ils s'écrient : « **La mort est dans le pot**, homme de Dieu ! » Et ils ne peuvent pas manger (2 Rois 4, verset 40).
+
+Que fait Élisée ? Il ne jette pas le pot. Il ne renvoie pas les hommes affamés. Il dit : « Prenez de la farine. » Il en jette dans le pot, et il dit : « Sers à ces gens, et qu'ils mangent. » Et la Bible conclut : « **Et il n'y avait plus rien de mauvais dans le pot** » (2 Rois 4, verset 41).
+
+Retenez les deux leçons de cette histoire. La première : **la mort peut entrer dans le pot sans que personne ne l'ait vue entrer.** Elle peut venir par ce que vous avez rapporté du dehors, de bonne foi, sans le connaître. La seconde : **l'homme de Dieu n'a pas besoin de jeter le pot. Il a besoin d'agir sur ce qui est dedans.** Ce qui était mortel est devenu bon par la parole et le geste du prophète.
+
+Dans le chapitre précédent, je vous ai montré que le combat commence par la vigilance. Dans celui-ci, je vais vous montrer jusqu'où cette vigilance doit aller, puis comment mener le combat par la prière. Car beaucoup de chrétiens rapportent chaque jour dans leur maison des choses dont ils ne savent rien, et s'étonnent ensuite que la mort soit dans le pot.
+
+## Tout est contrôlé par le monde spirituel
+
+Je vous l'ai dit : tout est contrôlé par le monde spirituel. Il faut maintenant que vous mesuriez ce que cela veut dire.
+
+**Ce monde est gouverné spirituellement.** Il n'y a pas une société, aussi grande soit-elle, qui n'ait sa représentation dans le monde spirituel. Beaucoup de ceux qui dirigent les grandes sociétés de ce monde ne sont pas des chrétiens, et certains appartiennent à des sociétés secrètes. Et ce sont ces grandes sociétés qui fabriquent presque tout ce que nous utilisons chaque jour.
+
+Pensez à ce qui passe entre vos mains en une seule journée. Les savons, les déodorants, les parfums, les brosses à dents, la pâte dentifrice. Les mèches, les boucles d'oreilles, les crayons pour le visage, les produits de beauté, les produits éclaircissants. Les chaussures, les habits. Les bijoux, les chaînes, les bagues. Les voitures, les télévisions, les téléphones portables, les ordinateurs. Les biscuits, les boissons, les conserves. **Personne ne peut dire qu'il n'utilise pas de savon.** On ne peut pas vivre sans savon. On doit forcément se brosser les dents.
+
+Or, à part les savons traditionnels que nous fabriquons chez nous, presque tous les savons industriels que nous utilisons sortent d'entreprises qui ont, à leur origine, des esprits qui ne sont pas de Dieu. Et ce n'est pas seulement le savon. Même des assiettes, même des glacières fabriquées dans certains pays lointains ont été consacrées, au moment de leur fabrication, aux esprits et aux seigneurs de ces pays-là. **Les choses sont fabriquées dans le monde physique, mais elles ont d'abord été consacrées dans le monde spirituel.**
+
+Je ne vous dis pas cela pour vous faire peur, ni pour que vous cessiez de vous laver. Je vous le dis pour que votre mentalité change. **Le combat spirituel commence lorsque vous devenez vigilant sur les choses. Il commence lorsque vous prenez conscience des réalités spirituelles qui se cachent derrière les choses ordinaires.** Celui qui ne sait pas qu'il y a un danger ne pense jamais à s'en protéger.
+
+## Deux consécrations avant que l'objet n'arrive chez vous
+
+Écoutez bien, car ce qui se passe se fait à deux niveaux.
+
+**Le premier niveau, c'est l'entreprise qui fabrique.** Certaines entreprises qui fabriquent des savons, des parfums, des déodorants, certaines chaussures, certaines choses que nous utilisons, sont déjà des entreprises qui ont leur représentation dans le monde spirituel, qui sont conditionnées et dirigées par des esprits impurs. Le produit sort de l'usine déjà marqué.
+
+**Le second niveau, c'est celui qui vend.** Celui qui achète les produits en gros pour les revendre en détail veut avoir beaucoup de clients. Alors il va faire des médicaments spirituels pour bien vendre. Il a des gris-gris, il a des parfums préparés, il a de l'eau consacrée. On lui a dit : « Prends cette eau consacrée, cette eau magnétisée, cette eau satanique, et va l'asperger dans toute ta boutique. » Et il l'a fait. Tous les produits de la boutique sont désormais soumis à un esprit. Puis celui qui achète au grossiste pour revendre au détail, dans la boutique où vous allez faire vos courses, a fait la même chose. Il a déjà consacré toutes ses marchandises à son fétiche. Cela est vrai surtout pour certains bijoux et certaines chaînes, qui viennent directement de la mer.
+
+Et maintenant, vous arrivez. Vous achetez un savon, un parfum, une paire de chaussures. **Dès cet instant, un combat s'engage.** Car l'esprit qui gouverne ce savon, l'esprit auquel ce savon a été dédié et consacré, a injecté des choses dans ce savon. Vous l'utilisez, et vous commencez à développer des maris de nuit, des femmes de nuit. Vous ne comprenez pas d'où cela vient. Vous avez prié, jeûné, vous êtes allé de délivrance en délivrance. Mais chaque matin, sous la douche, vous ramenez sur votre corps ce dont vous avez demandé à être délivré.
+
+Voilà pourquoi je vous dis que **le combat spirituel intervient dès le moment où vous achetez chaque chose.** Ce n'est pas forcément « Feu ! Feu ! Feu ! ». C'est la vigilance appliquée aux choses de tous les jours. Arrêtez de voir les choses de façon ordinaire. Ce que je vous dis là est sévère, c'est dur, mais c'est important.
+
+## La clé : sanctifier tout ce que vous achetez
+
+Que faut-il faire ? Ne plus rien acheter ? Non. Rappelez-vous Élisée : il n'a pas jeté le pot. Il a agi sur ce qui était dedans. Et l'apôtre Paul nous donne la loi qui permet de le faire : « Car tout ce que Dieu a créé est bon, et rien ne doit être rejeté, pourvu qu'on le prenne avec actions de grâces, **parce que tout est sanctifié par la parole de Dieu et par la prière** » (1 Timothée 4, versets 4 et 5).
+
+Tout est sanctifié par la parole de Dieu et par la prière. Voici donc la première clé du combat spirituel au quotidien, et je vous la donne entière. **Quoi que vous achetiez, imposez la main droite dessus, et sanctifiez-le par le sang de Jésus.**
+
+Que ce soit une mèche, une pochette, de l'eau, une boisson, du savon, un déodorant. Que ce soit des habits, même des vêtements de seconde main. Que ce soit une voiture d'occasion. Quand vous achetez quelque chose, voici ce que vous faites :
+
+1. **Imposez la main droite** sur ce que vous venez d'acheter.
+2. **Dites cette prière** : « Au nom de Jésus-Christ de Nazareth, je déclare que toute consécration qui a été faite sur ce produit » (et vous donnez le nom du produit que vous venez d'acheter) « est anéantie par le sang de Jésus. Je prends le sang de Jésus pour anéantir, pour désactiver et pour détruire toutes les consécrations, tous les sorts et toute atmosphère auxquels ce produit a été consacré. Je déclare ce produit consacré à Dieu, je le déclare sanctifié et purifié, dans le nom de Jésus et par son sang. Amen. »
+3. **Rendez grâce** à Dieu pour ce produit, car ce que Dieu a créé est bon quand on le prend avec actions de grâces.
+4. **Utilisez-le ensuite** sans crainte.
+
+C'est simple. Cela prend moins d'une minute. Mais **cette minute fait la différence entre le potage qui tue et le potage qui nourrit.** Peu importe ce que vous achetez : faites d'abord ce combat pour désactiver ce qui a été fait sur ce que vous rapportez chez vous.
+
+Cette clé règle ce qui entre dans votre maison. Mais le combat ne se limite pas à défendre ce que vous possédez. Il faut aussi savoir combattre pour ce que vous n'avez pas encore. Et là, beaucoup prient à l'envers.
+
+## Prier contre ce qui s'oppose
+
+Il y a des choses qui ne pourront pas arriver dans votre vie parce qu'il y a des personnes, et des esprits, qui s'y opposent. Il y a des niveaux que vous ne pourrez pas atteindre si vous ne faites pas un combat. Je vais vous donner maintenant le secret pour réussir dans tous les domaines par le combat spirituel.
+
+**Si vous voulez atteindre un niveau, ne priez pas pour que ce niveau vous soit donné. Priez pour que tout esprit qui s'oppose à ce niveau soit combattu.**
+
+C'est la mentalité du combat spirituel. Quand vous voulez quelque chose, en tant que combattant spirituel, vous ne le demandez pas directement : **vous priez contre les esprits qui l'empêchent de venir.** Vous priez contre le côté opposé de la chose. Quand l'opposition est ôtée, la chose vient d'elle-même.
+
+Prenons le commerce. Vous voulez faire du commerce, vous prenez votre argent pour acheter la marchandise. Ne priez pas seulement : « Seigneur, fais que je vende. » La vente viendra. Mais prenez le sang de Jésus pour le mettre sur cet argent, pour le sceller, et priez contre tout esprit qui pourrait faire que la marchandise n'arrive pas, contre l'esprit de mévente, contre l'esprit de perte de marchandise. Que tout esprit qui s'opposera à ce commerce soit combattu.
+
+Prenons le voyage. Supposons que vous voulez un visa. Ne priez pas : « Seigneur, donne-moi le visa. » Priez ainsi : **« Tout esprit qui empêche mon visa de venir, tous les esprits qui vont m'empêcher de voyager, que ces esprits soient combattus. »** Vous ne demandez pas le visa. Vous priez contre ce qui empêche le visa. Et dès que vous priez contre cela, le visa vient de lui-même.
+
+Prenons le mariage. Dans la dimension du combat spirituel, ne priez pas pour que Dieu vous donne le mariage : vous ne l'aurez pas ainsi. **Mais quand vous priez contre les esprits qui empêchent votre mariage, vous vous marierez.**
+
+À partir de ces trois exemples, le commerce, le voyage et le mariage, vous savez maintenant comment prier dans votre propre domaine. Cherchez ce qui s'oppose, et combattez-le.
+
+Et chaque nuit, ou chaque matin au réveil, faites ce combat sur votre propre vie : « Tout ce que les ennemis ont programmé contre ma vie cette nuit est brisé, est désactivé. Toute consécration qui a été faite cette nuit contre ma vie est désactivée, est brisée, dans le nom de Jésus. » **Ce que l'ennemi a préparé pendant que vous dormiez, désactivez-le avant qu'il ne se réalise pendant que vous marchez.**
+
+Jésus nous a donné cette autorité : « Tout ce que vous lierez sur la terre sera lié dans le ciel, et tout ce que vous délierez sur la terre sera délié dans le ciel » (Matthieu 18, verset 18). Et l'apôtre Jacques nous donne l'ordre du combat : « Soumettez-vous donc à Dieu ; résistez au diable, et il fuira loin de vous » (Jacques 4, verset 7). D'abord se soumettre à Dieu. Ensuite résister. Celui qui résiste sans être soumis se bat seul. Celui qui est soumis sans résister laisse l'ennemi en place.
+
+Voilà la mentalité du combat. Mais il reste à savoir avec quels mots le mener.
+
+## Les verbes de la prière
+
+Le combat spirituel se fait majoritairement par la prière. Et la prière de combat efficace a une règle : **elle se fait avec les versets bibliques. Quand vous voulez une prière de combat efficace, priez comme les personnages bibliques ont prié.**
+
+Je vous dois ici une confidence. Je viens d'une lignée spirituelle où l'on cite peu de versets. Ceux qui connaissent mon père spirituel le savent : quand il prêche, il prend un seul passage, un seul verset. Et quand l'Esprit descend sur lui, il décortique ce verset si profondément que vous ne savez même plus qu'il s'agit d'un seul verset. J'ai été formé ainsi. C'est pour cela que mes enseignements sont nourris, et qu'il m'arrive d'enseigner longtemps sans citer de verset, tout en vous disant des choses bibliques. **Mais quand il s'agit de la prière de combat, la règle change. Là, le verset est indispensable.**
+
+Écoutez comment David priait. « Éternel ! Défends-moi contre mes adversaires, **combats ceux qui me combattent !** » (Psaume 35, verset 1). « Que leur route soit ténébreuse et glissante, et que l'ange de l'Éternel les poursuive ! » (Psaume 35, verset 6). « Qu'ils soient honteux et confus, ceux qui en veulent à ma vie ! Qu'ils reculent et rougissent, ceux qui méditent ma perte ! » (Psaume 35, verset 4).
+
+Il dit encore de celui qui tend un piège : « Il ouvre une fosse, il la creuse, et il tombe dans la fosse qu'il a faite » (Psaume 7, verset 16). Alors vous priez : **« Ceux qui m'ont tendu un piège, que la fosse qu'ils ont creusée devienne leur propre fosse. »** David crie : « Lève-toi, Éternel ! Sauve-moi, mon Dieu ! Car tu frappes à la joue tous mes ennemis » (Psaume 3, verset 8). Alors vous priez : « Père, tous ceux qui se sont constitués ennemis de mon travail, de mon avancement, de mon activité, frappe-les à la joue. »
+
+La Bible dit encore : « Ils te feront la guerre, mais ils ne te vaincront pas ; car je suis avec toi pour te délivrer » (Jérémie 1, verset 19). Elle dit : « Voici, il ne sommeille ni ne dort, celui qui garde Israël » (Psaume 121, verset 4). Jésus dit : « Toute plante que n'a pas plantée mon Père céleste sera déracinée » (Matthieu 15, verset 13). Alors vous déclarez : **« Tout arbre que Dieu n'a pas planté dans ma vie, l'arbre du célibat, l'arbre de la pauvreté, tout arbre que l'ennemi a planté, je déclare qu'il est déraciné de ma vie, au nom de Jésus. »**
+
+Voilà ce que j'appelle **les verbes de la prière.** Prier avec les versets bibliques, c'est comme faire une phrase avec un verbe. **Prier sans les versets bibliques, c'est faire un discours.** Un discours stérile, qui ne produit rien. C'est comme une phrase sans verbe : on entend des mots, mais rien ne se passe.
+
+On crie beaucoup « Feu ! » dans nos prières. Le feu est bon. Élie lui-même a fait descendre le feu du ciel. Mais ce n'est pas le cri qui fait la force de la prière. **C'est la parole, le verbe de la prière.** La Bible dit de la Parole qu'elle est « l'épée de l'Esprit » (Éphésiens 6, verset 17). Elle dit : « Ma parole n'est-elle pas comme un feu, dit l'Éternel, et comme un marteau qui brise le roc ? » (Jérémie 23, verset 29). Et Dieu promet : « Ainsi en est-il de ma parole, qui sort de ma bouche : elle ne retourne point à moi sans effet » (Ésaïe 55, verset 11). **Celui qui prie avec la Parole prie avec le feu de Dieu lui-même.**
+
+> **Une prière sans verset est un discours. Une prière avec le verset est un ordre.**
+
+Je vous mets en garde sur un point. Dans les psaumes, vous trouverez des paroles où David demande la mort de ses ennemis. **Ne priez jamais pour la mort de quelqu'un.** Je vous l'ai déjà dit dans le premier tome : vous demandez à Dieu de vous défendre, de renverser les plans de l'ennemi, de faire retomber le piège sur celui qui l'a tendu. Vous ne demandez pas la mort d'un homme. Le combat est contre les esprits qui agissent derrière les hommes.
+
+## Bâtir une prière de combat
+
+Vous avez maintenant les deux choses qui font une prière de combat : la mentalité, qui est de prier contre ce qui s'oppose, et les verbes, qui sont les versets. Mettons-les ensemble. Toute prière de combat que vous ferez pourra suivre ce chemin :
+
+1. **Soumettez-vous d'abord à Dieu.** Commencez par la louange et la reconnaissance de sa seigneurie, comme je vous l'ai enseigné pour ouvrir toute prière.
+2. **Nommez ce qui s'oppose.** Ne restez pas dans le vague. Dites ce qui empêche : l'esprit de mévente, l'esprit de refus, l'esprit de retard, l'esprit de célibat.
+3. **Prenez votre verset.** Choisissez dans la Bible la parole qui répond exactement à cette opposition.
+4. **Déclarez avec le verset.** Faites du verset votre propre parole : ce que Dieu a dit, vous le dites sur votre situation, au nom de Jésus.
+5. **Scellez par le sang de Jésus**, et rendez grâce comme si c'était déjà fait.
+
+Pour que vous voyiez comment cela se fait, voici trois modèles bâtis sur les exemples que je vous ai donnés. Ne les récitez pas comme des formules magiques. Apprenez la manière, puis faites vos propres prières dans votre propre domaine.
+
+**Pour le commerce.** « Père, je te bénis, car c'est toi qui me donnes la force d'acquérir des richesses (Deutéronome 8, verset 18). Je mets le sang de Jésus sur cet argent et sur cette marchandise. Tout esprit de mévente, tout esprit de perte de marchandise, tout esprit qui veut empêcher cette marchandise d'arriver ou d'être achetée, je le combats au nom de Jésus. Ta parole dit que tout ce que fait le juste lui réussit (Psaume 1, verset 3). Je déclare que ce commerce réussit. Que ceux qui se liguent contre mon activité tombent sous mon pouvoir, comme tu l'as promis (Ésaïe 54, verset 15). Affermis l'ouvrage de mes mains (Psaume 90, verset 17). Au nom de Jésus-Christ. Amen. »
+
+**Pour le voyage.** « Père, je te bénis, car tu gardes mon départ et mon arrivée, dès maintenant et à jamais (Psaume 121, verset 8). Tout esprit qui empêche mon visa de venir, tous les esprits qui vont m'empêcher de voyager, tous les esprits de famille qui veulent me retenir ou me faire renvoyer, je les combats au nom de Jésus. Comme tu as envoyé ton ange devant le serviteur d'Abraham pour faire réussir son voyage (Genèse 24, verset 40), envoie ton ange devant moi. Toute porte fermée par l'ennemi s'ouvre. Au nom de Jésus-Christ. Amen. »
+
+**Pour le mariage.** « Père, je te bénis, car tu as dit qu'il n'est pas bon que l'homme soit seul (Genèse 2, verset 18), et tu donnes une famille à ceux qui étaient abandonnés (Psaume 68, verset 7). Tout esprit qui empêche mon mariage, tout mari de nuit, toute femme de nuit, toute parole prononcée contre mon foyer, tout arbre de célibat que tu n'as pas planté, je le combats et je le déracine au nom de Jésus (Matthieu 15, verset 13). Que ce qui retenait mon mariage soit ôté, et que la grâce que tu donnes à celui qui trouve son conjoint me soit accordée (Proverbes 18, verset 22). Au nom de Jésus-Christ. Amen. »
+
+Remarquez que dans aucune de ces prières on ne demande la chose de façon simple. On combat ce qui s'y oppose, et on se tient sur ce que Dieu a déjà dit. **C'est la Parole qui fait le travail. Vous, vous la prononcez.**
+
+## Le combat des quatre moments de la journée
+
+Au chapitre précédent, je vous ai dit d'activer le mode combat le matin, à midi, le soir et la nuit. Voici comment le faire, en gardant les heures et les psaumes de votre rituel.
+
+**À l'aube**, avant que le soleil ne soit levé, vous désactivez ce que la nuit a préparé et vous commandez votre journée : « Tout ce que les ennemis ont programmé contre ma vie cette nuit est brisé et désactivé. Je me suis couché et je me suis endormi ; je me réveille, car l'Éternel est mon soutien (Psaume 3, verset 6). Ma journée appartient à Dieu. » C'est aussi le moment des psaumes de combat, avant que le soleil ne soit haut.
+
+**À midi**, vous vous purifiez de ce que la matinée a déposé sur vous, et vous vous couvrez pour l'après-midi : « Je ne craindrai ni la flèche qui vole de jour, ni la contagion qui frappe en plein midi (Psaume 91, versets 5 et 6). Toute parole lancée contre moi ce matin, toute consécration faite sur ce que j'ai touché, est annulée par le sang de Jésus. »
+
+**Le soir**, vous fermez la journée et vous couvrez votre maison : « Si l'Éternel ne garde la ville, celui qui la garde veille en vain (Psaume 127, verset 1). Seigneur, garde ma maison. Je me couche et je m'endors en paix, car toi seul me donnes la sécurité dans ma demeure (Psaume 4, verset 9). »
+
+**La nuit**, à l'heure que vous avez fixée, vous menez le grand combat, avec les psaumes de la nuit, contre les esprits qui s'opposent à votre étoile, à votre bénédiction et à votre destinée.
+
+Quatre moments, quatre combats. Celui qui les tient chaque jour ne laisse jamais plus de quelques heures à l'ennemi pour agir sans opposition.
+
+## Un homme complet
+
+Je vous le promets : **vous pouvez connaître tous les secrets de ce monde, et être brisé quand même.** Si vous n'êtes pas, premièrement, engagé dans le combat spirituel, et deuxièmement, en possession des verbes de la prière pour prier de façon efficace et ardente, vous pouvez avoir les connaissances, ils vont vous briser. Je vous dis la vérité. **Les connaissances seules ne suffisent pas. Il faut le combat spirituel.**
+
+C'est pourquoi il faut être un homme complet. **Un homme qui démontre la puissance de Dieu. Un homme qui a la connaissance des choses spirituelles. Et un homme qui est prêt pour le combat de la prière.** Il manque l'un des trois, et l'édifice penche.
+
+Et voici où tout se rejoint. Au chapitre 8, je vous ai parlé de l'autel bâti par le rituel. **Quand vous faites du combat spirituel un rituel, vous devenez un autel de combat spirituel.** Savez-vous qu'il existe des réserves de prière ? Vous priez, vous priez, jusqu'à un moment donné. Puis, même quand vous ne priez pas, ce que vous avez mis en réserve continue d'agir. Le combat se poursuit sans vous.
+
+Il y a des dimensions du combat spirituel où, si vous les atteignez et que vous êtes devenu un autel bâti, **vous n'avez même plus besoin de prier au moment de l'attaque.** Vous êtes déjà un autel. Celui qui vient contre vous tombe avant même que vous n'ayez ouvert la bouche. C'est la récolte de toutes les nuits de combat que vous avez semées.
+
+David bénissait Dieu en disant : « Il exerce mes mains au combat, et mes bras tendent l'arc d'airain » (Psaume 18, verset 35). Les mains ne s'exercent pas le jour de la guerre. Elles s'exercent avant. **L'autel de combat se bâtit dans les nuits ordinaires, pour le jour extraordinaire.**
+
+## Revenez à la Bible
+
+Tout ce que je viens de vous dire repose sur une chose. Et si vous la négligez, tout le reste tombe. **Si vous ne lisez pas la Bible pour y prendre les verbes de la prière, tout ce que vous faites, c'est zéro.**
+
+Car si vous êtes chrétien, il n'y a rien dans le ciel, sur la terre ou sous la terre que vous pourrez accomplir sans la Bible. Tout chrétien doit s'appuyer sur elle. Si vous pensez avoir les connaissances, si je vous donne des secrets et que vous ne lisez pas la Bible, c'est zéro.
+
+Combien de personnes ont lu la Bible aujourd'hui ? Il y a des gens qui passent une semaine entière sans l'ouvrir. Et vous êtes chrétien ? Sur quoi comptez-vous pour vous défendre ? Sur quoi comptez-vous pour réussir dans ce monde, quand c'est la Bible qui aiguise votre esprit ? Dieu a dit à Josué, au moment de lui confier la conquête : « Que ce livre de la loi ne s'éloigne point de ta bouche ; médite-le jour et nuit, pour agir fidèlement selon tout ce qui y est écrit ; **car c'est alors que tu auras du succès dans tes entreprises, c'est alors que tu réussiras** » (Josué 1, verset 8). Le succès est attaché au livre.
+
+Si vous ne lisez pas votre Bible après avoir lu ce livre, il n'y a pas un secret extraordinaire ou magique que vous allez avoir. **Beaucoup de chrétiens veulent qu'on leur donne des secrets à la place de ce qu'ils savent déjà.** C'est pour cela que tant d'entre eux sont tombés entre les mains de sorciers sur internet. On les a envoûtés avec des rituels. Comment pouvez-vous être chrétien, et avoir un mari de nuit ? Comment pouvez-vous être chrétien, et dès que quelqu'un vous dit : « Va te laver avec telle plante, mets du sel dans l'eau, fais ceci, fais cela pour en finir avec cette affaire », vous vous lancez ?
+
+Écoutez-moi. **Quand vous avez appris le combat spirituel, vous n'avez pas besoin de savon de protection. Vous n'avez pas besoin de sel pour vous protéger.** Le temps que quelqu'un prépare des choses pour se protéger, celui qui a la Parole a déjà parlé, et l'affaire est réglée.
+
+Regardez Jésus devant le figuier. Il s'approche d'un figuier qui n'a que des feuilles, et il lui dit : « Que jamais fruit ne naisse de toi ! Et à l'instant le figuier sécha » (Matthieu 21, verset 19). L'évangile de Marc précise que le lendemain matin, les disciples virent « le figuier séché jusqu'aux racines », et Pierre dit : « Rabbi, regarde, le figuier que tu as maudit a séché. » Jésus répondit : « Ayez foi en Dieu » (Marc 11, versets 20 à 22). Pas de plante, pas de sel, pas de bain. **Une parole, et l'arbre sèche jusqu'aux racines.**
+
+Voilà la puissance de la parole. Il faut avoir du respect pour les personnes qui sont puissantes en parole, car « la mort et la vie sont au pouvoir de la langue » (Proverbes 18, verset 21). **Et vous ne pourrez jamais être un chrétien puissant en parole si vous ne lisez pas la Bible.** Il n'y a rien d'extraordinaire, de formidable, d'indescriptible, de puissant dans ce monde que vous pourrez avoir si vous ne vous attachez pas à la Bible, du tout au tout.
+
+> **Le sorcier a besoin d'une plante. L'homme de la Parole a besoin d'un verset.**
+
+Prions ensemble.
+
+Seigneur Jésus, ouvre mes yeux sur ce qui entre dans ma maison. Pardonne-moi d'avoir vu les choses de façon ordinaire. Par ton sang, je sanctifie tout ce que j'ai acheté et que j'utilise, et je désactive toute consécration qui a été faite sur ces choses. Apprends-moi à prier contre ce qui s'oppose à ce que tu as prévu pour moi. Mets dans ma bouche les verbes de ta Parole. Donne-moi la faim de ta Bible, chaque jour. Exerce mes mains au combat. Fais de moi un autel de combat, un homme complet, puissant en parole. Au nom de Jésus-Christ. Amen.
+
+Déclarez maintenant à voix haute :
+
+Tout ce qui entre dans ma maison est sanctifié par la parole de Dieu et par la prière. Toute consécration faite sur ce que j'utilise est anéantie par le sang de Jésus. Tout ce que l'ennemi a programmé contre ma vie cette nuit est brisé et désactivé. Tout esprit qui s'oppose à mon avancement est combattu. Tout arbre que mon Père céleste n'a pas planté dans ma vie est déraciné. Ils me feront la guerre, mais ils ne me vaincront pas. Au nom de Jésus-Christ. Amen.
+
+---
+
+## Faites le point
+
+**Pour comprendre**
+
+1. Relisez 2 Rois 4, versets 38 à 41. Comment la mort est-elle entrée dans le pot ? Qu'a fait Élisée ?
+2. À quels deux niveaux un produit peut-il être consacré avant d'arriver chez vous ?
+3. Relisez 1 Timothée 4, versets 4 et 5. Par quoi tout est-il sanctifié ?
+4. Quelles sont les étapes de la prière sur un achat ?
+5. Pourquoi faut-il prier contre ce qui s'oppose, plutôt que de demander directement la chose ? Reprenez les exemples du commerce, du visa et du mariage.
+6. Qu'est-ce que les verbes de la prière ? Pourquoi une prière sans verset est-elle un discours ?
+7. Quelles sont les trois choses qui font un homme complet ?
+8. Qu'est-ce qu'un autel de combat ? Que sont les réserves de prière ?
+9. Pourquoi celui qui a appris le combat spirituel n'a-t-il pas besoin de sel ni de savon de protection ?
+
+**Pour pratiquer**
+
+1. **Sanctifiez votre maison** : prenez aujourd'hui chaque produit que vous utilisez sur votre corps (savon, parfum, crème, déodorant, bijoux), imposez la main droite et faites la prière de sanctification.
+2. **Faites-en une habitude** : désormais, ne rangez aucun achat sans l'avoir sanctifié.
+3. **Changez une prière** : choisissez une chose que vous demandez à Dieu depuis longtemps. Écrivez quels esprits s'y opposent, et priez contre eux pendant sept jours.
+4. **Faites votre carnet de versets** : notez dans votre cahier dix versets de combat de ce chapitre, et priez avec eux.
+5. **Lisez la Bible chaque jour**, au moins un chapitre, sans exception.
+
+**Le verset à retenir**
+
+« Tout est sanctifié par la parole de Dieu et par la prière » (1 Timothée 4, verset 5).
+
+## Ce qu'il faut retenir
+
+- **La mort peut être dans le pot sans que personne ne l'ait vue entrer** ; l'homme de Dieu n'a pas jeté le pot, il a agi sur ce qui était dedans (2 Rois 4, versets 38 à 41).
+- **Tout est contrôlé par le monde spirituel**, jusqu'aux objets de tous les jours.
+- **Deux consécrations** : celle de l'entreprise qui fabrique, celle du commerçant qui vend.
+- **Sanctifiez tout achat** : la main droite, la prière par le sang de Jésus, les actions de grâces (1 Timothée 4, versets 4 et 5).
+- **Ne priez pas pour la chose, priez contre ce qui s'oppose à elle** : le commerce, le visa, le mariage.
+- **Les verbes de la prière** : prier avec les versets, comme David. Sans verset, la prière est un discours.
+- **Ne priez jamais pour la mort de quelqu'un.**
+- **L'homme complet** : la puissance, la connaissance, le combat de la prière.
+- **Le combat fait rituel fait de vous un autel de combat**, avec des réserves de prière.
+- **Revenez à la Bible** : sans elle, tout est zéro. Une parole a séché le figuier.
+
+## Vers le chapitre 11
+
+Vous êtes devenu un autel. Vous savez combattre. Vous pourriez croire que plus rien ne peut vous atteindre. C'est là que beaucoup d'hommes forts sont tombés. Car aussi puissant que vous soyez, il y a des lois dans le monde spirituel, et nul n'est au-dessus d'elles. Le chapitre suivant vous révèle les quatre lois principales qui gouvernent le monde spirituel.
