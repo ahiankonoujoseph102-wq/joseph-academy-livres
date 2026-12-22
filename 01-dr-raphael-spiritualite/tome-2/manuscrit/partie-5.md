@@ -895,3 +895,183 @@ Je ne ferai jamais de pratique négative sur l'âme ou l'esprit d'une personne. 
 ## Vers le chapitre 12
 
 Ces lois ne s'appliquent pas toutes seules. Dans le monde spirituel, comme dans le monde physique, il y a des tribunaux qui les appliquent. Chaque nuit, des affaires y sont jugées, et parfois vous y êtes convoqué sans le savoir. Le dernier chapitre de ce livre vous révèle la justice spirituelle, la balance sur laquelle votre vie est pesée, et ce que vous pouvez y apporter pour vous défendre.
+
+---
+
+# Chapitre 12 — La justice spirituelle et la balance
+
+> « Toute arme forgée contre toi sera sans effet ; et toute langue qui s'élèvera en justice contre toi, tu la condamneras. Tel est l'héritage des serviteurs de l'Éternel. »
+> **Ésaïe 54, verset 17**
+
+## Une séance dans le ciel
+
+Il y avait au pays d'Uts un homme appelé Job. Il était intègre et droit, il craignait Dieu et se détournait du mal. Il avait sept fils et trois filles, de grands troupeaux, de nombreux serviteurs. C'était le plus considérable de tous les fils de l'Orient. Quand ses fils avaient fini leurs jours de festin, il se levait de bon matin et offrait un holocauste pour chacun d'eux, de peur qu'ils n'aient péché (Job 1, verset 5). Rien, sur la terre, ne laissait prévoir ce qui allait lui arriver.
+
+Mais ce qui allait lui arriver ne se décidait pas sur la terre. La Bible lève le rideau sur une autre scène : « Or, les fils de Dieu vinrent un jour se présenter devant l'Éternel, et Satan vint aussi au milieu d'eux » (Job 1, verset 6). Une assemblée. Une séance. Et dans cette séance, une affaire est inscrite : celle de Job.
+
+L'Éternel demande à Satan d'où il vient. « De parcourir la terre et de m'y promener », répond-il (Job 1, verset 7). Puis l'Éternel dit : « As-tu remarqué mon serviteur Job ? Il n'y a personne comme lui sur la terre » (Job 1, verset 8). Et l'accusateur prend la parole : « Est-ce d'une manière désintéressée que Job craint Dieu ? […] Étends ta main, touche à tout ce qui lui appartient, et je suis sûr qu'il te maudit en face » (Job 1, versets 9 et 11). La décision tombe : « Voici, tout ce qui lui appartient, je te le livre ; seulement, ne porte pas la main sur lui » (Job 1, verset 12).
+
+Regardez bien. **Job n'était pas présent à cette séance.** Il ne savait pas qu'elle avait lieu. Personne ne l'a convoqué, personne ne lui a demandé de se défendre. Et c'est pourtant dans cette séance que s'est décidé ce qui allait bouleverser sa vie : en un seul jour, ses troupeaux, ses serviteurs et ses enfants lui ont été arrachés.
+
+**Une décision a été prise dans le monde spirituel, et c'est elle qui s'est exécutée sur la terre.** La Bible est claire. Avant que les malheurs ne tombent sur Job, il y a eu une convocation, une assemblée, un jugement.
+
+Job était intègre. Et c'est justement son intégrité qui l'a soutenu jusqu'au bout. Dieu lui-même dit à Satan, à la séance suivante : « Il demeure ferme dans son intégrité, et tu m'excites à le perdre sans motif » (Job 2, verset 3). Et à la fin, « l'Éternel rétablit Job dans son premier état […] et l'Éternel lui accorda le double de tout ce qu'il avait possédé » (Job 42, verset 10). L'accusateur avait parlé. Mais ce que Job avait déposé dans la balance, toute une vie d'intégrité, a fini par l'emporter.
+
+Ce chapitre va vous montrer comment fonctionne cette justice. Car **ce qui est arrivé à Job arrive à chaque être humain, et plus souvent que vous ne le pensez.**
+
+## Les trois degrés de juridiction
+
+Je vous ai montré que tout ce qui existe sur la terre a été tiré du monde invisible (Hébreux 11, verset 3). Les tribunaux de la terre aussi. Pour comprendre la justice spirituelle, il faut donc d'abord comprendre la justice des hommes. J'ai fait trois ans de droit ; permettez-moi de prendre un moment le manteau du juriste.
+
+Au Togo, comme dans les pays francophones, il y a **trois degrés de juridiction.**
+
+**Le premier degré, c'est le tribunal**, la juridiction de première instance. Quand un principe a été violé, quand une loi a été enfreinte, c'est lui que l'on saisit d'abord. Sa décision s'appelle **un jugement**. Ce jugement peut être favorable, ou défavorable.
+
+**Le deuxième degré, c'est la cour d'appel.** Quand l'affaire est tranchée au tribunal et que l'une des parties n'est pas satisfaite du jugement, elle peut faire appel. La décision de la cour d'appel s'appelle **un arrêt**. Il y en a deux sortes : l'arrêt confirmatif, qui confirme ce que le tribunal a décidé, et l'arrêt infirmatif, qui le défait.
+
+**Le troisième degré, c'est la Cour suprême**, que l'on appelle aussi la cour de cassation. Quand une partie n'est toujours pas satisfaite, elle porte l'affaire à cette dernière instance. Mais attention : la Cour suprême ne juge plus les faits. **Elle vérifie seulement si les deux premières juridictions ont bien appliqué la loi aux faits qui leur ont été présentés.** Sa décision s'appelle un arrêt de rejet, ou un arrêt de cassation.
+
+Retenez surtout ceci : **le tribunal et la cour d'appel s'appuient sur les faits. Ce sont les faits qui décident.** La Cour suprême, elle, vérifie que la loi a été correctement appliquée à ces faits.
+
+Tout cela est inspiré du monde spirituel. C'est d'ailleurs pourquoi certaines fonctions opèrent avec des esprits : il y a des esprits d'avocats, des esprits de juges. Ce que les hommes ont organisé sur la terre, ils l'ont copié d'un ordre qui existait avant eux.
+
+## Chaque nuit, une juridiction
+
+Voici maintenant ce que je veux que vous compreniez, et que peu d'hommes de Dieu vous enseigneront de cette manière. **Dans le monde spirituel, aussi puissant que vous soyez, quelle que soit l'onction que vous dégagez, avant que quelque chose ne vous arrive, une juridiction spirituelle s'établit.**
+
+Je vous l'ai dit au chapitre sur le combat : il y a des forces de la nature, des esprits, qui combattent les gens de façon volontaire. Mais avant que ces esprits ne passent à l'acte pour vous faire du mal, une décision est prise. Ils vous convoquent dans une juridiction, sans que vous ayez rien fait pour cela, pour dire qu'ils veulent votre mort, votre échec, votre chute.
+
+**Chaque nuit, l'être humain est confronté à un jugement.** Celui qui s'endort n'est pas tout à fait le même que celui qui se réveille, parce que dans la nuit profonde, un jugement s'est fait. Pourquoi certains se couchent et ne se réveillent pas ? Voilà l'explication : dans le monde spirituel, une décision a été prise. Le diable prend toujours des décisions contre nous, pour que nous ne puissions pas vivre, pour que nous ne nous réveillions pas, pour que notre ministère échoue.
+
+La Bible appelle Satan « l'accusateur de nos frères, celui qui les accusait devant notre Dieu jour et nuit » (Apocalypse 12, verset 10). Un accusateur, c'est un personnage de tribunal. Le prophète Zacharie a vu cette scène : « Il me fit voir Josué, le souverain sacrificateur, debout devant l'ange de l'Éternel, et Satan qui se tenait à sa droite pour l'accuser » (Zacharie 3, verset 1). Dans le premier tome, je vous ai parlé de ce tribunal invisible, et je vous ai appris à y porter votre propre cause par le Psaume 94. Ici, je vous montre l'autre face : **vous pouvez y être convoqué comme accusé.**
+
+Mais écoutez la bonne nouvelle, car c'est la révélation des Écritures. Vous pouvez lire la Bible sans la comprendre. Quand vous avez la révélation, vous comprenez ce qu'elle dit. **Lorsque votre âme est convoquée dans une juridiction, la nuit profonde, Dieu vous donne le pouvoir de condamner la décision prise contre vous.** C'est ce que dit Ésaïe 54, verset 17 : « Toute langue qui s'élèvera en justice contre toi, **tu la condamneras.** » En justice. Le prophète emploie le langage du tribunal. Quand vos accusateurs sont les demandeurs, Dieu vous donne de les condamner. Le diable peut décider que vous ne vous réveillerez pas. Mais Dieu vous donne le pouvoir.
+
+Reste une question, la plus importante de toutes : **quand vous êtes convoqué dans une juridiction spirituelle, qu'apportez-vous pour vous défendre ?**
+
+## Ce que vous apportez pour vous défendre
+
+Quand on vous convoque spirituellement, vous ne pouvez rien apporter de la chair. Vous n'irez pas chercher un avocat dans votre quartier. Vous n'apporterez pas votre maison, ni votre compte en banque. Rappelez-vous ce que je viens de vous dire : **les juridictions s'appuient sur les faits.** Dans le monde spirituel aussi, ce qui va vous défendre, ce sont des faits. Rien de physique : des choses spirituelles. **Et ces faits, ce sont les actes que vous avez posés.**
+
+C'est ce qui me conduit à vous parler de **la balance spirituelle.** Dans une balance, il y a toujours deux plateaux et une aiguille au milieu. Avant que la décision ne soit prise, on pèse les deux côtés. Il y a une loi qu'on appelle la loi du plus fort : **ce qui pèse le plus l'emporte.** Quand on vous amène dans une juridiction, ce que vous apportez comme preuves est pesé dans la balance. Celui dont le plateau pèse le plus s'en sort. Si votre plateau pèse le moins, vous êtes condamné, et la décision vous est imputée.
+
+Dans la deuxième partie de ce livre, je vous ai déjà montré un côté de cette balance : le bien que vous avez fait, et les âmes que vous avez aidées, pèsent en votre faveur avant qu'un mal ne soit validé contre vous. « Heureux celui qui s'intéresse au pauvre ! Au jour du malheur l'Éternel le délivre » (Psaume 41, verset 2). Voilà ce qui se passe le jour du malheur : on pèse, et ce que vous avez semé dans la vie du pauvre est sur votre plateau.
+
+La Bible connaît cette balance. Au roi Belschatsar, l'écriture mystérieuse sur la muraille a annoncé : « **Tu as été pesé dans la balance, et tu as été trouvé léger** » (Daniel 5, verset 27). « Cette même nuit, Belschatsar, roi des Chaldéens, fut tué » (Daniel 5, verset 30). Les Proverbes disent : « Le poids et la balance justes sont à l'Éternel » (Proverbes 16, verset 11).
+
+Je vais maintenant vous donner un exemple, pour que vous compreniez de façon profonde ce que sont les lois et les principes du monde spirituel. Écoutez-le bien.
+
+## La femme qui pleure
+
+Prenons une jeune fille. Appelons-la Laetitia. Ce n'est qu'un exemple. Laetitia a l'onction. Elle a la puissance. Elle a des connaissances spirituelles. Elle prie, elle lit la Bible, elle a le Saint-Esprit. Mais elle sort avec le mari d'une autre femme. Elle sait que cet homme est marié. Elle le sait très bien. Mais elle couche avec lui, et elle prend son argent.
+
+La femme de cet homme, elle, n'a pas l'onction de Laetitia. Elle n'a pas sa puissance, ni ses connaissances. Et à cause de Laetitia, le mari n'est plus à la maison. Il ne s'occupe plus des enfants. Il ne s'occupe plus de sa femme. Il la maltraite, il la frappe. Il ne paie plus la scolarité des enfants, qui ne vont plus à l'école. Il casse les dents de ses enfants.
+
+Et cette femme pleure. Son cœur saigne.
+
+Écoutez bien, car c'est ce que beaucoup de chrétiens ne comprennent pas. Ils pensent qu'être chrétien les met à l'abri de tout. **Vous pouvez avoir des connaissances, vous pouvez avoir les secrets spirituels de ce monde, vous pouvez lire la Bible, vous pouvez avoir le Saint-Esprit : si les pleurs de cette femme tombent pendant que son cœur saigne, vous recevez la malédiction.**
+
+Imaginez que cette femme se réveille la nuit. Qu'elle se mette nue, et qu'elle commence à proférer des paroles de malheur contre la vie de Laetitia. « À cause de toi, mon mari me frappe. À cause de toi, tu es venue gâcher mon foyer. À cause de toi, mes enfants ne vont plus à l'école parce que leur père ne paie plus leur scolarité. Si tu es vraiment une femme, tu ne resteras jamais dans un foyer. Tu ne prospéreras jamais. Tu es maudite pour toujours. Tu vas souffrir dans cette vie. Tu vas devenir pauvre. Tu vas être atteinte d'une maladie mortelle. » Elle parle, elle parle, elle parle.
+
+Ce qu'elle vient de dire, c'est une malédiction. Et avant que cette malédiction n'entre dans la vie de Laetitia, **puisque la femme a parlé, une juridiction spirituelle est saisie.** C'est elle qui va décider si ce que la femme a dit s'accomplira ou non. On va peser les deux : ce que Laetitia a fait, et ce que la femme a dit. On va analyser les faits.
+
+Au tribunal, on pèse ce que Laetitia apporte. On voit qu'effectivement, elle est puissante, elle a l'onction, elle a des connaissances spirituelles. **Mais on voit aussi qu'elle a enfreint un principe spirituel : elle a gâché le mariage de quelqu'un.** Dans le langage du droit, on dirait : « Il ressort des faits de l'espèce que… » Et la décision est rendue. Laetitia savait que l'homme était marié. Elle a forcé. Elle a causé quelque chose, elle a semé le désordre. L'effet, c'est que la femme pleure. La conséquence, c'est que la femme l'a maudite.
+
+Et voici le verdict : **tout ce que cette femme a dit, toutes les paroles qu'elle a proférées sur la vie de Laetitia, vont l'atteindre.** Malgré son onction. Malgré ses connaissances. Les maladies, la malédiction, la pauvreté : tout cela va l'atteindre. Pourquoi ? Parce qu'elle n'a pas maîtrisé les lois et les principes spirituels.
+
+La Bible donne la clé de ce verdict dans un seul verset : « Comme l'oiseau s'échappe, comme l'hirondelle s'envole, **ainsi la malédiction sans cause n'a point d'effet** » (Proverbes 26, verset 2). Une malédiction sans cause s'envole comme un oiseau. Elle ne se pose pas. **Mais une malédiction qui a une cause trouve où se poser.** Laetitia lui a donné une cause.
+
+Le prophète Malachie a vu les larmes des femmes trahies couvrir l'autel de Dieu : « Vous couvrez de larmes l'autel de l'Éternel, de pleurs et de gémissements, en sorte qu'il n'a plus égard aux offrandes […] parce que l'Éternel a été témoin entre toi et la femme de ta jeunesse, à laquelle tu es infidèle » (Malachie 2, versets 13 et 14). **Les larmes de l'épouse trahie ne tombent pas par terre. Elles tombent sur l'autel.** Et Dieu dit qu'à cause d'elles, il ne regarde plus les offrandes de celui qui les a causées.
+
+## Pourquoi des chrétiens sont atteints par des sorts
+
+Vous comprenez maintenant pourquoi certains chrétiens sont atteints par des sorts. Ils sont chrétiens, ils prient en langues, ils croient en Dieu. Mais on leur lance des sorts, et les sorts les atteignent, au point que certains en meurent. Les gens disent : « Comment est-ce possible ? Il était chrétien ! »
+
+Voici pourquoi. **Ils avaient fait quelque chose. Ils avaient enfreint certaines lois, et ils ont été punis.** Si vous faites du mal à quelqu'un, même à un païen, et que cette personne vous invoque chez son fétiche et vous lance un sort, ce sort va vous atteindre. Parce qu'avant que le sort n'arrive, il passe par le tribunal spirituel. Et quand on analyse les faits, on voit que c'est vous qui êtes fautif. Par conséquent, on vous condamne. Le féticheur n'a pas été plus fort que Dieu. **C'est vous qui lui avez fourni le dossier.**
+
+Faites très attention. Même si vous êtes puissant, même si vous avez l'onction, si vous ne maîtrisez pas ces choses, malgré votre connaissance, vous pouvez mourir. Ne touchez pas à ce que la nature réprouve. N'allez pas voler quelqu'un, car vous n'aimeriez pas qu'on vous vole. N'allez pas coucher avec la femme d'un autre, avec le mari d'une autre. La Bible est claire : « Tout ce que vous voulez que les hommes fassent pour vous, faites-le de même pour eux » (Matthieu 7, verset 12). Et ne faites pas à votre prochain ce que vous n'aimeriez pas qu'on vous fasse.
+
+> **Le féticheur n'a pas de pouvoir sur un innocent. Mais celui qui a fauté lui a ouvert le tribunal.**
+
+## Comment se présenter devant la juridiction
+
+Alors, comment faire pour que les décisions du monde spirituel ne vous submergent pas ? Voici ce qu'il faut retenir.
+
+**Premièrement, posez les actes.** Puisque les juridictions tiennent compte des faits, votre défense se prépare chaque jour, par ce que vous faites. Le bien que vous semez, les pauvres que vous aidez, la justice que vous pratiquez, l'intégrité que vous gardez : tout cela est votre dossier. Job avait une vie d'intégrité dans son plateau, et elle l'a soutenu. **Votre défense ne s'improvise pas la nuit du jugement. Elle se bâtit pendant le jour, par vos actes.**
+
+**Deuxièmement, ne donnez pas de cause à la malédiction.** Ne faites pas pleurer la veuve, l'orphelin, l'épouse, le pauvre. La loi de Dieu dit : « Tu n'affligeras point la veuve, ni l'orphelin. Si tu les affliges, et qu'ils viennent à moi, j'entendrai leurs cris » (Exode 22, versets 22 et 23). Celui qui ne donne pas de cause ne donne pas d'accès.
+
+**Troisièmement, si vous avez fauté, réglez l'affaire avant qu'elle ne soit jugée.** Jésus a dit : « Accorde-toi promptement avec ton adversaire, pendant que tu es en chemin avec lui, de peur qu'il ne te livre au juge » (Matthieu 5, verset 25). Et encore : « Si donc tu présentes ton offrande à l'autel, et que là tu te souviennes que ton frère a quelque chose contre toi, laisse là ton offrande devant l'autel, et va d'abord te réconcilier avec ton frère ; puis, viens présenter ton offrande » (Matthieu 5, versets 23 et 24). Confessez à Dieu, réparez auprès des hommes, quittez le chemin du mal. « Celui qui cache ses transgressions ne prospère point, mais celui qui les avoue et les délaisse obtient miséricorde » (Proverbes 28, verset 13). Zachée, le jour où il a rencontré Jésus, n'a pas seulement pleuré : il a rendu le quadruple à ceux à qui il avait fait tort (Luc 19, verset 8). **Celui qui se juge lui-même n'a plus à être jugé** : « Si nous nous jugions nous-mêmes, nous ne serions pas jugés » (1 Corinthiens 11, verset 31).
+
+**Quatrièmement, ayez le bon avocat.** Je vous ai dit que dans la juridiction spirituelle, vous n'irez pas chercher un avocat dans votre quartier. Mais vous en avez un : « Si quelqu'un a péché, **nous avons un avocat auprès du Père, Jésus-Christ le juste** » (1 Jean 2, verset 1). Celui qui a confessé, réparé et quitté son péché se présente devant le tribunal avec cet avocat-là. Et Paul lance le défi : « Qui accusera les élus de Dieu ? C'est Dieu qui justifie ! Qui les condamnera ? Christ est mort ; bien plus, il est ressuscité, il est à la droite de Dieu, et il intercède pour nous ! » (Romains 8, versets 33 et 34). L'acte qui nous condamnait, il « l'a détruit en le clouant à la croix » (Colossiens 2, verset 14).
+
+**Cinquièmement, condamnez les langues qui s'élèvent contre vous.** Quand vous avez posé les actes, quand vous n'avez pas donné de cause, quand vous avez réglé ce qui devait l'être, alors l'héritage des serviteurs de l'Éternel est à vous : « Toute langue qui s'élèvera en justice contre toi, tu la condamneras » (Ésaïe 54, verset 17). Chaque soir, avant de dormir, et chaque matin, au réveil, déclarez-le : toute décision prise cette nuit contre votre vie dans une juridiction des ténèbres est condamnée, au nom de Jésus.
+
+## Il vous faut un père
+
+Tout ce que je vous ai enseigné dans cette partie ne se vit pas seul. **Soyez des personnes spirituelles. Et pour cela, il vous faut quelqu'un.** Vous pouvez être un homme de prière, il vous faut quand même un père spirituel. Il vous faut un mentor. Il vous faut quelqu'un qui vous montre les choses spirituelles, qui voit ce que vous ne voyez pas encore, qui vous enseigne ce dont vous aurez besoin avant que vous n'en ayez besoin.
+
+Ce que j'enseigne à mes fils spirituels, je le leur enseigne parce que l'Esprit me dit qu'ils en auront besoin. Je leur dis : « Ce que je vous enseigne là, vous en aurez besoin. » Rien de ce qui arrive dans ma vie n'est un hasard, ni les personnes qui viennent à moi. Chaque personne que je rencontre, ce que je lui donne lui sert toujours. Et vous qui lisez ce livre, il faut que vous sachiez que vous faites partie des personnes à qui Dieu a voulu donner ces clés, **parce que vous en aurez besoin.**
+
+Si Dieu vous permet d'avoir un père spirituel, mettez-vous à genoux et tenez-le bien. Même si vous êtes déjà grand. Moi-même, mon père spirituel m'a un jour renvoyé. Mais le jour où je le vois, je me couche par terre devant lui. Je serais fou de ne pas le faire. **L'honneur que vous rendez à celui qui vous a enseigné ouvre la porte à ce qu'il porte encore.**
+
+## Devenir un grand esprit
+
+Voici que s'achève ce que j'avais à vous transmettre dans ce livre. Il y a encore beaucoup de choses. Sur ce seul thème des lois et des principes, je pourrais parler pendant six heures. Mais ce que vous avez reçu suffit pour transformer une vie.
+
+Rappelez-vous le chemin. Vous êtes devenu un autel, par le rituel de la prière à heures fixes, dans la discipline, le calme et la discrétion. Vous avez compris que vous êtes né dans un combat, et vous avez appris à le mener : par la vigilance, par la sanctification de ce qui entre chez vous, par la prière contre ce qui s'oppose, avec les verbes de la Parole. Vous avez découvert les lois que nul ne peut enfreindre impunément, et la justice qui pèse chaque vie dans sa balance.
+
+**Si vous faites ce que je vous ai dit, votre vie ne sera plus la même. Si vous faites ce que je vous ai dit, vous deviendrez un grand esprit.** Et si, après tout ce que vous avez lu, votre vie reste la même, c'est que vous-même ne voulez pas changer. Car avec les prières que vous avez apprises, les techniques spirituelles, les lois et les principes, votre vie doit changer.
+
+Je déclare sur vous que vous soyez prospère à tous égards. Je déclare que vous devenez un grand esprit.
+
+Prions ensemble.
+
+Seigneur, juste juge, je me présente devant toi. Je reconnais les actes par lesquels j'ai donné une cause à l'accusateur : (nommez-les devant Dieu). Je les confesse, j'y renonce, et je m'engage à réparer ce qui peut l'être. Je me place sous le sang de Jésus-Christ, mon avocat auprès de toi. Efface l'acte qui me condamnait, comme tu l'as cloué à la croix. Que les larmes que j'ai pu faire couler soient séchées par ta main, et que ceux que j'ai blessés soient consolés. Apprends-moi à poser chaque jour les actes qui pèseront en ma faveur. Donne-moi un père selon ton cœur, et un cœur pour l'honorer. Au nom de Jésus-Christ. Amen.
+
+Déclarez maintenant à voix haute :
+
+Toute arme forgée contre moi sera sans effet. Toute langue qui s'élève en justice contre moi, je la condamne. Toute décision prise cette nuit contre ma vie dans une juridiction des ténèbres est cassée par le sang de Jésus. La malédiction sans cause n'a point d'effet sur moi. Mon avocat est Jésus-Christ le juste, et c'est Dieu qui me justifie. Je suis un autel. Je suis un combattant. Je marche selon les lois de Dieu. Je suis un grand esprit. Au nom de Jésus-Christ. Amen.
+
+---
+
+## Faites le point
+
+**Pour comprendre**
+
+1. Relisez Job 1, versets 6 à 12. Où la décision contre Job a-t-elle été prise ? Était-il présent ?
+2. Quels sont les trois degrés de juridiction ? Comment s'appelle la décision de chacun ? Sur quoi s'appuient le tribunal et la cour d'appel ?
+3. Pourquoi dit-on que l'être humain est confronté à un jugement chaque nuit ?
+4. Que vous donne Ésaïe 54, verset 17, quand vous êtes convoqué ?
+5. Qu'est-ce que la balance spirituelle ? Qu'est-ce qui est pesé ?
+6. Dans l'exemple de Laetitia, pourquoi la malédiction de la femme l'a-t-elle atteinte malgré son onction ? Que dit Proverbes 26, verset 2 ?
+7. Pourquoi des chrétiens sont-ils parfois atteints par des sorts ?
+8. Quelles sont les cinq manières de se présenter devant la juridiction spirituelle ?
+
+**Pour pratiquer**
+
+1. **Ouvrez votre dossier** : écrivez dans votre cahier les actes par lesquels vous avez pu donner une cause à une malédiction (une personne trahie, volée, humiliée, abandonnée).
+2. **Réglez ce qui peut l'être** : pour chacun, confessez-le à Dieu, et, quand c'est possible, réparez auprès de la personne : demandez pardon, rendez ce qui doit l'être.
+3. **Remplissez votre plateau** : posez cette semaine un acte de bien envers un pauvre, une veuve ou un orphelin.
+4. **Condamnez les décisions de la nuit** : chaque matin pendant sept jours, déclarez Ésaïe 54, verset 17, sur votre vie.
+5. **Honorez votre père spirituel**, ou demandez à Dieu de vous en donner un.
+
+**Le verset à retenir**
+
+« Toute langue qui s'élèvera en justice contre toi, tu la condamneras » (Ésaïe 54, verset 17).
+
+## Ce qu'il faut retenir
+
+- **La décision contre Job a été prise dans une séance où il n'était pas** ; son intégrité l'a soutenu, et Dieu lui a rendu le double (Job 1 et 42).
+- **Trois degrés de juridiction** : le tribunal (jugement), la cour d'appel (arrêt confirmatif ou infirmatif), la Cour suprême (arrêt de rejet ou de cassation). **Les juridictions s'appuient sur les faits.**
+- **Chaque nuit, une juridiction** : avant que quelque chose ne vous arrive, une décision est prise. Satan est l'accusateur (Apocalypse 12, verset 10).
+- **Dieu vous donne de condamner les langues qui s'élèvent contre vous** (Ésaïe 54, verset 17).
+- **Ce qui vous défend, ce sont les faits : vos actes.** Ils sont pesés dans la balance ; ce qui pèse le plus l'emporte.
+- **La malédiction sans cause n'a point d'effet** ; celle qui a une cause trouve où se poser (Proverbes 26, verset 2).
+- **Le chrétien qui a fauté a fourni le dossier** au sort qu'on lui lance.
+- **Les cinq manières de se présenter** : poser les actes ; ne pas donner de cause ; régler l'affaire avant le jugement ; avoir Jésus-Christ pour avocat ; condamner les langues qui s'élèvent.
+- **Il vous faut un père spirituel**, et l'honneur que vous lui rendez ouvre la porte.
+
+## Vers la conclusion
+
+Vous avez parcouru tout le chemin : de l'argent que l'on domine à l'esprit que l'on devient. Il reste à rassembler ce que vous avez reçu, et à vous dire comment marcher maintenant.
