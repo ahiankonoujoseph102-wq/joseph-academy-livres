@@ -313,6 +313,10 @@ TOME 2 (dossier tome-2/), état au 18 décembre 2026 :
   fusionnés deux à deux + partie 5 « Devenir un grand
   esprit », chapitres 8 à 12), environ 7 000 mots par
   chapitre. Voir tome-2/analyse/PLAN-TOME-2-REECRIT.md.
+- 22 décembre, fin de journée : tome 2 réécrit en entier. Partie 5 =
+  partie-5.md (chapitres 8 à 12). Anciens chapitres fusionnés en 1 à 7.
+  Livre complet : tome-2/manuscrit/TOME-2-COMPLET.md. Questions 28 à 39
+  dans QUESTIONS-FINALES.md.
 
 ### 02 — Fatoumata Binta Bah, cosmétiques (EN ATTENTE)
 

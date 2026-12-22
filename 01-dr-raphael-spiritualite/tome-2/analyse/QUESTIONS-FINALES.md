@@ -101,3 +101,42 @@ l'auteur confirme ou corrige.
 27. **L'exemple des 10 000, 12 000, 20 000 et 22 000 francs (chapitre 4).**
     Ses chiffres sont gardés ; nous avons seulement ajouté « Prenons un
     autre niveau » entre les deux exemples. L'auteur peut confirmer.
+
+## Questions ajoutées le 22 décembre 2026 (réécriture avec la session 3)
+
+Attention : les numéros de chapitres des questions 1 à 27 sont ceux de
+l'ancien plan en 12 chapitres. Nouveau plan : anciens 1-2 = chapitre 1,
+3-4 = 2, 5-6 = 3, 7-8 = 4, 9-10 = 5, 11 = 6, 12 = 7.
+
+28. **La course des semences à la conception (chapitre 9).** L'auteur a
+    dit « un million » puis « des milliers ». Écrit : « des millions ».
+    L'affirmation des 72 heures n'est pas reprise. L'auteur peut confirmer.
+29. **« 85 dignes, on n'en utilise que trois ».** Passage incompréhensible
+    dans l'enregistrement. Non repris. L'auteur peut le redire.
+30. **La « représentation dans la mer / la main » des sociétés
+    (chapitre 10).** Passage mal enregistré. Écrit : « dans le monde
+    spirituel ». L'auteur peut préciser.
+31. **Le pays nommé pour les assiettes (chapitre 10).** Remplacé par
+    « certains pays lointains », pour ne blesser personne.
+32. **« Un pasteur camerounais » (chapitre 9).** La nationalité est
+    retirée : « un pasteur ».
+33. **Les cinq raisons du combat (chapitre 9).** Remises dans un ordre
+    logique : l'étoile, recevoir, garder, le destin, le monde.
+34. **Gosen (chapitre 11).** L'auteur a placé Gosen hors d'Égypte. La
+    Bible le place en Égypte (Genèse 47,27). Corrigé.
+35. **Ésaïe 54,17 (chapitre 12).** L'auteur a cité Ésaïe 44, 45 ou 47.
+    Le verset est Ésaïe 54,17. Corrigé.
+36. **Jéricho (chapitre 6).** L'auteur a dit que c'est Jésus qui a maudit
+    celui qui rebâtirait Jéricho. C'est Josué (Josué 6,26), accompli en
+    1 Rois 16,34. Corrigé.
+37. **Le prénom « Laetitia » (chapitre 12).** C'est l'exemple donné par
+    l'auteur. Présenté comme un exemple, pas comme une vraie personne.
+38. **Longueur des chapitres.** Chapitres 1 à 5 : environ 8 500 mots
+    (deux anciens chapitres chacun). Chapitres 6 à 12 : 4 200 à 6 650
+    mots. Rien n'a été rembourré pour atteindre 7 000 : l'auteur n'a pas
+    dit plus sur ces sujets.
+39. **Retirés de la vidéo YouTube et de la session 3 :** appels à
+    s'abonner, annonces de séminaire et de groupe de prière, « écris-moi »
+    pour les femmes sans enfant, promotion de la nouvelle version du
+    Pouvoir des prières mystiques, « ne transmettez jamais les audios »,
+    noms des participants, la date 2024, le « chromosome 46 » de Jésus.

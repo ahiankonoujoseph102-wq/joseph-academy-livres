@@ -71,7 +71,7 @@ Le prophète Abdias a vu ce jour où le peuple de Dieu ne se contenterait plus d
 
 ## Ce que vous allez découvrir
 
-Ce livre est construit en quatre parties. Chacune vous fait posséder un domaine de votre vie.
+Ce livre est construit en cinq parties. Les quatre premières vous font posséder un domaine de votre vie. La cinquième vous fait devenir celui qui garde ce qu'il possède.
 
 **La première partie vous fait entrer dans la mystique de l'argent.** Elle vous montre la nature cachée de l'argent, la manière de le gouverner au lieu de le subir, la consécration du premier argent de la journée, la protection contre l'argent envoûté, et l'autel qui empêche de redescendre une fois que l'on est monté.
 
@@ -79,9 +79,11 @@ Ce livre est construit en quatre parties. Chacune vous fait posséder un domaine
 
 **La troisième partie vous apprend à invoquer Dieu.** Vous découvrirez la différence entre prier et invoquer, la posture dans laquelle des hommes de la Bible se sont tenus devant Dieu, et les paroles exactes qui ont fait descendre la réponse au jour de la détresse.
 
-**La quatrième partie vous conduit à délivrer votre sang.** Vous comprendrez ce que votre sang a reçu de vos pères, comment il peut être pollué, et comment l'orienter vers la richesse. Puis je prierai avec vous, étape par étape, pour que le sang de Jésus-Christ vous rachète de tout ce que vous avez hérité.
+**La quatrième partie vous conduit à délivrer votre sang.** Vous comprendrez ce que votre sang a reçu de vos pères, comment il peut être pollué, et comment l'orienter vers la richesse. Vous découvrirez aussi les quatre choses qui bloquent la vie d'une personne. Puis je prierai avec vous, étape par étape, pour que le sang de Jésus-Christ vous rachète de tout ce que vous avez hérité.
 
-Remarquez l'ordre. On commence par l'argent, parce que c'est là que beaucoup sont vaincus chaque jour. On continue par les dons, parce que l'argent possédé doit circuler pour le bien. On apprend ensuite à invoquer, parce que certains combats ne se gagnent qu'en faisant intervenir Dieu lui-même. **Et l'on termine par le sang, parce que c'est souvent là que se cache ce qui retient tout le reste.**
+**La cinquième partie vous apprend à devenir un grand esprit.** Il ne s'agit plus de ce que vous faites, mais de ce que vous devenez. Vous apprendrez à devenir un autel par le rituel de la prière à heures fixes. Vous comprendrez pourquoi le combat spirituel ne s'arrête jamais, et comment le mener par la vigilance et la prière. Vous découvrirez les quatre lois du monde spirituel, que nul ne peut enfreindre impunément, et la justice spirituelle qui pèse chaque vie dans sa balance.
+
+Remarquez l'ordre. On commence par l'argent, parce que c'est là que beaucoup sont vaincus chaque jour. On continue par les dons, parce que l'argent possédé doit circuler pour le bien. On apprend ensuite à invoquer, parce que certains combats ne se gagnent qu'en faisant intervenir Dieu lui-même. On passe par le sang, parce que c'est souvent là que se cache ce qui retient tout le reste. **Et l'on termine par ce que vous devenez, parce que celui qui possède sans être devenu un grand esprit ne garde pas longtemps ce qu'il possède.**
 
 ## Ce que ce livre n'est pas
 
@@ -111,7 +113,7 @@ Ce livre est la suite d'un premier tome. Il s'appuie sur ce que vous y avez appr
 
 ## Lisez celui-ci dans l'ordre
 
-Les quatre parties ne sont pas placées au hasard. Chacune prépare la suivante. Les dons de la deuxième partie supposent que vous savez dominer l'argent. La prière sur le sang, au dernier chapitre, suppose que vous savez invoquer Dieu, et que vous avez fait le bilan de votre sang au chapitre précédent. **Ne sautez donc pas directement au dernier chapitre.** Lisez le livre une première fois du début à la fin. Ensuite, vous pourrez revenir au chapitre dont vous avez besoin.
+Les cinq parties ne sont pas placées au hasard. Chacune prépare la suivante. Les dons de la deuxième partie supposent que vous savez dominer l'argent. La prière sur le sang, au chapitre 7, suppose que vous savez invoquer Dieu, et que vous avez fait le bilan de votre sang au chapitre 6. La cinquième partie suppose tout ce qui la précède. **Ne sautez donc pas directement aux derniers chapitres.** Lisez le livre une première fois du début à la fin. Ensuite, vous pourrez revenir au chapitre dont vous avez besoin.
 
 ## Comment chaque chapitre est construit
 
@@ -127,7 +129,7 @@ Enfin, quelques lignes vous conduisent **vers le chapitre suivant**, pour que vo
 
 ## Gardez un cahier
 
-Prenez un cahier que vous réserverez à ce livre. Notez-y vos réponses aux questions, les pratiques que vous commencez, les dates, les dons que vous faites et à qui vous les faites, et surtout **ce que vous voyez changer dans votre vie.** Au chapitre 11, vous ferez le bilan de votre sang : ce qui se répète dans votre famille, ce qui ne bouge pas dans votre vie, et ce que vous voulez voir à la place. Vous aurez besoin de ce bilan au chapitre 12. Avec le temps, ce cahier deviendra le témoignage de la fidélité de Dieu envers vous.
+Prenez un cahier que vous réserverez à ce livre. Notez-y vos réponses aux questions, les pratiques que vous commencez, les dates, les dons que vous faites et à qui vous les faites, et surtout **ce que vous voyez changer dans votre vie.** Au chapitre 6, vous ferez le bilan de votre sang : ce qui se répète dans votre famille, ce qui ne bouge pas dans votre vie, et ce que vous voulez voir à la place. Vous aurez besoin de ce bilan au chapitre 7. Au chapitre 8, vous y écrirez votre emploi du temps de prière. Avec le temps, ce cahier deviendra le témoignage de la fidélité de Dieu envers vous.
 
 ## Ne faites pas tout à la fois
 

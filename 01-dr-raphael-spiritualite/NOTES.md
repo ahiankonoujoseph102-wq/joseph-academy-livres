@@ -1100,3 +1100,18 @@ Il faut mettre absolument tout ce qu'il a dit. C'est lui l'auteur. » Et :
   monde spirituel et devenir un grand esprit ».
 - Ordre de travail : partie 5 d'abord (contenu nouveau), puis fusion
   des chapitres 1 à 7.
+
+### 22 décembre 2026 — tome 2 réécrit en entier
+
+- Partie 5 « Devenir un grand esprit » rédigée : chapitres 8 à 12
+  (tome-2/manuscrit/partie-5.md).
+- Anciens chapitres 1 à 12 fusionnés en chapitres 1 à 7
+  (partie-1 à partie-4.md). Toutes les annonces du « prochain tome »
+  renvoient maintenant à la partie 5.
+- Vidéo YouTube (transcription 14) ajoutée : argent de l'Église et dîme
+  des hommes de Dieu (chapitre 2), les quatre choses qui bloquent la vie
+  (chapitre 6).
+- Ouverture et fin mises à jour : cinq parties, sous-titre, annexe 6,
+  fin de la série en deux tomes.
+- Livre entier : tome-2/manuscrit/TOME-2-COMPLET.md (environ 88 700 mots).
+- Questions nouvelles : tome-2/analyse/QUESTIONS-FINALES.md, 28 à 39.

@@ -49,3 +49,22 @@ sur Osée 4,6 ; paragraphe sur Jean 6,12 raccourci.
 
 Comptage mis à jour le 19 décembre 2026, après la relecture complète
 (voir analyse/RELECTURE-COMPLETE.md).
+
+## Comptage du 22 décembre 2026 (tome réécrit, 12 chapitres)
+
+| Chapitre | Mots |
+|---|---|
+| 1 | 8 543 |
+| 2 | 9 038 |
+| 3 | 8 592 |
+| 4 | 8 601 |
+| 5 | 8 566 |
+| 6 | 5 312 |
+| 7 | 4 249 |
+| 8 | 6 649 |
+| 9 | 5 963 |
+| 10 | 5 127 |
+| 11 | 4 689 |
+| 12 | 4 240 |
+
+Livre entier, ouverture et fin comprises : environ 88 700 mots.

@@ -7,7 +7,7 @@
 
 Une femme vint un jour crier auprès du prophète Élisée. Son mari était mort. Il avait été l'un des fils des prophètes, un homme qui craignait l'Éternel. Mais il avait laissé une dette. Et le créancier était venu pour prendre ses deux enfants et en faire ses esclaves (2 Rois 4, verset 1).
 
-Regardez cette femme. Elle est veuve. Elle est endettée. Ses enfants sont menacés. Tout ce dont parle ce livre se trouve dans sa vie : l'argent qui manque, la veuve que Dieu défend, le cri du jour de la détresse, et l'héritage d'un père qui pèse sur ses enfants.
+Regardez cette femme. Elle est veuve. Elle est endettée. Ses enfants sont menacés. Tout ce dont parle ce livre se trouve dans sa vie : l'argent qui manque, la veuve que Dieu défend, le cri du jour de la détresse, l'héritage d'un père qui pèse sur ses enfants, et le créancier qui vient réclamer son dû comme un accusateur.
 
 Élisée ne lui donna pas d'argent. Il lui posa une question : « Que puis-je faire pour toi ? Dis-moi, qu'as-tu à la maison ? » Elle répondit : « Ta servante n'a rien du tout à la maison qu'un vase d'huile » (2 Rois 4, verset 2).
 
@@ -33,7 +33,9 @@ Vous avez reçu **le code et le pouvoir des dons.** Vous savez distinguer l'offr
 
 Vous avez appris à **invoquer Dieu.** Vous savez que prier et invoquer ne sont pas la même chose. Vous connaissez la posture de celui qui se tient devant Dieu au jour de la détresse, et les paroles qui ont fait descendre la réponse : « Éternel, mon Dieu », et le cri de l'aveugle, « Jésus, Fils de David ».
 
-Enfin, vous avez **délivré votre sang.** Vous savez ce que votre sang a reçu de vos pères, comment il se pollue, et comment l'orienter vers la richesse. Et vous avez prié, étape par étape, pour que le sang de Jésus-Christ vous rachète de tout ce que vous avez hérité.
+Vous avez **délivré votre sang.** Vous savez ce que votre sang a reçu de vos pères, comment il se pollue, comment l'orienter vers la richesse, et quelles sont les quatre choses qui bloquent la vie. Et vous avez prié, étape par étape, pour que le sang de Jésus-Christ vous rachète de tout ce que vous avez hérité.
+
+Enfin, vous avez appris à **devenir un grand esprit.** Vous savez que l'on devient un autel par le rituel de la prière à heures fixes, dans la discipline et la discrétion. Vous savez que vous êtes né dans un combat qui ne s'arrête jamais, et que l'on le mène par la vigilance, par la sanctification de ce qui entre chez soi, et par la prière contre ce qui s'oppose. Vous connaissez les quatre lois du monde spirituel, et vous savez que chaque nuit, une juridiction pèse les actes de chacun dans sa balance.
 
 **Ce sont autant de vases. Il vous reste à les présenter.**
 
@@ -57,6 +59,8 @@ Ne cherchez pas à tout faire en une fois. Ce livre n'est pas une course. C'est 
 
 **Gardez ce que Dieu a fait dans votre sang.** Refaites la prière quand vous en sentez le besoin. Et ne cessez pas de faire le bien : c'est lui qui garde la porte ouverte après la prière.
 
+**Tenez votre autel.** Gardez vos heures de prière comme on garde un rendez-vous avec un roi. Veillez, sanctifiez ce qui entre chez vous, et priez contre ce qui s'oppose. **Et marchez selon les lois de Dieu**, pour qu'au jour où l'on pèsera votre vie, votre plateau soit lourd.
+
 **Restez attaché à une communauté.** Ne marchez pas seul. Attachez-vous à un homme de Dieu qui a la grâce, qui vous enseigne et qui prie pour vous. Et laissez-vous corriger quand c'est nécessaire.
 
 **Revenez souvent à ce livre.** Relisez le chapitre dont vous avez besoin. Reprenez les exercices. Relisez votre cahier. Vous y verrez la fidélité de Dieu.
@@ -67,11 +71,11 @@ Vous n'avez pas reçu tout cela pour vous seul. Vous avez délivré votre sang. 
 
 Enseignez-leur à respecter l'argent sans l'adorer. Apprenez-leur à donner. Montrez-leur comment on invoque Dieu. Et priez sur leur sang comme vous avez prié sur le vôtre. La Bible le dit : « L'homme de bien a pour héritiers les enfants de ses enfants » (Proverbes 13, verset 22). **Que votre descendance hérite de votre bénédiction, et non de vos chaînes.**
 
-## Ce n'est qu'une étape
+## Le chemin est complet
 
-Ce livre est le deuxième tome. Le premier vous a fait connaître le monde spirituel. Celui-ci vous a appris à le posséder. Je vous ai dit, à la fin du dernier chapitre, ce que le troisième vous apportera : **devenir un grand esprit.**
+Le premier tome vous a fait connaître le monde spirituel. Celui-ci vous a appris à le posséder, et à devenir un grand esprit. **Nous avons commencé par la connaissance du monde spirituel. Nous avons terminé par ses lois et ses principes.** Vous avez maintenant entre les mains tout le chemin.
 
-Mais ne l'attendez pas pour commencer. Ce que vous avez reçu ici suffit pour transformer votre vie, si vous le pratiquez. La veuve n'a pas attendu d'avoir plus d'huile. **Elle a commencé à verser avec ce qu'elle avait.** Faites de même.
+N'attendez donc plus rien pour commencer. Ce que vous avez reçu suffit pour transformer votre vie, si vous le pratiquez. Et je vous le redis : si, après tout cela, votre vie reste la même, c'est que vous-même ne voulez pas changer. La veuve n'a pas attendu d'avoir plus d'huile. **Elle a commencé à verser avec ce qu'elle avait.** Faites de même.
 
 ## Une bénédiction pour vous
 
@@ -80,7 +84,7 @@ Avant de vous laisser partir, je veux prononcer sur vous la parole que l'apôtre
 > « Bien-aimé, je souhaite que tu prospères à tous égards et sois en bonne santé, comme prospère l'état de ton âme. »
 > **3 Jean, verset 2**
 
-Que l'esprit de l'argent vous soit soumis, et que l'argent reste entre vos mains pour l'œuvre de Dieu. Que le bien que vous faites parle pour vous dans le monde spirituel. Que votre cri monte jusqu'à Dieu au jour de la détresse, et qu'il vous réponde. Que votre sang reste délivré, pour vous et pour toute votre descendance. **Et que vous repreniez toutes vos possessions.**
+Que l'esprit de l'argent vous soit soumis, et que l'argent reste entre vos mains pour l'œuvre de Dieu. Que le bien que vous faites parle pour vous dans le monde spirituel. Que votre cri monte jusqu'à Dieu au jour de la détresse, et qu'il vous réponde. Que votre sang reste délivré, pour vous et pour toute votre descendance. Que votre autel ne s'éteigne jamais, et que toute langue qui s'élève contre vous en justice soit condamnée. **Que vous repreniez toutes vos possessions, et que vous deveniez un grand esprit.**
 
 **Au nom de Jésus-Christ. Amen.**
 
@@ -105,7 +109,7 @@ Ces tableaux rassemblent ce qui est enseigné dans le livre. Ils servent à retr
 
 ## Annexe 2 — Les formes de dons
 
-*Voir le chapitre 5.*
+*Voir le chapitre 3.*
 
 | Forme | Ce que c'est |
 |---|---|
@@ -118,11 +122,11 @@ Ces tableaux rassemblent ce qui est enseigné dans le livre. Ils servent à retr
 | **Le repas partagé** | Un don de nourriture ou de boisson |
 | **Le vœu** | Une promesse faite à Dieu, à accomplir sans tarder |
 
-**Rappel :** **chaque personne a sa vertu.** On donne à celui qui est dans le besoin et qui demande (chapitre 7).
+**Rappel :** **chaque personne a sa vertu.** On donne à celui qui est dans le besoin et qui demande (chapitre 4).
 
 ## Annexe 3 — Les dons particuliers
 
-*Voir le chapitre 8. Ces dons sont des actes de foi : ils ne remplacent ni la prière, ni les soins.*
+*Voir le chapitre 4. Ces dons sont des actes de foi : ils ne remplacent ni la prière, ni les soins.*
 
 | Ce que vous cherchez | À qui remettre le don | Ce que vous donnez |
 |---|---|---|
@@ -151,11 +155,11 @@ Ces tableaux rassemblent ce qui est enseigné dans le livre. Ils servent à retr
 | 6 | Présenter sa requête clairement, chose par chose |
 | 7 | Remercier Dieu pour la réponse |
 
-**Pour sortir d'une situation qui vous enferme :** la posture d'Ézéchias, le visage tourné contre le mur (chapitre 9).
+**Pour sortir d'une situation qui vous enferme :** la posture d'Ézéchias, le visage tourné contre le mur (chapitre 5).
 
 ## Annexe 5 — La prière sur le sang
 
-*Voir le chapitre 12. Préparez d'abord le bilan de votre sang (chapitre 11).*
+*Voir le chapitre 7. Préparez d'abord le bilan de votre sang (chapitre 6).*
 
 | Étape | Ce qu'il faut faire |
 |---|---|
@@ -169,6 +173,51 @@ Ces tableaux rassemblent ce qui est enseigné dans le livre. Ils servent à retr
 | 8 | Recevoir, les deux mains levées |
 
 **Rappel :** **c'est Dieu qui change le sang.** Faites la prière, puis continuez à faire le bien.
+
+## Annexe 6 — Devenir un grand esprit
+
+*Voir les chapitres 8 à 12.*
+
+**Bâtir votre rituel (chapitre 8)**
+
+| Étape | Ce qu'il faut faire |
+|---|---|
+| 1 | Choisir au moins deux heures fixes par jour |
+| 2 | Écrire l'emploi du temps de prière, avec le type de prière de chaque heure |
+| 3 | Attacher des psaumes à chaque heure |
+| 4 | Garder la même heure chaque jour |
+| 5 | Tenir dans la durée |
+
+**Bâtir une prière de combat (chapitre 10)**
+
+| Étape | Ce qu'il faut faire |
+|---|---|
+| 1 | Se soumettre d'abord à Dieu, par la louange |
+| 2 | Nommer ce qui s'oppose |
+| 3 | Prendre le verset qui répond à cette opposition |
+| 4 | Déclarer avec le verset |
+| 5 | Sceller par le sang de Jésus, et rendre grâce |
+
+**Les quatre lois du monde spirituel (chapitre 11)**
+
+| Loi | Ce qu'elle dit |
+|---|---|
+| La cause et l'effet | Toute action produit son effet |
+| La semence et la récolte | Ce que l'on sème, on le récolte (Galates 6, verset 7) |
+| La loi cosmique | Une action posée appuie la prière |
+| La loi d'exception | Dieu fait une distinction pour les siens (Exode 8, verset 18) |
+
+**Se présenter devant la juridiction spirituelle (chapitre 12)**
+
+| Étape | Ce qu'il faut faire |
+|---|---|
+| 1 | Poser chaque jour les actes qui pèseront en votre faveur |
+| 2 | Ne pas donner de cause à la malédiction |
+| 3 | Régler l'affaire avant le jugement : confesser, réparer |
+| 4 | Se présenter avec Jésus-Christ pour avocat |
+| 5 | Condamner les langues qui s'élèvent contre vous (Ésaïe 54, verset 17) |
+
+**Rappel :** **ne priez jamais pour la mort de quelqu'un.** On combat l'esprit qui s'oppose, jamais la vie de la personne.
 
 ---
 
@@ -205,11 +254,11 @@ Il est l'auteur du premier tome de *À la découverte des secrets et codes du mo
 
 ## À LA DÉCOUVERTE DES SECRETS ET CODES DU MONDE SPIRITUEL
 
-### Tome 2 — Posséder le monde spirituel
+### Tome 2 — Posséder le monde spirituel et devenir un grand esprit
 
 Le pays était soumis devant eux. Et pourtant, sept tribus d'Israël n'avaient pas encore reçu leur héritage. Josué leur dit : « Jusques à quand négligerez-vous de prendre possession du pays que l'Éternel, le Dieu de vos pères, vous a donné ? »
 
-**On peut vivre au milieu de ce que Dieu a donné, et ne rien posséder.** Beaucoup de croyants gagnent l'argent et le voient s'envoler. Ils donnent, et rien ne revient. Ils crient dans la détresse, et le ciel semble fermé. Ils font ce que font les autres, et ce qui réussit chez les autres échoue chez eux. **Le premier tome vous a fait connaître le monde spirituel. Celui-ci vous apprend à le posséder.**
+**On peut vivre au milieu de ce que Dieu a donné, et ne rien posséder.** Beaucoup de croyants gagnent l'argent et le voient s'envoler. Ils donnent, et rien ne revient. Ils crient dans la détresse, et le ciel semble fermé. Ils font ce que font les autres, et ce qui réussit chez les autres échoue chez eux. **Le premier tome vous a fait connaître le monde spirituel. Celui-ci vous apprend à le posséder, et à devenir un grand esprit.**
 
 Dans ce livre, vous découvrirez :
 
@@ -218,7 +267,10 @@ Dans ce livre, vous découvrirez :
 - **comment bâtir un autel** pour monter dans vos finances sans redescendre ;
 - **le code et le pouvoir des dons** : ce que l'on donne, à qui, et ce que cela produit ;
 - **la posture et la formule pour invoquer Dieu** au jour de la détresse ;
-- **ce que votre sang a hérité de vos pères**, et la prière qui le délivre.
+- **ce que votre sang a hérité de vos pères**, les quatre choses qui bloquent la vie, et la prière qui le délivre ;
+- **comment devenir un autel** par le rituel de la prière ;
+- **pourquoi le combat ne s'arrête jamais**, et comment le mener ;
+- **les quatre lois du monde spirituel** et **la justice spirituelle** qui pèse chaque vie.
 
 Chaque chapitre s'appuie sur la Bible et se termine par une prière, une déclaration et des exercices pratiques.
 
