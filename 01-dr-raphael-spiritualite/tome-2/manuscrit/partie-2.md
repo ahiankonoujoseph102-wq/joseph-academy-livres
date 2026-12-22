@@ -161,7 +161,7 @@ Regardez bien ce qui se passe. Tabitha ne peut plus parler. Elle est étendue, s
 
 > **Quand vous ne pouvez plus parler pour vous-même, le bien que vous avez fait parle à votre place.**
 
-Dans le chapitre précédent, vous avez appris à distinguer les formes du don. Je vous ai dit que je les regrouperais toutes sous un seul mot : les dons. Il faut maintenant répondre à la question que tout le monde se pose : **quelle est l'importance de toutes ces choses dans la vie d'une personne ? Que produisent-elles réellement ?**
+Vous venez d'apprendre à distinguer les formes du don. Je vous ai dit que je les regrouperais toutes sous un seul mot : les dons. Il faut maintenant répondre à la question que tout le monde se pose : **quelle est l'importance de toutes ces choses dans la vie d'une personne ? Que produisent-elles réellement ?**
 
 ## Ce que veut dire faire du bien
 
@@ -179,9 +179,9 @@ Faire du bien a beaucoup d'avantages, beaucoup de prérogatives. Je vais vous le
 1. **l'Esprit de Dieu travaille avec vous dans une dimension plus rapide ;**
 2. **vous collectez des grâces, vous vous connectez à des grâces ;**
 3. **vous avez accès à des choses qui étaient auparavant impossibles, et vous entrez dans des dimensions que vous n'espériez pas ;**
-4. **vous évitez des malheurs ;**
-5. **vous acquérez certaines connaissances ;**
-6. **des portes s'ouvrent pour vous, sur le plan spirituel et sur le plan financier.**
+4. **vous acquérez certaines connaissances ;**
+5. **des portes s'ouvrent pour vous, sur le plan spirituel et sur le plan financier ;**
+6. **vous évitez des malheurs.**
 
 Prenons-les l'un après l'autre, pour que vous compreniez ce qui se passe dans le monde spirituel quand vous donnez.
 
@@ -197,7 +197,7 @@ Le prophète Ésaïe l'avait annoncé bien avant Corneille. Parlant de celui qui
 
 ## Des grâces, des connaissances, et l'impossible
 
-Le deuxième avantage, c'est que **les dons vous permettent de collecter des grâces, de vous connecter à des grâces.** Chaque personne que vous aidez, chaque œuvre que vous soutenez porte quelque chose de Dieu. Quand vous donnez, vous entrez en contact avec cette grâce. Plus loin dans ce chapitre, je vous expliquerai pourquoi certaines personnes sont particulièrement porteuses de grâce, et ce qui se passe quand vous leur faites du bien.
+Le deuxième avantage, c'est que **les dons vous permettent de collecter des grâces, de vous connecter à des grâces.** Chaque personne que vous aidez, chaque œuvre que vous soutenez porte quelque chose de Dieu. Quand vous donnez, vous entrez en contact avec cette grâce. Dans le chapitre suivant, je vous expliquerai pourquoi certaines personnes sont particulièrement porteuses de grâce, et ce qui se passe quand vous leur faites du bien.
 
 Le troisième avantage, c'est que **les dons vous donnent accès à des choses qui étaient auparavant impossibles.** Ils vous permettent d'entrer dans des dimensions que vous n'espériez pas. Des portes qui étaient fermées depuis des années s'ouvrent. Des personnes que vous n'auriez jamais pu approcher vous reçoivent. Des niveaux que vous croyiez réservés aux autres deviennent les vôtres. Le psalmiste le dit du juste qui donne : « Il fait des largesses, il donne aux indigents ; sa justice subsiste à jamais ; sa tête s'élève avec gloire » (Psaume 112, verset 9). **Sa tête s'élève.** Celui qui donne ne reste pas en bas.
 
@@ -436,7 +436,7 @@ Alors, quand un enfant perd ses parents, ce que son papa devait devenir, ce que 
 
 C'est pour cela que beaucoup de personnes célèbres, et même des personnes qui pratiquent d'autres spiritualités, font beaucoup de bien aux orphelins. Elles ne connaissent pas le mécanisme. Mais elles savent qu'il y a là quelque chose de surnaturel. Le Saint-Esprit ne leur a pas enseigné comment cela fonctionne. Vous, maintenant, vous le savez.
 
-Quand vous faites du bien à un orphelin, vous vous connectez immédiatement à ces bénédictions. Écoutez-moi : il y a des grâces que vous auriez reçues dans la vie parce qu'elles étaient sur votre étoile. Mais il y a aussi une manière de modifier votre parcours. Si vous étiez pauvre, et que cet enfant est destiné à devenir riche, **en lui faisant du bien, vous faites entrer dans votre propre sang la puissance de la grandeur et de la richesse.** Peut-être que vous êtes sorti d'une lignée pauvre. Mais à cause de cette action, vous avez orienté votre sang autrement, et vous allez devenir riche. Je vous expliquerai dans la dernière partie de ce livre comment le sang s'oriente.
+Quand vous faites du bien à un orphelin, vous vous connectez immédiatement à ces bénédictions. Écoutez-moi : il y a des grâces que vous auriez reçues dans la vie parce qu'elles étaient sur votre étoile. Mais il y a aussi une manière de modifier votre parcours. Si vous étiez pauvre, et que cet enfant est destiné à devenir riche, **en lui faisant du bien, vous faites entrer dans votre propre sang la puissance de la grandeur et de la richesse.** Peut-être que vous êtes sorti d'une lignée pauvre. Mais à cause de cette action, vous avez orienté votre sang autrement, et vous allez devenir riche. Je vous expliquerai dans la quatrième partie de ce livre comment le sang s'oriente.
 
 Il y a plus. La Bible dit : « Honore ton père et ta mère (c'est le premier commandement avec une promesse), afin que tu sois heureux et que tu vives longtemps sur la terre » (Éphésiens 6, versets 2 et 3). **Le bonheur et la longue vie sont attachés aux parents.** Voici comment je le comprends : honorez votre père, pour vivre longtemps sur la terre, car le père porte l'onction de la longévité. Et faites du bien à votre maman, pour que votre vie soit prospère, car toutes les mamans portent une grâce de prospérité. Quand les parents meurent, cette grâce de prospérité et de longévité passe dans la vie de leurs enfants. Alors, quand vous commencez à faire du bien à ces enfants-là, vous vivrez longtemps, et la richesse vous accompagnera. Non pas parce que vous étiez destiné à être riche, mais parce que vous connaissez le fonctionnement du monde spirituel.
 
@@ -475,7 +475,7 @@ Remarquez que c'est exactement ce que la Bible dit de Dieu lui-même : il « aim
 
 Une dernière règle. **Il ne faut pas donner à quelqu'un qui a de l'argent.** Quand je vous parle de faire du bien à une personne infirme, à un aveugle, à un paralytique, je parle de celui qui est dans le besoin et qui demande. Vous en trouverez au grand marché, dans les villages, aux carrefours, aux feux rouges. Ce sont ces personnes qui tendent la main que vous devez chercher. Pas celle qui ne demande rien, mais celle qui demande.
 
-Et retenez aussi ce principe, que je développerai dans le chapitre suivant : **le don correspond à celui qui le reçoit.** Le don que vous faites contre la cécité, vous le donnez à un aveugle. Le don contre la paralysie, vous le donnez à un paralytique. Le don pour les sourds, à un sourd. Chaque arbre donne son fruit.
+Et retenez aussi ce principe, que je vais développer maintenant : **le don correspond à celui qui le reçoit.** Le don que vous faites contre la cécité, vous le donnez à un aveugle. Le don contre la paralysie, vous le donnez à un paralytique. Le don pour les sourds, à un sourd. Chaque arbre donne son fruit.
 
 Vous connaissez maintenant ceux que Dieu désigne, et la vertu que chacun porte. Il est temps d'entrer dans les dons particuliers. Il existe des dons que l'on fait pour être protégé contre la cécité ou la paralysie, des dons pour sortir d'une situation urgente, des dons qui attirent une bénédiction visible, et des dons qui couvrent toute une famille. Je vais vous les donner l'un après l'autre.
 
@@ -490,9 +490,9 @@ On lui répond : « Il y a encore un fils de Jonathan, perclus des pieds » (2 S
 
 David le fait venir. L'homme tremble et se prosterne. Mais le roi lui dit : « Ne crains point, car je veux te faire du bien à cause de Jonathan, ton père. Je te rendrai toutes les terres de Saül, ton père, et tu mangeras toujours à ma table » (2 Samuel 9, verset 7). Et la Bible termine ainsi : « Mephiboscheth habitait à Jérusalem, car il mangeait toujours à la table du roi. Il était boiteux des deux pieds » (2 Samuel 9, verset 13).
 
-> **Un roi a cherché un infirme pour lui faire du bien. Voilà le cœur de ce chapitre.**
+> **Un roi a cherché un infirme pour lui faire du bien. Voilà le cœur des dons particuliers.**
 
-Dans le chapitre précédent, je vous ai dit que chaque personne a sa vertu, et que le don correspond à celui qui le reçoit. Je vous donne maintenant les dons particuliers, l'un après l'autre. Je commencerai par les plus simples, puis nous monterons. Prenez de quoi écrire, et soyez attentif.
+Je vous ai dit que chaque personne a sa vertu, et que le don correspond à celui qui le reçoit. Je vous donne maintenant les dons particuliers, l'un après l'autre. Je commencerai par les plus simples, puis nous monterons. Prenez de quoi écrire, et soyez attentif.
 
 ## Avant de commencer : la foi, et les soins
 
