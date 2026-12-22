@@ -477,3 +477,288 @@ Transcription brute (faster-whisper medium). Contient des erreurs de reconnaissa
 [19:57] ventes. L'esprit de
 [19:59] mes ventes. L'esprit
 [20:01] de perte de marchandise.
+[20:03] Voilà. Des choses comme ça,
+[20:05] tu dois prier contre
+[20:07] forcément ce qui, c'est-à-dire
+[20:09] l'opon. Je ne sais pas si vous comprenez ce que je
+[20:11] dis. J'en ai dit, même si,
+[20:13] même si tu vas voyager, tu veux voyager,
+[20:15] ne prie pas que le voyage marche,
+[20:17] que Dieu te donne le visa. Non.
+[20:19] Je vous donne le
+[20:21] contest. Supposons que tu veux
+[20:23] le visa. Ne prie pas
+[20:25] que Dieu te donne le visa. Combats
+[20:28] spirituels, tu vas dire. Tout esprit
+[20:30] qui empêche mon visa de
+[20:32] venir, ou tous les esprits qui vont
+[20:34] m'empêcher de voyager,
+[20:36] que ces esprits-là sont combattus.
+[20:38] Est-ce que tu vas demander le visa? Non.
+[20:40] Mais d'autant plus que je dois prier contre
+[20:42] les esprits qui vont empêcher
+[20:44] ce visa-là. Déjà que tu pries contre
+[20:46] ça, forcer le visa va venir de lui-même.
+[20:48] Mentalité du combat spirituel.
+[20:52] Quand tu, quand tu
+[21:05] veux quelque chose, et
+[21:07] dans la mentalité du combat spirituel,
+[21:09] en tant que combattant spirituel,
+[21:11] tu ne le demandes pas directement
+[21:13] mais tu pries contre les esprits
+[21:15] qui empêchent de venir.
+[21:17] Tu veux le mariage,
+[21:19] ne prie pas. En tout cas, dans la dimension
+[21:21] du combat spirituel, tu ne vas pas
+[21:23] prier pour que Dieu te donne le mariage.
+[21:25] Tu ne l'auras pas. Mais quand tu pries
+[21:27] contre les esprits qui empêchent ton mariage,
+[21:29] tu vas te marier.
+[21:31] C'est-à-dire que tu pries contre
+[21:33] le côté opposé
+[21:35] de la chose. C'est ça
+[21:37] le combat, c'est ça la vie du combat
+[21:39] spirituel.
+[21:43] Tous les ennemis,
+[21:45] tout ce que les ennemis ont programmé
+[21:47] contre ma vie, dans cette nuit,
+[21:49] est brisé, est désactivé.
+[21:51] Toute consécration qui a été faite
+[21:53] cette nuit,
+[21:55] contre ma vie, cette consécration,
+[21:59] soit désactivée, soit brisée.
+[22:01] Tu parles à quelqu'un ? Donc voilà
+[22:03] comment engager le combat spirituel,
+[22:05] avoir la mentalité du combat
+[22:07] spirituel. Vous comprenez ce que
+[22:10] je dis, les gars ?
+[22:12] Quelqu'un m'entend ici ? Amen.
+[22:14] Maintenant, voilà la mentalité
+[22:16] du combat spirituel. Maintenant,
+[22:18] le combat spirituel,
+[22:22] majoritairement,
+[22:24] se fait par la prière.
+[22:26] Amen.
+[22:28] Se fait par la prière.
+[22:30] Je vous dis comment il faut la mentalité
+[22:32] du combat spirituel. Amen.
+[22:34] Et je ne vous laisse pas aussi,
+[22:36] je vous ai dit comment il faut prier
+[22:38] pour le combat. C'est-à-dire que
+[22:40] ce que tu veux là, tu ne demandes pas
+[22:42] la chose directement, mais tu pries contre le côté
+[22:44] de la chose. Et j'ai donné des exemples
+[22:46] pour le commerce et le voyage.
+[22:48] Donc dans ton domaine et pour le mariage aussi.
+[22:50] Donc le domaine dans lequel tu veux combattre,
+[22:52] tu sauras, tu sais maintenant à la base
+[22:54] de ces trois exemples-là, comment prier
+[22:56] contre ceux-là. Amen. Maintenant,
+[22:58] les prières, normalement, se font
+[23:00] avec des versets bibliques.
+[23:02] Quand tu veux avoir une prière
+[23:04] de combat efficace, il faut
+[23:06] prier comme des personnes,
+[23:08] comme des personnages bibliques ont prié.
+[23:10] Par exemple, la Bible dit,
+[23:12] dans le psaume 35, David dit,
+[23:14] « Seigneur, combat ceux qui me combattent,
+[23:16] que leurs routes soient ténébrustes
+[23:18] et que leurs routes soient glissantes,
+[23:20] que l'âge de l'éternel les poursuivre.
+[23:22] Amen. » Il a dit dans le
+[23:24] psaume 7, le verset 15 et 16,
+[23:26] que c'est comme ça
+[23:28] ils nous ont tendu un piège,
+[23:30] ils ont creusé une fosse,
+[23:32] que la fosse qu'ils ont creusée,
+[23:34] qu'eux-mêmes ils tombent dans leur propre
+[23:36] trou. Amen.
+[23:38] Parce que la Bible dit, ils nous feront
+[23:40] la guerre mais nous ne nous vaincrons pas.
+[23:42] Tu vois, c'est des verbes dont
+[23:44] tu as utilisé dans le combat
+[23:46] spirituel. Amen.
+[23:48] Je parle à quelqu'un. Donc dans le combat
+[23:50] spirituel, la Bible dit, ils mangeront
+[23:52] leur propre chair et boirent de leur
+[23:54] propre sang et ils s'enliveront.
+[23:56] Alors, tous ceux qui se lèvent contre moi,
+[23:58] qui prudent l'arsida contre moi,
+[24:00] qu'ils mangent de leur propre sang
+[24:02] et qu'ils mangent de leur propre chair
+[24:04] et boivent leur propre sang. Amen.
+[24:06] Amen. Donc,
+[24:08] c'est comme ça que tu vas prier.
+[24:12] Quand tu veux faire le combat spirituel,
+[24:14] tu te dis le feu, le feu, le feu, c'est bon
+[24:16] le feu. Mais combien de
+[24:18] personnages bibliques ont invoqué le feu?
+[24:20] Mais c'est la parole, le verbe de
+[24:22] la prière. Utiliser
+[24:24] les versets bibliques
+[24:26] pour prier, c'est comme faire
+[24:28] une phrase avec le verbe.
+[24:30] Priez sans
+[24:32] les versets bibliques,
+[24:34] c'est un discours. Amen.
+[24:36] Tu es en train de faire un discours.
+[24:38] Un discours même qui est stérile.
+[24:40] C'est un discours
+[24:42] qui ne produit rien,
+[24:44] qui n'est pas productif,
+[24:46] productif quoi. Amen.
+[24:48] C'est comme tu fais une phrase sans verbe
+[24:50] qu'on peut dire que c'est la prière
+[24:59] qui est la base. La Bible dit
+[25:01] que tout arbre que le Seigneur n'a pas planté
+[25:03] sera déraciné.
+[25:05] Alors, je déclare que tout arbre
+[25:07] que Dieu n'a pas planté dans ma vie,
+[25:09] l'arbre de célibat,
+[25:11] l'arbre de pauvreté que l'ennemi
+[25:13] n'a pas planté dans ma vie,
+[25:15] ou par la parole qui est dite que tout arbre
+[25:17] que le Seigneur n'a pas planté soit déraciné.
+[25:19] Je déclare que ces arbres-là soient déracinés de ma vie.
+[25:21] Tu comprends ce que je dis ?
+[25:23] C'est des manières de prier. Amen.
+[25:25] La Bible déclare que David a prié.
+[25:27] Seigneur, frappe à la joue mes ennemis.
+[25:29] Que tout ce que tu constitues des ennemis
+[25:31] pour moi, dans mon boulot, pour l'avancement
+[25:33] dans mon activité.
+[25:35] Père, frappe à la joue ces personnes-là.
+[25:37] Amen. Donc, c'est des choses
+[25:39] que tu dois, ça veut dire,
+[25:41] qu'il descend de vivant dans le séjour des morts.
+[25:43] C'est David qui a prié comme ça.
+[25:45] Amen.
+[25:47] Parce que la Bible dit
+[25:49] que notre mon Dieu ne sommeille
+[25:51] ni ne dort dans le Somme 121.
+[25:53] Amen. Donc, il faut que tu aies
+[25:55] des verbes de la prière.
+[25:57] Tu ne pourras jamais réussir, écoutez moi très bien,
+[25:59] tu ne pourras jamais réussir le combat
+[26:01] spirituel. Si tu n'as
+[26:03] pas les verbes de la prière,
+[26:05] pour avoir une prière
+[26:07] efficace et puissante,
+[26:09] il faut te baser sur la Bible.
+[26:11] Il faut utiliser la Bible.
+[26:13] C'est pour ça, si tu ne lis pas la Bible,
+[26:15] je te promets,
+[26:17] je te promets, que tu peux
+[26:19] connaître tout, écoutez moi très bien,
+[26:21] tu peux connaître tous les secrets de ce monde.
+[26:23] Si tu n'es pas, un, engagé dans le combat
+[26:25] spirituel, deux, si tu n'as pas
+[26:27] les verbes de la prière pour pouvoir prier
+[26:29] de façon efficace et adhante,
+[26:31] tu peux avoir les connaissances, mais ils vont te briser.
+[26:33] Je te dis la vérité.
+[26:35] Les connaissances seules ne suffisent pas.
+[26:37] Il faut le combat spirituel. C'est pour ça, il faut être
+[26:39] un homme complet.
+[26:41] Un homme qui démontre la puissance de Dieu.
+[26:43] Un homme qui a la connaissance des choses
+[26:45] spirituelles. Et un homme aussi qui est prêt
+[26:47] pour le combat de la prière.
+[26:51] C'est pour ça, hier, j'avais parlé de l'hôtel
+[26:53] par le rituel. Quand tu mets
+[26:55] le combat spirituel comme un rituel, tu deviens
+[26:57] un hôtel de combat spirituel.
+[26:59] Oh oui ! Est-ce que vous savez que
+[27:01] parfois, on a aussi des réserves de prière ?
+[27:03] Tu prie jusqu'à un moment donné, même si tu ne le pries pas,
+[27:05] ce que tu as comme une réserve là,
+[27:07] ça commence et ça continue. Et si tu as
+[27:09] un hôtel de prière, de combat,
+[27:11] ça veut dire que tu deviens toi-même un hôtel
+[27:13] de combat. Tu n'as pas besoin de prier.
+[27:15] Lui, il meurt.
+[27:17] Oui ! Il y a des dimensions
+[27:20] du combat spirituel. Si tu atteins
+[27:22] ces dimensions-là et que tu deviens
+[27:24] un hôtel bâti,
+[27:28] tu n'as pas besoin de prier. Tu es déjà un hôtel.
+[27:30] Donc, si tu es ici
+[27:34] et que tu ne lis pas la
+[27:36] Bible pour avoir les verbes de la prière.
+[27:38] Si tu ne lis pas la
+[27:40] Bible pour pouvoir prier,
+[27:43] tout ce que tu fais, c'est zéro.
+[27:45] Parce que si tu es chrétien,
+[27:47] il n'y a rien dans le ciel, sur la terre,
+[27:49] sous la terre que tu pourras accomplir
+[27:51] si tu n'utilises pas la Bible.
+[27:53] Donc, si tu es ici,
+[27:55] tu penses que tu as les connaissances,
+[27:57] je te donne des choses et tu ne lis
+[27:59] pas la Bible, c'est zéro.
+[28:01] Parce que tout chrétien doit s'appuyer
+[28:03] sur la Bible. Je parle à quelqu'un.
+[28:05] Combien de personnes
+[28:07] ont lu la Bible aujourd'hui ?
+[28:09] Même il y a des gens qui passent une semaine
+[28:11] sans lire la Bible. Tu es chrétien, ça ?
+[28:13] Tu comptes sur quoi pour te défendre ?
+[28:15] Tu comptes sur quoi pour réussir
+[28:17] dans ce monde
+[28:19] où c'est
+[28:28] la base,
+[28:30] c'est la Bible qui va t'aiguiser,
+[28:32] qui va aiguiser ton esprit.
+[28:34] Donc, si tu veux mener le combat spirituel
+[28:36] pour atteindre les niveaux,
+[28:38] il faut lire la Bible.
+[28:40] Si tu ne lis pas ta Bible
+[28:42] après cette master class, même quand
+[28:44] t'es en train de me voir,
+[28:46] il n'y a pas un secret extraordinaire
+[28:48] ou magique que tu vas avoir.
+[28:50] Parce que les chrétiens sont trop
+[28:52] et veulent qu'on leur donne secret à ce qu'ils savent.
+[28:54] C'est pour ça qu'ils sont devenus
+[28:56] tous sorciers sur les internets.
+[28:58] On les a envûtés tous
+[29:00] avec des rituels.
+[29:02] Comment tu peux être un chrétien et puis tu es marié de nuit ?
+[29:04] Comment tu peux être un chrétien ?
+[29:06] Et tellement que
+[29:08] tu as
+[29:10] je parle à quelqu'un,
+[29:12] tellement que tu es ferme qu'on te dit
+[29:14] oh, vas-tu laver avec telle plante,
+[29:16] vas mettre le sel dans l'eau, vas faire des choses,
+[29:18] vas finir cette affaire, et puis toi, si tu t'embarques,
+[29:20] oh, tu as appris, écoutez-moi,
+[29:25] le combat spirituel,
+[29:27] tu n'as pas besoin de savon de protège,
+[29:29] tu n'as pas besoin de sel
+[29:31] plutôt pour te...
+[29:38] Tu n'en doutes pas ? Parce que, écoutez-moi,
+[29:40] le temps pour quelqu'un d'aller
+[29:42] préparer des choses pour se protéger,
+[29:44] quand tu n'as pas, quand tu le lances,
+[29:46] après, on meurt en même temps.
+[29:48] Quand Jésus-Christ a rencontré le figuet
+[29:50] et l'a maudit, l'a asséché
+[29:52] en même temps,
+[29:54] la puissance de la parole,
+[29:56] écoutez, il faut avoir peur des personnes
+[29:58] qui sont puissantes
+[30:00] en parole, et tu ne pourras
+[30:02] jamais être un chrétien puissant en parole
+[30:04] si tu ne lis pas la Bible.
+[30:06] Il n'y a pas quelque chose d'extraordinaire,
+[30:08] de formidable,
+[30:10] d'excessif,
+[30:12] d'indescriptible,
+[30:14] d'aussi puissant
+[30:16] dans ce monde
+[30:20] que tu pourras avoir
+[30:22] si tu ne te barre pas à la Bible,
+[30:24] à le tout ou non tout.
+FIN
