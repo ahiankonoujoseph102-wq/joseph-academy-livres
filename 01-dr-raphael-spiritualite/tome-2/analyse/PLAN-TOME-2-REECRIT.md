@@ -92,3 +92,33 @@ Fin du livre réécrite : la conclusion devient la fin de la série
    de la masterclass sur le foyer, « 4 personnes connectées sur 14 ».
 
 Taille : 19 chapitres × 4 300 mots ≈ 82 000 mots.
+
+## 22 décembre 2026 — Joseph : 19 chapitres, c'est trop ; au plus 12
+
+Proposition de Claude : 12 chapitres, comme le tome 1, en fusionnant
+les chapitres actuels deux à deux. Rien de l'auteur n'est retiré ;
+seules les redites entre chapitres fusionnés disparaissent. Les
+chapitres passent à environ 6 800 mots (la cible de 4 270 à 4 330
+change).
+
+PARTIE 1 — L'ARGENT
+1. L'argent est un esprit qu'il faut dominer (anciens 1 + 2)
+2. Le premier argent, l'argent envoûté et la loi de l'autel
+   (anciens 3 + 4, + vidéo 14 : argent de l'église, dîme)
+PARTIE 2 — LES DONS
+3. Ce que l'on donne et ce que les dons produisent (anciens 5 + 6)
+4. La veuve, l'orphelin, l'étranger et les dons particuliers (7 + 8)
+PARTIE 3 — INVOQUER DIEU
+5. La posture et la formule (anciens 9 + 10)
+PARTIE 4 — LE SANG
+6. L'héritage du sang et les quatre choses qui bloquent la vie
+   (ancien 11 + vidéo 14)
+7. La prière sur le sang (ancien 12)
+PARTIE 5 — DEVENIR UN GRAND ESPRIT
+8. Devenir un autel par le rituel
+9. Pourquoi le combat spirituel ne s'arrête jamais
+10. Comment mener le combat : vigilance et prière
+11. Les quatre lois du monde spirituel
+12. La justice spirituelle et la balance
+
+En attente de la réponse de Joseph.
