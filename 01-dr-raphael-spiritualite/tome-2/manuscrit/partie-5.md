@@ -730,3 +730,168 @@ Tout ce qui entre dans ma maison est sanctifié par la parole de Dieu et par la 
 ## Vers le chapitre 11
 
 Vous êtes devenu un autel. Vous savez combattre. Vous pourriez croire que plus rien ne peut vous atteindre. C'est là que beaucoup d'hommes forts sont tombés. Car aussi puissant que vous soyez, il y a des lois dans le monde spirituel, et nul n'est au-dessus d'elles. Le chapitre suivant vous révèle les quatre lois principales qui gouvernent le monde spirituel.
+
+---
+
+# Chapitre 11 — Les quatre lois du monde spirituel
+
+> « Ne vous y trompez pas : on ne se moque pas de Dieu. Ce qu'un homme aura semé, il le moissonnera aussi. »
+> **Galates 6, verset 7**
+
+## « Dieu me rend ce que j'ai fait »
+
+Au début du livre des Juges, les tribus de Juda et de Siméon montent combattre les Cananéens. À Bézek, elles affrontent un roi nommé Adoni-Bézek. Il est vaincu, il prend la fuite. On le poursuit, on le saisit, « et ils lui coupèrent les pouces des mains et des pieds » (Juges 1, verset 6).
+
+La scène est dure. Mais ce qui est étonnant, c'est ce que dit Adoni-Bézek lui-même, à ce moment-là. Il ne crie pas à l'injustice. Il ne maudit pas ses vainqueurs. Il dit : « Soixante-dix rois, ayant les pouces des mains et des pieds coupés, ramassaient sous ma table ; **Dieu me rend ce que j'ai fait** » (Juges 1, verset 7).
+
+Soixante-dix rois. Pendant des années, cet homme a humilié des rois, il leur a coupé les pouces pour qu'ils ne puissent plus tenir une épée, et il les a fait ramasser les miettes sous sa table. Il était puissant. Il pensait que sa puissance le mettait à l'abri. Et un jour, ce qu'il avait fait aux autres lui a été fait, exactement de la même manière. Ce roi païen, qui ne connaissait pas la loi de Moïse, avait compris une chose que beaucoup de chrétiens ignorent : **il y a des lois dans le monde spirituel, et elles s'appliquent à tous.**
+
+Dans les chapitres précédents, vous avez appris à devenir un autel et à mener le combat. Vous pourriez penser qu'après cela, plus rien ne peut vous atteindre. C'est précisément là que beaucoup d'hommes forts sont tombés. Ce chapitre et le suivant vont vous montrer pourquoi.
+
+## Nul n'est au-dessus de la loi
+
+Revenons au verset qui ouvre la compréhension de tout ce livre : « C'est par la foi que nous reconnaissons que le monde a été formé par la parole de Dieu, en sorte que ce qu'on voit n'a pas été fait de choses visibles » (Hébreux 11, verset 3). Les choses visibles ont été tirées des choses invisibles.
+
+Si aujourd'hui les gens arrivent à se parler à des milliers de kilomètres par le téléphone, nous croyons que cela a été tiré du monde spirituel. Si nous utilisons des ordinateurs, nous croyons qu'ils sont inspirés du monde spirituel. **Et par conséquent, si dans le monde physique il y a des tribunaux, des juridictions, des lois, des principes à ne pas enfreindre, nous croyons que dans le monde spirituel il y a toutes ces choses-là.** Il n'y a rien de physique sur cette terre que nous n'ayons pas d'abord dans le monde spirituel.
+
+Qu'est-ce qu'une loi ? Je ne vous donne pas ici la définition des juristes, mais celle de ma compréhension et de mon expérience. **Une loi est un ensemble de dispositions prises pour régler la vie dans une communauté, dans une structure, dans une nation, bref, dans une société.** Même dans nos entreprises, que l'on appelle aujourd'hui des entités, il y a des lois que l'on appelle le règlement intérieur : un ensemble de règles qui assurent le bon fonctionnement, la sécurité et le développement de la structure.
+
+Dans tous les domaines, la spiritualité, les affaires, quel que soit le domaine, il y a forcément des lois et des principes. Et nul n'est au-dessus de la loi. Nous l'avons vu dans notre Afrique : des présidents sont passés de la présidence à la prison. Pourquoi ? Parce que nul n'est au-dessus de la loi.
+
+**C'est la même chose dans le monde spirituel.** Peu importe les connaissances que vous avez, peu importe l'onction que vous dégagez, peu importe votre capacité spirituelle, peu importe les secrets que vous connaissez dans ce monde : **vous n'êtes pas au-dessus des lois et des principes spirituels.** Si vous avez les connaissances et que vous ne maîtrisez pas les lois et les principes, vous ne réussirez pas. Les esprits vont vous attaquer. Car il n'y a pas de monde plus organisé, plus structuré, plus défini que le monde spirituel.
+
+C'est pour cela que j'ai mis cet enseignement à la fin. Aussi puissant que vous soyez devenu, il faut que vous sachiez que vous n'êtes pas au-dessus de la loi. Ce que je vais vous enseigner vous aidera non seulement dans la vie spirituelle, mais aussi dans la vie de tous les jours. Et vous comprendrez pourquoi des hommes forts sont souvent déstabilisés.
+
+Dans le monde spirituel, il y a de nombreuses lois. En réalité, elles sont au nombre de quatre-vingt-une. Il y a des lois principales et des lois secondaires. Je ne vais pas vous enseigner les quatre-vingt-une. **Je vais vous enseigner les quatre lois principales qui régissent le monde spirituel : la loi de cause à effet, la loi de la semence et de la récolte, la loi cosmique, et la loi d'exception.**
+
+## La première loi : la cause et l'effet
+
+On dit souvent qu'il n'y a pas d'effet sans cause, qu'il n'y a pas de fumée sans feu. **La loi de cause à effet dit que ce que vous causez produira son effet.**
+
+Cette loi ressemble à la loi de la semence et de la récolte, mais il y a une différence importante, et il faut la saisir. **La loi de cause à effet est déclenchée par les pratiques spirituelles. C'est une loi qui fait intervenir les esprits.** On ne parle pas de cause à effet lorsque les esprits n'interviennent pas. On en parle lorsque vous mettez un esprit au centre d'une affaire.
+
+Prenons un exemple. Aujourd'hui, sur les médias et les réseaux sociaux, ces choses coulent à flot : des hommes et des femmes qui font des pratiques sur la vie de la personne qu'ils aiment. Vous aimez un homme qui ne vous aime pas, une femme qui ne vous aime pas. Alors vous faites des pratiques étranges. Vous connaissez la manière d'écrire le nom d'une personne et de le brûler, ou la manière d'utiliser un psaume pour lier quelqu'un. Vous faites ce qu'on appelle un retour d'affection. Vous faites des pratiques nocturnes, ésotériques, négatives, sur la vie d'une personne. **Vous êtes en train de causer quelque chose dans le monde spirituel.**
+
+Autre exemple. Vous travaillez chez un homme, et vous voulez qu'il vous donne des promotions. Vous allez faire des pratiques sur lui. Vous faites intervenir des esprits qui vont aller assujettir son âme, son esprit. Et lorsque l'esprit fait ce travail, on dit dans le monde spirituel : vous êtes en train de causer. Vous êtes en train de préparer. Vous êtes en train de semer. Vous êtes en train de mettre une nourriture sur le feu.
+
+Voici comment la loi se déroule, en trois temps. **La cause**, c'est la pratique que vous faites : vous voulez attacher un homme. **L'effet**, c'est le résultat : l'homme tombe amoureux de vous, la femme tombe amoureuse de vous, le patron vous donne la promotion. Vous pensez avoir gagné. Mais il y a le troisième temps. **La conséquence de la cause et de l'effet, c'est que la même chose que vous avez faite sur la personne se retournera contre vous, et contre toute votre descendance.**
+
+Comprenez bien comment elle se retourne. On dit que **les mêmes causes produisent les mêmes effets.** Si vous faites des pratiques sur des personnes et que cela marche, voici la conséquence : quand une autre personne fera la même pratique sur vous, cela marchera aussi. Vous avez fait une pratique sur le mari d'une autre pour qu'il vous aime de force ? Quand quelqu'un fera la même pratique sur vous, vous tomberez. Vous avez fait une pratique sur votre patron pour qu'il vous accorde des promotions ? Le jour où vous serez patron, si un de vos collaborateurs fait la même pratique sur vous, elle prendra. Vous avez travaillé sur quelqu'un pour qu'il vous donne de l'argent chaque fois que vous lui en demandez ? Si quelqu'un fait la même chose sur vous, cela marchera. Vous avez fait une pratique pour qu'une personne soit rejetée partout où elle va ? Si quelqu'un fait sur vous une pratique pour vous donner l'esprit de rejet, elle vous atteindra. **La pratique que vous faites sur quelqu'un ouvre la même porte sur vous.**
+
+Et voici le revers, qui est une protection. **Une pratique que vous n'avez jamais faite sur quelqu'un, si quelqu'un la fait sur vous, ne marchera pas.** Vous n'avez pas ouvert cette porte. Elle reste fermée.
+
+La Bible connaît cette loi. David dit du méchant : « Il ouvre une fosse, il la creuse, et il tombe dans la fosse qu'il a faite. Son iniquité retombe sur sa tête, et sa violence redescend sur son front » (Psaume 7, versets 16 et 17). Haman avait fait dresser un bois pour y pendre Mardochée, et c'est lui qui y fut pendu : « Et l'on pendit Haman au bois qu'il avait préparé pour Mardochée » (Esther 7, verset 10). Et Jésus a dit : « On vous jugera du jugement dont vous jugez, et l'on vous mesurera avec la mesure dont vous mesurez » (Matthieu 7, verset 2).
+
+C'est pourquoi, dans la loi de cause à effet, **il est interdit de faire un travail négatif sur l'âme ou sur l'esprit d'une personne.** Attacher un homme, attacher votre mari, faire des pratiques pour que quelqu'un vous aime : c'est forcer le destin d'une personne. Vous forcez quelque chose qui n'est pas à vous à venir à vous. Vous enfreignez la loi de cause à effet. Et l'inconvénient, c'est que vous condamnez toute votre descendance.
+
+S'il y a une chose que je vous interdis ici, quelle que soit votre connaissance, quelle que soit la dimension dans laquelle vous opérez, c'est celle-ci : **ne faites jamais une pratique négative sur quelqu'un.** Tout ce que vous faites comme pratique dans un but négatif, ou dans un but d'intérêt personnel au détriment d'un autre, vous aurez un retour de bâton. Cela vous rattrapera.
+
+> **La pratique que vous faites sur un autre est une porte que vous ouvrez sur vous-même.**
+
+## La deuxième loi : la semence et la récolte
+
+La deuxième loi est écrite en toutes lettres dans la Bible : « Ne vous y trompez pas : on ne se moque pas de Dieu. Ce qu'un homme aura semé, il le moissonnera aussi » (Galates 6, verset 7).
+
+**Ici, il n'y a pas d'esprit au centre. La loi de la semence et de la récolte parle du comportement, de la vie, des décisions personnelles.** Ce que vous semez par votre manière de vivre, de traiter les gens, de donner ou de refuser, c'est cela que vous récolterez. L'adage le dit : celui qui sème le vent récolte la tempête. Et le prophète Osée l'avait écrit avant lui : « Puisqu'ils ont semé du vent, ils moissonneront la tempête » (Osée 8, verset 7).
+
+Mais la loi joue aussi dans le bon sens. **Si vous faites du bien dans la vie de quelqu'un, vous le récolterez.** Imaginez que vous êtes quelqu'un qui a des moyens. Vous avez un petit frère qui n'a pas d'argent, qui se promène dans le quartier. Aujourd'hui, vous investissez dans sa vie. Dans dix ans, dans quinze ans, dans vingt ans, votre activité ne marche plus comme avant. Mais ce petit frère que vous aviez soutenu est devenu ministre, député, chef d'État. Ce que vous aviez semé dans sa vie quand il n'était rien, vous le récoltez aujourd'hui : il vous prend comme conseiller principal, comme sénateur, comme vice-président. **Celui qui sème le bien récolte le bien.**
+
+Aussi spirituel que vous soyez, quelles que soient les connaissances que vous avez, quelle que soit la grâce que vous portez : si vous faites du bien avec ce que vous avez, vous le récolterez. Et ce que vous semez, vous ne le récoltez pas seul. **Votre famille le récolte avec vous, et après vous.**
+
+Il y a aujourd'hui des familles qui ne s'entendent plus. Pourquoi ? Parce qu'un grand-père, des aïeux, ont été ingrats, ont semé la haine, ont tué, ont posé des actes contre d'autres familles. Trois générations, quatre générations plus tard, les familles ne s'entendent toujours pas. C'est quelque chose que les parents avaient semé. La loi de Dieu parle de l'iniquité des pères qui atteint les enfants « jusqu'à la troisième et la quatrième génération », mais aussi de la miséricorde qu'il fait « jusqu'en mille générations à ceux qui m'aiment et qui gardent mes commandements » (Exode 20, versets 5 et 6). **De la même manière, ce que vous semez aujourd'hui, vos enfants le récolteront même quand vous ne serez plus là.** Vous êtes un père, une mère, vous avez fait du bien à certaines personnes. Après votre mort, ces personnes se souviendront de ce que vous avez fait dans leur vie, et elles aideront vos enfants.
+
+Je vais vous parler de ma propre vie. Je prie pour des personnes que je ne connais pas. J'aide des personnes que je ne connais pas. Et je sais que si un jour je ne suis plus de ce monde, et que quelqu'un dit : « C'est le fils du Docteur Raphaël », il y aura des personnes qui feront du bien à mes enfants, seulement pour cela.
+
+La preuve, c'est que cela arrive déjà à mes parents. J'ai prié pour une dame en Belgique. Nous ne nous connaissions pas. J'ai prié pour elle, et j'ai aussi porté un coup de main à son amie. Les deux dames sont allées dans des boutiques de prêt-à-porter, en Belgique, et elles m'ont envoyé des chemises, des pantalons, des chaussures. Le colis pesait sept kilos. Et avant même que le colis n'arrive, elle a envoyé trois cents euros, en disant : « Docteur, ceci n'est pas pour toi. C'est pour tes parents, pour ceux qui ont mis ce grand esprit au monde, qui l'ont éduqué, et qui l'ont donné pour aider les gens partout dans le monde. Cent cinquante euros pour ta maman, pour qu'elle s'achète une boisson et se rafraîchisse le cœur. Cent cinquante euros pour ton papa. » Elle ne connaissait pas mes parents. Une autre sœur a acheté des pagnes et des tissus pour mon père, pour ma mère et pour ma tante. Pourquoi ? **À cause de ce que j'avais semé dans leur vie.**
+
+Je vous donne encore un témoignage. Deux de mes frères devaient partir continuer leurs études en France. L'une de mes filles spirituelles, une maman togolaise qui vit là-bas, que je n'ai jamais vue, que je n'ai jamais rencontrée, a engagé tous ses papiers. Elle est allée à la mairie. Elle a fait l'invitation pour les deux. Elle a mis en jeu sa facture, sa pièce d'identité, son compte en banque, pour remplir les formulaires qui permettaient d'inviter ces enfants. Quand ils ont atterri à l'aéroport, elle s'est déplacée pour venir les accueillir. Elle a fait les courses avec eux, elle les a ramenés à la maison, et elle s'est occupée de tout jusqu'à ce qu'ils puissent dormir dans leur chambre. Et il n'y a pas une seule semaine où elle ne prend pas de mes nouvelles. Pourquoi ? Parce que je ne la laisse jamais seule, je suis là pour elle. **C'est ce qu'on appelle la semence et la récolte.** J'avais semé dans sa vie, et mes frères ont récolté.
+
+Il y a aussi des semences qui coûtent. Ceux qui sont proches de moi savent combien de fois je me donne pour les gens. Un jour, j'étais malade, sous perfusion. Celle qui me soigne venait de me faire une piqûre. Elle avait à peine retiré la seringue que le téléphone a sonné. Je suis descendu du lit, j'ai reçu la personne, j'ai prié pour elle. C'était une servante de Dieu, elle aussi en Belgique. Pourtant j'étais malade. **Qu'est-ce que vous semez, vous, pendant que vous êtes vivant ? Qu'est-ce que vous semez dans votre ministère, dans votre vie ?** Car c'est cela que vous récolterez, vous et toute votre famille. Ensuite, il ne faut pas dire que c'est Dieu qui ne vous aime pas. Vous avez semé quelque chose, vous l'avez moissonné.
+
+Mais la loi joue aussi contre celui qui sème le mal. Voici ce qui est arrivé à un homme. C'était un homme riche, qui avait un gardien. Un jour, l'enfant du gardien était malade, et ce patron a refusé au gardien d'aller voir son enfant. L'enfant est mort. Quelque temps après, le patron est tombé malade. Il lui fallait du sang. On a cherché son groupe sanguin partout, on ne l'a pas trouvé. Et l'on a découvert que le seul sang compatible était celui de son gardien. Deux poches de sang auraient suffi à lui sauver la vie. On a offert au gardien toutes les richesses du patron. Il a dit non. Le patron est mort. **Il avait semé la mort, il a récolté la mort.** Si vous ne vous souciez pas des gens, les gens ne se soucieront pas de vous. Si vous êtes avare, si vous n'aimez pas aider, si vous n'avez pas pitié des autres, les gens vous verront mourir et ils vous laisseront.
+
+Même si vous êtes homme de Dieu, ce que Dieu vous donne, transmettez-le à quelqu'un. Ce n'est pas forcément de l'argent. Pierre a dit au boiteux : « Je n'ai ni argent, ni or ; **mais ce que j'ai, je te le donne** » (Actes 3, verset 6). Si c'est l'argent que vous avez, semez l'argent. Si c'est l'intelligence, semez l'intelligence. Si c'est l'onction, priez pour la personne. Qui sait ? Demain, cette personne aura atteint un autre niveau dans son ministère. Elle vous appellera : « Père, j'organise une grande campagne d'évangélisation dans tel pays, je veux que tu sois l'orateur principal. » Elle vous paiera le billet, elle vous logera, elle fera tout. Pourquoi ? Parce que vous avez semé dans sa vie.
+
+**Semer crée aussi une relation.** Quand vous semez dans la vie de quelqu'un, vous entrez dans une relation plus personnelle, plus intime, avec cette personne. La sœur qui a fait les papiers pour mes frères, si elle m'appelle demain pour un problème, pensez-vous que j'hésiterai à répondre ? Son nom est gravé dans mon esprit. Quand je monte sur la montagne pour prier, je monte avec son nom. J'ai semé dans sa vie, elle a semé dans la mienne. Ce qu'elle a semé m'oblige à répondre chaque fois qu'elle a besoin de moi. C'est normal : celui qui prend soin de vous, vous prenez soin de lui. Voilà pourquoi il faut toujours avoir de bonnes relations avec les gens. Vous ne savez pas ce que demain vous réserve.
+
+Les maisons et les voitures, ce n'est rien à côté d'un bon nom. « La réputation est préférable à de grandes richesses » (Proverbes 22, verset 1). Même après votre départ de cette terre, votre nom restera. Qu'est-ce que vous laissez comme héritage ? « Ne nous lassons pas de faire le bien ; car nous moissonnerons au temps convenable, si nous ne nous relâchons pas » (Galates 6, verset 9).
+
+## La troisième loi : la loi cosmique
+
+La troisième loi, je l'appelle **la loi cosmique. C'est la loi qui permet à Dieu d'exaucer nos prières plus vite.**
+
+J'ai toujours dit aux gens que **la prière ne répond pas à tout.** Vous demandez à Dieu de vous faire du bien, de vous donner telle chose. Parfois, la simple prière, même à genoux, ne suffira pas à faire venir l'exaucement. Il faut alors aller au-delà de la simple prière. **Il faut faire des actions.**
+
+Souvent, il vous suffit d'aller faire un don à quelqu'un. D'aller faire une offrande dans un orphelinat. D'aller faire du bien à une veuve, et que cette veuve vous dise : « Que Dieu te bénisse. » **C'est cela qui va vous ouvrir la porte.** Allez semer dans la vie d'un homme de Dieu. Allez faire du bien à un paralysé. Allez dans un hôpital payer les soins de quelqu'un. Allez dans les villages apporter des habits.
+
+La loi cosmique a trois caractères. **C'est une loi conditionnée** : elle ne fonctionne que si vous allez au-delà de la prière. **C'est une loi qui répond** : elle concerne l'exaucement. **Et c'est une loi complémentaire** : elle vient s'ajouter à la prière pour que le résultat soit plus rapide, pour que la prière soit vite exaucée. Elle ne remplace pas la prière. Elle la complète.
+
+Vous avez vu, dans la deuxième partie de ce livre, l'histoire de Corneille, à qui l'ange dit que ses prières et ses aumônes étaient montées devant Dieu. Ses prières seules, ou ses aumônes seules ? Les deux ensemble. La loi cosmique, c'est cela. Et la Bible donne aussi le revers : « Celui qui ferme son oreille au cri du pauvre criera lui-même et n'aura point de réponse » (Proverbes 21, verset 13). Celui qui n'entend pas le pauvre prie dans un ciel fermé.
+
+Ce sont des choses que, si vous ne les connaissez pas, si vous ne les maîtrisez pas, vous pouvez avoir l'onction, vous pouvez avoir la connaissance, et ne pas réussir, ne pas bouger. **Commencez à appliquer tout ce que je vous donne.** Et vous direz un jour que c'est ce livre qui a changé votre vie.
+
+## La quatrième loi : la loi d'exception
+
+La quatrième loi est celle que vous devez demander à Dieu dans vos prières, chaque fois : **la loi d'exception.**
+
+Certains vont dire que j'invente des lois. Je vais vous montrer qu'elle est écrite. Pharaon refusait de laisser partir les enfants d'Israël. Dieu envoya sur l'Égypte une grêle mêlée de feu, si forte qu'elle brisa tous les arbres des champs. Et la Bible dit : « **Ce fut seulement dans le pays de Gosen, où étaient les enfants d'Israël, qu'il n'y eut point de grêle** » (Exode 9, verset 26).
+
+Gosen n'était pas un pays lointain. C'était une région de l'Égypte même, où vivaient les enfants d'Israël. La grêle et le feu tombaient sur toute l'Égypte, mais Gosen, au milieu de l'Égypte, n'était pas touché. Ce n'était pas la seule fois. Pour les mouches, Dieu avait dit : « Je distinguerai le pays de Gosen où habite mon peuple, et là il n'y aura point de mouches » (Exode 8, verset 18). Pour la peste du bétail : « Il ne périra rien de tout ce qui est aux enfants d'Israël » (Exode 9, verset 4). Pour les ténèbres : « Mais il y avait de la lumière dans les lieux où habitaient tous les enfants d'Israël » (Exode 10, verset 23). Et à la dernière plaie, Dieu dit pourquoi il agit ainsi : « afin que vous sachiez quelle différence l'Éternel fait entre l'Égypte et Israël » (Exode 11, verset 7).
+
+**La loi d'exception, c'est la loi qui fait qu'une chose peut arriver à tout le monde, mais que vous, vous ne serez pas atteint.** C'est la même loi que l'on trouve dans le Psaume 91 : « Que mille tombent à ton côté, et dix mille à ta droite, tu ne seras pas atteint » (Psaume 91, verset 7). Vous verrez, mais vous ne serez pas atteint.
+
+Voici comment elle agit. Dans votre famille, les gens meurent de façon prématurée : mais vous, vous ne serez pas atteint. Des personnes échouent dans le ministère : mais vous, vous pouvez implanter votre église dans un quartier où chaque église qui s'installe se perd, et si la loi d'exception travaille avec vous, vous ferez l'exception dans ce même quartier. Une crise frappe votre secteur d'activité : tous perdent, vous tenez.
+
+C'est une loi qu'il faut demander. Aussi spirituel que vous soyez, il y a des choses qui vont arriver dans ce monde. Il faut que cette loi vous localise. **Dans vos prières, demandez à Dieu que la loi d'exception travaille avec vous.** Que la loi d'exception qui a travaillé avec les enfants d'Israël en Égypte, précisément à Gosen, soit votre part.
+
+Je prie pour vous maintenant : **je déclare que la loi d'exception vous localise là où vous êtes.**
+
+Voilà une brève étude des quatre lois principales du monde spirituel. La loi de cause à effet, qui vous interdit toute pratique négative sur l'âme d'un autre. La loi de la semence et de la récolte, qui vous fait récolter, vous et vos enfants, ce que votre vie a semé. La loi cosmique, qui ajoute à votre prière l'action qui fait venir l'exaucement. Et la loi d'exception, qui vous garde au milieu de ce qui frappe les autres. Aussi spirituel que vous soyez, si vous ne comprenez pas ces lois, vous serez déstabilisé.
+
+Prions ensemble.
+
+Seigneur, je reconnais que nul n'est au-dessus de tes lois, et moi non plus. Pardonne-moi pour toute pratique, toute parole, tout acte par lesquels j'ai voulu forcer la volonté ou le destin d'une autre personne. Par le sang de Jésus, je ferme toute porte que j'ai ouverte sur moi et sur ma descendance. Apprends-moi à semer le bien, avec ce que j'ai, dans la vie de ceux que tu mets sur mon chemin. Ajoute à mes prières les actions qui ouvrent le ciel. Et que ta loi d'exception me localise, moi, ma maison et ma descendance, comme elle a localisé ton peuple à Gosen. Au nom de Jésus-Christ. Amen.
+
+Déclarez maintenant à voix haute :
+
+Je ne ferai jamais de pratique négative sur l'âme ou l'esprit d'une personne. Je sème le bien, et je récolterai le bien, moi et mes enfants après moi. Je ne me lasse pas de faire le bien. Ma prière est accompagnée d'actions, et le ciel répond. La loi d'exception me localise : que mille tombent à mon côté, et dix mille à ma droite, je ne serai pas atteint. Au nom de Jésus-Christ. Amen.
+
+---
+
+## Faites le point
+
+**Pour comprendre**
+
+1. Relisez Juges 1, versets 6 et 7. Qu'a compris Adoni-Bézek ?
+2. Pourquoi dit-on qu'il y a des lois dans le monde spirituel ? Que signifie « nul n'est au-dessus de la loi » ?
+3. Quelle est la différence entre la loi de cause à effet et la loi de la semence et de la récolte ?
+4. Expliquez les trois temps de la loi de cause à effet. Pourquoi une pratique faite sur un autre ouvre-t-elle la même porte sur vous ?
+5. Que récolte une famille trois ou quatre générations après ? Que dit Exode 20, versets 5 et 6 ?
+6. Qu'est-ce que la loi cosmique ? Pourquoi est-elle dite conditionnée et complémentaire ?
+7. Relisez Exode 9, verset 26, et Psaume 91, verset 7. Qu'est-ce que la loi d'exception ?
+
+**Pour pratiquer**
+
+1. **Faites l'examen de votre vie** : avez-vous déjà fait, ou fait faire, une pratique sur une autre personne ? Si oui, confessez-la à Dieu, renoncez-y, et priez la prière de ce chapitre.
+2. **Semez cette semaine** dans la vie de trois personnes, avec ce que vous avez : argent, temps, conseil, prière.
+3. **Appliquez la loi cosmique** : pour la prière qui vous tient le plus à cœur, ajoutez une action : un don à un orphelinat, une aide à une veuve, les soins de quelqu'un à l'hôpital.
+4. **Demandez la loi d'exception** chaque matin pendant sept jours, pour vous, votre maison et votre descendance.
+
+**Le verset à retenir**
+
+« Ce qu'un homme aura semé, il le moissonnera aussi » (Galates 6, verset 7).
+
+## Ce qu'il faut retenir
+
+- **« Dieu me rend ce que j'ai fait »** : Adoni-Bézek a récolté ce qu'il avait fait à soixante-dix rois (Juges 1, verset 7).
+- **Nul n'est au-dessus de la loi**, ni dans le monde physique ni dans le monde spirituel. Il y a quatre-vingt-une lois ; quatre sont principales.
+- **La loi de cause à effet** fait intervenir les esprits : la cause, l'effet, puis la conséquence sur vous et votre descendance. **Les mêmes causes produisent les mêmes effets.**
+- **Ne faites jamais de pratique négative sur l'âme ou l'esprit d'une personne.** Une pratique que vous n'avez jamais faite ne prendra pas sur vous.
+- **La loi de la semence et de la récolte** parle du comportement. Ce que vous semez, vous et vos enfants le récolterez (Galates 6, versets 7 et 9).
+- **Semer crée une relation**, et un bon nom vaut mieux que des richesses (Proverbes 22, verset 1).
+- **La loi cosmique** : la prière ne répond pas à tout ; l'action vient la compléter et hâter l'exaucement.
+- **La loi d'exception** : ce qui frappe tout le monde ne vous atteindra pas (Exode 9, verset 26 ; Psaume 91, verset 7). Demandez-la.
+
+## Vers le chapitre 12
+
+Ces lois ne s'appliquent pas toutes seules. Dans le monde spirituel, comme dans le monde physique, il y a des tribunaux qui les appliquent. Chaque nuit, des affaires y sont jugées, et parfois vous y êtes convoqué sans le savoir. Le dernier chapitre de ce livre vous révèle la justice spirituelle, la balance sur laquelle votre vie est pesée, et ce que vous pouvez y apporter pour vous défendre.
