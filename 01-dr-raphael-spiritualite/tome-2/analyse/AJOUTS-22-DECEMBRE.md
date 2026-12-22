@@ -34,3 +34,28 @@ les ennemis ». Règle déjà fixée avec l'auteur : aucune prière pour la
 mort d'un ennemi.
 
 Décision à prendre par Joseph : tome 2 réécrit, ou tome 3.
+
+## Transcription 14 — vidéo YouTube « 4 choses qui nous rendent la vie difficile »
+
+Celle-ci concerne bien le tome 2 (partie 4, le sang, et partie 1, l'argent).
+Les quatre choses qui bloquent tous les domaines de la vie :
+1. La malédiction familiale (« tu n'as pas le sang de Jésus dans tes
+   veines, tu as le sang de ton père » : déjà au chapitre 11). Conseil
+   nouveau : s'informer sur la famille de la personne avant de se marier.
+2. Les conséquences de ses propres actes (loi des semailles et de la
+   moisson) : retours d'affection, relations avec une personne mariée,
+   argent volé. Nouveau : voler l'argent de l'église fait tomber sur soi
+   la maladie de celui qui l'a donné ; l'homme de Dieu doit décharger
+   spirituellement les cotisations avant de les dépenser, et donner
+   lui-même la dîme (sur 100 000, 10 000 francs).
+3. Ce que quelqu'un fait contre vous : sorts, envoûtement, photo ou nom
+   porté chez un charlatan ; semences chargées négativement ; stérilité.
+4. Les forces de la nature, les esprits errants qui « éteignent les
+   étoiles », sans lien avec un sorcier.
+Le remède : la prière et Jésus-Christ ; aucun produit ne délivre.
+
+À retirer (propre à YouTube) : accueil, abonnement, renvoi à la chaîne,
+séminaire de fin de mois, « écris-moi », intégration au groupe.
+
+Erreur biblique : « Jésus a pris l'onction de Moïse… Jéricho ». C'est
+Josué (Josué 6, verset 26), accompli en 1 Rois 16, verset 34 (Hiel).

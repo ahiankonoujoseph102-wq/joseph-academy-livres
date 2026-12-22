@@ -449,3 +449,17 @@ Transcription brute (faster-whisper medium). Contient des erreurs de reconnaissa
 [18:54] vie. Peut-être que c'est ce que la gamin
 [18:56] a dit. Parce qu'en ce moment-là,
 [18:58] elle était en mode
+[19:00] feeling, en mode love. Amen.
+[19:02] Et voilà qu'elle a fait sortir cette parole
+[19:04] de sa bouche. Et deux en plus cas,
+[19:06] elle et le monsieur là se sont séparés.
+[19:08] Maintenant, aujourd'hui, elle veut se
+[19:10] marier. Elle n'arrive plus à se marier. Pourquoi?
+[19:12] Parce que ce
+[19:14] qu'elle-même, elle avait semé.
+[19:16] Elle est en train de la récolter.
+[19:20] Voilà la deuxième chose qui empêche
+[19:22] quelqu'un de réussir. Donc, si tu veux
+[19:27] faire un commerce, tu prends
+[19:29] l'argent. Tu ne dois pas demander tant que tu vends.
+[19:33] Ça va arriver. Mais tu vas maintenant
