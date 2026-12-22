@@ -59,3 +59,21 @@ séminaire de fin de mois, « écris-moi », intégration au groupe.
 
 Erreur biblique : « Jésus a pris l'onction de Moïse… Jéricho ». C'est
 Josué (Josué 6, verset 26), accompli en 1 Rois 16, verset 34 (Hiel).
+
+## Transcriptions 15, 16 et 17 — fin de la session 3
+
+Toutes de la session 3, comme 11 à 13 :
+- 15 : le combat spirituel au quotidien. Produits du marché (savon,
+  parfum, bijoux) consacrés par les vendeurs ; clé : imposer la main et
+  invoquer le sang de Jésus sur chaque achat.
+- 16 : fin du combat spirituel (puissance de la parole, le figuier,
+  « retournez à la Bible ») ; début de la troisième phase, « les lois et
+  les principes du monde spirituel » ; loi de cause à effet, loi de la
+  semence et de la récolte.
+- 17 : lois et principes, suite et fin de la masterclass : « loi
+  cosmique » (la prière ne répond pas à tout ; un don peut compléter la
+  prière), « loi d'exception » ; « il y en a 81 » ; témoignage d'une
+  femme qui a accueilli ses enfants en France (semence).
+
+Conclusion : sur les 7 vidéos, une seule (14, YouTube) complète le
+tome 2. Les six autres forment la session 3, soit le tome 3 entier.
